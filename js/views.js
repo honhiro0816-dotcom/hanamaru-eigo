@@ -155,6 +155,7 @@ Views.guide = function (root) {
         h('div', null, ROAD[L][1]),
         h('div', { class: 'small' }, h('b', null, 'アプリで: '), ROAD[L][2]), h('div', { class: 'small' }, h('b', null, 'アプリの外で: '), ROAD[L][3])))),
     h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, '音声・マイク・AI について'), h('p', { class: 'small' }, 'お手本の音声は、このスマホに入っている合成音声です。マイクは対応している機種でだけボタンが出ます。AI (英会話、添削、単語調べ、教材づくり) は、この版には入っていません。')),
+    h('div', { class: 'card row between' }, h('div', { class: 'grow' }, h('b', null, 'はじめに、音が出るか確かめましょう'), h('div', { class: 'small muted' }, '音声・マイク・録音が、この端末で使えるかを 1 分で確かめられます。')), h('button', { class: 'btn small', onclick: () => App.go('check') }, '動作チェック')),
     h('button', { class: 'btn primary', onclick: () => App.go('home') }, '今日のメニューへ')));
 };
 

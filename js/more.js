@@ -338,3 +338,111 @@ const Backup = {
   Backup.afterImport();
   if (Rec.ok) document.body.classList.add('has-rec');
 })();
+
+/* ---------- 動作チェック: 音声・マイク・録音・AI・保存が、この端末で使えるかを自分で確かめる ---------- */
+Views.check = function (root) {
+  const res = {}, standalone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+  const voices = () => { try { return Sound.syn ? Sound.syn.getVoices().filter(v => /^en/i.test(v.lang)).length : 0; } catch (e) { return 0; } };
+  const yn = (key, out, noTip) => h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: () => { res[key] = 'できた'; out.replaceChildren(h('span', { class: 'ok-t' }, '確認できました')); } }, 'できた'),
+    h('button', { class: 'btn small ghost', onclick: () => { res[key] = 'できない'; out.replaceChildren(h('div', { class: 'small' }, noTip)); } }, 'できない'));
+  const row = (title, state, body) => h('div', { class: 'card stack-s' }, h('div', { class: 'row between' }, h('b', null, title), h('span', { class: 'small muted' }, state)), body);
+  const o1 = h('div'), o2 = h('div'), o3 = h('div'), o4 = h('div'), heard = h('div', { class: 'en' });
+  const info = {
+    音声: Sound.tts ? 'Claude の音声' : Sound.syn ? '端末の音声 (英語の声 ' + voices() + ' 個)' : 'なし',
+    声の入力: Mic.d ? 'あり' : 'なし', 録音: Rec.ok ? 'あり' : 'なし', AI: AI.s ? 'あり' : 'なし',
+    保存: Cloud.on ? 'アカウントに保存' : 'この端末の中だけ',
+    オフライン: ('serviceWorker' in navigator && navigator.serviceWorker.controller) ? '使えます' : 'この開き方では使えません',
+    開き方: standalone ? 'ホーム画面のアプリ' : 'ブラウザ'
+  };
+  const copy = async () => {
+    const t = ['はなまる英語 動作チェック'].concat(Object.keys(info).map(k => k + ': ' + info[k]), Object.keys(res).map(k => k + 'のテスト: ' + res[k]), ['端末: ' + navigator.userAgent]).join('\n');
+    try { await navigator.clipboard.writeText(t); toast('結果をコピーしました'); } catch (e) { Sheet.open(h('h2', { class: 'h-sec' }, '下の文字をコピーしてください'), h('textarea', { class: 'field', rows: '9', readonly: true }, t)); }
+  };
+  root.replaceChildren(h('div', { class: 'wrap' }, pageHead('動作チェック', 'この端末で、聞く・話すの機能が使えるかを確かめます。うまくいかない項目があれば、結果をコピーして伝えてください。', 'stats'),
+    row('1. 音声が出るか', info.音声, Sound.ok ? [h('div', { class: 'row' }, h('button', { class: 'btn small primary', onclick: () => Sound.say('Hello! Can you hear me? This is a sound test.') }, icon('speaker'), 'テスト音声を流す')), h('div', { class: 'small muted' }, '英語の声が聞こえましたか?'),
+      yn('音声', o1, 'スマホの消音スイッチと音量を確かめてください。iPhone は本体横の消音スイッチが入っていると音が出ません。それでも出ない場合は、ブラウザを開き直すか、別のブラウザ (iPhone は Safari、Android は Chrome) で試してください。'), o1] : h('div', { class: 'small' }, 'この端末のブラウザには音声を読み上げる機能がありません。別のブラウザで開いてみてください。')),
+    row('2. 声で入力できるか', info.声の入力, Mic.d ? [h('div', { class: 'row' }, micBtn(t => { heard.textContent = t; }, t => { heard.textContent = t; }), h('span', { class: 'small muted' }, 'マイクを押して "Good morning" と言ってみてください')), heard,
+      yn('声の入力', o2, 'マイクの使用を許可したか確かめてください。この機能は機種やブラウザによって使えないことがあります。使えなくても、文字入力と録音で練習できます。'), o2] : h('div', { class: 'small' }, 'この端末では声の入力は使えません。文字入力で同じ練習ができます。')),
+    row('3. 録音して聞けるか', info.録音, Rec.ok ? [h('div', { class: 'row' }, recBtn(), h('span', { class: 'small muted' }, '赤い丸で録音、もう一度押して止め、▶ で聞きます')),
+      yn('録音', o3, 'マイクの使用を許可したか確かめてください。ブラウザの設定で、このページのマイクが「許可」になっている必要があります。'), o3] : h('div', { class: 'small' }, 'この端末では録音は使えません。')),
+    row('4. AI が使えるか', info.AI, AI.s ? [h('div', { class: 'row' }, h('button', { class: 'btn small primary', onclick: async () => { o4.replaceChildren(h('span', { class: 'spinner' })); try { const t = await timeout(AI.ask('Reply with exactly: OK'), 40000); res.AI = t ? 'できた' : '返事が空'; o4.replaceChildren(h('span', { class: 'ok-t' }, t ? 'AI から返事がありました' : '返事が空でした')); } catch (e) { res.AI = 'できない (' + ((e && (e.code || e.message)) || '不明') + ')'; o4.replaceChildren(h('div', { class: 'small' }, AI.err(e))); } } }, 'AI に話しかけてみる')), o4]
+      : h('div', { class: 'small' }, 'この開き方では AI 機能 (英会話、添削、単語調べ) は使えません。ほかの練習はすべて使えます。')),
+    row('5. 記録の保存先', info.保存, h('div', { class: 'small' }, Cloud.on ? '記録はアカウントに保存され、別の端末でも続きから学べます。' : '記録はこの端末の中だけにあります。「記録」の「記録の持ち運び」で、ときどきファイルに書き出しておくと安心です。')),
+    row('6. 電波がないとき', info.オフライン, h('div', { class: 'small' }, info.オフライン === '使えます' ? '教材はこの端末に保存済みです。機内モードでも開けます。' : 'オフラインで使うには、オフライン版のページを開いてホーム画面に追加してください。')),
+    h('div', { class: 'row' }, h('button', { class: 'btn primary', onclick: copy }, '結果をコピーする'), h('button', { class: 'btn ghost', onclick: () => App.go('stats') }, '戻る'))));
+};
+
+/* ---------- 気づいたことのメモ: 教材の誤りや分かりにくい所を、その場で書き留める ---------- */
+const Note = {
+  open() {
+    const route = location.hash.slice(1), ctx = (document.querySelector('#main .h-page') || {}).textContent || '', q = (document.querySelector('#main .q, #main .prompt, #main .card .en') || {}).textContent || '';
+    const ta = h('textarea', { class: 'field jp', rows: '3', placeholder: '例: 答えが 2 つあるように見える / 訳が変 / 音声が出ない', 'aria-label': '気づいたこと' });
+    Sheet.open(h('h2', { class: 'h-sec' }, '気づいたことをメモする'), h('p', { class: 'small muted' }, 'いま開いている教材の名前と一緒に、「記録」のページに保存されます。'), ta,
+      h('div', { class: 'row' }, h('button', { class: 'btn primary', onclick: () => { const t = ta.value.trim(); if (!t) return; const p = P(); p.rep = p.rep || []; p.rep.unshift({ r: route, c: ctx.trim().slice(0, 60), q: q.trim().slice(0, 120), t: t.slice(0, 400), d: today() }); if (p.rep.length > 50) p.rep.length = 50; Store.saveP(); Sheet.close(); toast('メモしました'); } }, '保存する')));
+    setTimeout(() => ta.focus(), 50);
+  },
+  text() { return (P().rep || []).map(x => '[' + x.r + '] ' + x.c + (x.q ? '\n  表示: ' + x.q : '') + '\n  メモ: ' + x.t).join('\n\n'); },
+  card() {
+    const xs = P().rep || [];
+    return h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, '気づいたことのメモ ', h('span', { class: 'small muted num' }, xs.length + ' 件')),
+      xs.length ? [h('div', { class: 'stack-s' }, xs.slice(0, 5).map(x => h('div', { class: 'small' }, h('b', null, x.c || x.r), ' ', x.t))), xs.length > 5 ? h('div', { class: 'small muted' }, 'ほか ' + (xs.length - 5) + ' 件') : null,
+        h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: async () => { const t = 'はなまる英語 気づいたことのメモ\n\n' + Note.text(); try { await navigator.clipboard.writeText(t); toast('メモをコピーしました'); } catch (e) { Sheet.open(h('h2', { class: 'h-sec' }, '下の文字をコピーしてください'), h('textarea', { class: 'field', rows: '9', readonly: true }, t)); } } }, 'まとめてコピー'),
+          h('button', { class: 'btn small ghost', onclick: () => { P().rep = []; Store.saveP(); App.render(); } }, '全部消す'))]
+        : h('p', { class: 'small muted' }, '教材を開いているとき、画面右下の旗のボタンから、誤りや分かりにくい所を書き留められます。'));
+  }
+};
+
+/* ---------- 聞き流し: 教材を続けて再生し、聞く量を増やす ---------- */
+async function listenLoop(root) {
+  loading(root);
+  let all; try { all = await Data.listening(); } catch (e) { return loadFail(root); }
+  let lv = Views._llv2 || P().level, onlyDone = false, idx = 0, playing = false, token = 0, showJa = false;
+  const title = h('b'), sub = h('div', { class: 'small muted en' }), lineEn = h('div', { class: 'en', style: { fontSize: '1.15rem', minHeight: '3.4em' } }), lineJa = h('div', { class: 'small muted' }), count = h('span', { class: 'small muted num' });
+  const btn = h('button', { class: 'btn primary', onclick: () => (playing ? stop() : play()) });
+  const list = () => all.filter(x => x.lv === lv && (!onlyDone || isDone('l', x.id)));
+  const draw = () => { const xs = list(), it = xs[idx]; btn.replaceChildren(icon(playing ? 'stop' : 'play'), playing ? '止める' : '再生する'); count.textContent = xs.length ? (idx + 1) + ' / ' + xs.length + ' 本' : '0 本'; title.textContent = it ? it.title : '再生できる教材がありません'; sub.textContent = it ? it.titleEn : ''; if (!playing) { lineEn.textContent = ''; lineJa.textContent = ''; } };
+  const stop = () => { token++; playing = false; Sound.stop(); draw(); };
+  const play = async () => {
+    const my = ++token; playing = true; draw(); let heardAny = false;
+    while (my === token && root.isConnected) {
+      const xs = list(); if (!xs.length) break; if (idx >= xs.length) idx = 0; const it = xs[idx]; draw();
+      const ok = await Sound.lines(scriptLines(it), { onLine: i => { if (my !== token) return; lineEn.textContent = it.lines[i].en; lineJa.textContent = showJa ? it.lines[i].ja : ''; } });
+      if (my !== token) return;
+      if (!ok) { if (!heardAny) toast('音声を再生できませんでした'); break; }
+      heardAny = true; Store.addXp(2); Store.saveP(); idx++; await sleep(900);
+    }
+    if (my === token) { playing = false; draw(); }
+  };
+  const chips = h('div');
+  const head = () => chips.replaceChildren(levelChips(lv, L => { stop(); lv = L; Views._llv2 = L; idx = 0; head(); draw(); }));
+  const tgl = (label, get, set) => { const b = h('button', { class: 'chip', 'aria-pressed': String(get()), onclick: () => { set(!get()); b.setAttribute('aria-pressed', String(get())); idx = Math.min(idx, Math.max(0, list().length - 1)); draw(); } }, label); return b; };
+  root.replaceChildren(h('div', { class: 'wrap' }, pageHead('聞き流し', '教材を続けて再生します。家事や移動の間に、英語を聞く量を増やせます。', 'listen'), chips,
+    h('div', { class: 'chips' }, tgl('終えた教材だけ', () => onlyDone, v => { onlyDone = v; if (playing) stop(); }), tgl('日本語訳を出す', () => showJa, v => { showJa = v; })),
+    h('div', { class: 'card stack' }, h('div', { class: 'row between' }, h('div', { class: 'grow' }, title, sub), count), lineEn, lineJa,
+      h('div', { class: 'row' }, h('button', { class: 'btn', 'aria-label': '前の教材', onclick: () => { const was = playing; stop(); idx = Math.max(0, idx - 1); draw(); if (was) play(); } }, icon('left')), btn, h('button', { class: 'btn', 'aria-label': '次の教材', onclick: () => { const was = playing; stop(); idx = (idx + 1) % Math.max(1, list().length); draw(); if (was) play(); } }, icon('right')))),
+    h('p', { class: 'small muted' }, '内容が 7〜8 割わかる教材を選ぶのがこつです。一度学んだ教材を繰り返し聞くと、音と意味が結びつきやすくなります。画面を消すと、機種によっては再生が止まります。')));
+  head(); draw();
+}
+
+(function () {
+  const listen = Views.listen;
+  Views.listen = function (root, id) {
+    if (id === 'loop') return listenLoop(root);
+    const r = listen.call(this, root, id);
+    if (!id && Sound.ok) { const wrap = root.querySelector('.wrap'), first = wrap && wrap.querySelector('.chips, .list, .card'); if (wrap && !wrap.querySelector('.loop-card')) wrap.insertBefore(h('button', { class: 'card flat row between loop-card', onclick: () => App.go('listen-loop') }, h('div', { class: 'grow', style: { textAlign: 'left' } }, h('b', null, '聞き流し'), h('div', { class: 'small muted' }, '教材を続けて再生して、聞く量を増やす')), icon('right')), first); }
+    return r;
+  };
+  const stats = Views.stats;
+  Views.stats = function (root) {
+    stats.call(this, root);
+    const wrap = root.querySelector('.wrap'); if (!wrap) return;
+    wrap.appendChild(Note.card());
+    wrap.appendChild(h('div', { class: 'card row between' }, h('div', { class: 'grow' }, h('b', null, '動作チェック'), h('div', { class: 'small muted' }, '音声・マイク・録音・AI が、この端末で使えるかを確かめます。')), h('button', { class: 'btn small', onclick: () => App.go('check') }, '確かめる')));
+  };
+  /* 教材を開いている間だけ、右下にメモ用の旗を出す */
+  const flag = h('button', { id: 'flag', type: 'button', hidden: true, 'aria-label': '気づいたことをメモする', title: '気づいたことをメモする', onclick: () => Note.open() }, h('span', { 'aria-hidden': 'true' }, '⚑'));
+  document.body.appendChild(flag);
+  const sync = () => { const { view, id } = App.parse(); flag.hidden = !((['grammar', 'listen', 'read', 'sound'].includes(view) && id && id !== 'loop') || (['words', 'retry', 'review', 'exam'].includes(view) && (id || view !== 'words')) || (view === 'speak' && id)); };
+  /* App はこのファイルより後で定義されるので、読み込みが終わってから差し込む */
+  document.addEventListener('DOMContentLoaded', () => { const render = App.render; App.render = function () { const r = render.apply(this, arguments); sync(); return r; }; sync(); });
+})();

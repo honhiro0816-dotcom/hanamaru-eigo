@@ -25,7 +25,7 @@ const App = {
     try { Views[view](main, id); } catch (e) { console.error(e); main.replaceChildren(h('div', { class: 'wrap' }, h('div', { class: 'card empty' }, 'この画面を表示できませんでした。ホームに戻ってやり直してください。'), h('button', { class: 'btn', onclick: () => App.go('home') }, 'ホームへ'))); }
   },
   nav() {
-    const due = SRS.dueCount(), cur = ['placement', 'exam', 'retry', 'guide', 'review'].includes(this.route) ? 'home' : this.route;
+    const due = SRS.dueCount(), cur = ['placement', 'exam', 'retry', 'guide', 'review'].includes(this.route) ? 'home' : this.route === 'check' ? 'stats' : this.route;
     const mk = (items, mobile) => items.map(([r, t, ic]) => {
       const on = r === cur || (mobile && r === 'skills' && SKILL_ROUTES.includes(cur));
       return h('button', { class: 'nav-btn k-' + r, 'aria-current': on ? 'page' : null, onclick: () => App.go(r) }, icon(ic), h('span', null, t), r === 'words' && due ? h('span', { class: 'badge', 'aria-label': '復習 ' + due + ' 語' }, due > 99 ? '99+' : due) : null);
