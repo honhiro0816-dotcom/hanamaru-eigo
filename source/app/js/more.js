@@ -87,6 +87,54 @@ async function rolePlay(root) {
   list();
 }
 
+/* ---------- 英作文の気づきチェック: よくある誤りだけを機械的に探す (見逃しも、まれに誤検出もある) ---------- */
+const ing = v => (/[^e]e$/.test(v) ? v.slice(0, -1) : v) + 'ing';
+const LINT = [
+  [/(^|[a-z]{2}[.!?] +)([a-z])/g, m => '文の最初は大文字にします: 「' + m[0].trim().slice(-12) + '…」', 'cap'],
+  [/(^|\s)i(?=\s|'|$)/g, () => '「私」の I は、文の途中でもいつも大文字です。', 'i'],
+  [/\ba ([aeio]\w*)/gi, m => /^(one|once|uni|use|usu|eu|ewe)/i.test(m[1]) ? null : '母音の音で始まる語の前は an です: a ' + m[1] + ' → an ' + m[1]],
+  [/\ban ([b-df-gj-np-tv-z]\w*)/gi, m => /^[A-Z]{2,}/.test(m[1]) || /^(hour|honest|honor|heir)/i.test(m[1]) ? null : '子音の音で始まる語の前は a です: an ' + m[1] + ' → a ' + m[1]],
+  [/(?:^|[.!?,]\s+|\b(?:and|but|because|so)\s+)(he|she|it)\s+(go|like|want|have|do|live|work|play|study|need|make|take|come|get|know|think|say|love|eat|drink|watch|use|feel|look|speak|teach|help|enjoy)\b(?!\w)/gi, m => '主語が ' + m[1].toLowerCase() + ' で現在のことなら、動詞に s が付きます: ' + m[1] + ' ' + m[2] + ' → ' + ({ have: 'has', do: 'does', go: 'goes', study: 'studies', watch: 'watches', teach: 'teaches' }[m[2].toLowerCase()] || m[2] + 's')],
+  [/\b(am|is|are|was|were)\s+(agree|think|want|go|have|know|live|study|understand)\b(?![\w-])/gi, m => 'be 動詞と動詞の原形は並べません: ' + m[0] + ' → ' + m[2] + ' (進行形なら ' + m[1] + ' ' + ing(m[2]) + ')'],
+  [/\b(informations|advices|furnitures|homeworks|equipments|knowledges|luggages|baggages|feedbacks|sceneries|evidences|softwares)\b/gi, m => m[1] + ': この名詞は数えられないので、s を付けません。'],
+  [/\b(didn't|did not|doesn't|does not|don't|do not|to)\s+(went|saw|came|had|took|made|got|ate|said|bought|did|was|were|gave|found|knew|thought)\b/gi, m => m[1] + ' の後は動詞の原形です: 「' + m[0] + '」'],
+  [/\b(doesn't|does not)\s+(\w+[^s\W]s)\b/gi, m => /^(miss|pass|discuss|focus|guess|cross|press|kiss|toss|dress|stress|express|address|access|process|impress|possess|witness)$/i.test(m[2]) ? null : m[1] + ' の後は原形です (s は付けません): 「' + m[0] + '」'],
+  [/\bmore (better|easier|bigger|smaller|faster|cheaper|older|younger|harder|happier|worse)\b/gi, m => m[1] + ' はそれだけで比較級です。more は要りません。'],
+  [/(?:^|[.!?]\s+)(people|children|they|we)\s+(is|was|has|does)\b/gi, m => m[1] + ' は複数扱いです: 「' + m[1] + ' ' + m[2] + '」'],
+  [/\b(everyone|everybody|someone|somebody|each of \w+|every \w+)\s+(are|were|have|do)\b/gi, m => m[1] + ' は単数扱いです: 「' + m[0] + '」'],
+  [/\bdiscuss(ed|es|ing)? about\b/gi, () => 'discuss は about を付けず、すぐ後に話題を置きます: discuss the plan'],
+  [/\b(explain|explained|tell|suggest|suggested|recommend|recommended)\s+(me|him|her|us|them)\s+(to|that|about|the|a|how|why)\b/gi, m => /^tell/i.test(m[1]) ? null : m[1] + ' の直後に人は置けません: explain it to me / suggest that he ...'],
+  [/\bgo(es|ing)? to (home|there|here|abroad|downtown|upstairs)\b/gi, m => m[2] + ' の前に to は要りません: go ' + m[2]],
+  [/\b(went|come|came|get|got) to (home|there|here|abroad)\b/gi, m => m[2] + ' の前に to は要りません: ' + m[1] + ' ' + m[2]],
+  [/\bin (last|next|this|every) (week|month|year|morning|night|weekend|summer|winter|spring|fall)\b/gi, m => m[1] + ' ' + m[2] + ' の前に in は要りません。'],
+  [/\b(enjoy|enjoyed|finish|finished|avoid|consider|mind|keep|kept|practice|practiced|suggest)\s+to\s+\w+/gi, m => m[1] + ' の後の動詞は to ではなく ing 形です: 「' + m[0] + '」'],
+  [/\blook(s|ed|ing)? forward to (see|meet|hear|work|visit|receive|talk|get|join|speak)\b(?!\w)/gi, m => 'look forward to の後は ing 形です: to ' + ing(m[2])],
+  [/\balmost (people|students|japanese|all people|companies|children)\b/gi, m => 'almost は名詞を直接修飾できません: most ' + m[1] + ' / almost all ' + m[1]],
+  [/\b(depend|depends|depended) of\b/gi, () => 'depend の後は on です: depend on'],
+  [/\b(married|marry) with\b/gi, () => '「〜と結婚する」は marry + 人、または be married to + 人 です。'],
+  [/\bdifferent with\b/gi, () => '「〜と違う」は different from です。'],
+  [/\bcan able to\b/gi, () => 'can と be able to は一緒に使いません。どちらか 1 つにします。'],
+  [/\b(?:I|we|they|you) very (like|love|enjoy|want|agree)\b/gi, m => 'very は動詞を直接強められません: really ' + m[1] + ' / ' + m[1] + ' ... very much'],
+  [/\b(many|few|several) (information|advice|money|time|water|homework|furniture|luggage|traffic|work|news)\b/gi, m => m[2] + ' は数えられない名詞です: ' + ({ many: 'much / a lot of', few: 'little', several: 'some' })[m[1].toLowerCase()] + ' ' + m[2]],
+  [/(?:^|[.!?]\s+)(he|she|it) (were)\b/gi, m => '主語と be 動詞が合っていません: 「' + m[1] + ' ' + m[2] + '」'],
+  [/ {2,}/g, () => '語と語の間の空白が 2 つ以上あります。', 'sp'],
+  [/[A-Za-z] +[,.!?](?!\.)/g, () => 'コンマやピリオドの前に空白は入れません。', 'punc'],
+  [/[,.!?][A-Za-z]/g, m => /\d/.test(m[0]) ? null : 'コンマやピリオドの後には空白を 1 つ入れます: 「' + m[0] + '」', 'punc2'],
+  [/\b(\w+) \1\b/gi, m => /^(that|had|very|so|no|bye|ha|is|one|two|three|four|five|six|seven|eight|nine|zero|oh|really|long|much|many)$/i.test(m[1]) ? null : '同じ語が続いています: 「' + m[0] + '」']
+];
+function lint(text) {
+  const out = [], seen = new Set();
+  /* a.m. / U.S. / Mr. などの略語のピリオドは、文の終わりと取り違えないよう先に隠す */
+  const t = text.replace(/[’‘]/g, "'").replace(/\b(?:[A-Za-z]\.){2,}/g, m => m.replace(/\./g, '·')).replace(/\b(Mr|Mrs|Ms|Dr|Prof|St|vs|etc|No)\./g, '$1·');
+  for (const [re, msg, once] of LINT) {
+    re.lastIndex = 0; let m, n = 0;
+    while ((m = re.exec(t)) && n < 3) { if (!m[0]) { re.lastIndex++; continue; } const s = msg(m); if (!s) continue; const key = once || s; if (seen.has(key)) continue; seen.add(key); out.push(s); n++; if (once) break; }
+  }
+  const last = t.trim().split(/\n/).pop();
+  if (last.split(/\s+/).length >= 6 && !/[.!?"')·:]\s*$/.test(last)) out.push('最後の文の終わりに、ピリオドなどの記号がありません。');
+  return out.slice(0, 8);
+}
+
 /* ---------- 英作文 (模範解答つき) ---------- */
 async function essay(root) {
   loading(root);
@@ -113,7 +161,10 @@ async function essay(root) {
     const box = (label, items) => items && items.length ? h('div', { class: 'stack-s' }, h('div', { class: 'small muted' }, label), items.map(t => h('label', { class: 'chk' }, h('input', { type: 'checkbox' }), h('span', null, t)))) : null;
     const rate = s => { P().wr = P().wr || {}; const prev = P().wr[x.id]; P().wr[x.id] = { s: Math.max(s, prev ? prev.s : 0), t: Date.now() }; P().today.sp = (P().today.sp || 0) + 1; Store.addXp(15); Store.saveP(); toast('+15 XP'); list(); };
     root.replaceChildren(h('div', { class: 'wrap' }, h('div', { class: 'stack-s' }, h('button', { class: 'back', onclick: () => open(x, text) }, icon('left'), '書き直す'), h('h1', { class: 'h-page' }, x.title)),
-      h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, 'あなたの文'), h('div', { class: 'en pre' }, text)),
+      h('div', { class: 'card stack-s' }, h('div', { class: 'row between' }, h('h2', { class: 'h-sec' }, 'あなたの文'), h('span', { class: 'small muted num' }, text.split(/\s+/).filter(Boolean).length + ' 語')), h('div', { class: 'en pre' }, text)),
+      (hits => h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, '気づきチェック'),
+        hits.length ? hits.map(t => h('div', { class: 'hint-line' }, icon('bulb'), h('span', null, t))) : h('div', { class: 'small' }, 'よくある形の誤りは見つかりませんでした。'),
+        h('p', { class: 'small muted' }, '機械が探せるのは、冠詞や動詞の形など、よくある誤りの一部だけです。見逃しや、まれに見当違いの指摘もあります。')))(lint(text)),
       h('div', { class: 'card stack-s' }, h('div', { class: 'row between' }, h('h2', { class: 'h-sec' }, '模範解答'), spk(x.model)), h('div', { class: 'en pre' }, x.model),
         h('details', null, h('summary', { class: 'small' }, '日本語訳を見る'), h('p', { class: 'small', style: { marginTop: '6px' } }, x.modelJa))),
       h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, '自分で採点する'), box('内容', x.check), box('英語', x.points),
