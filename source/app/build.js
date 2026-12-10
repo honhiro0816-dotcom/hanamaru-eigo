@@ -25,6 +25,9 @@ Rd.sort((a,b)=>LV.indexOf(a.lv)-LV.indexOf(b.lv));for(const x of Rd){if(!/^[a-z0
 W('reading.json',Rd);
 const Pn=R('pronunciation.json');for(const x of Pn){if(!/^[a-z0-9-]+$/.test(x.id))console.log('BAD ID',x.id);idx.pron.push({id:x.id,title:x.title,goal:x.goal,pairs:(x.pairs||[]).length})}
 W('pronunciation.json',Pn);
-const ids=new Set();for(const k of['grammar','listening','reading','pron'])for(const x of idx[k]){if(ids.has(x.id))console.log('DUP ID',x.id);ids.add(x.id)}
+let Wr=[];try{Wr=R('writing.json')}catch(e){console.log('no writing')}
+Wr.sort((a,b)=>LV.indexOf(a.lv)-LV.indexOf(b.lv));idx.writing=[];for(const x of Wr){if(!/^[a-z0-9-]+$/.test(x.id)||!x.task||!x.model||!x.modelJa||!LV.includes(x.lv))console.log('BAD W',x.id);idx.writing.push({id:x.id,lv:x.lv,title:x.title})}
+W('writing.json',Wr);
+const ids=new Set();for(const k of['grammar','listening','reading','pron','writing'])for(const x of idx[k]){if(ids.has(x.id))console.log('DUP ID',x.id);ids.add(x.id)}
 fs.writeFileSync('data/index.json',JSON.stringify(idx));
-console.log('grammar',idx.grammar.length,'listening',idx.listening.length,'reading',idx.reading.length,'pron',idx.pron.length);
+console.log('grammar',idx.grammar.length,'listening',idx.listening.length,'reading',idx.reading.length,'pron',idx.pron.length,'writing',idx.writing.length);

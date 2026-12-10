@@ -1,0 +1,141 @@
+l-a1-intro	A1	新しいクラスメートに自己紹介する
+l-a1-cafe	A1	カフェで注文する
+l-a1-directions	A1	駅までの道を聞く
+l-a1-shopping	A1	服屋でTシャツを買う
+l-a1-family-hobbies	A1	家族と趣味について話す
+l-a1-time-plans	A1	時間と今夜の予定
+l-a1-hotel	A1	ホテルにチェックインする
+l-a1-weather-weekend	A1	天気と週末の話
+l-a1-train-ticket	A1	駅で切符を買う
+l-a1-library	A1	図書館で本を借りる
+l-a1-checkout	A1	スーパーのレジで
+l-a1-neighbor	A1	新しい隣人とあいさつする
+l-a1-photo	A1	写真を撮ってもらう
+l-a2-restaurant	A2	レストランで予約を伝えて注文する
+l-a2-pharmacy	A2	薬局で症状を伝える
+l-a2-immigration	A2	空港の入国審査
+l-a2-phone-plans	A2	電話で会う日を決める
+l-a2-invite-decline	A2	友達を誘う・断る
+l-a2-office-request	A2	職場で同僚に手伝いを頼む
+l-a2-lost-item	A2	電車にかばんを忘れた
+l-a2-weekend-story	A2	週末の出来事を話す
+l-a2-post-office	A2	郵便局で荷物を送る
+l-a2-taxi	A2	タクシーでホテルへ
+l-a2-hair-salon	A2	美容院で髪を切ってもらう
+l-a2-gym	A2	ジムに入会する
+l-a2-chores	A2	ルームメイトと家事を分担する
+l-b1-job-interview	B1	就職面接を受ける
+l-b1-lunch-chat	B1	同僚とランチで雑談
+l-b1-apartment-viewing	B1	アパートの内見
+l-b1-trip-planning	B1	旅行の計画を相談する
+l-b1-restaurant-complaint	B1	レストランで苦情を伝える
+l-b1-movie-review	B1	映画の感想を話す
+l-b1-advice	B1	悩みを相談して助言をもらう
+l-b1-customer-support	B1	カスタマーサポートに電話する
+l-b1-moving-help	B1	引っ越しの手伝いを頼む
+l-b1-return-refund	B1	返品して返金してもらう
+l-b1-doctor-visit	B1	医者の診察を受ける
+l-b1-reunion-planning	B1	同窓会の計画を立てる
+l-b1-time-off-request	B1	上司に休暇を願い出る
+l-b2-meeting-disagreement	B2	会議で意見が対立する
+l-b2-presentation-qa	B2	プレゼン後の質疑応答
+l-b2-remote-work-debate	B2	リモートワークをめぐる友人同士の議論
+l-b2-negotiation	B2	価格と条件を交渉する
+l-b2-podcast-interview	B2	ポッドキャスト風インタビュー
+l-b2-radio-news	B2	ラジオのローカルニュース
+l-b2-voicemail-announcement	B2	留守番電話と館内アナウンス
+l-b2-retirement-speech	B2	退職する同僚を送るスピーチ
+l-b2-salary-negotiation	B2	昇給を交渉する
+l-b2-project-retrospective	B2	プロジェクトの振り返り会議
+l-b2-academic-advising	B2	大学の進路相談
+l-b2-weather-traffic	B2	朝の天気予報と交通情報
+l-b2-walking-tour	B2	旧市街のウォーキングツアー
+l-c1-board-strategy	C1	経営会議:海外進出か、足場固めか
+l-c1-seminar-nudge	C1	ゼミ討論:「ナッジ」は自由を尊重しているか
+l-c1-old-friends	C1	旧友とばったり:くだけた早口の近況報告
+l-c1-tough-negotiation	C1	値上げ交渉:譲れない一線を探る
+l-c1-lecture-memory	C1	心理学の講義:記憶は「録画」ではない
+l-c1-news-rent-cap	C1	ニュース解説:家賃上限条例は何を変えるのか
+l-c1-talk-boredom	C1	スピーチ:退屈のすすめ
+l-c1-investor-pitch	C1	投資家への事業説明と質疑
+l-c1-case-consult	C1	医師同士の症例相談:原因の分からない疲労
+l-c1-documentary-ferry	C1	ドキュメンタリーのナレーション:最後の渡し船
+l-c1-book-radio	C1	書評ラジオの対談:話題のデビュー小説
+l-c2-sarcastic-coworker	C2	皮肉屋の同僚とオープンオフィス
+l-c2-panel-expertise	C2	パネルディスカッション:専門家はもう信用されないのか
+l-c2-friends-banter	C2	友人同士の軽口:マラソンを始めた男
+l-c2-satire-productivity	C2	風刺コラム:生産的な人間になりました
+l-c2-unfinished-staircase	C2	スピーチ:三段足りない階段
+l-c2-late-night-banter	C2	深夜トーク番組:シェフを演じた俳優
+l-c2-polite-refusal	C2	ガーデンパーティー:遠回しな批判と断り方
+l-c2-eulogy-aunt	C2	追悼スピーチ:気難しかったおば
+l-c2-standup-forty	C2	スタンダップコメディ:40 歳になりました
+r-a1-my-name-is-leo	A1	My Name Is Leo
+r-a1-birthday-pancakes	A1	Birthday Pancakes
+r-a1-where-are-you	A1	Where Are You?
+r-a1-sunny-bakery	A1	Welcome to Sunny Bakery!
+r-a1-my-day-starts-at-night	A1	My Day Starts at Night
+r-a1-my-grandma-is-cool	A1	My Grandma Is Cool
+r-a1-where-is-my-sandwich	A1	Where Is My Sandwich?
+r-a1-postcard-from-alaska	A1	A Postcard from Alaska
+r-a1-my-cat-is-the-boss	A1	My Cat Is the Boss
+r-a1-friday-at-school	A1	Friday Is Different
+r-a1-note-on-the-fridge	A1	A Note on the Fridge
+r-a1-is-it-raining	A1	Is It Raining?
+r-a1-one-street-town	A1	Our One-Street Town
+r-a2-secret-party	A2	Secret Party on Friday!
+r-a2-day-without-my-phone	A2	A Day Without My Phone
+r-a2-noise-upstairs	A2	The Noise Upstairs
+r-a2-five-minute-mug-cake	A2	Five-Minute Chocolate Mug Cake
+r-a2-only-one-thing-on-the-menu	A2	Only One Thing on the Menu
+r-a2-library-of-things	A2	A New Kind of Library
+r-a2-sea-otters	A2	Why Sea Otters Hold Hands
+r-a2-lucky-new-year-food	A2	Lucky Food for the New Year
+r-a2-dog-walker-wanted	A2	Dog Walker Wanted
+r-a2-two-different-shoes	A2	Two Different Shoes
+r-a2-breakfast-around-the-world	A2	Breakfast Around the World
+r-a2-three-hearts-blue-blood	A2	Three Hearts and Blue Blood
+r-a2-first-trip-alone	A2	My First Trip Alone
+r-b1-sleep-memory	B1	Why Sleep Is Your Best Study Tool
+r-b1-start-small	B1	Start Small
+r-b1-lost-in-lisbon	B1	The Day My Phone Died in Lisbon
+r-b1-meeting-change-email	B1	Change to Thursday's Client Meeting
+r-b1-wrong-umbrella	B1	The Wrong Umbrella
+r-b1-praise-of-boredom	B1	Let Children Be Bored
+r-b1-animal-shelter	B1	What I Learned at the Animal Shelter
+r-b1-tomato-stranger	B1	The Fruit Nobody Wanted to Eat
+r-b1-athlete-routines	B1	Why Do Athletes Bounce the Ball?
+r-b1-every-dollar	B1	I Wrote Down Every Dollar for a Month
+r-b1-laundry-room-guide	B1	Laundry Room Guide: Please Read Before Use
+r-b1-ask-sam-speaking	B1	Ask Sam: I Study Every Day, So Why Can't I Speak?
+r-b2-too-many-choices	B2	When More Is Less: The Burden of Choice
+r-b2-right-to-repair	B2	If You Bought It, Can You Fix It?
+r-b2-urban-heat	B2	Why Cities Run Hot
+r-b2-subscription-economy	B2	Renting Our Lives by the Month
+r-b2-meeting-memo	B2	Memo: A Proposal to Reduce Internal Meetings
+r-b2-quiet-rooms-review	B2	Review: A Map of Quiet Rooms
+r-b2-last-train	B2	The 11:42 to Ashford
+r-b2-crows-remember	B2	The Bird That Remembers Your Face
+r-b2-happy-accidents	B2	Happy Accidents
+r-b2-night-bus-driver	B2	Five Questions for a Night Bus Driver
+r-b2-grandmother-health-rules	B2	Things Your Grandmother Told You
+r-b2-sixteen-sunrises	B2	Sixteen Sunrises a Day
+r-c1-language-loss	C1	What Dies When a Language Dies
+r-c1-body-clock	C1	The Clock You Cannot See
+r-c1-public-bench	C1	In Defense of the Bench
+r-c1-zombie-projects	C1	Why Smart Companies Keep Feeding Doomed Projects
+r-c1-nudge-limits	C1	The Gentle Push and Its Limits: An Introduction
+r-c1-recipe-cards	C1	Butter the Size of an Egg
+r-c1-comparative-advantage	C1	Why the Best Lawyer Shouldn't Type Her Own Letters
+r-c1-meter-history	C1	The Meter That Would Not Stay Still
+r-c1-elevator-city	C1	How the Elevator Turned the City Upside Down
+r-c1-night-ferry	C1	The Night Ferry
+r-c2-optimized-morning	C2	My Perfectly Optimized Morning
+r-c2-the-inventory	C2	The Inventory
+r-c2-plank-and-ship	C2	The Plank and the Ship
+r-c2-winter-ledger-review	C2	Snow, Debts, and Six Hundred Pages
+r-c2-against-advice	C2	A Few Words Against Advice
+r-c2-express-lane	C2	Twelve Items or Fewer
+r-c2-of-idle-walking	C2	Of Idle Walking
+r-c2-eulogy-for-walt	C2	For Walt, Who Fixed Things
+r-c2-cat-quick-start	C2	Congratulations on Your New Cat: A Quick-Start Guide

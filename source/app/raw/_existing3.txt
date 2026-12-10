@@ -1,0 +1,5530 @@
+about
+above
+across
+activity
+actor
+address
+adult
+afraid
+after
+afternoon
+again
+age
+ago
+agree
+air
+airport
+all
+also
+always
+amazing
+and
+angry
+animal
+another
+answer
+apartment
+apple
+arm
+around
+arrive
+art
+ask
+aunt
+away
+baby
+back
+bad
+bag
+ball
+banana
+bank
+bath
+bathroom
+beach
+beautiful
+because
+become
+bed
+bedroom
+before
+begin
+behind
+believe
+best
+better
+between
+bike
+big
+bird
+birthday
+black
+blue
+boat
+body
+book
+boring
+both
+bottle
+box
+boy
+bread
+break
+breakfast
+bring
+brother
+brown
+build
+bus
+busy
+but
+butter
+buy
+cafe
+cake
+call
+camera
+car
+card
+carry
+cat
+chair
+change
+cheap
+cheese
+chicken
+child
+chocolate
+choose
+city
+class
+classroom
+clean
+clock
+close
+clothes
+cloud
+coat
+coffee
+cold
+color
+come
+computer
+concert
+cook
+cool
+corner
+country
+cousin
+cup
+cut
+dad
+dance
+dark
+daughter
+day
+desk
+dictionary
+different
+difficult
+dinner
+dirty
+dish
+do
+doctor
+dog
+dollar
+door
+down
+draw
+dream
+dress
+drink
+drive
+dry
+during
+ear
+early
+east
+easy
+eat
+egg
+eight
+eleven
+email
+end
+enjoy
+enough
+evening
+every
+everyone
+everything
+example
+excited
+exercise
+expensive
+eye
+face
+fall
+family
+famous
+far
+farm
+fast
+father
+favorite
+feel
+find
+fine
+finish
+fire
+first
+fish
+five
+floor
+flower
+fly
+food
+foot
+forget
+four
+free
+friend
+friendly
+from
+front
+fruit
+full
+fun
+funny
+future
+game
+garden
+get
+gift
+girl
+give
+glad
+glass
+go
+good
+goodbye
+grandfather
+grandmother
+gray
+great
+green
+group
+grow
+guitar
+hair
+half
+hand
+happy
+hard
+hat
+have
+head
+health
+hear
+heavy
+hello
+help
+here
+high
+history
+hobby
+holiday
+home
+homework
+hope
+horse
+hospital
+hot
+hotel
+hour
+house
+how
+hundred
+hungry
+husband
+ice
+idea
+if
+important
+in
+interesting
+internet
+into
+it
+job
+juice
+jump
+just
+keep
+key
+kid
+kind
+kitchen
+know
+language
+large
+last
+late
+later
+laugh
+learn
+leave
+left
+lesson
+letter
+library
+life
+light
+like
+listen
+little
+live
+long
+look
+lose
+love
+lunch
+make
+man
+many
+mean
+meat
+meet
+milk
+minute
+money
+month
+more
+morning
+mother
+mountain
+move
+movie
+much
+music
+my
+name
+near
+need
+never
+new
+news
+next
+nice
+night
+no
+nose
+now
+number
+office
+often
+old
+on
+one
+only
+open
+orange
+other
+our
+out
+outside
+page
+paper
+parent
+park
+party
+pay
+pen
+people
+person
+phone
+picture
+place
+plane
+play
+please
+pretty
+price
+problem
+put
+question
+quick
+quiet
+rain
+read
+ready
+red
+remember
+restaurant
+rice
+ride
+right
+river
+road
+room
+run
+sad
+same
+say
+school
+see
+sell
+send
+she
+shirt
+shoe
+shop
+short
+show
+sick
+sing
+sister
+sit
+sleep
+slow
+small
+smile
+some
+son
+sometimes
+soon
+sorry
+speak
+stand
+start
+station
+stay
+stop
+store
+story
+street
+student
+study
+summer
+sun
+sure
+swim
+table
+take
+talk
+tall
+tea
+teach
+teacher
+tell
+ten
+test
+thank
+that
+there
+they
+thing
+think
+thirsty
+this
+three
+ticket
+time
+tired
+today
+together
+tomorrow
+tonight
+too
+tooth
+town
+train
+travel
+tree
+try
+turn
+two
+umbrella
+uncle
+under
+understand
+up
+use
+usually
+vegetable
+very
+village
+visit
+wait
+wake
+walk
+wall
+want
+warm
+wash
+watch
+water
+way
+we
+wear
+weather
+week
+weekend
+well
+wet
+what
+when
+where
+white
+who
+why
+wife
+window
+winter
+with
+woman
+word
+work
+world
+write
+wrong
+year
+yellow
+yes
+yesterday
+you
+young
+your
+zero
+zoo
+nice to meet you.
+how are you?
+good morning.
+my name is ...
+i'm from ...
+please call me ...
+thank you so much.
+you're welcome.
+i'm sorry.
+excuse me.
+that's okay.
+can you ...?
+can i ...?
+let's ...
+do you want to ...?
+no, thank you.
+sorry, i can't.
+i think so, too.
+that's right.
+i think ...
+i see.
+really?
+sorry?
+what does ... mean?
+well, ...
+good luck!
+you can do it!
+good job!
+are you okay?
+wow!
+oh no!
+see you later.
+have a nice day.
+see you tomorrow.
+hello, this is ...
+how much is this?
+i'm just looking.
+a table for two, please.
+can i have ...?
+i'd like ...
+where is the restroom?
+where is ...?
+go straight.
+turn left at ...
+how was your weekend?
+abroad
+accident
+adventure
+advice
+against
+alarm
+almost
+alone
+along
+already
+although
+ambulance
+ankle
+anybody
+anymore
+anyway
+anywhere
+appointment
+area
+artist
+asleep
+awake
+awful
+backpack
+bake
+bakery
+balcony
+basement
+basket
+battery
+beard
+belong
+belt
+beside
+bill
+bite
+blanket
+blood
+board
+boil
+bored
+borrow
+boss
+bottom
+bowl
+brain
+brave
+bridge
+bright
+broken
+brush
+burn
+button
+calendar
+calm
+camp
+cancel
+careful
+carpet
+cash
+cashier
+castle
+catch
+ceiling
+celebrate
+century
+chance
+check
+chef
+chest
+choice
+climb
+closet
+cloudy
+coach
+collect
+comfortable
+company
+compare
+competition
+complain
+conversation
+cookie
+correct
+cough
+count
+countryside
+couple
+cover
+crowded
+culture
+curtain
+customer
+cute
+daily
+damage
+dangerous
+date
+decide
+deep
+delicious
+deliver
+dentist
+describe
+desert
+dessert
+detail
+diary
+die
+diet
+difference
+disappointed
+discount
+discover
+distance
+downstairs
+downtown
+drawer
+each
+earn
+earth
+either
+electricity
+elevator
+else
+emergency
+empty
+energy
+engineer
+enter
+entrance
+environment
+especially
+even
+event
+everywhere
+exactly
+exam
+excellent
+exit
+expect
+experience
+explain
+extra
+fact
+factory
+fail
+fair
+fan
+farmer
+fashion
+feed
+fever
+field
+fight
+fill
+finally
+fit
+fix
+flight
+flu
+foggy
+follow
+foreign
+forest
+fork
+fresh
+frozen
+fry
+furniture
+garage
+garbage
+gate
+glove
+goal
+grade
+grass
+grocery
+ground
+guess
+guest
+guide
+gym
+habit
+haircut
+handsome
+hang
+happen
+hate
+headache
+healthy
+heart
+height
+helpful
+hide
+hike
+hill
+honest
+horrible
+housework
+however
+huge
+hurry
+hurt
+ill
+illness
+imagine
+immediately
+impossible
+improve
+include
+insect
+inside
+instead
+instrument
+interested
+international
+interview
+introduce
+invite
+invitation
+island
+jacket
+jam
+jewelry
+join
+joke
+journey
+kick
+knee
+knife
+knock
+lake
+laptop
+lazy
+leaf
+lend
+lie
+lift
+list
+lock
+lonely
+loud
+lovely
+item
+jeans
+lawyer
+low
+luck
+lucky
+luggage
+mad
+magazine
+mail
+main
+manager
+mall
+market
+married
+match
+meal
+medicine
+meeting
+member
+memory
+menu
+message
+midnight
+mirror
+miss
+mistake
+mix
+modern
+moment
+museum
+musician
+narrow
+nature
+nearly
+necessary
+neck
+neighbor
+nervous
+newspaper
+noise
+noisy
+normal
+north
+note
+notice
+nurse
+ocean
+offer
+online
+opinion
+machine
+motorcycle
+opposite
+order
+oven
+own
+pack
+package
+pain
+paint
+pair
+pants
+passenger
+passport
+past
+pass
+perfect
+perhaps
+pet
+pharmacy
+pick up
+piece
+pillow
+plan
+plant
+plate
+platform
+pocket
+police
+polite
+pool
+poor
+popular
+possible
+practice
+prefer
+prepare
+present
+prize
+probably
+program
+promise
+pull
+push
+quarter
+quite
+race
+reach
+pilot
+project
+receipt
+receive
+recipe
+relax
+recycle
+rent
+repair
+repeat
+reply
+reserve
+rest
+return
+rich
+ring
+roof
+rule
+safe
+salad
+sale
+salt
+sand
+save
+scared
+schedule
+score
+season
+seat
+secret
+serious
+silver
+serve
+several
+shake
+shape
+share
+shelf
+shout
+shower
+shy
+sore
+sign
+simple
+size
+skill
+skin
+skirt
+sleepy
+slice
+rainy
+refrigerator
+scarf
+scissors
+spicy
+smell
+snack
+soap
+soft
+soup
+spend
+spoon
+stairs
+steal
+stomach
+storm
+straight
+strange
+subway
+suddenly
+sugar
+suitcase
+sweet
+surprise
+sweater
+taste
+team
+temperature
+terrible
+throw
+tie
+thick
+toothbrush
+tourist
+towel
+traffic
+trip
+try on
+uniform
+useful
+vacation
+view
+wake up
+wallet
+weigh
+wedding
+win
+worried
+sunglasses
+tent
+theater
+tip
+trouble
+ugly
+upstairs
+waiter
+weak
+windy
+wish
+wonderful
+yet
+get up
+turn on
+turn off
+look for
+look at
+put on
+take off
+sit down
+stand up
+come back
+go back
+come in
+go out
+come on
+find out
+give up
+grow up
+look after
+get in
+get out
+get on
+get off
+come from
+go on
+write down
+clean up
+hurry up
+slow down
+turn up
+turn down
+wait for
+throw away
+put away
+go away
+come over
+eat out
+check in
+check out
+fill out
+log in
+sign up
+hang out
+work out
+call back
+give back
+take out
+hold on
+lie down
+get back
+look up
+plug in
+hang up
+stay up
+run away
+fall down
+come out
+watch out
+move in
+turn around
+drop off
+put down
+sleep in
+take care of
+think about
+go ahead
+ask for
+stay in
+take medicine
+heavy rain
+strong coffee
+do the dishes
+catch a cold
+make a mistake
+do homework
+take a shower
+take a picture
+have breakfast
+take a break
+make friends
+do the laundry
+make the bed
+take a nap
+have a dream
+tell a lie
+tell the truth
+save money
+spend time
+take a test
+pass a test
+get a job
+have a fever
+have a headache
+strong wind
+heavy snow
+a big mistake
+make a phone call
+answer the phone
+take a taxi
+miss the train
+ride a bike
+ask a question
+get married
+get lost
+go shopping
+go on a trip
+have fun
+have a baby
+brush your teeth
+wear glasses
+turn on the light
+how's it going?
+long time no see.
+what's up?
+what do you do?
+i work for ...
+i'm into ...
+thanks for ...
+no problem.
+i'm sorry i'm late.
+could you ..., please?
+can i ask you a favor?
+sure, go ahead.
+may i ...?
+is it okay if i ...?
+how about ...?
+why don't we ...?
+would you like to ...?
+are you free ...?
+that sounds great.
+maybe next time.
+good idea.
+i agree with you.
+i don't think so.
+i'm not sure about that.
+in my opinion, ...
+what do you think?
+uh-huh.
+that's nice.
+right.
+could you say that again?
+how do you spell that?
+could you speak more slowly?
+let me see.
+just a moment, please.
+by the way, ...
+anyway, ...
+take it easy.
+that's too bad.
+i'm sorry to hear that.
+are you serious?
+that's amazing!
+take care.
+i have to go.
+can i speak to ...?
+who's calling, please?
+i'll call you back.
+let's get started.
+any questions?
+thank you for your email.
+best regards,
+i'll take it.
+can i try this on?
+do you have this in ...?
+can we have the check, please?
+for here or to go?
+i have a reservation.
+i'd like to check in.
+a one-way ticket to ..., please.
+could you take our picture?
+how do i get to ...?
+is it far from here?
+nice weather today, isn't it?
+do you have any plans for ...?
+chew
+click
+copy
+delete
+download
+greet
+iron
+memorize
+pour
+print
+pronounce
+scan
+spell
+swallow
+sweep
+text
+type
+upload
+vacuum
+wipe
+wrap
+yawn
+sneeze
+chat
+chop
+cry
+dig
+dive
+drop
+fold
+grab
+hold
+hug
+kiss
+land
+melt
+nod
+peel
+pick
+plug
+press
+rinse
+rush
+shave
+skip
+spill
+stare
+stir
+stretch
+switch
+tap
+touch
+transfer
+unpack
+wave
+whisper
+yell
+fasten
+float
+jog
+erase
+scroll
+sweat
+stick
+absent
+bitter
+dizzy
+itchy
+locked
+loose
+messy
+plain
+proud
+raw
+ripe
+salty
+sharp
+sour
+sticky
+striped
+thin
+tidy
+tight
+wide
+awesome
+careless
+cheerful
+chilly
+clever
+confused
+crazy
+curly
+fancy
+flat
+freezing
+fried
+gentle
+handy
+missing
+neat
+pleased
+silly
+spare
+surprised
+tasty
+tiny
+unfair
+useless
+weekly
+smart
+medium
+part-time
+full-time
+one-way
+ahead
+apart
+backward
+besides
+carefully
+forward
+gently
+indoors
+loudly
+nearby
+nowhere
+outdoors
+quickly
+quietly
+slowly
+somewhere
+twice
+actually
+certainly
+clearly
+completely
+easily
+hardly
+hopefully
+lately
+luckily
+once
+recently
+still
+ever
+someday
+totally
+politely
+safely
+except
+onto
+per
+toward
+whenever
+whatever
+everybody
+nobody
+somebody
+myself
+yourself
+himself
+herself
+itself
+ourselves
+themselves
+plenty
+thousand
+million
+billion
+oops
+ouch
+wow
+yuck
+cheers
+airline
+aisle
+allergy
+arrival
+bandage
+bench
+brand
+cafeteria
+cart
+charger
+checkout
+classmate
+clerk
+clinic
+coin
+counter
+coupon
+coworker
+crosswalk
+customs
+deadline
+delivery
+departure
+dozen
+elbow
+envelope
+escalator
+fare
+faucet
+flashlight
+freezer
+fridge
+garlic
+hallway
+helmet
+highway
+honey
+intersection
+jar
+kettle
+laundry
+lid
+locker
+microwave
+napkin
+nephew
+niece
+notebook
+pan
+password
+pill
+prescription
+printer
+quiz
+refund
+reservation
+roommate
+screen
+semester
+shampoo
+sidewalk
+sink
+sock
+sofa
+souvenir
+staff
+stamp
+stove
+sunscreen
+tape
+taxi
+textbook
+toilet
+toothpaste
+trash
+yard
+zipper
+ability
+absolutely
+accept
+access
+accurate
+achieve
+actual
+adapt
+admire
+admit
+advantage
+advertise
+afford
+agency
+aim
+allow
+ambition
+amount
+ancient
+announce
+annoy
+anxious
+apologize
+appear
+appearance
+apply
+appreciate
+approach
+approve
+argue
+argument
+arrange
+arrest
+ashamed
+atmosphere
+attach
+attempt
+attend
+attention
+attitude
+attract
+attractive
+audience
+available
+average
+avoid
+aware
+background
+balance
+ban
+basic
+beat
+behave
+behavior
+belief
+benefit
+beyond
+blame
+border
+bother
+breathe
+brief
+budget
+bury
+campaign
+capable
+career
+cause
+certain
+challenge
+character
+charge
+charity
+cheat
+chemical
+citizen
+claim
+climate
+coast
+colleague
+combine
+comfort
+comment
+common
+communicate
+community
+compete
+complaint
+complex
+concentrate
+concern
+conclusion
+condition
+confident
+confirm
+confuse
+connection
+consider
+contain
+continue
+contract
+contribute
+control
+convenient
+convince
+courage
+create
+creative
+crime
+crowd
+cure
+curious
+current
+custom
+deal
+debate
+debt
+decade
+decision
+decrease
+defeat
+defend
+definitely
+degree
+delay
+demand
+deny
+department
+depend
+deserve
+desire
+destroy
+determine
+develop
+development
+direct
+disadvantage
+disagree
+disappear
+disaster
+disease
+disturb
+divide
+donate
+doubt
+due
+duty
+eager
+economy
+edge
+education
+effect
+effective
+efficient
+effort
+elderly
+election
+embarrassed
+emotion
+employee
+encourage
+enemy
+enormous
+entertainment
+entire
+equal
+equipment
+escape
+essential
+eventually
+evidence
+examine
+exchange
+exhausted
+exist
+experiment
+expert
+explore
+express
+extremely
+failure
+familiar
+fault
+fear
+feature
+fee
+figure
+financial
+flexible
+flood
+focus
+force
+forgive
+formal
+fortunately
+freedom
+frequently
+fuel
+function
+gain
+generation
+generous
+global
+government
+gradually
+graduate
+grateful
+guarantee
+guilty
+handle
+harm
+hesitate
+hire
+humor
+identify
+ignore
+illegal
+image
+impact
+impress
+impression
+income
+increase
+independent
+individual
+industry
+influence
+ingredient
+injury
+instruction
+intend
+invent
+investigate
+involve
+issue
+jealous
+judge
+justice
+knowledge
+kindness
+lack
+landscape
+lead
+lecture
+legal
+length
+level
+lifestyle
+likely
+limit
+local
+loss
+lower
+maintain
+majority
+manage
+manner
+material
+measure
+medical
+mental
+mention
+mess
+method
+mild
+mind
+mood
+mostly
+movement
+mystery
+nation
+native
+negative
+neighborhood
+network
+nowadays
+obey
+obvious
+occasion
+occur
+official
+operate
+opportunity
+option
+ordinary
+organize
+original
+otherwise
+owe
+particular
+patient
+pattern
+peace
+perform
+performance
+period
+permission
+personal
+personality
+persuade
+physical
+pleasant
+pollution
+population
+positive
+possibility
+practical
+predict
+pressure
+pretend
+prevent
+previous
+private
+process
+produce
+product
+professional
+profit
+progress
+promote
+proper
+protect
+prove
+provide
+public
+publish
+punish
+purpose
+quality
+quantity
+quit
+range
+rate
+rather
+react
+realize
+recent
+recognize
+recommend
+recover
+reduce
+refer
+refuse
+region
+regret
+regular
+relationship
+release
+reliable
+relief
+rely
+remain
+remind
+remove
+replace
+represent
+request
+require
+research
+resource
+respect
+respond
+responsibility
+responsible
+result
+retire
+review
+reward
+risk
+role
+rough
+routine
+rude
+ruin
+safety
+salary
+satisfied
+search
+security
+seem
+separate
+series
+similar
+situation
+society
+solution
+solve
+source
+specific
+speech
+spread
+standard
+stress
+struggle
+succeed
+success
+suffer
+suggest
+suitable
+support
+suppose
+surface
+survive
+system
+talent
+task
+technology
+temporary
+tend
+therefore
+though
+throughout
+tradition
+translate
+treat
+trust
+typical
+unfortunately
+unless
+unusual
+upset
+valuable
+variety
+various
+warn
+waste
+whether
+worth
+get along
+show up
+look forward to
+run out of
+set up
+figure out
+deal with
+end up
+carry on
+come up with
+keep up with
+catch up
+break down
+break up
+make up
+bring up
+call off
+put off
+give in
+hand in
+turn into
+take up
+look into
+go through
+get over
+get through
+run into
+come across
+count on
+depend on
+cheer up
+calm down
+keep on
+let down
+point out
+put up with
+take back
+take over
+try out
+turn out
+work on
+go over
+get together
+sort out
+drop by
+stop by
+heat up
+cut down on
+cut off
+fill up
+fill in
+get away
+get by
+give away
+go off
+hang on
+leave out
+mix up
+move out
+move on
+pay back
+print out
+pull over
+put together
+put out
+run over
+save up
+sell out
+set off
+settle down
+shut down
+speak up
+stand out
+stick to
+take away
+take apart
+think over
+throw up
+use up
+wear out
+wrap up
+back up
+blow up
+bring back
+clear up
+come along
+go for
+join in
+look around
+look up to
+a piece of cake
+break the ice
+under the weather
+call it a day
+hang in there
+hit the sack
+so far so good
+time flies
+better late than never
+easier said than done
+keep an eye on
+no pain, no gain
+from scratch
+in the long run
+go with the flow
+give it a shot
+lose track of time
+make up your mind
+for good
+get on someone's nerves
+give someone a hand
+keep your fingers crossed
+hit the road
+hit the books
+get the hang of
+not my cup of tea
+make a decision
+make a reservation
+make an appointment
+take notes
+keep a diary
+keep a promise
+break a promise
+pay attention
+make an effort
+make progress
+make money
+waste time
+kill time
+fail a test
+lose weight
+gain weight
+sore throat
+runny nose
+heavy traffic
+a serious problem
+high prices
+a large population
+a high salary
+thick fog
+give a presentation
+give a speech
+hold a meeting
+attend a meeting
+run a business
+make sense
+make an excuse
+solve a problem
+set a goal
+keep in touch
+fall asleep
+fall in love
+change your mind
+get a haircut
+set an alarm
+a close friend
+a light meal
+how have you been?
+it's been a while.
+let me introduce myself.
+i've been living here for ...
+i really appreciate it.
+that's very kind of you.
+don't mention it.
+it's my fault.
+i didn't mean to ...
+sorry to bother you.
+could you do me a favor?
+would you mind ...ing?
+do you think you could ...?
+do you mind if i ...?
+feel free to ...
+i'm afraid you can't ...
+maybe we should ...
+what do you think about ...?
+if i were you, i'd ...
+i'd love to.
+why don't you join us?
+do you feel like ...ing?
+i'd love to, but ...
+i'm afraid i can't make it.
+thanks, but i'm good.
+exactly.
+that makes sense.
+i see what you mean, but ...
+i don't really agree.
+that's not always true.
+i feel like ...
+it seems to me that ...
+as far as i know, ...
+is that so?
+no wonder.
+i know what you mean.
+i didn't catch that.
+what do you mean by ...?
+that's a good question.
+what's the word?
+it depends.
+that reminds me, ...
+speaking of ...
+where was i?
+keep it up.
+i'm sure you'll do great.
+you've got this.
+that must be hard.
+i know how you feel.
+that sounds awful.
+no way!
+you're kidding.
+i can't believe it.
+have a good one.
+it was nice meeting you.
+let's keep in touch.
+hold on, please.
+can i take a message?
+i'm calling about ...
+can i add something?
+let's move on to ...
+sorry to interrupt, but ...
+i hope you're doing well.
+i'm writing to ...
+sorry for the late reply.
+is this on sale?
+do you have anything cheaper?
+i'd like to return this.
+what do you recommend?
+could we have a few more minutes?
+i'm allergic to ...
+i'm here on vacation.
+is breakfast included?
+could you keep my luggage until ...?
+it's about a ten-minute walk.
+could you tell me how to get to ...?
+sorry, i'm not from around here.
+how's work going?
+what do you do for fun?
+same as usual.
+accommodation
+accountant
+ache
+admission
+anniversary
+apology
+applicant
+application
+approval
+arrangement
+assistance
+attachment
+attraction
+author
+award
+baggage
+belongings
+booking
+brochure
+cancellation
+certificate
+childhood
+client
+clue
+combination
+comparison
+compliment
+conference
+confidence
+confirmation
+confusion
+criticism
+currency
+deposit
+description
+destination
+device
+disagreement
+disappointment
+discovery
+discussion
+document
+employer
+expectation
+expense
+explanation
+expression
+extension
+facility
+feedback
+gap
+gesture
+gossip
+graduation
+guidance
+headline
+household
+imagination
+improvement
+insurance
+intention
+introduction
+jet lag
+landlord
+layover
+leisure
+license
+location
+loan
+misunderstanding
+motivation
+occupation
+overtime
+pace
+paperwork
+participant
+passion
+patience
+payment
+penalty
+policy
+preference
+preparation
+presentation
+privacy
+procedure
+promotion
+proof
+proposal
+qualification
+reaction
+receptionist
+recommendation
+registration
+reminder
+requirement
+response
+retirement
+route
+rumor
+satisfaction
+scenery
+scholarship
+sightseeing
+signature
+stranger
+strength
+subscription
+suggestion
+summary
+supervisor
+surroundings
+symptom
+technique
+transportation
+treatment
+vacancy
+visa
+wage
+warning
+workplace
+despite
+regarding
+within
+unlike
+wherever
+neither
+accidentally
+afterward
+apparently
+basically
+briefly
+assist
+bet
+bleed
+commute
+congratulate
+consist
+contact
+crash
+criticize
+decorate
+differ
+disappoint
+discourage
+discuss
+dislike
+distract
+edit
+embarrass
+employ
+entertain
+expire
+forbid
+freeze
+frighten
+gather
+heal
+inform
+injure
+insist
+inspire
+install
+interrupt
+invest
+lean
+locate
+misunderstand
+motivate
+observe
+offend
+pause
+possess
+postpone
+praise
+propose
+purchase
+quote
+reassure
+reflect
+register
+relate
+renew
+rescue
+satisfy
+scare
+select
+settle
+slip
+spoil
+summarize
+surround
+swear
+update
+upgrade
+wander
+additional
+advanced
+allergic
+annoyed
+annoying
+annual
+automatic
+awkward
+brilliant
+competitive
+complicated
+concerned
+confusing
+constant
+delighted
+depressed
+detailed
+determined
+embarrassing
+experienced
+fascinating
+former
+frequent
+frustrated
+humid
+ideal
+impatient
+impressed
+incredible
+odd
+organized
+outgoing
+painful
+reasonable
+relieved
+ridiculous
+scary
+stressful
+strict
+stubborn
+successful
+tough
+tricky
+unexpected
+urgent
+currently
+directly
+generally
+honestly
+meanwhile
+obviously
+occasionally
+personally
+properly
+slightly
+abandon
+abolish
+absorb
+abstract
+abuse
+academic
+accelerate
+accommodate
+accompany
+accomplish
+accountable
+accumulate
+accuse
+acknowledge
+acquire
+adequate
+adjust
+administration
+adopt
+advocate
+affordable
+aggressive
+allocate
+alter
+alternative
+ambiguous
+ambitious
+analyze
+anticipate
+anxiety
+apparent
+appeal
+appropriate
+approximately
+arbitrary
+aspect
+assess
+asset
+assume
+assumption
+attribute
+authority
+awareness
+bankrupt
+barely
+bargain
+barrier
+beneficial
+betray
+bias
+bizarre
+blend
+bold
+bond
+boost
+boundary
+breakthrough
+bulk
+burden
+candidate
+capacity
+capture
+casual
+cautious
+cease
+challenging
+characteristic
+circumstance
+cite
+clarify
+coherent
+coincide
+coincidence
+collaborate
+collapse
+commit
+commitment
+commodity
+compatible
+compensate
+competent
+complement
+complexity
+comply
+component
+comprehensive
+comprise
+compromise
+conceal
+concede
+concept
+conclude
+concrete
+condemn
+conduct
+confess
+confine
+conflict
+confront
+consensus
+consent
+consequence
+conservative
+considerable
+consistent
+constitute
+constraint
+consult
+consume
+contemporary
+context
+contradict
+contrary
+controversial
+controversy
+convention
+convert
+convey
+cooperate
+cope
+core
+correspond
+credible
+crisis
+criterion
+critical
+crucial
+cultivate
+curb
+decline
+dedicate
+deficit
+define
+definite
+deliberate
+demonstrate
+dense
+depict
+deprive
+derive
+desperate
+detect
+deteriorate
+devote
+dilemma
+diminish
+disclose
+discrimination
+dismiss
+dispute
+disrupt
+distinct
+distinguish
+distort
+distribute
+diverse
+domestic
+dominant
+dominate
+draft
+drastic
+drawback
+durable
+dynamic
+elaborate
+eligible
+eliminate
+embrace
+emerge
+emphasis
+emphasize
+enable
+encounter
+endure
+enforce
+engage
+enhance
+ensure
+enterprise
+enthusiastic
+entitle
+equivalent
+establish
+estimate
+ethical
+evaluate
+evident
+evolve
+exaggerate
+exceed
+exclude
+executive
+exhibit
+expand
+expertise
+explicit
+exploit
+expose
+extend
+extensive
+extent
+external
+extract
+facilitate
+factor
+fatal
+feasible
+fierce
+flaw
+flourish
+fluctuate
+forecast
+formulate
+foster
+fragile
+framework
+fulfill
+fund
+fundamental
+furthermore
+generate
+genuine
+govern
+gradual
+grant
+grasp
+grief
+guideline
+halt
+hardship
+harsh
+hazard
+hence
+heritage
+highlight
+hostile
+humble
+hypothesis
+identical
+ideology
+illustrate
+immense
+immigration
+implement
+implication
+imply
+impose
+inadequate
+incentive
+incident
+incorporate
+indicate
+indication
+indispensable
+inequality
+inevitable
+infer
+inflation
+influential
+infrastructure
+inherent
+inhibit
+initial
+initiative
+innovation
+inquiry
+insight
+inspect
+instance
+institution
+integrate
+integrity
+intellectual
+intense
+interaction
+interfere
+interpret
+intervene
+isolate
+justify
+keen
+largely
+launch
+legacy
+legislation
+legitimate
+liability
+likelihood
+likewise
+literally
+loyal
+mainstream
+manipulate
+manufacture
+margin
+mature
+mechanism
+merely
+merge
+minimize
+misleading
+moderate
+modest
+modify
+monitor
+moreover
+motive
+mutual
+neglect
+negotiate
+neutral
+nevertheless
+nonetheless
+norm
+notable
+notion
+numerous
+objective
+obligation
+obstacle
+obtain
+occupy
+offset
+ongoing
+oppose
+optimistic
+outcome
+outline
+overall
+overcome
+overlook
+overwhelming
+parallel
+participate
+perceive
+perception
+persist
+perspective
+phase
+phenomenon
+plausible
+portray
+pose
+potential
+precise
+prejudice
+preliminary
+premise
+presence
+preserve
+presumably
+primary
+principle
+prior
+priority
+proceed
+profound
+prohibit
+prominent
+proportion
+prospect
+provoke
+pursue
+qualify
+radical
+random
+ratio
+rational
+recession
+recruit
+refine
+reform
+regardless
+regulate
+regulation
+reinforce
+reject
+relevant
+reluctant
+remarkable
+reputation
+resemble
+resign
+resist
+resolve
+respectively
+restore
+restrict
+retain
+reveal
+revenue
+reverse
+revise
+rigid
+rural
+scenario
+scale
+scope
+sector
+secure
+seek
+sensitive
+shift
+shortage
+significant
+simultaneously
+skeptical
+so-called
+sophisticated
+specify
+speculate
+stable
+stance
+statistics
+steady
+stereotype
+stimulate
+strain
+strategy
+submit
+subsequent
+substantial
+substitute
+subtle
+sufficient
+supplement
+suppress
+surplus
+survey
+suspend
+sustain
+sustainable
+tackle
+tendency
+tension
+thorough
+threshold
+thrive
+tolerate
+transform
+transition
+transparent
+tremendous
+trend
+trigger
+ultimately
+uncertainty
+undergo
+underestimate
+underlying
+undermine
+undertake
+unprecedented
+urge
+utilize
+vague
+valid
+vary
+venture
+verify
+via
+viable
+violate
+virtually
+visible
+vital
+voluntary
+vulnerable
+welfare
+whereas
+widespread
+willing
+withdraw
+witness
+workforce
+worthwhile
+yield
+take on
+pay off
+lay off
+hold up
+kick off
+fall apart
+fall for
+fall through
+fall behind
+look down on
+make out
+pass out
+wipe out
+pass away
+show off
+tell apart
+come up
+come down to
+bring about
+carry out
+account for
+back down
+back out
+bounce back
+break into
+break out
+bring in
+burn out
+call for
+catch on
+come around
+cover up
+cut back on
+die down
+do away with
+draw up
+drag on
+dwell on
+face up to
+follow up
+follow through
+get across
+get around to
+get away with
+go along with
+hand out
+hand over
+hold back
+hold on to
+live up to
+look over
+make up for
+miss out on
+narrow down
+opt out
+own up to
+pull off
+pull out
+push back
+put forward
+rule out
+run by
+set aside
+mess up
+settle for
+slip up
+stand for
+stand up for
+step down
+step up
+stick with
+sum up
+take in
+talk into
+think through
+track down
+freak out
+turn in
+reach out
+drop out
+hit the nail on the head
+on the fence
+get cold feet
+cut corners
+play it by ear
+back to square one
+once in a blue moon
+cost an arm and a leg
+the last straw
+beat around the bush
+bite the bullet
+get out of hand
+in the same boat
+it's not rocket science
+let the cat out of the bag
+miss the boat
+on the ball
+pull someone's leg
+speak of the devil
+the best of both worlds
+up in the air
+bite off more than you can chew
+get your act together
+go the extra mile
+jump on the bandwagon
+kill two birds with one stone
+let someone off the hook
+on thin ice
+see eye to eye
+sit tight
+spill the beans
+take something with a grain of salt
+throw in the towel
+up to speed
+wrap your head around
+a long shot
+at the end of the day
+behind the scenes
+drop the ball
+get the ball rolling
+have a lot on your plate
+in a nutshell
+keep someone in the loop
+learn the ropes
+on the same page
+out of the blue
+rule of thumb
+think outside the box
+back to the drawing board
+raise the bar
+the tip of the iceberg
+a wake-up call
+read between the lines
+take the plunge
+have second thoughts
+make ends meet
+a gut feeling
+off the top of my head
+on the tip of my tongue
+ring a bell
+slip your mind
+a no-brainer
+a red flag
+blow off steam
+have butterflies in your stomach
+on cloud nine
+hit it off
+on the house
+pull yourself together
+the bottom line
+in hot water
+jump the gun
+jump to conclusions
+add fuel to the fire
+a game changer
+take a rain check
+hit a wall
+break even
+get something off your chest
+put all your eggs in one basket
+the icing on the cake
+read the room
+give someone the cold shoulder
+have your hands full
+live paycheck to paycheck
+on a roll
+meet a deadline
+raise awareness
+highly unlikely
+make a profit
+reach an agreement
+sign a contract
+place an order
+launch a product
+take responsibility
+take action
+make a difference
+make a living
+commit a crime
+cause damage
+play a role
+draw a conclusion
+gain experience
+lose your temper
+strongly recommend
+widely used
+fast asleep
+wide awake
+a heavy drinker
+a tight schedule
+a slim chance
+mixed feelings
+make a good impression
+what have you been up to?
+i'm in charge of ...
+i owe you one.
+you shouldn't have.
+i apologize for ...
+it won't happen again.
+i was wondering if you could ...
+if it's not too much trouble, ...
+would it be possible to ...?
+would it be all right if i ...?
+be my guest.
+you might want to ...
+have you thought about ...?
+let me know if you can make it.
+i was thinking we could ...
+i wish i could, but ...
+i'm going to have to pass.
+you have a point.
+i'm with you on that.
+i see it differently.
+i'm afraid i disagree.
+that's one way of looking at it.
+if you ask me, ...
+i'd say ...
+fair enough.
+so what you're saying is ...
+i'm not sure i follow.
+how should i put it?
+it's on the tip of my tongue.
+bear with me.
+before i forget, ...
+to change the subject, ...
+getting back to ...
+hang in there.
+i'm rooting for you.
+i'm here for you.
+that's understandable.
+i had no idea.
+you've got to be kidding me.
+i should get going.
+you're breaking up.
+i'll put you through.
+are we all on the same page?
+let me get back to you on that.
+let's wrap up.
+i look forward to hearing from you.
+please find attached ...
+i'm following up on ...
+it's a bit out of my price range.
+could you gift-wrap it?
+could we get this to go?
+it's on me.
+my flight has been delayed.
+is there any way i could get an upgrade?
+you can't miss it.
+am i going the right way for ...?
+i can't complain.
+it's a small world.
+what brings you here?
+abnormal
+abruptly
+absence
+absurd
+acceptable
+accessible
+accordingly
+accountability
+accuracy
+accusation
+acquisition
+activist
+addiction
+adjustment
+administer
+agenda
+aid
+align
+allegedly
+alliance
+allowance
+alongside
+analogy
+analyst
+analytical
+anonymous
+applicable
+appoint
+approximate
+arena
+arise
+assemble
+assessment
+assign
+assure
+attorney
+audit
+authentic
+authorize
+autonomous
+await
+ballot
+bankruptcy
+bare
+behalf
+bid
+bilateral
+blueprint
+boom
+breakdown
+broadcast
+broaden
+brutal
+casualty
+caution
+certainty
+certify
+chaos
+characterize
+chronic
+circulate
+civic
+clarity
+clash
+classify
+cling
+clinical
+closure
+coalition
+collaboration
+collective
+combat
+commercial
+commission
+comparable
+compensation
+competitor
+compile
+compliance
+complicate
+compose
+compulsory
+concession
+conditional
+confer
+confidential
+confrontation
+consecutive
+consequently
+conserve
+considerably
+consistency
+constitution
+consultant
+consumption
+contaminate
+contest
+contradiction
+conventional
+convict
+conviction
+cooperation
+coordinate
+corporate
+corporation
+corrupt
+corruption
+costly
+coverage
+crackdown
+credentials
+criteria
+critic
+crucially
+crude
+curriculum
+custody
+debris
+deceive
+decisive
+dedicated
+default
+defect
+defensive
+deficiency
+definitive
+delegate
+democratic
+demographic
+denial
+dependent
+deploy
+designate
+desirable
+destructive
+detain
+devastate
+diagnose
+diagnosis
+dictate
+differentiate
+dimension
+diplomacy
+diplomatic
+disastrous
+discard
+disclosure
+discriminate
+disorder
+displace
+dispose
+disproportionate
+disregard
+disruption
+dissolve
+distinction
+diversity
+dividend
+domain
+downplay
+downside
+downturn
+drain
+drastically
+drought
+dual
+duration
+ease
+elevate
+elite
+emission
+enforcement
+enrich
+enroll
+entity
+entrepreneur
+epidemic
+equip
+equity
+erupt
+essence
+ethics
+evacuate
+evaluation
+evolution
+exceptional
+excess
+excessive
+exclusive
+exclusively
+execute
+expansion
+expel
+expenditure
+explicitly
+exposure
+favorable
+federal
+finalize
+finding
+firmly
+fiscal
+flee
+flexibility
+fraud
+frustrate
+functional
+fundamentally
+funding
+genetic
+governance
+grassroots
+grave
+gross
+handful
+harassment
+headquarters
+hearing
+hostility
+humanitarian
+ideological
+ignorance
+illusion
+immune
+implementation
+implicate
+imprison
+impulse
+inability
+inaccurate
+inappropriate
+inclined
+inclusive
+incompetent
+inconsistent
+indicator
+indifferent
+individually
+inferior
+inflate
+inherit
+initiate
+inject
+innovative
+input
+inspection
+instinct
+instrumental
+insufficient
+integration
+intensify
+intensity
+intensive
+interact
+interference
+intermediate
+interpretation
+intervention
+intimate
+invade
+investor
+involvement
+irony
+irrelevant
+isolation
+judicial
+jury
+justification
+juvenile
+knowledgeable
+lawsuit
+layout
+leaflet
+leak
+lease
+lengthy
+lessen
+liable
+liberal
+literacy
+livelihood
+logic
+logical
+logistics
+long-standing
+loosen
+loyalty
+lure
+maintenance
+manufacturer
+massive
+maximize
+meaningful
+memorable
+mentor
+merchandise
+merger
+merit
+metaphor
+migrate
+minimal
+ministry
+minority
+mislead
+misuse
+mobility
+monetary
+mortality
+mortgage
+mount
+multiple
+namely
+narrative
+nationwide
+negotiation
+neighboring
+newsletter
+nominate
+notably
+noteworthy
+notify
+nutrient
+nutrition
+obesity
+objection
+observation
+obsession
+occurrence
+offender
+opponent
+opposition
+optimism
+optional
+orientation
+originate
+outbreak
+outdated
+outlet
+output
+outrage
+outsider
+outsource
+outstanding
+overdue
+overlap
+overseas
+oversight
+overturn
+overwhelm
+overwhelmingly
+ownership
+packaging
+pandemic
+panel
+partial
+partnership
+passive
+patent
+pathway
+patrol
+peak
+peer
+pension
+persistent
+personnel
+petition
+pharmaceutical
+pioneer
+pitch
+plead
+pledge
+plunge
+poll
+portfolio
+portion
+potentially
+poverty
+precaution
+precede
+precisely
+predictable
+premium
+prescribe
+prevention
+primarily
+principal
+privilege
+probe
+productive
+productivity
+proficiency
+profitable
+projection
+prolong
+prompt
+proposition
+prosecute
+prosperity
+protocol
+provision
+publicity
+pursuit
+quarterly
+query
+questionnaire
+racism
+rally
+readily
+reasoning
+rebel
+recall
+recipient
+recognition
+recovery
+recruitment
+referendum
+refugee
+refusal
+regain
+regime
+regulatory
+rejection
+relevance
+reliance
+relocate
+remainder
+remote
+renewable
+replacement
+reportedly
+representation
+residence
+resident
+resignation
+resilience
+resistance
+resolution
+restriction
+restructure
+retail
+retrieve
+revision
+revive
+revolutionary
+riot
+ritual
+rival
+ruling
+sacrifice
+scarce
+scheme
+seize
+sensible
+sentiment
+sequence
+settlement
+severe
+shareholder
+shed
+shrink
+significance
+simulate
+situated
+slump
+soar
+solely
+spark
+specialize
+spectrum
+speculation
+spending
+spokesperson
+stability
+stake
+stakeholder
+startup
+statistical
+steadily
+steer
+stem
+stimulus
+straightforward
+strategic
+strengthen
+subjective
+subsequently
+successor
+summit
+superior
+supplier
+surveillance
+suspicion
+sustainability
+tactic
+takeover
+tariff
+taxpayer
+temporarily
+tenant
+terminate
+testimony
+theoretical
+thereby
+thoroughly
+toll
+toxic
+trace
+transaction
+transparency
+triumph
+turnover
+undoubtedly
+unemployment
+unify
+unlikely
+unrest
+upcoming
+urgency
+utility
+validity
+variable
+variation
+vast
+verdict
+veteran
+viewpoint
+violation
+voter
+wealthy
+wholesale
+withdrawal
+workload
+worsen
+abundant
+adamant
+alleviate
+articulate
+abstain
+acclaim
+acute
+adept
+adhere
+adjacent
+adverse
+aesthetic
+affluent
+aggravate
+allege
+allude
+ambivalent
+amend
+amplify
+analogous
+anecdote
+anomaly
+apprehensive
+arduous
+ascertain
+aspire
+assert
+assimilate
+astute
+attain
+augment
+austerity
+autonomy
+avert
+abrupt
+aftermath
+allegation
+apathy
+arguably
+array
+adversity
+affirm
+albeit
+alienate
+amid
+ample
+abide by
+at stake
+backlash
+baffle
+benevolent
+benign
+bleak
+blatant
+blunder
+bolster
+breach
+brevity
+brisk
+bureaucracy
+burgeoning
+bypass
+bewilder
+brink
+buoyant
+backdrop
+benchmark
+blur
+candid
+catalyst
+circumvent
+coerce
+cohesion
+commence
+compel
+compelling
+complacent
+conceive
+concise
+condone
+conducive
+conform
+congestion
+conscientious
+consolidate
+conspicuous
+constrain
+contemplate
+contend
+contentious
+correlate
+corroborate
+credibility
+culminate
+cumbersome
+curtail
+cynical
+counterpart
+caveat
+conversely
+daunting
+deceptive
+deduce
+deem
+defy
+degrade
+denote
+denounce
+deplete
+deter
+detrimental
+deviate
+devise
+dire
+discern
+discrepancy
+discretion
+disdain
+dismantle
+disparity
+disperse
+disseminate
+diverge
+divert
+dormant
+dubious
+dwindle
+deadlock
+detract
+diligent
+discourse
+dispel
+elicit
+elusive
+embark
+embed
+embody
+eminent
+empirical
+empower
+encompass
+endeavor
+endorse
+enact
+entail
+entrenched
+envision
+equitable
+eradicate
+erode
+erratic
+escalate
+evade
+evoke
+exacerbate
+exemplify
+exempt
+exert
+exhaustive
+expedite
+eloquent
+emulate
+ensue
+fallacy
+falter
+fleeting
+foresee
+forge
+formidable
+forthcoming
+fraught
+frugal
+futile
+far-fetched
+forfeit
+foremost
+friction
+generic
+glaring
+grapple
+grievance
+grueling
+galvanize
+garner
+gist
+grim
+groundbreaking
+gauge
+hamper
+haphazard
+harness
+hazardous
+heed
+heighten
+hierarchy
+hinder
+hindsight
+hypothetical
+hypocrisy
+hallmark
+holistic
+hurdle
+hinge on
+imminent
+impair
+impartial
+impeccable
+impede
+impending
+impetus
+implicit
+inadvertently
+incessant
+inclination
+incremental
+incur
+indigenous
+induce
+indulge
+infamous
+inflict
+influx
+infringe
+ingenuity
+innate
+insidious
+instigate
+instill
+intact
+integral
+interim
+intermittent
+intimidate
+intricate
+intrinsic
+intuition
+inundate
+invoke
+irreversible
+itinerary
+jargon
+jeopardize
+judicious
+juncture
+jurisdiction
+kinship
+lament
+landmark
+lapse
+latent
+lavish
+lenient
+lethal
+leverage
+liaison
+linger
+lobby
+lofty
+longevity
+loophole
+lucid
+lucrative
+ludicrous
+magnitude
+malicious
+mandate
+mandatory
+manifest
+marginal
+mediate
+mediocre
+methodology
+meticulous
+milestone
+misconception
+mitigate
+mobilize
+momentum
+monopoly
+morale
+mundane
+myriad
+negligence
+negligible
+niche
+nominal
+nostalgia
+notorious
+notwithstanding
+novice
+nuance
+nurture
+oblivious
+obscure
+obsolete
+obstruct
+ominous
+onset
+opaque
+opt
+orchestrate
+ostensibly
+outlook
+outright
+outweigh
+overhaul
+oversee
+overshadow
+overt
+painstaking
+paradigm
+paradox
+paramount
+partisan
+peripheral
+perpetuate
+persevere
+pertinent
+pervasive
+pivotal
+plight
+plummet
+poised
+polarize
+ponder
+pragmatic
+precarious
+precedent
+preclude
+predecessor
+predicament
+predominantly
+prerequisite
+prestigious
+pretext
+prevail
+prevalent
+pristine
+proactive
+proficient
+proliferation
+prolific
+prone
+propensity
+proponent
+prospective
+protracted
+provisional
+prudent
+quest
+quota
+ramification
+rampant
+rapport
+ratify
+rationale
+reap
+reciprocal
+reconcile
+rectify
+redundant
+refrain
+refute
+reiterate
+relentless
+relinquish
+remedy
+reminiscent
+render
+renowned
+repeal
+repercussion
+replicate
+resent
+resilient
+respective
+restraint
+resurgence
+retaliate
+revere
+revitalize
+rhetoric
+rigorous
+robust
+sanction
+scapegoat
+scarcity
+scrutinize
+scrutiny
+seamless
+secluded
+setback
+shrewd
+solidarity
+sparse
+sporadic
+spur
+staggering
+stagnant
+staple
+stark
+stigma
+stipulate
+stringent
+strive
+subordinate
+subsidy
+substantiate
+succinct
+superficial
+surge
+surpass
+susceptible
+sway
+swift
+tacit
+tangible
+tedious
+tenacious
+tentative
+tenure
+testament
+trajectory
+tranquil
+transcend
+trivial
+turmoil
+ubiquitous
+unanimous
+underpin
+unequivocally
+unravel
+unveil
+unwavering
+upheaval
+uphold
+utmost
+validate
+vehemently
+versatile
+vicious
+vigorous
+vindicate
+volatile
+waive
+wane
+warrant
+wary
+whereby
+wield
+withhold
+withstand
+zeal
+brush up on
+come down with
+iron out
+phase out
+zero in on
+crack down on
+scale back
+size up
+stem from
+weigh in
+level off
+boil down to
+bank on
+chip in
+drum up
+fend off
+flesh out
+gloss over
+hammer out
+lash out
+mull over
+pan out
+play down
+rack up
+shrug off
+single out
+stave off
+tap into
+tide over
+water down
+wind down
+write off
+spell out
+rein in
+pin down
+fizzle out
+dawn on
+ramp up
+roll out
+the elephant in the room
+a blessing in disguise
+cut someone some slack
+give someone the benefit of the doubt
+the ball is in your court
+under the radar
+burn bridges
+go down the rabbit hole
+touch base
+pull strings
+rock the boat
+turn a blind eye
+a dime a dozen
+pick someone's brain
+bring something to the table
+go south
+a slap on the wrist
+bend over backwards
+a double-edged sword
+fall through the cracks
+get your foot in the door
+low-hanging fruit
+a level playing field
+throw someone under the bus
+call the shots
+cut to the chase
+a hard pill to swallow
+down to the wire
+go out on a limb
+in over your head
+play devil's advocate
+steal someone's thunder
+take a back seat
+walk on eggshells
+a silver lining
+at the drop of a hat
+bark up the wrong tree
+beat a dead horse
+open a can of worms
+pass the buck
+across the board
+deeply concerned
+file a complaint
+conduct research
+express concern
+pose a threat
+bitterly disappointed
+fully aware
+bitterly cold
+utterly ridiculous
+it's a pleasure to finally meet you in person.
+i have a background in ...
+i can't thank you enough.
+please accept my sincere apologies.
+i'd appreciate it if you could ...
+i'd rather you didn't.
+one option would be to ...
+might i suggest ...?
+we'd be delighted if you could join us.
+can i take a rain check?
+i'm afraid i'll have to decline.
+i couldn't agree more.
+you can say that again.
+with all due respect, ...
+i beg to differ.
+for what it's worth, ...
+i'm inclined to think ...
+tell me about it.
+could you elaborate on that?
+off the top of my head, ...
+on a different note, ...
+i don't mean to change the subject, but ...
+don't be so hard on yourself.
+i've been there.
+my heart goes out to you.
+who would have thought?
+i'd better let you go.
+may i ask what this is regarding?
+let's take this offline.
+let's circle back to this later.
+please don't hesitate to contact me.
+i would be grateful if you could ...
+i've been swamped lately.
+abdicate
+aberration
+abide
+abrasive
+accentuate
+accrue
+acquit
+adherence
+adjourn
+admittedly
+advent
+adversary
+advocacy
+affiliate
+aggregate
+ailing
+akin
+allegiance
+allure
+amass
+ambiguity
+amenity
+amicable
+amnesty
+anecdotal
+animosity
+anonymity
+antagonize
+apparatus
+appease
+appraisal
+aptitude
+ascribe
+assertion
+assertive
+asylum
+atrocity
+attest
+attrition
+audacious
+authoritative
+averse
+aversion
+avid
+backbone
+backfire
+backlog
+bailout
+barrage
+baseline
+bedrock
+belated
+belittle
+beneficiary
+bestow
+binding
+bipartisan
+bluntly
+bombard
+boon
+bottleneck
+boycott
+breadth
+broker
+brunt
+buffer
+bureaucratic
+burnout
+buttress
+calibrate
+capitalize
+captivate
+cater
+cede
+censor
+censure
+cessation
+clout
+coercion
+cognitive
+cohesive
+collateral
+collusion
+commemorate
+complicit
+composure
+conceivable
+concerted
+conclusive
+concur
+concurrent
+confiscate
+conglomerate
+connotation
+consequential
+constituent
+contempt
+contention
+contingent
+convene
+cordial
+cornerstone
+counteract
+counterproductive
+covert
+credence
+credential
+creditor
+critique
+crumble
+culprit
+cumulative
+customary
+damning
+debatable
+defer
+defiance
+deflect
+delineate
+demeanor
+demise
+derail
+deregulation
+destabilize
+deterrent
+devoid
+dichotomy
+dilute
+disarray
+disband
+discernible
+discontent
+discredit
+discretionary
+disillusioned
+dismal
+dismay
+disruptive
+dissent
+dissuade
+diversify
+divisive
+divulge
+doctrine
+dysfunctional
+earmark
+eclipse
+efficacy
+electorate
+eligibility
+embargo
+embattled
+embezzle
+emergence
+emphatic
+encroach
+endowment
+engender
+entitlement
+entrench
+envoy
+epitome
+equate
+equilibrium
+erosion
+ethos
+evasion
+evict
+exacting
+exceedingly
+exemplary
+excerpt
+exemption
+exponential
+extrapolate
+fabricate
+facade
+facet
+faction
+fallout
+far-reaching
+feasibility
+fiasco
+finite
+firsthand
+flagship
+flair
+flatly
+flawed
+fledgling
+flout
+foothold
+forefront
+forensic
+foreseeable
+foresight
+forgo
+forthright
+franchise
+fraudulent
+fringe
+frivolous
+fruition
+full-fledged
+gaffe
+glut
+goodwill
+gratuitous
+gravitate
+gravity
+groundless
+groundwork
+grudging
+gullible
+hail
+halve
+hardline
+haven
+havoc
+headway
+hefty
+hegemony
+herald
+heyday
+hindrance
+hinge
+hoard
+homogeneous
+hub
+hype
+illicit
+imbalance
+immerse
+immunity
+impasse
+imperative
+implausible
+impoverished
+inaction
+inception
+incite
+incoherent
+incompatible
+inconclusive
+incumbent
+indicative
+indict
+indisputable
+inference
+infringement
+ingrained
+injunction
+inordinate
+insolvent
+instability
+insurmountable
+intangible
+intermediary
+interplay
+intrusive
+invariably
+irrespective of
+jeopardy
+kickback
+knack
+know-how
+lackluster
+landslide
+latitude
+laud
+lax
+layman
+leeway
+legislate
+legitimize
+levy
+liken
+liquidate
+litigation
+loom
+lopsided
+lukewarm
+lull
+languish
+laudable
+lawmaker
+lifeline
+longstanding
+laborious
+litany
+lineage
+nimble
+normalize
+nuisance
+nullify
+negate
+newfound
+notoriety
+nudge
+mainstay
+makeshift
+malpractice
+maneuver
+manifesto
+mar
+marginalize
+markedly
+materialize
+meager
+meddle
+menace
+mimic
+mindset
+misguided
+mishap
+moratorium
+municipal
+muster
+muted
+mired
+misconduct
+mismanagement
+misrepresent
+mistrust
+monumental
+multifaceted
+multilateral
+murky
+mediation
+quantify
+quash
+quell
+qualm
+questionable
+objectionable
+oblige
+omit
+onus
+optimal
+ordeal
+outcry
+outlay
+outnumber
+outpace
+outperform
+outset
+outstrip
+overly
+overrun
+overstate
+obligatory
+offshoot
+outburst
+outlier
+outreach
+outspoken
+overarching
+overblown
+override
+overthrow
+opportunistic
+oppressive
+pact
+parity
+patchy
+patronage
+penalize
+pending
+peril
+perk
+permeate
+pertain
+pinpoint
+pitfall
+plague
+populist
+proclaim
+procure
+prohibitive
+propel
+prowess
+proximity
+pundit
+punitive
+palatable
+paralyze
+perennial
+perpetrator
+persecute
+philanthropy
+piecemeal
+pivot
+plea
+poignant
+potent
+preemptive
+preferential
+premature
+pressing
+privatize
+proceeds
+proliferate
+protectionism
+proxy
+purported
+ravage
+realm
+reassess
+rebuke
+rebut
+recede
+reckless
+recourse
+redress
+remuneration
+renounce
+reprimand
+reshuffle
+residual
+resolute
+respite
+retract
+retrospect
+revamp
+revoke
+rift
+rollout
+reaffirm
+rebound
+recoup
+redeem
+regressive
+reinstate
+relegate
+remnant
+remorse
+reputable
+requisite
+resonate
+restitution
+resurface
+retention
+reversal
+rhetorical
+ripple
+rudimentary
+ruthless
+safeguard
+saturate
+scant
+scathing
+scramble
+scrap
+secular
+seemingly
+sever
+shortcoming
+shortfall
+shun
+sideline
+sizable
+skepticism
+slash
+sluggish
+sobering
+sought-after
+sovereignty
+spate
+spearhead
+squander
+stagnate
+stalemate
+standoff
+staunch
+steadfast
+stifle
+streamline
+subsidiary
+subsidize
+substantive
+succumb
+suffice
+supersede
+sweeping
+systemic
+sabotage
+salvage
+sidestep
+skew
+skyrocket
+spiral
+tally
+tarnish
+taxing
+telling
+tepid
+thwart
+timely
+topple
+tout
+traction
+trait
+turnout
+tweak
+tenuous
+thorny
+trade-off
+underscore
+underway
+undue
+unequivocal
+unfold
+unfounded
+unilateral
+unscathed
+untapped
+upbeat
+uproar
+upside
+uptick
+unforeseen
+unleash
+upend
+unabated
+vested
+vie
+vigilant
+vocal
+vow
+veto
+viability
+veer
+watershed
+well-being
+whim
+windfall
+wreak
+watchdog
+whistleblower
+wrongdoing
+yardstick
+acquiesce
+ameliorate
+capricious
+conundrum
+cursory
+disparate
+ephemeral
+equivocal
+esoteric
+facetious
+gregarious
+idiosyncratic
+inscrutable
+juxtapose
+nonchalant
+obfuscate
+insouciant
+perfunctory
+quintessential
+serendipity
+abstruse
+lugubrious
+acrimonious
+alacrity
+anachronism
+anathema
+antithesis
+apocryphal
+ascetic
+assuage
+auspicious
+banal
+bellicose
+belligerent
+bombastic
+cacophony
+cajole
+callous
+candor
+castigate
+finicky
+flabbergasted
+wishy-washy
+nitpick
+discombobulated
+bamboozle
+hoodwink
+lollygag
+dilly-dally
+shenanigans
+caustic
+chagrin
+chicanery
+circumspect
+clandestine
+coalesce
+cogent
+commensurate
+conflate
+consternation
+contrite
+convoluted
+credulous
+culpable
+dearth
+debacle
+decorum
+deference
+deleterious
+demure
+deride
+desultory
+didactic
+diffident
+disingenuous
+disparage
+dissonance
+dogmatic
+duplicity
+ebullient
+eclectic
+egregious
+elucidate
+enervate
+enigmatic
+equanimity
+erudite
+eschew
+evanescent
+exonerate
+kerfuffle
+brouhaha
+hodgepodge
+rigmarole
+ramshackle
+rinky-dink
+cockamamie
+cantankerous
+curmudgeon
+ornery
+expedient
+extol
+fallacious
+fastidious
+fatuous
+feckless
+fervent
+flippant
+foment
+fortuitous
+fractious
+furtive
+garrulous
+germane
+grandiose
+hackneyed
+hapless
+harbinger
+hubris
+iconoclast
+ignominious
+immutable
+impervious
+impetuous
+implacable
+inchoate
+incongruous
+incorrigible
+indolent
+ineffable
+inexorable
+ingratiate
+innocuous
+aplomb
+insipid
+intransigent
+ennui
+inveterate
+irascible
+jaded
+persnickety
+snarky
+smarmy
+schmooze
+schlep
+kvetch
+chutzpah
+klutz
+kaput
+hunky-dory
+histrionic
+laconic
+languid
+largesse
+loquacious
+magnanimous
+malaise
+malleable
+maudlin
+mendacious
+mercurial
+modicum
+mollify
+morose
+nebulous
+nefarious
+obdurate
+obsequious
+obtuse
+officious
+onerous
+myopic
+ostentatious
+palpable
+panacea
+paragon
+pariah
+parsimonious
+paucity
+pedantic
+penchant
+pernicious
+perspicacious
+petulant
+placate
+platitude
+polemic
+precipitous
+precocious
+predilection
+hoity-toity
+highfalutin
+lackadaisical
+skedaddle
+flummox
+gung-ho
+antsy
+cagey
+cushy
+dicey
+preposterous
+prescient
+prevaricate
+proclivity
+prodigious
+profligate
+prosaic
+quandary
+querulous
+quixotic
+rancor
+recalcitrant
+recondite
+redolent
+reticent
+sagacious
+salient
+sanguine
+sardonic
+spurious
+stoic
+strident
+supercilious
+superfluous
+surreptitious
+sycophant
+obviate
+taciturn
+tantamount
+temerity
+torpor
+trepidation
+truculent
+untenable
+vacillate
+vacuous
+venerable
+verbose
+vicarious
+visceral
+kitschy
+wonky
+zany
+snooty
+cheapskate
+busybody
+doozy
+zilch
+gobbledygook
+mumbo jumbo
+vitriolic
+vociferous
+wistful
+zeitgeist
+schadenfreude
+quagmire
+moribund
+nascent
+reprehensible
+repudiate
+rescind
+extraneous
+harangue
+impugn
+inane
+lambaste
+lampoon
+lionize
+nadir
+pithy
+propitious
+rife
+trite
+unfettered
+veneer
+vestige
+wry
+behoove
+beleaguered
+bereft
+churlish
+crestfallen
+dour
+effusive
+glib
+mawkish
+raucous
+stilted
+uncanny
+vapid
+hogwash
+malarkey
+nitty-gritty
+willy-nilly
+topsy-turvy
+harebrained
+half-baked
+slapdash
+boondoggle
+snafu
+move the needle
+the writing on the wall
+have a chip on your shoulder
+move the goalposts
+a catch-22
+kick the can down the road
+a perfect storm
+abate
+abhor
+abject
+abscond
+accolade
+acerbic
+acumen
+ad-lib
+adage
+addled
+admonish
+adroit
+affable
+aghast
+allay
+aloof
+amalgam
+amenable
+ancillary
+anodyne
+arcane
+askance
+assiduous
+atone
+atrophy
+austere
+avarice
+avuncular
+awry
+backhanded
+balk
+bane
+bask
+bedlam
+bedraggled
+befuddle
+beguile
+belie
+bellwether
+bemoan
+bemused
+bequeath
+berate
+besotted
+bespoke
+bicker
+blasé
+blight
+blindside
+blithe
+bluster
+bogus
+bonkers
+boorish
+botch
+brandish
+brash
+bravado
+brazen
+bristle
+brusque
+bucolic
+bugbear
+bummer
+burgeon
+byzantine
+capitulate
+catch-22
+catharsis
+cavalier
+charlatan
+chasm
+chastise
+chintzy
+clamor
+clemency
+cloying
+clunky
+coax
+coddle
+comeuppance
+conciliatory
+conjecture
+contrived
+copious
+covet
+coy
+crass
+craven
+cringe
+crummy
+dawdle
+deadpan
+debilitating
+debunk
+decadent
+decry
+deft
+defunct
+deluge
+demur
+denigrate
+deplore
+derivative
+despondent
+destitute
+detritus
+diatribe
+dilapidated
+dilettante
+diminutive
+disavow
+disconcerting
+disheveled
+dither
+ditzy
+doldrums
+draconian
+drivel
+droll
+dud
+dupe
+earful
+edgy
+eerie
+effervescent
+emaciated
+embellish
+embroil
+endemic
+enmity
+enthrall
+epiphany
+erstwhile
+espouse
+ethereal
+euphemism
+exasperate
+excoriate
+exorbitant
+exuberant
+exude
+fathom
+fawn
+faze
+feign
+fester
+fickle
+finagle
+finesse
+fishy
+flagrant
+flaky
+florid
+flounder
+fluke
+foible
+foray
+forlorn
+fracas
+frazzled
+freebie
+frenetic
+frisson
+frumpy
+fuddy-duddy
+fudge
+galling
+gambit
+gauche
+gaudy
+genteel
+ghastly
+gingerly
+gizmo
+glean
+glitzy
+gloat
+gnarly
+goad
+gobsmacked
+grating
+gripe
+grouchy
+grovel
+gruff
+guile
+gumption
+hallowed
+hamstring
+hang-up
+harrowing
+haughty
+heady
+hedonism
+heinous
+heresy
+hiatus
+hobnob
+hokey
+hoopla
+hotshot
+humdrum
+humongous
+hyperbole
+icky
+idiosyncrasy
+iffy
+imbue
+immaculate
+impromptu
+impunity
+incipient
+incisive
+incontrovertible
+incredulous
+indelible
+indignant
+inept
+infallible
+ingenuous
+inkling
+innuendo
+insular
+intrepid
+irk
+irreverent
+janky
+jarring
+jaunty
+jettison
+jingoism
+jinx
+jittery
+jocular
+jostle
+jubilant
+juggernaut
+kibosh
+kindred
+knee-jerk
+kooky
+kowtow
+kudos
+labyrinthine
+lacuna
+lambast
+lascivious
+leery
+legerdemain
+lethargic
+leviathan
+levity
+licentious
+listless
+lithe
+litigious
+livid
+loath
+loathsome
+lurid
+lowbrow
+lowdown
+lowball
+lurch
+lilt
+linchpin
+luminary
+macabre
+machination
+maladroit
+malevolent
+malfeasance
+malign
+maverick
+meander
+miasma
+milieu
+minutiae
+misanthrope
+miscreant
+misgiving
+misnomer
+moniker
+moot
+morass
+mordant
+mealy-mouthed
+meh
+mooch
+mosey
+muckraking
+muddle through
+neophyte
+nettle
+nigh
+noisome
+nondescript
+nonplussed
+noxious
+naysayer
+nifty
+no-brainer
+namby-pamby
+nix
+oblique
+obstreperous
+odious
+opine
+opprobrium
+opulent
+ossify
+ostensible
+ostracize
+overwrought
+oxymoron
+off-kilter
+offbeat
+oomph
+on the fritz
+oddball
+outfox
+overweening
+palliative
+pallid
+paltry
+panache
+pander
+parochial
+peccadillo
+pejorative
+peremptory
+perfidious
+peruse
+philistine
+phlegmatic
+plaudits
+plethora
+portentous
+presumptuous
+probity
+prodigal
+prolix
+proscribe
+protean
+prurient
+puerile
+pugnacious
+punctilious
+purport
+pusillanimous
+peeved
+peckish
+pooh-pooh
+pushover
+pizzazz
+piffle
+palaver
+peter out
+quibble
+quiescent
+quotidian
+queasy
+quip
+rapacious
+rarefied
+recant
+redoubtable
+refractory
+remiss
+resplendent
+rhapsodize
+ribald
+risible
+rotund
+rueful
+ruminate
+rankle
+raunchy
+razzle-dazzle
+riff
+ritzy
+rube
+ruckus
+rejigger
+rile up
+sacrosanct
+salacious
+salubrious
+sanctimonious
+sangfroid
+schism
+scintillating
+scrupulous
+scurrilous
+seminal
+sententious
+servile
+shibboleth
+sinecure
+skulduggery
+slipshod
+solicitous
+solipsistic
+somnolent
+sophistry
+soporific
+specious
+squalid
+staid
+stalwart
+stentorian
+stolid
+stultifying
+stymie
+subterfuge
+supine
+surfeit
+scuttlebutt
+shambolic
+shindig
+skittish
+snazzy
+spiel
+squeamish
+swanky
+shoo-in
+schmaltzy
+skimp
+scrounge
+smidgen
+spitball
+tangential
+tawdry
+tempestuous
+tendentious
+terse
+timorous
+tirade
+torpid
+tortuous
+tractable
+transient
+travesty
+trenchant
+truism
+turgid
+turpitude
+tacky
+tad
+tchotchke
+tizzy
+touchy-feely
+twee
+tetchy
+throwaway
+umbrage
+unctuous
+untoward
+upbraid
+urbane
+usurp
+unflappable
+uppity
+umpteen
+underwhelming
+unassailable
+unconscionable
+unwieldy
+vaunted
+vehement
+venal
+veracity
+verisimilitude
+vicissitudes
+vilify
+vindictive
+virulent
+vitriol
+vituperative
+voluble
+voracious
+vouchsafe
+vibe
+wanton
+wayward
+wheedle
+whimsical
+wily
+winsome
+wizened
+wont
+wangle
+whatchamacallit
+woozy
+wonk
+wiggle room
+wheelhouse
+waffle
+wherewithal
+yen
+yokel
+yammer
+zealot
+zenith
+zinger
+zonked

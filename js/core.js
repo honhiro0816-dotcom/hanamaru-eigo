@@ -187,7 +187,7 @@ const Data = {
 const LS = 'hanamaru:';
 function readLS(k) { try { const v = localStorage.getItem(LS + k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
 function writeLS(k, v) { try { localStorage.setItem(LS + k, JSON.stringify(v)); } catch (e) { /* 保存できない環境でも学習は続けられる */ } }
-const defProfile = () => ({ v: 1, t: 0, level: 'A1', onboarded: false, newPerDay: 10, rate: 1, accent: 'us', autoplay: true, font: 'm', guide: false, miss: {}, fix: [], exam: {}, xp: 0, days: {}, g: {}, l: {}, rd: {}, pr: {}, today: { d: 0 } });
+const defProfile = () => ({ v: 1, t: 0, level: 'A1', onboarded: false, newPerDay: 10, rate: 1, accent: 'us', autoplay: true, font: 'm', guide: false, goal: 5, wk: 0, miss: {}, fix: [], exam: {}, rv: {}, xp: 0, days: {}, g: {}, l: {}, rd: {}, pr: {}, wr: {}, today: { d: 0 } });
 const DOCS = ['profile', 'gen', 'my'].concat(LEVELS.map(l => 'srs-' + l));
 const Store = {
   p: defProfile(), srs: {},
@@ -216,7 +216,8 @@ const Store = {
       const local = this.p, remoteNewer = (remote.t || 0) > (local.t || 0);
       const base = remoteNewer ? remote : local, other = remoteNewer ? local : remote;
       const m = Object.assign(defProfile(), base);
-      for (const k of ['g', 'l', 'rd', 'pr']) { m[k] = Object.assign({}, other[k], base[k]); for (const id in other[k] || {}) if (m[k][id].s < other[k][id].s) m[k][id] = other[k][id]; }
+      m.rv = Object.assign({}, other.rv, base.rv);
+      for (const k of ['g', 'l', 'rd', 'pr', 'wr']) { m[k] = Object.assign({}, other[k], base[k]); for (const id in other[k] || {}) if (m[k][id].s < other[k][id].s) m[k][id] = other[k][id]; }
       m.days = Object.assign({}, other.days, base.days);
       for (const d in other.days || {}) if ((m.days[d].x || 0) < (other.days[d].x || 0)) m.days[d] = other.days[d];
       m.xp = Math.max(base.xp || 0, other.xp || 0);

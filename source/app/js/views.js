@@ -39,12 +39,14 @@ Views.home = function (root) {
   if (seen) steps.push({ k: 'words', ic: 'cards', t: due ? due + ' 語を復習する' : '復習', d: due ? '忘れかけた頃に思い出すと、いちばん記憶に残ります' : '今日の復習は終わりました', done: !due, go: () => App.go('words-review') });
   const missDue = Miss.due().length;
   if (missDue) steps.push({ k: 'grammar', ic: 'bulb', t: '苦手を ' + missDue + ' 問やり直す', d: '前に間違えた問題や、直された文だけを、日をあけてもう一度', done: false, go: () => App.go('retry') });
+  const rvDue = typeof Review !== 'undefined' ? Review.due().length : 0;
+  if (rvDue || t.rv) steps.push({ k: 'grammar', ic: 'check', t: t.rv ? 'おさらい' : 'おさらいを 1 回', d: t.rv ? '今日のおさらいは終わりました' : '前に終えた文法・聞く・読むから、忘れかけた頃に数問だけ', done: !!t.rv, go: () => App.go('review') });
   steps.push({ k: 'words', ic: 'cards', t: newLeft ? '新しい単語を ' + newLeft + ' 語覚える' : '新しい単語', d: lv + ' の単語と表現。音声と例文つき', done: !newLeft, go: () => App.go('words-new') });
   if (g) steps.push({ k: 'grammar', ic: 'pencil', t: '文法: ' + g.title, d: g.goal, done: t.g.length > 0, go: () => App.go('grammar-' + g.id) });
   if (l) steps.push({ k: 'listen', ic: 'ear', t: 'リスニング: ' + l.title, d: l.lv + ' ・ まず聞いて、内容の質問に答える', done: t.l.length > 0, go: () => App.go('listen-' + l.id) });
   if (today() % 2 && s) steps.push({ k: 'sound', ic: 'wave', t: '発音: ' + s.title, d: s.goal, done: t.pr.length > 0, go: () => App.go('sound-' + s.id) });
   else if (r) steps.push({ k: 'read', ic: 'book', t: 'リーディング: ' + (r.titleJa || r.title), d: r.lv + ' ・ ' + r.genre + ' ・ 約 ' + r.wc + ' 語', done: t.rd.length > 0, go: () => App.go('read-' + r.id) });
-  steps.push({ k: 'speak', ic: 'chat', t: '話す・書く', d: '日本語を見てすぐ英語にする練習や、AI との英会話', done: t.sp > 0, go: () => App.go('speak') });
+  steps.push({ k: 'speak', ic: 'chat', t: '話す・書く', d: '瞬間英作文、役になって話す、英作文など', done: t.sp > 0, go: () => App.go('speak') });
   const nextStep = steps.find(x => !x.done);
   const doneN = steps.filter(x => x.done).length, streak = Store.streak();
 
@@ -351,9 +353,9 @@ Views.listen = async function (root, id) {
       body.replaceChildren(Sound.ok ? box : h('div', { class: 'card empty' }, 'この環境では音声を再生できないため、書き取りは使えません。')); step();
     } else {
       body.replaceChildren(h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, 'シャドーイング'),
-        h('p', { class: 'small muted' }, 'お手本を聞いて、同じリズムと抑揚で声に出します。', h('span', { class: 'mic-only' }, 'マイクを押して読むと、どこまで伝わったかを確かめられます。')),
+        h('p', { class: 'small muted' }, 'お手本を聞いて、同じリズムと抑揚で声に出します。', h('span', { class: 'mic-only' }, 'マイクを押して読むと、どこまで伝わったかを確かめられます。'), h('span', { class: 'rec-only' }, '赤い丸で自分の声を録音し、お手本と聞き比べられます。')),
         h('div', { class: 'lines' }, it.lines.map((l, i) => { const out = h('div'); return h('div', { class: 'line ' + (l.sp === 'B' ? 'b' : 'a') }, h('span', { class: 'who' }, l.sp), h('div', null, h('div', { class: 'en' }, l.en), h('div', { class: 'ja' }, l.ja), out),
-          h('div', { class: 'row', style: { flexWrap: 'nowrap', gap: '6px' } }, h('button', { class: 'icon-btn s tts-only', 'aria-label': 'お手本を聞く', onclick: () => Sound.lines([say(i)], { rate: speed }) }, icon('speaker')), micBtn(t => { const d = diffView(l.en, t); out.replaceChildren(h('div', { class: 'small muted' }, '伝わった割合 ' + Math.round(d.score * 100) + '%'), d.el); Store.addXp(1); }, null, 'icon-btn s'))); }))));
+          h('div', { class: 'row', style: { flexWrap: 'nowrap', gap: '6px' } }, h('button', { class: 'icon-btn s tts-only', 'aria-label': 'お手本を聞く', onclick: () => Sound.lines([say(i)], { rate: speed }) }, icon('speaker')), micBtn(t => { const d = diffView(l.en, t); out.replaceChildren(h('div', { class: 'small muted' }, '伝わった割合 ' + Math.round(d.score * 100) + '%'), d.el); Store.addXp(1); }, null, 'icon-btn s'), recBtn())); }))));
     }
   }
   root.replaceChildren(h('div', { class: 'wrap' }, pageHead(it.title, null, 'listen'), h('div', { class: 'row' }, h('span', { class: 'lv' }, it.lv), h('span', { class: 'en muted' }, it.titleEn)), h('p', null, it.scene), tabs, body));
@@ -516,7 +518,7 @@ Views.skills = function (root) {
       tile('ear', 'リスニング', '会話、ニュース、講義を聞き取る', n('listening', 'l') + ' 本', 'listen'),
       tile('book', 'リーディング', '日記から評論まで読む', n('reading', 'rd') + ' 本', 'read'),
       tile('wave', '発音', '音の聞き分けとリズム', n('pron', 'pr') + ' レッスン', 'sound'),
-      tile('chat', '話す・書く', '瞬間英作文、AI 英会話、添削', '今日 ' + (P().today.sp || 0) + ' 回', 'speak'))));
+      tile('chat', '話す・書く', '瞬間英作文、役になって話す、英作文', '今日 ' + (P().today.sp || 0) + ' 回', 'speak'))));
 };
 
 /* ---------- 記録と設定 ---------- */

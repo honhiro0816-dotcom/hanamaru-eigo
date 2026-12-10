@@ -28,10 +28,12 @@ Views.speak = function (root, sub) {
   root.replaceChildren(h('div', { class: 'wrap' }, pageHead('話す・書く', '知っている英語を、自分の口と手からすぐ出せるようにする練習です。'),
     h('div', { class: 'grid2' },
       tile('pencil', '瞬間英作文', '日本語を見て、すぐ英語にする。10 問ずつ', () => App.go('speak-instant'), '', 'grammar'),
+      tile('chat', '役になって話す', '会話の片方の役になり、相手の声に続けて話す', () => App.go('speak-role'), '', 'speak'),
+      tile('book', '英作文', 'お題に沿って書き、模範解答と見比べる。60 題', () => App.go('speak-essay'), '', 'read'),
       tile('chat', 'AI 英会話', '場面を選んで会話する。間違いはその場で直してもらえる', () => App.go('speak-chat'), 'ai-only', 'speak'),
-      tile('book', '英作文の添削', '書いた英文を直してもらい、より自然な言い方を知る', () => App.go('speak-write'), 'ai-only', 'read'),
+      tile('pencil', '英作文の添削', '書いた英文を直してもらい、より自然な言い方を知る', () => App.go('speak-write'), 'ai-only', 'read'),
       tile('bulb', 'AI 先生に質問', '文法、単語の違い、勉強法。日本語で何でも聞ける', () => askTeacher(), 'ai-only', 'listen')),
-    h('div', { class: 'card flat small muted no-ai' }, 'この版は電波がなくても使えるかわりに、AI 英会話・添削・AI 先生は入っていません。瞬間英作文と、「聞く」の中の「声に出す」で話す練習ができます。')));
+    h('div', { class: 'card flat small muted no-ai' }, 'この版は電波がなくても使えるかわりに、AI 英会話・添削・AI 先生は入っていません。')));
 };
 function askTeacher() {
   const ta = h('textarea', { class: 'field jp', id: 'teacher-q', rows: '3', placeholder: '例: have to と must はどう違いますか?', 'aria-label': '質問' });

@@ -12,13 +12,14 @@ s=s.replace('<link rel="artifact-thumbnail" href="thumb.png">\n','<meta name="ro
 s=re.sub(r'<meta name="claude:search"[^\n]*\n','',s)
 s=s.replace('<script src="js/app.js"></script>','<script src="js/pwa.js"></script>\n<script src="js/app.js"></script>')
 open('index.html','w').write(s)
-rep={'AI 英会話・添削・AI 先生は、Claude にサインインしてこのページを開くと使えます。瞬間英作文はいつでも使えます。':'この版は電波がなくても使えるかわりに、AI 英会話・添削・AI 先生は入っていません。瞬間英作文と、「聞く」の中の「声に出す」で話す練習ができます。',
+rep={'AI 英会話・添削・AI 先生は、Claude にサインインしてこのページを開くと使えます。ほかの練習はいつでも使えます。':'この版は電波がなくても使えるかわりに、AI 英会話・添削・AI 先生は入っていません。',
 'AI 英会話は、Claude にサインインしてこのページを開くと使えます。':'AI 英会話は、この版には入っていません。',
 '英作文の添削は、Claude にサインインしてこのページを開くと使えます。':'英作文の添削は、この版には入っていません。',
 'お手本の音声は合成音声です。マイクと AI (英会話、添削、単語調べ、教材づくり) は、Claude にサインインして開いたときに使えます。使えない環境では、そのボタンが出ません。':'お手本の音声は、このスマホに入っている合成音声です。マイクは対応している機種でだけボタンが出ます。AI (英会話、添削、単語調べ、教材づくり) は、この版には入っていません。'}
 for f in ['js/talk.js','js/views.js']:
     t=open(f).read()
     for k,v in rep.items(): t=t.replace(k,v)
+    t=t.replace("'Claude のアカウントに保存しています。別の端末でも続きから学べます。' : 'いまはこのブラウザの中にだけ保存しています。'","'' : 'このスマホの中だけに保存しています。ときどき下の「記録の持ち運び」でファイルに書き出しておくと安心です。'")
     assert 'サインイン' not in t, f
     open(f,'w').write(t)
 files=sorted(os.path.join(r,f)[2:] for r,_,fs in os.walk('.') for f in fs if f not in('sw.js','robots.txt'))

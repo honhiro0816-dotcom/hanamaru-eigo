@@ -1,0 +1,289 @@
+'use strict';
+/* 追加の機能: 録音して聞き比べる、役になって話す、模範解答つき英作文、おさらい、週の目標、進み具合、記録の持ち運び */
+
+/* ---------- 録音して聞き比べる ---------- */
+const Rec = { ok: !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder) };
+function recBtn() {
+  if (!Rec.ok) return null;
+  let url = null, mr = null, stream = null;
+  const play = h('button', { class: 'icon-btn s', type: 'button', hidden: true, 'aria-label': '自分の声を聞く', title: '自分の声を聞く', onclick: () => { Sound.stop(); try { new Audio(url).play().catch(() => {}); } catch (e) {} } }, icon('play'));
+  const b = h('button', { class: 'icon-btn s rec', type: 'button', 'aria-label': '自分の声を録音する', title: '自分の声を録音する' }, h('span', { class: 'rec-dot' }));
+  b.onclick = async () => {
+    if (mr && mr.state === 'recording') { mr.stop(); return; }
+    Sound.stop();
+    try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+    catch (e) { toast('マイクを使えませんでした。マイクの使用を許可してください'); return; }
+    const chunks = [];
+    try { mr = new MediaRecorder(stream); } catch (e) { stream.getTracks().forEach(t => t.stop()); toast('この機種では録音できません'); return; }
+    mr.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+    mr.onstop = () => {
+      stream.getTracks().forEach(t => t.stop()); b.classList.remove('on'); b.setAttribute('aria-label', '自分の声を録音する');
+      if (!chunks.length) return;
+      if (url) URL.revokeObjectURL(url);
+      url = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' })); play.hidden = false;
+    };
+    mr.start(); b.classList.add('on'); b.setAttribute('aria-label', '録音を止める');
+    setTimeout(() => { if (mr.state === 'recording') mr.stop(); }, 60000);
+  };
+  return h('span', { class: 'rec-wrap' }, b, play);
+}
+
+/* ---------- 役になって話す ---------- */
+async function rolePlay(root) {
+  loading(root);
+  let all; try { all = (await Data.listening()).filter(x => !x.lines.every(l => l.sp === x.lines[0].sp)); } catch (e) { return loadFail(root); }
+  let lv = Views._rlv || P().level;
+  const roleName = (it, sp) => { const l = it.lines.find(x => x.sp === sp); return (l && l.role) || sp; };
+  const list = () => {
+    Views._rlv = lv;
+    const xs = all.filter(x => x.lv === lv);
+    root.replaceChildren(h('div', { class: 'wrap' }, pageHead('役になって話す', '会話の片方の役になり、相手の声に続けて自分のせりふを言います。', 'speak'),
+      levelChips(lv, L => { lv = L; list(); }),
+      xs.length ? h('div', { class: 'list' }, xs.map((x, i) => h('button', { class: 'item', onclick: () => pick(x) }, h('span', { class: 'item-n' }, i + 1), h('span', null, h('div', { class: 'item-t' }, x.title), h('div', { class: 'item-d en' }, x.titleEn)), icon('right'))))
+        : h('div', { class: 'card empty' }, 'このレベルの会話はまだありません。')));
+  };
+  const pick = it => {
+    root.replaceChildren(h('div', { class: 'wrap' }, h('div', { class: 'stack-s' }, h('button', { class: 'back', onclick: list }, icon('left'), '戻る'), h('h1', { class: 'h-page' }, it.title)),
+      h('p', null, it.scene),
+      h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, 'どちらの役をやりますか?'),
+        h('div', { class: 'grid2' }, ['A', 'B'].map(sp => h('button', { class: 'btn', onclick: () => run(it, sp, false) }, roleName(it, sp) + ' の役'))),
+        h('p', { class: 'small muted' }, 'はじめは英文を見ながら。慣れたら、終わった後に「英文を隠して」もう一度やってみましょう。'))));
+  };
+  const run = (it, me, hide) => {
+    let i = 0, token = 0;
+    const log = h('div', { class: 'lines' }), panel = h('div', { class: 'stack' }), bar = h('i');
+    root.replaceChildren(h('div', { class: 'session' },
+      h('div', { class: 's-top' }, h('button', { class: 'icon-btn s', 'aria-label': 'やめる', onclick: () => { token++; Sound.stop(); pick(it); } }, icon('x')), h('div', { class: 'bar red' }, bar), h('span', { class: 'small muted num' }, '')),
+      log, panel));
+    const say = k => ({ text: it.lines[k].en, voice: VOICE[it.lines[k].sp] });
+    const pushLog = k => { const l = it.lines[k]; log.appendChild(h('div', { class: 'line ' + (l.sp === 'B' ? 'b' : 'a') }, h('span', { class: 'who' }, l.sp), h('div', null, h('div', { class: 'en' }, l.en), h('div', { class: 'ja' }, l.ja)), h('span'))); };
+    const next = () => { pushLog(i); i++; step(); };
+    function step() {
+      const my = ++token; bar.style.width = (i / it.lines.length * 100) + '%';
+      if (i >= it.lines.length) {
+        P().today.sp = (P().today.sp || 0) + 1; Store.addXp(15); Store.saveP();
+        panel.replaceChildren(doneBox('最後まで話せました', [h('p', { class: 'small muted' }, '+15 XP。役を入れ替えたり、英文を隠したりして、もう一度やると力がつきます。')],
+          [h('button', { class: 'btn', onclick: () => run(it, me === 'A' ? 'B' : 'A', hide) }, '役を入れ替える'), h('button', { class: 'btn', onclick: () => run(it, me, !hide) }, hide ? '英文を見ながら' : '英文を隠して'), h('button', { class: 'btn primary', onclick: list }, '終わる')]));
+        panel.scrollIntoView({ block: 'end' }); return;
+      }
+      const l = it.lines[i];
+      if (l.sp !== me) {
+        panel.replaceChildren(h('div', { class: 'card stack-s' }, h('div', { class: 'small muted' }, '相手 (' + (l.role || l.sp) + ') が話しています'), h('div', { class: 'en', style: { fontSize: '1.15rem' } }, l.en), h('div', { class: 'small muted' }, l.ja),
+          h('div', { class: 'row' }, h('button', { class: 'btn small ghost tts-only', onclick: () => Sound.lines([say(i)]) }, icon('speaker'), 'もう一度聞く'), h('button', { class: 'btn small', onclick: () => { if (my === token) { Sound.stop(); next(); } } }, '次へ'))));
+        if (Sound.ok) Sound.lines([say(i)]).then(ok => { if (ok && my === token && panel.isConnected) setTimeout(() => { if (my === token && panel.isConnected) next(); }, 350); });
+      } else {
+        const out = h('div'), en = h('div', { class: 'en', style: { fontSize: '1.15rem' } }, l.en);
+        const show = h('button', { class: 'btn small ghost', onclick: () => { en.hidden = false; show.hidden = true; } }, '英文を見る');
+        if (hide) en.hidden = true; else show.hidden = true;
+        panel.replaceChildren(h('div', { class: 'card stack-s your-turn' }, h('b', null, 'あなたの番です (' + (l.role || l.sp) + ')'), h('div', null, l.ja), en, out,
+          h('div', { class: 'row' }, show, h('button', { class: 'icon-btn s tts-only', 'aria-label': 'お手本を聞く', title: 'お手本を聞く', onclick: () => Sound.lines([say(i)]) }, icon('speaker')),
+            micBtn(t => { const d = diffView(l.en, t); en.hidden = false; show.hidden = true; out.replaceChildren(h('div', { class: 'small muted' }, '伝わった割合 ' + Math.round(d.score * 100) + '%'), d.el); }, null, 'icon-btn s'),
+            recBtn(), h('button', { class: 'btn small primary grow', onclick: () => { if (my === token) next(); } }, '言えた。次へ'))));
+      }
+      panel.scrollIntoView({ block: 'end' });
+    }
+    step();
+  };
+  list();
+}
+
+/* ---------- 英作文 (模範解答つき) ---------- */
+async function essay(root) {
+  loading(root);
+  let W; try { W = await Data.json('data/writing.json'); } catch (e) { return loadFail(root); }
+  let lv = Views._wlv || P().level;
+  const list = () => {
+    Views._wlv = lv;
+    const xs = W.filter(x => x.lv === lv), wr = P().wr || {};
+    root.replaceChildren(h('div', { class: 'wrap' }, pageHead('英作文', 'お題を読んで自分で書き、模範解答と見比べて自分で採点します。', 'speak'),
+      levelChips(lv, L => { lv = L; list(); }),
+      h('div', { class: 'list' }, xs.map((x, i) => h('button', { class: 'item', onclick: () => open(x) }, h('span', { class: 'item-n' }, i + 1), h('span', null, h('div', { class: 'item-t' }, x.title), h('div', { class: 'item-d' }, x.len)), wr[x.id] ? doneMark() : icon('right'))))));
+  };
+  const open = (x, keep) => {
+    const ta = h('textarea', { class: 'field', id: 'essay-in', rows: '7', spellcheck: 'false', placeholder: '英語で書いてください', 'aria-label': '英作文' }); ta.value = keep || '';
+    const go = h('button', { class: 'btn primary grow', onclick: () => { const t = ta.value.trim(); if (!t) { toast('まず自分で書いてみましょう'); ta.focus(); return; } compare(x, t); } }, '模範解答と見比べる');
+    root.replaceChildren(h('div', { class: 'wrap' }, h('div', { class: 'stack-s' }, h('button', { class: 'back', onclick: list }, icon('left'), '戻る'), h('h1', { class: 'h-page' }, x.title)),
+      h('div', { class: 'card stack-s' }, h('div', { class: 'row' }, h('span', { class: 'lv' }, x.lv), h('span', { class: 'small muted' }, '目安: ' + x.len)), h('p', { class: 'body' }, x.task)),
+      x.hints && x.hints.length ? h('details', { class: 'card' }, h('summary', null, '使える表現を見る'), h('div', { class: 'stack-s', style: { marginTop: '10px' } }, x.hints.map(t => h('div', { class: 'en' }, t)))) : null,
+      ta, h('div', { class: 'row' }, go),
+      h('p', { class: 'small muted' }, '辞書を引かずに、知っている言葉で書くのがこつです。完璧でなくて構いません。')));
+    document.getElementById('main').scrollTop = 0;
+  };
+  const compare = (x, text) => {
+    const box = (label, items) => items && items.length ? h('div', { class: 'stack-s' }, h('div', { class: 'small muted' }, label), items.map(t => h('label', { class: 'chk' }, h('input', { type: 'checkbox' }), h('span', null, t)))) : null;
+    const rate = s => { P().wr = P().wr || {}; const prev = P().wr[x.id]; P().wr[x.id] = { s: Math.max(s, prev ? prev.s : 0), t: Date.now() }; P().today.sp = (P().today.sp || 0) + 1; Store.addXp(15); Store.saveP(); toast('+15 XP'); list(); };
+    root.replaceChildren(h('div', { class: 'wrap' }, h('div', { class: 'stack-s' }, h('button', { class: 'back', onclick: () => open(x, text) }, icon('left'), '書き直す'), h('h1', { class: 'h-page' }, x.title)),
+      h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, 'あなたの文'), h('div', { class: 'en pre' }, text)),
+      h('div', { class: 'card stack-s' }, h('div', { class: 'row between' }, h('h2', { class: 'h-sec' }, '模範解答'), spk(x.model)), h('div', { class: 'en pre' }, x.model),
+        h('details', null, h('summary', { class: 'small' }, '日本語訳を見る'), h('p', { class: 'small', style: { marginTop: '6px' } }, x.modelJa))),
+      h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, '自分で採点する'), box('内容', x.check), box('英語', x.points),
+        h('p', { class: 'small muted' }, '模範解答は 1 つの例です。違う言い方でも、意味が伝わり、上の点を守れていれば正解です。'),
+        h('button', { class: 'btn ghost ai-only', onclick: () => AI.explain('英作文の課題 (' + x.lv + '): ' + x.task + '\n模範解答: ' + x.model, '次の私の英作文を添削してください。直した文と、理由を日本語で短く教えてください。\n\n' + text) }, icon('bulb'), 'AI 先生に添削してもらう')),
+      h('div', { class: 'card stack-s' }, h('b', null, 'どのくらい書けましたか?'),
+        h('div', { class: 'grid2' }, h('button', { class: 'btn', onclick: () => rate(40) }, 'むずかしかった'), h('button', { class: 'btn', onclick: () => rate(70) }, 'だいたい書けた'), h('button', { class: 'btn primary', onclick: () => rate(100) }, 'よく書けた')))));
+    document.getElementById('main').scrollTop = 0;
+  };
+  list();
+}
+
+/* ---------- おさらい: 終えたレッスンを、日をあけて少しだけ出し直す ---------- */
+const Review = {
+  IV: [3, 7, 16, 35, 75],
+  KINDS: [['g', 'grammar'], ['l', 'listening'], ['rd', 'reading']],
+  day(ts) { return Math.floor((ts - new Date().getTimezoneOffset() * 60000) / 864e5); },
+  due() {
+    const p = P(), t = today(), rv = p.rv || {}, out = [];
+    for (const [kind, key] of this.KINDS) for (const x of App.idx[key]) {
+      if (!isDone(kind, x.id)) continue;
+      const v = rv[kind + '|' + x.id], d = v ? v[1] : this.day(p[kind][x.id].t || 0) + this.IV[0];
+      if (d <= t) out.push({ kind, id: x.id, d });
+    }
+    return out.sort((a, b) => a.d - b.d);
+  },
+  /* 技能が偏らないよう、種類ごとに古い順で 1 つずつ取る */
+  pick(n) { const due = this.due(), out = []; for (let r = 0; out.length < n && r < 4; r++) for (const [kind] of this.KINDS) { const x = due.filter(d => d.kind === kind)[r]; if (x && out.length < n) out.push(x); } return out; },
+  async keys(it) {
+    const some = (len, n) => shuffle(Array.from({ length: len }, (_, i) => i)).slice(0, n);
+    if (it.kind === 'g') { const meta = App.idx.grammar.find(x => x.id === it.id), L = (await Data.grammar(meta.lv)).find(x => x.id === it.id); return L ? some(L.drills.length, 3).map(i => it.id + ':' + i) : []; }
+    if (it.kind === 'l') {
+      const x = (await Data.listening()).find(y => y.id === it.id); if (!x) return [];
+      const ks = some(x.qs.length, 1).map(i => 'L|' + it.id + '|' + i);
+      const short = x.lines.map((l, i) => [l, i]).filter(([l]) => { const n = l.en.split(/\s+/).length; return n >= 4 && n <= 14; });
+      if (Sound.ok && short.length) ks.push('D|' + it.id + '|' + shuffle(short)[0][1]);
+      return ks;
+    }
+    const x = (await Data.reading()).find(y => y.id === it.id); return x ? some(x.qs.length, 2).map(i => 'R|' + it.id + '|' + i) : [];
+  },
+  async session(root, onExit) {
+    root.replaceChildren(h('div', { class: 'empty' }, h('span', { class: 'spinner' })));
+    const items = this.pick(3), drills = [], res = {};
+    try { for (const it of items) for (const k of await this.keys(it)) { const d = await Miss.build(k); if (d) { d._k = k; d._it = it.kind + '|' + it.id; d.pre = 'おさらい ・ ' + (d.pre || ''); drills.push(d); } } }
+    catch (e) { root.replaceChildren(h('div', { class: 'card empty' }, '問題を読み込めませんでした。')); return; }
+    if (!drills.length) { root.replaceChildren(h('div', { class: 'session' }, doneBox('おさらいする項目はありません', h('p', { class: 'muted' }, 'レッスンを終えると、3 日後からここに出てきます。'), [h('button', { class: 'btn primary', onclick: onExit }, '戻る')]))); return; }
+    runDrills(root, drills, {
+      onExit,
+      onAnswer: (d, ok) => { const r = res[d._it] || (res[d._it] = { ok: 0, n: 0 }); r.n++; if (ok) r.ok++; else if (d._k.indexOf('|') < 0) { const c = d._k.lastIndexOf(':'); Miss.add(d._k.slice(0, c), +d._k.slice(c + 1)); } else Miss.addKey(d._k); },
+      onDone: (pct, right, total, stage) => {
+        const p = P(), t = today(); p.rv = p.rv || {};
+        for (const k in res) { const v = p.rv[k] || [0, 0], all = res[k].ok === res[k].n; const n = all ? Math.min(v[0] + 1, this.IV.length - 1) : Math.max(0, v[0] - 1); p.rv[k] = [n, t + (all ? this.IV[n] : 2)]; }
+        p.today.rv = 1; Store.addXp(10); Store.saveP();
+        resultBox(stage, pct, right, total, { passMsg: '+10 XP。覚えていた項目は、次はもっと間をあけて出します。', failMsg: '+10 XP。あやふやだった項目は、2 日後にもう一度出します。', buttons: [h('button', { class: 'btn primary', onclick: onExit }, '終わる')] });
+      }
+    });
+  }
+};
+Views.review = function (root) { Review.session(root, () => App.go('home')); };
+
+/* ---------- 週の目標とふりかえり ---------- */
+const Week = {
+  mon(d) { return d - ((new Date(d * 864e5).getUTCDay() + 6) % 7); },
+  stat(mon) { const ds = P().days; let n = 0, x = 0; for (let d = mon; d < mon + 7; d++) if (ds[d] && ds[d].x) { n++; x += ds[d].x; } return { n, x }; },
+  card() {
+    const p = P(), t = today(), mon = this.mon(t), goal = p.goal || 5, s = this.stat(mon), left = mon + 6 - t + ((p.days[t] && p.days[t].x) ? 0 : 1);
+    const need = goal - s.n, streak = Store.streak(), doneToday = !!(p.days[t] && p.days[t].x);
+    const msg = need <= 0 ? '今週の目標を達成しました。はなまる！' : need > left ? '今週はあと ' + left + ' 日。できる日だけで大丈夫です。' : '目標まであと ' + need + ' 日。';
+    const risk = streak > 0 && !doneToday ? '今日 1 つやると ' + (streak + 1) + ' 日連続になります。' : '';
+    return h('div', { class: 'card stack-s week' },
+      h('div', { class: 'row between' }, h('b', null, '今週 ', h('span', { class: 'num' }, s.n + ' / ' + goal), ' 日'), h('span', { class: 'small muted' }, msg)),
+      h('div', { class: 'week-row' }, ['月', '火', '水', '木', '金', '土', '日'].map((w, i) => { const d = mon + i, on = !!(p.days[d] && p.days[d].x); return h('div', { class: 'week-d' + (on ? ' on' : '') + (d === t ? ' now' : '') + (d > t ? ' later' : '') }, h('span', { class: 'week-o' }, on ? hanamaru(false) : null), h('span', null, w)); })),
+      risk ? h('div', { class: 'small' }, risk) : null);
+  },
+  /* 週が替わって最初に開いたときだけ、先週の結果を見せる */
+  recap() {
+    const p = P(), mon = this.mon(today()); if (p.wk === mon) return null;
+    const a = this.stat(mon - 7), b = this.stat(mon - 14);
+    if (!a.n && !b.n) { p.wk = mon; return null; }
+    const goal = p.goal || 5;
+    const say = a.n >= goal ? '目標の ' + goal + ' 日を達成しました。この調子です。' : a.n > b.n ? '前の週より ' + (a.n - b.n) + ' 日多く学べました。' : a.n === 0 ? '先週はお休みでした。今週は 1 日 5 分から、また始めましょう。' : '目標まであと ' + (goal - a.n) + ' 日でした。今週は曜日を決めておくと続けやすくなります。';
+    const card = h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, '先週のふりかえり'),
+      h('div', null, '学習した日 ', h('b', { class: 'num' }, a.n), ' 日 (その前の週 ' + b.n + ' 日) ・ ', h('b', { class: 'num' }, a.x), ' XP'), h('div', { class: 'small muted' }, say),
+      h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: () => { p.wk = mon; Store.saveP(); card.remove(); } }, '閉じる')));
+    return card;
+  }
+};
+
+/* ---------- 進み具合 ---------- */
+function progressCards() {
+  const p = P(), I = App.idx, lv = p.level, wr = p.wr || {};
+  const part = (key, kind) => { const xs = I[key].filter(x => x.lv === lv); return [xs.filter(x => isDone(kind, x.id)).length, xs.length]; };
+  const w = [Math.min(SRS.counts(lv).seen, I.words[lv]), I.words[lv]], wx = (I.writing || []).filter(x => x.lv === lv);
+  const rows = [['words', '単語', w, '語'], ['grammar', '文法', part('grammar', 'g'), '課'], ['listen', '聞く', part('listening', 'l'), '本'], ['read', '読む', part('reading', 'rd'), '本']];
+  if (wx.length) rows.push(['speak', '書く', [wx.filter(x => wr[x.id]).length, wx.length], '題']);
+  const pct = r => r[2][1] ? r[2][0] / r[2][1] : 1, weak = rows.slice().sort((a, b) => pct(a) - pct(b))[0];
+  const leftW = w[1] - w[0], days = Math.ceil(leftW / (p.newPerDay || 10)), ni = LEVELS.indexOf(lv) + 1;
+  const total = Math.round(levelPct(lv) * 100);
+  return [h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, lv + ' の進み具合 ', h('span', { class: 'num small muted' }, total + '%')),
+    rows.map(r => h('div', { class: 'kv k-' + r[0] }, h('span', null, r[1]), h('div', { class: 'bar' }, h('i', { style: { width: pct(r) * 100 + '%', background: 'var(--k)' } })), h('span', { class: 'num small' }, 'あと ' + (r[2][1] - r[2][0]) + ' ' + r[3]))),
+    h('p', { class: 'small muted' }, leftW > 0 ? '単語は 1 日 ' + p.newPerDay + ' 語のペースで、あと約 ' + days + ' 日です。' : 'このレベルの単語は全部出会いました。', ni < LEVELS.length ? ' 全体が 60% を超えると、' + lv + ' の修了テストを受けられます。' : ''),
+    pct(weak) < 1 ? h('div', { class: 'row between' }, h('span', { class: 'small' }, 'いちばん進んでいないのは「', h('b', null, weak[1]), '」です。'), h('button', { class: 'btn small', onclick: () => App.go(weak[0] === 'speak' ? 'speak-essay' : weak[0]) }, weak[1] + 'を進める')) : null)];
+}
+
+/* ---------- 記録の持ち運び (ファイルまたはコード) ---------- */
+const Backup = {
+  dump() { const o = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.indexOf(LS) === 0) o[k] = localStorage.getItem(k); } return JSON.stringify({ app: 'hanamaru', v: 1, data: o }); },
+  parse(text) { let j = null; try { j = JSON.parse(text); } catch (e) {} return j && j.app === 'hanamaru' && j.data && typeof j.data === 'object' ? j.data : null; },
+  apply(data) {
+    const old = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.indexOf(LS) === 0) old.push(k); }
+    old.forEach(k => localStorage.removeItem(k));
+    Object.keys(data).forEach(k => { if (k.indexOf(LS) === 0 && typeof data[k] === 'string') localStorage.setItem(k, data[k]); });
+    try { localStorage.setItem('hanamaru-import', '1'); } catch (e) {}
+    location.reload();
+  },
+  /* 読み込んだ直後の起動では、読み込んだ記録をアカウント側にも送る */
+  afterImport() {
+    let f = null; try { f = localStorage.getItem('hanamaru-import'); localStorage.removeItem('hanamaru-import'); } catch (e) {}
+    if (f) setTimeout(() => { try { Store.p.t = Date.now(); for (const d of DOCS) { writeLS(d, Store.get(d)); Cloud.push(d, true); } } catch (e) {} }, 6000);
+  },
+  card() {
+    const box = h('div'), self = this;
+    const ask = data => box.replaceChildren(h('div', { class: 'fb ng' }, h('div', { class: 'fb-h' }, 'いまの記録を、読み込む内容で置きかえますか?'), h('div', { class: 'small' }, 'この端末にいまある記録は消えます。'), h('div', { class: 'row' },
+      h('button', { class: 'btn small', onclick: () => self.apply(data) }, '置きかえる'), h('button', { class: 'btn small ghost', onclick: () => box.replaceChildren() }, 'やめる'))));
+    const inp = h('input', { type: 'file', accept: 'application/json,.json', hidden: true, 'aria-label': '記録のファイル' });
+    inp.onchange = () => { const f = inp.files[0]; inp.value = ''; if (!f) return; const r = new FileReader(); r.onload = () => { const d = self.parse(String(r.result)); if (d) ask(d); else toast('このファイルは読み込めません'); }; r.readAsText(f); };
+    const save = () => {
+      const d = new Date(), name = 'hanamaru-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '.json';
+      try { const a = h('a', { href: URL.createObjectURL(new Blob([self.dump()], { type: 'application/json' })), download: name }); document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast('記録を書き出しました'); }
+      catch (e) { toast('書き出せませんでした。「コードで移す」を使ってください'); }
+    };
+    const code = () => {
+      const ta = h('textarea', { class: 'field', rows: '4', spellcheck: 'false', 'aria-label': '記録のコード', placeholder: '別の端末でコピーしたコードを、ここに貼り付けます' });
+      box.replaceChildren(h('div', { class: 'stack-s' },
+        h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: async () => { const t = self.dump(); ta.value = t; try { await navigator.clipboard.writeText(t); toast('コードをコピーしました'); } catch (e) { ta.focus(); ta.select(); toast('下の文字を全部コピーしてください'); } } }, 'この端末の記録をコピー'),
+          h('button', { class: 'btn small ghost', onclick: () => { const d = self.parse(ta.value.trim()); if (d) ask(d); else toast('コードが正しくありません'); } }, '貼り付けたコードを読み込む')),
+        ta));
+    };
+    return h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, '記録の持ち運び'),
+      h('p', { class: 'small' }, '記録をファイルに書き出して保管したり、別の端末やもう一方の版 (オンライン版・オフライン版) に移したりできます。'),
+      h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: save }, 'ファイルに書き出す'), h('button', { class: 'btn small ghost', onclick: () => inp.click() }, 'ファイルから読み込む'), h('button', { class: 'btn small ghost', onclick: code }, 'コードで移す')),
+      inp, box);
+  }
+};
+
+/* ---------- 既存の画面に組み込む ---------- */
+(function () {
+  const speak = Views.speak;
+  Views.speak = function (root, sub) { if (sub === 'role') return rolePlay(root); if (sub === 'essay') return essay(root); return speak.call(this, root, sub); };
+
+  const home = Views.home;
+  Views.home = function (root) {
+    home.call(this, root);
+    const wrap = root.querySelector('.wrap'), menu = root.querySelector('.menu'); if (!wrap || !menu) return;
+    const p = P();
+    if (p.onboarded) { const card = menu.closest('.card'); const rc = Week.recap(); if (rc) wrap.insertBefore(rc, card); wrap.insertBefore(Week.card(), card.nextSibling); }
+  };
+
+  const stats = Views.stats;
+  Views.stats = function (root) {
+    stats.call(this, root);
+    const wrap = root.querySelector('.wrap'); if (!wrap) return;
+    const heat = wrap.querySelector('.heat'), first = heat ? heat.closest('.card') : null;
+    for (const c of progressCards()) wrap.insertBefore(c, first);
+    const p = P(), mon = Week.mon(today()), weeks = []; for (let i = 7; i >= 0; i--) weeks.push(Week.stat(mon - i * 7));
+    wrap.insertBefore(h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, '週ごとの学習日数'),
+      h('div', { class: 'wk-bars' }, weeks.map((s, i) => h('div', { class: 'wk-bar' + (s.n >= (p.goal || 5) ? ' hit' : ''), title: s.n + ' 日 ・ ' + s.x + ' XP' }, h('span', { class: 'num small' }, s.n), h('i', { style: { height: (s.n / 7 * 100) + '%' } }), h('span', { class: 'small muted' }, i === 7 ? '今週' : '')))),
+      h('div', { class: 'set-row' }, h('label', { for: 'set-goal' }, '週の目標'), (() => { const s = h('select', { class: 'field', id: 'set-goal' }, [3, 4, 5, 6, 7].map(v => h('option', { value: v, selected: v === (p.goal || 5) }, '週 ' + v + ' 日'))); s.onchange = () => { p.goal = +s.value; Store.saveP(); toast('保存しました'); App.render(); }; return s; })())), first ? first.nextSibling : null);
+    wrap.appendChild(Backup.card());
+  };
+  Backup.afterImport();
+  if (Rec.ok) document.body.classList.add('has-rec');
+})();

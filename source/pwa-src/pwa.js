@@ -1,38 +1,6 @@
-/* オフライン版:保存の登録と、記録の書き出し・読み込み */
+/* オフライン版:端末への保存、マイク、書体、ホーム画面への追加の案内 */
 if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
-(function () {
-  const PRE = 'hanamaru:';
-  const dump = () => { const o = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.indexOf(PRE) === 0) o[k] = localStorage.getItem(k); } return o; };
-  const save = () => {
-    const d = new Date(), name = 'hanamaru-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '.json';
-    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: 'hanamaru', v: 1, data: dump() })], { type: 'application/json' })); a.download = name;
-    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast('記録を書き出しました');
-  };
-  const load = (file, box) => {
-    const r = new FileReader();
-    r.onload = () => {
-      let j = null; try { j = JSON.parse(r.result); } catch (e) {}
-      if (!j || j.app !== 'hanamaru' || !j.data || typeof j.data !== 'object') { toast('このファイルは読み込めません'); return; }
-      box.replaceChildren(h('div', { class: 'fb ng' }, h('div', { class: 'fb-h' }, '今の記録を、このファイルの内容で置きかえますか?'), h('div', { class: 'small' }, 'このスマホに今ある記録は消えます。'), h('div', { class: 'row' },
-        h('button', { class: 'btn small', onclick: () => { Object.keys(dump()).forEach(k => localStorage.removeItem(k)); Object.keys(j.data).forEach(k => { if (k.indexOf(PRE) === 0 && typeof j.data[k] === 'string') localStorage.setItem(k, j.data[k]); }); location.reload(); } }, '置きかえる'),
-        h('button', { class: 'btn small ghost', onclick: () => box.replaceChildren() }, 'やめる'))));
-    };
-    r.readAsText(file);
-  };
-  const orig = Views.stats;
-  Views.stats = function (root, id) {
-    orig.call(this, root, id);
-    const wrap = root.querySelector('.wrap') || root, box = h('div');
-    const inp = h('input', { type: 'file', accept: 'application/json,.json', hidden: true }); inp.onchange = () => { if (inp.files[0]) load(inp.files[0], box); inp.value = ''; };
-    wrap.appendChild(h('div', { class: 'card' },
-      h('h2', {}, '記録のバックアップ'),
-      h('p', { class: 'small' }, '記録はこのスマホの中だけに保存されています。機種変更や故障に備えて、ときどきファイルに書き出しておくと安心です。'),
-      h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: save }, 'ファイルに書き出す'), h('button', { class: 'btn small ghost', onclick: () => inp.click() }, 'ファイルから読み込む')),
-      inp, box));
-  };
-})();
-
 /* マイク:ブラウザの音声認識を使う(対応している機種だけボタンが出る) */
 (function () {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;

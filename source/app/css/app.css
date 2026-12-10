@@ -419,3 +419,26 @@ body.has-ai .card.tile.ai-only { display: flex !important; }
 .tabs2 { overflow-x: auto; scrollbar-width: none; } .tabs2 button { white-space: nowrap; flex: none; }
 @media (max-width: 520px) { .tabs2 button { padding-left: 9px; padding-right: 9px; font-size: .9rem; } }
 details.card > summary { list-style-position: inside; }
+
+/* ---- 追加の機能 ---- */
+.rec-wrap { display: inline-flex; gap: 6px; }
+.rec-dot { width: 14px; height: 14px; border-radius: 50%; background: var(--red); display: block; }
+.icon-btn.rec.on .rec-dot { border-radius: 3px; background: #fff; animation: pulse 1s ease-in-out infinite; }
+@keyframes pulse { 50% { opacity: .45; } }
+.rec-only { display: none; } body.has-rec .rec-only { display: inline; }
+.your-turn { border: 2px solid var(--c-speak); }
+.pre { white-space: pre-wrap; line-height: 1.7; font-size: 1.08rem; }
+.chk { display: grid; grid-template-columns: 22px minmax(0, 1fr); gap: 8px; align-items: start; font-size: .95rem; line-height: 1.6; cursor: pointer; }
+.chk input { width: 20px; height: 20px; margin-top: 3px; accent-color: var(--c-grammar); }
+.week-row { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; font-size: .78rem; color: var(--ink-2); }
+.week-d { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+.week-o { width: 34px; height: 34px; border-radius: 50%; background: var(--soft); display: grid; place-items: center; color: var(--red); }
+.week-o svg { width: 26px; height: 26px; }
+.week-d.now .week-o { outline: 2.5px solid var(--btn); outline-offset: 2px; }
+.week-d.now { color: var(--ink); font-weight: 900; }
+.week-d.later .week-o { opacity: .5; }
+.wk-bars { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; height: 120px; align-items: end; }
+.wk-bar { display: grid; grid-template-rows: auto 1fr 1.2em; height: 100%; text-align: center; gap: 2px; }
+.wk-bar i { align-self: end; background: var(--soft); border-radius: 6px 6px 2px 2px; min-height: 3px; background: color-mix(in srgb, var(--c-words) 55%, var(--soft)); }
+.wk-bar.hit i { background: var(--btn); }
+@media (prefers-reduced-motion: reduce) { .icon-btn.rec.on .rec-dot { animation: none; } }
