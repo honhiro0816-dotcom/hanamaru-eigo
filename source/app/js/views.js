@@ -216,20 +216,24 @@ Views.words = function (root, sub) {
     const c = SRS.counts(lv), total = App.idx.words[lv];
     body.replaceChildren(h('div', { class: 'empty' }, h('span', { class: 'spinner' })));
     let list; try { list = await Data.words(lv); } catch (e) { body.replaceChildren(h('div', { class: 'card empty' }, '単語データを読み込めませんでした。')); return; }
-    const filtered = list.filter(w => (kind === 'all' || (kind === 'word' ? !['phr', 'idiom', 'col', 'exp'].includes(w.pos) : w.pos === kind)) && (!query || w.w.toLowerCase().includes(query) || w.ja.includes(query)));
-    const rows = h('div', { class: 'wlist' }, filtered.slice(0, shown).map(w => h('button', { class: 'wrow', onclick: () => wordSheet(w, draw) }, h('span', { class: 'en' }, w.w), h('span', { class: 'ja' }, w.ja), h('span', { class: 'dotst s' + SRS.status(w), title: ['まだ', '学習中', '定着'][SRS.status(w)] }))));
+    /* 入力欄はそのままにして、結果の一覧だけを描き直す (変換中の文字を壊さないため) */
+    const res = h('div', { class: 'stack' });
+    const fill = () => {
+      const filtered = list.filter(w => (kind === 'all' || (kind === 'word' ? !['phr', 'idiom', 'col', 'exp'].includes(w.pos) : w.pos === kind)) && (!query || w.w.toLowerCase().includes(query) || w.ja.includes(query)));
+      const rows = h('div', { class: 'wlist' }, filtered.slice(0, shown).map(w => h('button', { class: 'wrow', onclick: () => wordSheet(w, draw) }, h('span', { class: 'en' }, w.w), h('span', { class: 'ja' }, w.ja), h('span', { class: 'dotst s' + SRS.status(w), title: ['まだ', '学習中', '定着'][SRS.status(w)] }))));
+      res.replaceChildren(filtered.length ? rows : h('div', { class: 'stack' }, h('div', { class: 'empty' }, '単語帳には見つかりませんでした。'), query && /^[a-z][a-z' -]*$/.test(query) ? addWordBox(query, '') : null),
+        ...(filtered.length > shown ? [h('button', { class: 'btn ghost', onclick: () => { shown += 120; fill(); } }, 'もっと見る (残り ' + (filtered.length - shown) + ')')] : []));
+    };
     const search = h('input', { class: 'field jp', id: 'word-search', type: 'search', placeholder: '英語か日本語で探す', 'aria-label': '単語を探す', value: query });
-    search.addEventListener('compositionstart', () => { search._ime = true; }); search.addEventListener('compositionend', () => { search._ime = false; search.oninput(); });
-    search.oninput = () => { if (search._ime) return; query = search.value.trim().toLowerCase(); shown = 60; clearTimeout(search._t); search._t = setTimeout(async () => { await draw(); const s = document.getElementById('word-search'); if (s) { s.focus(); s.setSelectionRange(s.value.length, s.value.length); } }, 250); };
+    search.oninput = () => { clearTimeout(search._t); search._t = setTimeout(() => { query = search.value.trim().toLowerCase(); shown = 60; fill(); }, 200); };
+    fill();
     body.replaceChildren(
       h('div', { class: 'card stack' },
         h('div', { class: 'row between' }, h('h2', { class: 'h-sec' }, h('span', { class: 'en' }, lv), LEVEL_INFO[lv].name + 'の単語・表現'), h('span', { class: 'small muted num' }, c.seen + ' / ' + total)),
         h('div', { class: 'bar' }, h('i', { style: { width: (total ? c.seen / total * 100 : 0) + '%' } })),
         h('div', { class: 'row small muted' }, h('span', { class: 'dotst s1' }), '学習中 ' + c.learning, h('span', { class: 'dotst s2' }), '定着 ' + c.mastered + ' (3 週間以上あけても思い出せた語)'),
         h('button', { class: 'btn', disabled: c.seen >= total, onclick: () => vocabSession(root, { lv, newCount: 10, noReview: true, onExit: () => App.render() }) }, lv + ' の新しい単語を 10 語学ぶ')),
-      h('div', { class: 'stack' }, h('div', { class: 'chips' }, KINDS.map(([k, t]) => h('button', { class: 'chip', 'aria-pressed': String(k === kind), onclick: () => { kind = k; shown = 60; draw(); } }, t))), search,
-        filtered.length ? rows : h('div', { class: 'stack' }, h('div', { class: 'empty' }, '単語帳には見つかりませんでした。'), query && /^[a-z][a-z' -]*$/.test(query) ? addWordBox(query, '') : null),
-        filtered.length > shown ? h('button', { class: 'btn ghost', onclick: () => { shown += 120; draw(); } }, 'もっと見る (残り ' + (filtered.length - shown) + ')') : null));
+      h('div', { class: 'stack' }, h('div', { class: 'chips' }, KINDS.map(([k, t]) => h('button', { class: 'chip', 'aria-pressed': String(k === kind), onclick: () => { kind = k; shown = 60; draw(); } }, t))), search, res));
   }
   root.replaceChildren(h('div', { class: 'wrap' }, pageHead('単語', '忘れかける頃にもう一度出す「間隔反復」で、少ない回数で長く覚えます。'),
     h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, '今日の単語'),
@@ -325,7 +329,7 @@ Views.listen = async function (root, id) {
   const mark = (el, i) => { curLine = i; if (!el) return; el.querySelectorAll('.line').forEach((x, k) => x.classList.toggle('now', k === i)); };
   const linesEl = cls => h('div', { class: 'lines ' + (cls || '') }, it.lines.map((l, i) => h('div', { class: 'line ' + (l.sp === 'B' ? 'b' : 'a') }, h('span', { class: 'who' }, l.sp), h('div', null, h('div', { class: 'role' }, l.role), h('div', { class: 'en' }, l.en), h('div', { class: 'ja' }, l.ja)), h('button', { class: 'icon-btn s tts-only', 'aria-label': 'この行を聞く', onclick: () => Sound.lines([say(i)], { rate: speed }) }, icon('speaker')))));
   function draw() {
-    Sound.stop(); App.keys = null;
+    Sound.stop(); App.keys = null; if (typeof Rec !== 'undefined') Rec.stopAll();
     tabs.replaceChildren(...TABS.map(([k, t]) => h('button', { role: 'tab', 'aria-selected': String(k === tab), onclick: () => { tab = k; draw(); } }, t)));
     if (tab === 'hear') {
       const ls = linesEl('hide-en'); const pb = h('button', { class: 'play-big', 'aria-label': '再生', onclick: () => playAll(pb, ls) }, icon('play'));
@@ -384,7 +388,7 @@ function listView(root, title, sub, items, kind, route, desc, memo) {
   const make = h('button', { class: 'btn primary' }, '作ってもらう');
   make.onclick = async () => {
     make.disabled = true; genMsg.replaceChildren(h('span', { class: 'spinner' }), ' 作っています。30 秒ほどかかります…');
-    try { const it = await Gen.make(kind, lv, topic.value.trim()); if (make.isConnected) App.go(route + '-' + it.id); else toast('教材ができました。一覧から開けます'); }
+    try { const it = await Gen.make(kind, lv, topic.value.trim()); if (make.isConnected) App.go(route + '-' + it.id); else { toast('教材ができました。一覧から開けます'); if (App.route === route) App.render(); } }
     catch (e) { genMsg.textContent = e && e.code ? AI.err(e) : 'うまく作れませんでした。もう一度押してください。'; make.disabled = false; }
   };
   const gen = h('div', { class: 'ai-only' }, h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, '新しい教材を AI に作ってもらう'), h('p', { class: 'small muted' }, 'いま選んでいるレベル (', genLv, ') に合わせて、好きな題材でその場で作ります。上の教材を全部終えても、練習を続けられます。'), topic, h('div', { class: 'row' }, make), genMsg));
@@ -531,7 +535,7 @@ Views.stats = function (root) {
   const start = t - 7 * 15 - new Date(t * 864e5).getUTCDay();
   const cells = []; for (let d = start; d <= t; d++) { const x = (p.days[d] && p.days[d].x) || 0; cells.push(h('i', { class: x >= 80 ? 'l3' : x >= 30 ? 'l2' : x > 0 ? 'l1' : '', title: dayLabel(d) + ' ' + x + ' XP' })); }
   const row = (label, a, b) => h('div', { class: 'kv' }, h('span', { class: 'en' }, label), h('div', { class: 'bar' }, h('i', { style: { width: (b ? a / b * 100 : 0) + '%' } })), h('span', { class: 'num small' }, a + ' / ' + b));
-  const sel = (id, opts, cur, on) => { const s = h('select', { class: 'field', id }, opts.map(([v, tx]) => h('option', { value: v, selected: String(v) === String(cur) }, tx))); s.onchange = () => { on(s.value); Store.saveP(); toast('保存しました'); if (id === 'set-level') App.render(); }; return s; };
+  const sel = (id, opts, cur, on) => { const s = h('select', { class: 'field', id }, opts.map(([v, tx]) => h('option', { value: v, selected: String(v) === String(cur) }, tx))); s.onchange = () => { on(s.value); Store.saveP(); toast('保存しました'); if (id === 'set-level') { const m = document.getElementById('main'), y = m.scrollTop; App.render(); m.style.scrollBehavior = 'auto'; m.scrollTop = y; m.style.scrollBehavior = ''; const n = document.getElementById(id); if (n) n.focus({ preventScroll: true }); } }; return s; };
   const confirmBox = h('div');
   root.replaceChildren(h('div', { class: 'wrap' }, pageHead('記録'),
     h('div', { class: 'stats3' }, h('div', { class: 'card flat stat k-listen' }, h('b', null, Store.streak()), h('span', null, '日連続')), h('div', { class: 'card flat stat k-grammar' }, h('b', null, Object.keys(p.days).filter(d => p.days[d].x).length), h('span', null, '学習日数')), h('div', { class: 'card flat stat k-read' }, h('b', null, p.xp), h('span', null, 'XP'))),

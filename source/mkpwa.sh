@@ -4,7 +4,7 @@ set -e
 cd "$(dirname "$0")"
 rm -rf dist/js dist/data dist/css; mkdir -p dist/js dist/data dist/css; cp eigo/thumb.png dist/ 2>/dev/null || true
 cp eigo/js/*.js dist/js/; cp eigo/css/app.css dist/css/; cp eigo/index.html dist/; cp eigo/data/*.json dist/data/
-rm -rf pwa && cp -r dist pwa && rm pwa/thumb.png && cp pwa-src/pwa.js pwa/js/ && cp pwa-src/*.png pwa-src/manifest.webmanifest pwa-src/robots.txt pwa/
+rm -rf pwa && cp -r dist pwa && rm -f pwa/thumb.png && cp pwa-src/pwa.js pwa/js/ && cp pwa-src/*.png pwa-src/manifest.webmanifest pwa-src/robots.txt pwa/
 cd pwa
 python3 - <<'PY'
 import re,os,json,hashlib

@@ -94,12 +94,12 @@ function chatPick(root) {
 }
 const LEVEL_STYLE = { A1: 'Use only very simple words and short sentences (5-8 words). Present tense mostly. Speak slowly and kindly.', A2: 'Use simple everyday words and short sentences. Avoid idioms.', B1: 'Use clear everyday English at a natural pace. A few common phrasal verbs are fine.', B2: 'Speak naturally as you would to a fluent non-native colleague. Idioms are fine.', C1: 'Speak completely naturally, as to a native speaker, with idioms and nuance.', C2: 'Speak completely naturally with wit, idiom, cultural references and subtle nuance.' };
 function parseTurn(text) {
-  text = String(text || '').replace(/^[ \t]*(?:[-*#>]+[ \t]*)*\**(REPLY|JA|FIX|NOTE)\**[ \t]*[:：]\**/gim, '$1:'); // Markdown の飾りが付いても読めるようにする
+  text = String(text || '').replace(/^[ \t]*(?:(?:[-*#>]+|\d+[.)])[ \t]*)*\**(REPLY|JA|FIX|NOTE)\**[ \t]*[:：]\**/gim, (_, k) => k.toUpperCase() + ':'); // Markdown の飾りが付いても読めるようにする
   const has = k => new RegExp('(?:^|\\n)' + k + ':').test(text);
   const get = k => { const m = text.match(new RegExp('(?:^|\\n)' + k + ':\\s*([\\s\\S]*?)(?=\\n(?:REPLY|JA|FIX|NOTE):|$)')); return m ? m[1].trim() : ''; };
   const reply = get('REPLY') || text.replace(/(?:^|\n)(JA|FIX|NOTE):[\s\S]*/, '').trim();
   let fix = get('FIX').replace(/^["“]|["”]$/g, '').trim();
-  if (!fix || /^[("']*\s*(ok|okay|none|n\/a|なし|-)\s*[.!。]*\s*(\(.*\))?\s*$/i.test(fix) || /[—–-]\s*ok\W*$/i.test(fix)) fix = '';
+  if (!fix || /^[("']*\s*(ok|okay|none|n\/a|なし|-|correct|perfect|no corrections?( needed)?)\s*[.!。)]*\s*(\(.*\))?\s*$/i.test(fix) || /^\W*(ok|okay)\s*[-—–:(]/i.test(fix) || /[—–-]\s*ok\W*$/i.test(fix)) fix = '';
   return { reply, ja: get('JA'), fix, note: get('NOTE'), checked: has('FIX') };
 }
 function chat(root, scene) {
@@ -124,7 +124,7 @@ function chat(root, scene) {
       const ja = h('div', { class: 'sub', hidden: true }, t.ja);
       wait.replaceChildren(h('div', { class: 'bubble' }, t.reply), h('div', { class: 'row', style: { gap: '6px' } }, spk(t.reply, { small: true }), t.ja ? h('button', { class: 'btn ghost small', onclick: () => { ja.hidden = !ja.hidden; } }, '和訳') : null), ja);
       if (Store.p.autoplay && log.isConnected) Sound.say(t.reply);
-    } catch (e) { wait.replaceChildren(h('div', { class: 'sub' }, AI.err(e)), started ? null : h('button', { class: 'btn small', onclick: () => { wait.remove(); turn(null); } }, 'もう一度')); if (msgs[msgs.length - 1].role === 'user' && msgs.length > 1) msgs.pop(); }
+    } catch (e) { wait.replaceChildren(h('div', { class: 'sub' }, AI.err(e)), started ? null : h('button', { class: 'btn small', onclick: () => { if (started || busy) return; wait.remove(); turn(null); } }, 'もう一度')); if (msgs[msgs.length - 1].role === 'user' && msgs.length > 1) msgs.pop(); }
     busy = false; send.disabled = false; if (log.isConnected) scroll();
   }
   function submit() {

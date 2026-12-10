@@ -11,7 +11,7 @@ const SRS = {
     if (g === 0) { reps = 0; iv = 0; laps++; ease = Math.max(1.3, ease - 0.2); due = t; }
     else {
       if (g === 1) { iv = reps === 0 ? 1 : Math.max(iv + 1, Math.round(iv * 1.2)); ease = Math.max(1.3, ease - 0.15); }
-      else if (g === 2) iv = reps === 0 ? 1 : reps === 1 ? 3 : Math.max(iv + 1, Math.round(iv * ease));
+      else if (g === 2) iv = reps === 0 ? 1 : reps === 1 ? Math.max(3, iv + 2) : Math.max(iv + 1, Math.round(iv * ease));
       else { iv = reps === 0 ? 4 : Math.max(iv + 2, Math.round(Math.max(iv, 1) * ease * 1.3)); ease += 0.15; }
       if (iv > 3) iv = Math.round(iv * (0.95 + Math.random() * 0.1));
       iv = Math.min(iv, 365); reps++; due = t + iv;
@@ -391,18 +391,22 @@ function textCtx(it, open) {
 }
 const Miss = {
   add(lessonId, i) { if (i >= 0) this.addKey(lessonId + ':' + i); },
-  addKey(k) { Store.p.miss[k] = { d: today() + 1, n: 0 }; Store.touch(); },
+  addKey(k) { Store.p.miss[k] = { d: today() + 1, n: 0, c: Date.now(), u: Date.now() }; Store.touch(); },
   /* 話す・書くで直された文をためる (新しい順に 40 件まで) */
   addFix(bad, good, note) {
     bad = String(bad || '').trim(); good = String(good || '').trim();
     if (!bad || !good || sameText(bad, good) || good.length > 300) return;
     const f = Store.p.fix; if (f.some(x => sameText(x.bad, bad))) return;
-    f.unshift({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), bad, good, note: String(note || '').trim().slice(0, 200), d: today() + 1, n: 0 }); if (f.length > 40) f.length = 40;
+    f.unshift({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), bad, good, note: String(note || '').trim().slice(0, 200), d: today() + 1, n: 0, u: Date.now() }); if (f.length > 40) f.length = 40;
   },
   due() { const t = today(), m = Store.p.miss || {}; return Object.keys(m).filter(k => m[k].d <= t).concat((Store.p.fix || []).filter(x => x.d <= t).map(x => 'F|' + x.id)); },
   count() { return Object.keys(Store.p.miss || {}).length + (Store.p.fix || []).length; },
   entry(k) { return k.startsWith('F|') ? (Store.p.fix || []).find(x => x.id === k.slice(2)) : Store.p.miss[k]; },
-  drop(k) { if (k.startsWith('F|')) Store.p.fix = Store.p.fix.filter(x => x.id !== k.slice(2)); else delete Store.p.miss[k]; },
+  drop(k) {
+    const p = Store.p, now = Date.now(), old = now - 180 * 864e5;
+    if (k.startsWith('F|')) { p.fix = p.fix.filter(x => x.id !== k.slice(2)); (p.fz || (p.fz = {}))[k.slice(2)] = now; for (const i in p.fz) if (p.fz[i] < old) delete p.fz[i]; }
+    else { delete p.miss[k]; (p.mz || (p.mz = {}))[k] = now; for (const i in p.mz) if (p.mz[i] < old) delete p.mz[i]; }
+  },
   async build(k) {
     if (k.startsWith('F|')) { const x = this.entry(k); return x ? { t: 'tr', ja: '前に直された文です。自然な英語に書き直しましょう。\n' + x.bad, a: [x.good], why: x.note, pre: '話す・書くで直された文' } : null; }
     if (k.indexOf('|') < 0) {
@@ -429,7 +433,7 @@ const Miss = {
     if (!drills.length) { Store.saveP(); root.replaceChildren(h('div', { class: 'session' }, doneBox('やり直す問題はありません', h('p', { class: 'muted' }, '間違えた問題は、翌日からここに出てきます。'), [h('button', { class: 'btn primary', onclick: onExit }, '戻る')]))); return; }
     runDrills(root, drills, {
       onExit,
-      onAnswer: (d, ok) => { const m = this.entry(d._k); if (!m) return; if (ok) { m.n++; if (m.n >= 3) this.drop(d._k); else m.d = today() + [3, 7][m.n - 1]; } else { m.n = 0; m.d = today() + 1; } },
+      onAnswer: (d, ok) => { const m = this.entry(d._k); if (!m) return; m.u = Date.now(); if (ok) { m.n++; if (m.n >= 3) this.drop(d._k); else m.d = today() + [3, 7][m.n - 1]; } else { m.n = 0; m.d = today() + 1; } },
       onDone: (pct, right, total, stage) => { Store.addXp(10); Store.saveP(); resultBox(stage, pct, right, total, { passMsg: '+10 XP。正解した問題は、日をあけてもう一度だけ確かめます。', failMsg: '+10 XP。間違えた問題は、明日もう一度出します。', buttons: [h('button', { class: 'btn primary', onclick: onExit }, '終わる')] }); }
     });
   }

@@ -13,7 +13,7 @@ function recBtn() {
   b.onclick = async () => {
     if (mr && mr.state === 'recording') { mr.stop(); return; }
     if (busy) return; busy = true;
-    Sound.stop(); let stream;
+    Sound.stop(); Rec.stopAll(); let stream;
     try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
     catch (e) { busy = false; toast('マイクを使えませんでした。マイクの使用を許可してください'); return; }
     busy = false;
@@ -62,11 +62,11 @@ async function rolePlay(root) {
     let i = 0, token = 0;
     const log = h('div', { class: 'lines' }), panel = h('div', { class: 'stack' }), bar = h('i');
     root.replaceChildren(h('div', { class: 'session' },
-      h('div', { class: 's-top' }, h('button', { class: 'icon-btn s', 'aria-label': 'やめる', onclick: () => { token++; Sound.stop(); pick(it); } }, icon('x')), h('div', { class: 'bar red' }, bar), h('span', { class: 'small muted num' }, '')),
+      h('div', { class: 's-top' }, h('button', { class: 'icon-btn s', 'aria-label': 'やめる', onclick: () => { token++; Sound.stop(); Rec.stopAll(); pick(it); } }, icon('x')), h('div', { class: 'bar red' }, bar), h('span', { class: 'small muted num' }, '')),
       log, panel));
     const say = k => ({ text: it.lines[k].en, voice: VOICE[it.lines[k].sp] });
     const pushLog = k => { const l = it.lines[k]; log.appendChild(h('div', { class: 'line ' + (l.sp === 'B' ? 'b' : 'a') }, h('span', { class: 'who' }, l.sp), h('div', null, h('div', { class: 'en' }, l.en), h('div', { class: 'ja' }, l.ja)), h('span'))); };
-    const next = () => { pushLog(i); i++; step(); };
+    const next = () => { Rec.stopAll(); pushLog(i); i++; step(); };
     function step() {
       const my = ++token; bar.style.width = (i / it.lines.length * 100) + '%';
       if (i >= it.lines.length) {
@@ -99,7 +99,7 @@ async function rolePlay(root) {
 /* ---------- 英作文の気づきチェック: よくある誤りだけを機械的に探す (見逃しも、まれに誤検出もある) ---------- */
 const ing = v => (/[^e]e$/.test(v) ? v.slice(0, -1) : v) + 'ing';
 const prevW = m => (m.input.slice(0, m.index).trim().split(/\s+/).pop() || '').toLowerCase().replace(/[^a-z']/g, '');
-const AUX = /^(do|does|did|can|could|will|would|should|must|may|might|to|let|lets|make|makes|made|help|helps|helped|don't|doesn't|didn't|won't|can't)$/;
+const AUX = /^(if|wish|had|have|has|saw|see|sees|watch|watched|hear|heard|do|does|did|can|could|will|would|should|must|may|might|to|let|lets|make|makes|made|help|helps|helped|don't|doesn't|didn't|won't|can't)$/;
 const LINT = [
   [/(^|[a-z]{2}[.!?] +)([a-z])/g, m => /^i[A-Z]/.test(m.input.slice(m.index + m[0].length - 1, m.index + m[0].length + 1)) ? null : '文の最初は大文字にします: 「' + m[0].trim().slice(-12) + '…」', 'cap'],
   [/(^|\s)i(?=\s|'|$)/g, () => '「私」の I は、文の途中でもいつも大文字です。', 'i'],
@@ -109,7 +109,10 @@ const LINT = [
   [/\b(am|is|are|was|were)\s+(agree|think|want|go|have|know|study|understand)\b(?![\w-])/gi, m => /^(do|did|does|done)$/.test(prevW(m)) ? null : 'be 動詞と動詞の原形は並べません: ' + m[0] + ' → ' + m[2] + ' (進行形なら ' + m[1] + ' ' + ing(m[2]) + ')'],
   [/\b(informations|advices|furnitures|homeworks|equipments|knowledges|luggages|baggages|feedbacks|sceneries|evidences|softwares)\b/gi, m => m[1] + ': この名詞は数えられないので、s を付けません。'],
   [/\b(didn't|did not|doesn't|does not|don't|do not)\s+(went|saw|came|had|took|made|got|ate|said|bought|did|was|were|gave|found|knew|thought)\b/gi, m => m[1] + ' の後は動詞の原形です: 「' + m[0] + '」'],
-  [/\b(doesn't|does not)\s+(\w+[^s\W]s)\b/gi, m => /^(miss|pass|discuss|focus|guess|cross|press|kiss|toss|dress|stress|express|address|access|process|impress|possess|witness|always|sometimes|perhaps|this|his|its|us|yes|as|is|was|has|does|plus|thus|besides|nowadays|afterwards|towards|upstairs|downstairs|overseas|regardless)$/i.test(m[2]) ? null : m[1] + ' の後は原形です (s は付けません): 「' + m[0] + '」'],
+  [/\b(doesn't|does not)\s+(\w+[^s\W]s)\b/gi, m => /^(miss|pass|discuss|focus|guess|cross|press|kiss|toss|dress|stress|express|address|access|process|impress|possess|witness|always|sometimes|perhaps|this|his|its|us|yes|as|plus|thus|besides|nowadays|afterwards|towards|upstairs|downstairs|overseas|regardless)$/i.test(m[2]) ? null : m[1] + ' の後は原形です (s は付けません): 「' + m[0] + '」'],
+  [/\b(to)\s+(went|came|took|ate|bought|gave|knew|saw)\b/gi, m => /^(went|used|listened|talked|spoke|belonged|wrote|replied|said|got|came)$/.test(prevW(m)) || /[,.]$/.test(m.input.slice(0, m.index).trim()) ? null : 'to の後は動詞の原形です: 「' + m[0] + '」'],
+  [/\bmore (older|younger) than\b/gi, m => m[1] + ' はそれだけで比較級です。more は要りません。'],
+  [/\b(am|is|are) live (in|at|with|near)\b/gi, m => 'be 動詞と動詞の原形は並べません: ' + m[1] + ' live → live'],
   [/\bmore (better|easier|bigger|smaller|faster|cheaper|harder|happier|worse)\b/gi, m => m[1] + ' はそれだけで比較級です。more は要りません。'],
   [/(?:^|[.!?]\s+)(people|children|they|we)\s+(is|was|has|does)\b/gi, m => m[1] + ' は複数扱いです: 「' + m[1] + ' ' + m[2] + '」'],
   [/\b(everyone|everybody|someone|somebody|each of \w+|every \w+)\s+(are|were|have|do)\b/gi, m => AUX.test(prevW(m)) ? null : m[1] + ' は単数扱いです: 「' + m[0] + '」'],
@@ -122,7 +125,7 @@ const LINT = [
   [/\blook(s|ed|ing)? forward to (see|meet|hear|work|visit|receive|talk|get|join|speak)\b(?!\w)/gi, m => 'look forward to の後は ing 形です: to ' + ing(m[2])],
   [/\balmost (people|students|japanese|companies|children)\b/gi, m => 'almost は名詞を直接修飾できません: most ' + m[1] + ' / almost all ' + m[1]],
   [/\b(depend|depends|depended) of\b/gi, () => 'depend の後は on です: depend on'],
-  [/\b(married|marry) with\b(?! (?:(?:a|an|one|two|three|four|five|six|no|\d+) |(?:young |small |grown )?(?:child|children|kids)))/gi, () => '「〜と結婚する」は marry + 人、または be married to + 人 です。'],
+  [/\b(married|marry) with\b(?! (?:(?:a|an|one|two|three|four|five|six|no|\d+) )?(?:young |small |grown |little )?(?:child|children|kid|kids|son|sons|daughter|daughters|baby|babies)\b)/gi, () => '「〜と結婚する」は marry + 人、または be married to + 人 です。'],
   [/\bdifferent with\b/gi, () => '「〜と違う」は different from です。'],
   [/\bcan able to\b/gi, () => 'can と be able to は一緒に使いません。どちらか 1 つにします。'],
   [/\b(?:I|we|they|you) very (like|love|enjoy|want|agree)\b/gi, m => 'very は動詞を直接強められません: really ' + m[1] + ' / ' + m[1] + ' ... very much'],
@@ -130,7 +133,7 @@ const LINT = [
   [/(?:^|[.!?]\s+)(he|she|it) (were)\b/gi, m => '主語と be 動詞が合っていません: 「' + m[1] + ' ' + m[2] + '」'],
   [/ {2,}/g, () => '語と語の間の空白が 2 つ以上あります。', 'sp'],
   [/[A-Za-z] +[,.!?](?!\.)/g, () => 'コンマやピリオドの前に空白は入れません。', 'punc'],
-   [/[,.!?][A-Za-z]/g, m => { const a = m.input.slice(0, m.index + 1).split(/\s/).pop(), b = m.input.slice(m.index + 1).split(/\s/)[0]; if (/@|\.\.|^www\b|^https?:/i.test(a + b) || /^(?:[A-Za-z]{1,3}\.)+[A-Za-z]{1,3}\.?$/.test((a + b).replace(/[,;:!?)]+$/, '')) || /\.(com|org|net|jp|io|uk|edu)\b/i.test(a + b)) return null; return /\d/.test(m[0]) ? null : 'コンマやピリオドの後には空白を 1 つ入れます: 「' + m[0] + '」'; }, 'punc2'],
+   [/[,.!?][A-Za-z]/g, m => { const a = m.input.slice(0, m.index + 1).split(/\s/).pop(), b = m.input.slice(m.index + 1).split(/\s/)[0]; if (/@|\.\.|^www\b|^https?:/i.test(a + b) || /^(?:Ph\.D|[A-Za-z]\.[A-Za-z])\.?$/.test((a + b).replace(/[,;:!?)]+$/, '')) || /\.(com|org|net|jp|io|uk|edu)\b/i.test(a + b)) return null; return /\d/.test(m[0]) ? null : 'コンマやピリオドの後には空白を 1 つ入れます: 「' + m[0] + '」'; }, 'punc2'],
   [/\b(\w+) \1\b/gi, m => /^(that|had|her|very|so|no|bye|ha|is|one|two|three|four|five|six|seven|eight|nine|zero|oh|really|long|much|many)$/i.test(m[1]) ? null : '同じ語が続いています: 「' + m[0] + '」']
 ];
 function lint(text) {
@@ -290,9 +293,9 @@ const Backup = {
     if (!(j && j.app === 'hanamaru' && j.data && typeof j.data === 'object')) return null;
     /* 中身が壊れた記録を入れると画面が出なくなるので、読み込む前に形を確かめる */
     try {
-      for (const k in j.data) { if (k.indexOf(LS) !== 0) continue; const v = JSON.parse(j.data[k]); if (!v || typeof v !== 'object') return null; }
+      for (const k in j.data) { if (k.indexOf(LS) !== 0 || !DOCS.includes(k.slice(LS.length))) continue; const v = JSON.parse(j.data[k]); if (!v || typeof v !== 'object') return null; }
       const p = JSON.parse(j.data[LS + 'profile'] || 'null');
-      if (p) { if (!LEVELS.includes(p.level)) return null; for (const k of ['days', 'g', 'l', 'rd']) if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) return null; p.t = Date.now(); j.data[LS + 'profile'] = JSON.stringify(p); } // 読み込んだ記録を「いちばん新しい」扱いにし、アカウント側の古い記録に負けないようにする
+      if (p) { if (!LEVELS.includes(p.level)) return null; for (const k of ['days', 'g', 'l', 'rd']) if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) return null; p.t = Date.now(); p.rz = p.t; p.st = {}; for (const k of SETKEYS) p.st[k] = p.t; j.data[LS + 'profile'] = JSON.stringify(p); } // 読み込んだ記録を「いちばん新しい」扱いにし、アカウント側の古い記録に負けないようにする
     } catch (e) { return null; }
     return j.data;
   },
@@ -406,7 +409,7 @@ const Note = {
     const route = location.hash.slice(1), ctx = (document.querySelector('#main .h-page') || {}).textContent || '', q = (document.querySelector('#main .q, #main .prompt, #main .card .en') || {}).textContent || '';
     const ta = h('textarea', { class: 'field jp', rows: '3', placeholder: '例: 答えが 2 つあるように見える / 訳が変 / 音声が出ない', 'aria-label': '気づいたこと' });
     Sheet.open(h('h2', { class: 'h-sec' }, '気づいたことをメモする'), h('p', { class: 'small muted' }, 'いま開いている教材の名前と一緒に、「記録」のページに保存されます。'), ta,
-      h('div', { class: 'row' }, h('button', { class: 'btn primary', onclick: () => { const t = ta.value.trim(); if (!t) return; const p = P(); p.rep = p.rep || []; p.rep.unshift({ r: route, c: ctx.trim().slice(0, 60), q: q.trim().slice(0, 120), t: t.slice(0, 400), d: today() }); if (p.rep.length > 50) p.rep.length = 50; Store.saveP(); Sheet.close(); toast('メモしました'); } }, '保存する')));
+      h('div', { class: 'row' }, h('button', { class: 'btn primary', onclick: () => { const t = ta.value.trim(); if (!t) return; const p = P(); p.rep = p.rep || []; p.rep.unshift({ ts: Date.now(), r: route, c: ctx.trim().slice(0, 60), q: q.trim().slice(0, 120), t: t.slice(0, 400), d: today() }); if (p.rep.length > 50) p.rep.length = 50; Store.saveP(); Sheet.close(); toast('メモしました'); } }, '保存する')));
     setTimeout(() => ta.focus(), 50);
   },
   text() { return (P().rep || []).map(x => '[' + x.r + '] ' + x.c + (x.q ? '\n  表示: ' + x.q : '') + '\n  メモ: ' + x.t).join('\n\n'); },
@@ -415,7 +418,7 @@ const Note = {
     return h('div', { class: 'card stack-s' }, h('h2', { class: 'h-sec' }, '気づいたことのメモ ', h('span', { class: 'small muted num' }, xs.length + ' 件')),
       xs.length ? [h('div', { class: 'stack-s' }, xs.slice(0, 5).map(x => h('div', { class: 'small' }, h('b', null, x.c || x.r), ' ', x.t))), xs.length > 5 ? h('div', { class: 'small muted' }, 'ほか ' + (xs.length - 5) + ' 件') : null,
         h('div', { class: 'row' }, h('button', { class: 'btn small', onclick: async () => { const t = 'はなまる英語 気づいたことのメモ\n\n' + Note.text(); try { await navigator.clipboard.writeText(t); toast('メモをコピーしました'); } catch (e) { Sheet.open(h('h2', { class: 'h-sec' }, '下の文字をコピーしてください'), h('textarea', { class: 'field', rows: '9', readonly: true }, t)); } } }, 'まとめてコピー'),
-          h('button', { class: 'btn small ghost', onclick: () => { P().rep = []; Store.saveP(); App.render(); } }, '全部消す'))]
+          h('button', { class: 'btn small ghost', onclick: () => { P().rep = []; P().repz = Date.now(); Store.saveP(); App.render(); } }, '全部消す'))]
         : h('p', { class: 'small muted' }, '教材を開いているとき、画面右下の旗のボタンから、誤りや分かりにくい所を書き留められます。'));
   }
 };

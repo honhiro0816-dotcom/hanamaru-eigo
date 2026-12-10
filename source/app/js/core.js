@@ -137,8 +137,10 @@ function wordDiff(target, said) {
   if (canon(target) === canon(said)) return { parts: disp.map(t => ({ t, ok: true })), score: 1 };
   // 短縮形は展開すると 2 語になるので、展開後の語の並びで比べ、表示の 1 語は中身が全部合えば正解にする
   const A = [], own = [], need = disp.map(() => 0);
-  disp.forEach((w, k) => canon(w).split(' ').filter(Boolean).forEach(x => { A.push(x); own.push(k); need[k]++; }));
-  const B = canon(said).split(' ').filter(Boolean);
+  /* 両側とも 1 語ずつ同じ規則で開く (前後の語で形が変わる規則は使わない)。1 語のミスがとなりの語を巻き添えにしないため */
+  const open = w => canon(w).replace(/\bcannot\b/g, 'can not').split(' ').filter(Boolean);
+  disp.forEach((w, k) => open(w).forEach(x => { A.push(x); own.push(k); need[k]++; }));
+  const B = []; String(said).split(/\s+/).forEach(w => open(w).forEach(x => B.push(x)));
   const n = A.length, m = B.length, L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
   for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
   const got = disp.map(() => 0); let i = 0, j = 0;
@@ -189,6 +191,7 @@ const LS = 'hanamaru:';
 function readLS(k) { try { const v = localStorage.getItem(LS + k); return v ? JSON.parse(v) : null; } catch (e) { return null; } }
 function writeLS(k, v) { try { localStorage.setItem(LS + k, JSON.stringify(v)); } catch (e) { /* 保存できない環境でも学習は続けられる */ } }
 const defProfile = () => ({ v: 1, t: 0, level: 'A1', onboarded: false, newPerDay: 10, rate: 1, accent: 'us', autoplay: true, font: 'm', guide: false, goal: 5, wk: 0, miss: {}, fix: [], exam: {}, rv: {}, xp: 0, days: {}, g: {}, l: {}, rd: {}, pr: {}, wr: {}, today: { d: 0 } });
+const SETKEYS = ['level', 'onboarded', 'newPerDay', 'rate', 'accent', 'autoplay', 'font', 'guide', 'goal'];
 const DOCS = ['profile', 'gen', 'my'].concat(LEVELS.map(l => 'srs-' + l));
 const Store = {
   p: defProfile(), srs: {},
@@ -198,12 +201,12 @@ const Store = {
     const D = defProfile(); if (!LEVELS.includes(this.p.level)) this.p.level = D.level;
     for (const k of ['days', 'g', 'l', 'rd', 'pr', 'wr', 'rv']) if (!this.p[k] || typeof this.p[k] !== 'object' || Array.isArray(this.p[k])) this.p[k] = {};
     if (!Array.isArray(this.p.fix)) this.p.fix = []; if (!this.p.exam) this.p.exam = {}; if (!this.p.miss) this.p.miss = {};
-    this.rollDay(); this.applyFont();
+    this.rollDay(); this.applyFont(); this.snap();
   },
   applyFont() { document.documentElement.style.fontSize = ({ m: '16px', l: '18px', xl: '20px' })[this.p.font] || '16px'; },
   rollDay() { const t = today(); if (!this.p.today || this.p.today.d !== t) this.p.today = { d: t, n: 0, r: 0, g: [], l: [], rd: [], pr: [], sp: 0 }; },
   get(name) { return name === 'profile' ? this.p : name === 'gen' ? Gen.load() : name === 'my' ? Mine.load() : this.srs[name.slice(4)]; },
-  save(name) { if (name === 'profile') this.p.t = Date.now(); writeLS(name, this.get(name)); Cloud.push(name); },
+  save(name) { if (name === 'profile') { this.stamp(); this.p.t = Date.now(); } writeLS(name, this.get(name)); Cloud.push(name); },
   saveP() { this.save('profile'); },
   addXp(n) { this.rollDay(); const k = String(today()); const d = this.p.days[k] || (this.p.days[k] = { x: 0 }); d.x += n; this.p.xp += n; this.touch(); },
   /* 途中でやめても消えないように、点や苦手が変わったらすぐ端末に書く (クラウドへはまとめて送る) */
@@ -215,38 +218,62 @@ const Store = {
     const tl = this.p.today[kind]; if (tl && !tl.includes(id)) tl.push(id);
   },
   streak() { let t = today(), n = 0; if (!(this.p.days[t] && this.p.days[t].x)) t--; while (this.p.days[t] && this.p.days[t].x) { n++; t--; } return n; },
-  merge(name, remote, preferRemote) {
+  /* 2 つの記録を、項目ごとに「新しい方」「進んだ方」で合わせる。どちらを先に渡しても同じ結果になるようにしてある */
+  merge(name, remote) {
     if (!remote) return false;
     if (name === 'profile') {
-      const local = this.p, rz = Math.max(local.rz || 0, remote.rz || 0);
-      if (rz && (remote.t || 0) < rz) { this.seenT = Math.max(this.seenT || 0, remote.t || 0); return false; } // 「記録を消す」より前の記録は取り込まない
-      const wiped = rz && (local.t || 0) < rz;
-      const remoteNewer = wiped || preferRemote || (remote.t || 0) > (local.t || 0);
-      this.seenT = Math.max(this.seenT || 0, remote.t || 0);
-      const base = remoteNewer ? remote : local, other = wiped ? {} : remoteNewer ? local : remote;
-      const m = Object.assign(defProfile(), base);
-      m.rv = Object.assign({}, other.rv, base.rv);
-      if (!Array.isArray(m.rep) || !m.rep.length) m.rep = Array.isArray(other.rep) ? other.rep : m.rep;
+      const local = this.p, lz = local.rz || 0, rz = remote.rz || 0;
+      if (rz < lz) return false;              // 「記録を消す」より前の記録は取り込まない
+      if (rz > lz) this.wipe(rz);             // 別の端末で消された。こちらも消してから受け取る
+      const before = JSON.stringify(local);
+      const newer = (remote.t || 0) > (local.t || 0), base = newer ? remote : local, other = newer ? local : remote;
+      const m = Object.assign(defProfile(), other, base);
+      const ls = local.st || {}, rs = remote.st || {}; m.st = {};
+      for (const k of SETKEYS) { const useR = (rs[k] || 0) > (ls[k] || 0) || ((rs[k] || 0) === (ls[k] || 0) && newer); const src = useR ? remote : local; if (src[k] !== undefined) m[k] = src[k]; const t = Math.max(rs[k] || 0, ls[k] || 0); if (t) m.st[k] = t; }
+      m.rv = Object.assign({}, other.rv, base.rv); for (const k in other.rv || {}) if (m.rv[k] && other.rv[k] && (other.rv[k][1] || 0) > (m.rv[k][1] || 0)) m.rv[k] = other.rv[k];
       for (const k of ['g', 'l', 'rd', 'pr', 'wr']) { m[k] = Object.assign({}, other[k], base[k]); for (const id in other[k] || {}) if (m[k][id].s < other[k][id].s) m[k][id] = other[k][id]; }
       m.days = Object.assign({}, other.days, base.days);
       for (const d in other.days || {}) if ((m.days[d].x || 0) < (other.days[d].x || 0)) m.days[d] = other.days[d];
-      m.xp = Math.max(base.xp || 0, other.xp || 0);
-      m.miss = Object.assign({}, base.miss); m.fix = Array.isArray(base.fix) ? base.fix : [];
+      m.xp = Math.max(base.xp || 0, other.xp || 0); m.wk = Math.max(base.wk || 0, other.wk || 0);
       m.exam = Object.assign({}, other.exam, base.exam); for (const k in other.exam || {}) if ((m.exam[k].s || 0) < (other.exam[k].s || 0)) m.exam[k] = other.exam[k];
-      m.rz = rz; m.t = Math.max(local.t || 0, remote.t || 0);
+      /* 苦手: 両方の分を合わせる。卒業させた印 (mz, fz) があれば、それより前に入った分は戻さない */
+      const mz = m.mz = Object.assign({}, other.mz, base.mz); for (const k in other.mz || {}) if (other.mz[k] > mz[k]) mz[k] = other.mz[k];
+      m.miss = Object.assign({}, other.miss, base.miss);
+      for (const k in other.miss || {}) { const a = m.miss[k], b = other.miss[k]; if ((b.u || 0) > (a.u || 0)) m.miss[k] = b; }
+      for (const k in m.miss) if (mz[k] && (m.miss[k].c || 0) <= mz[k]) delete m.miss[k];
+      const fz = m.fz = Object.assign({}, other.fz, base.fz);
+      const fx = new Map(); for (const x of (Array.isArray(other.fix) ? other.fix : []).concat(Array.isArray(base.fix) ? base.fix : [])) if (x && x.id && !fz[x.id]) { const o = fx.get(x.id); if (!o || (x.u || 0) >= (o.u || 0)) fx.set(x.id, x); }
+      m.fix = Array.from(fx.values()).sort((a, b) => (b.id > a.id ? 1 : -1)).slice(0, 40);
+      /* メモ: 両方の分を合わせる。「全部消す」より前の分は戻さない */
+      m.repz = Math.max(local.repz || 0, remote.repz || 0);
+      const rp = new Map(); for (const x of (Array.isArray(base.rep) ? base.rep : []).concat(Array.isArray(other.rep) ? other.rep : [])) if (x && (x.ts || 0) >= m.repz) { const key = (x.ts || 0) + '|' + x.t; if (!rp.has(key)) rp.set(key, x); }
+      m.rep = Array.from(rp.values()).sort((a, b) => (b.ts || 0) - (a.ts || 0)).slice(0, 50);
+      /* 今日の数: 同じ日なら進んだ方 */
+      const lt = local.today || {}, rt = remote.today || {};
+      if (lt.d === rt.d) { m.today = Object.assign({}, lt, rt); for (const k of ['n', 'r', 'sp', 'rv']) m.today[k] = Math.max(lt[k] || 0, rt[k] || 0); for (const k of ['g', 'l', 'rd', 'pr']) m.today[k] = Array.from(new Set((lt[k] || []).concat(rt[k] || []))); }
+      else m.today = (lt.d || 0) > (rt.d || 0) ? lt : rt;
+      m.rz = lz > rz ? lz : rz; m.t = Math.max(local.t || 0, remote.t || 0);
       for (const k in local) delete local[k]; Object.assign(local, m); // 画面が握っている参照を生かしたまま中身を入れ替える
-      if (wiped) for (const l of LEVELS) { this.srs[l] = {}; writeLS('srs-' + l, {}); }
-      this.rollDay(); this.applyFont(); writeLS('profile', local);
-      return remoteNewer;
+      this.rollDay(); this.applyFont(); this.snap(); writeLS('profile', local);
+      return JSON.stringify(local) !== before;
     }
     if (name === 'gen') return Gen.merge(remote);
     if (name === 'my') return Mine.merge(remote);
-    const local = this.get(name), rz0 = this.p.rz || 0; let changed = false;
-    for (const w in remote) if ((remote[w][5] || 0) >= rz0 && (!local[w] || (remote[w][5] || 0) > (local[w][5] || 0))) { local[w] = remote[w]; changed = true; }
+    const local = this.get(name); let changed = false;
+    for (const w in remote) if (!local[w] || (remote[w][5] || 0) > (local[w][5] || 0)) { local[w] = remote[w]; changed = true; }
     if (changed) writeLS(name, local);
     return changed;
   },
-  reset() { const z = defProfile(); for (const k in this.p) delete this.p[k]; Object.assign(this.p, z, { rz: Date.now(), t: Date.now() }); this.rollDay(); for (const l of LEVELS) this.srs[l] = {}; Gen.clear(); Mine.load().words = {}; for (const d of DOCS) { writeLS(d, this.get(d)); Cloud.push(d, true); } }
+  /* 設定を変えた時刻を項目ごとに残す。保存のたびに、前回から変わった項目だけ時刻を進める */
+  snap() { this._set = {}; for (const k of SETKEYS) this._set[k] = this.p[k]; },
+  stamp() { if (!this._set) return this.snap(); const st = this.p.st || (this.p.st = {}); for (const k of SETKEYS) if (this.p[k] !== this._set[k]) { st[k] = Date.now(); this._set[k] = this.p[k]; } },
+  /* この端末の記録を空にする。rz は消した時刻で、これより前に書かれた記録は取り込まない */
+  wipe(rz) {
+    const z = defProfile(); for (const k in this.p) delete this.p[k]; Object.assign(this.p, z, { rz, t: rz }); this.rollDay(); this.snap();
+    for (const l of LEVELS) this.srs[l] = {}; Gen.clear(); Mine.load().words = {};
+    for (const d of DOCS) writeLS(d, this.get(d));
+  },
+  reset() { this.wipe(Date.now()); for (const d of DOCS) Cloud.push(d, true); }
 };
 
 /* クラウド保存: 自分だけが読める場所に置き、別の端末でも続きから学べる */
@@ -272,11 +299,19 @@ const Cloud = {
     } catch (e) {}
     this.syncing = false;
   },
+  /* 保存先の 1 件を読む。「記録を消す」より前に書かれたものは無いものとして扱う */
+  open(d) {
+    if (!d || !d.json) return null;
+    const rz = d.rz || 0, mine = Store.p.rz || 0;
+    if (rz < mine) return null;
+    if (rz > mine) Store.wipe(rz);
+    return JSON.parse(d.json);
+  },
   async pull(name) {
     try {
       const snap = await timeout(this.col.doc(name).get(), 10000);
       let remote = null;
-      if (snap.exists) { const d = snap.data(); remote = d && d.json ? JSON.parse(d.json) : null; }
+      if (snap.exists) remote = this.open(snap.data());
       else if (snap.metadata && snap.metadata.fromCache) return false;
       const changed = Store.merge(name, remote);
       this.ready[name] = true;
@@ -291,19 +326,17 @@ const Cloud = {
     clearTimeout(this.timers[name]);
     this.timers[name] = setTimeout(() => this.flush(name), 2500);
   },
-  async flush(name) {
+  async flush(name, quick) {
     if (this.busy[name]) { this.again[name] = true; return; }
     this.busy[name] = true;
     try {
       // 送る前に読み直す。開いたままの古い画面が、別の端末の新しい記録を上書きしないようにする
-      try {
+      if (!quick) try {
         const snap = await timeout(this.col.doc(name).get(), 6000);
-        const d = snap.exists ? snap.data() : null, remote = d && d.json ? JSON.parse(d.json) : null;
-        if (remote) { const stale = name === 'profile' && (remote.t || 0) > (Store.seenT || 0); if (Store.merge(name, remote, stale) || stale) App.onSync(true); }
+        const remote = snap.exists ? this.open(snap.data()) : null;
+        if (remote && Store.merge(name, remote)) App.onSync(true, true);
       } catch (e) {}
-      const v = Store.get(name);
-      await this.col.doc(name).set({ json: JSON.stringify(v), t: Date.now() });
-      if (name === 'profile') Store.seenT = Math.max(Store.seenT || 0, v.t || 0);
+      await this.col.doc(name).set({ json: JSON.stringify(Store.get(name)), t: Date.now(), rz: Store.p.rz || 0 });
     } catch (e) { /* 次の保存でやり直す */ }
     this.busy[name] = false;
     if (this.again[name]) { this.again[name] = false; this.flush(name); }
@@ -358,6 +391,7 @@ const Sound = {
   get lang() { return Store.p.accent === 'uk' ? 'en-GB' : 'en-US'; },
   async browser(lines, rate, my, onLine) {
     if (!this.syn) return false;
+    try { if (this.noVoice && !this.syn.getVoices().length) return false; } catch (e) {}
     const want = this.lang === 'en-GB' ? /^en[-_]GB/i : /^en[-_]US/i;
     let vs = []; try { vs = this.syn.getVoices().filter(v => want.test(v.lang)); if (!vs.length) vs = this.syn.getVoices().filter(v => /^en/i.test(v.lang)); } catch (e) {}
     /* 端末の声は質の差が大きい。自然な声を先に、効果音のような声を後ろに並べる */
@@ -408,7 +442,7 @@ const Mic = {
     if (!this.d) return;
     if (this.on) { this.d.stop().catch(() => {}); return; }
     if (this.starting) return;
-    Sound.stop(); this.buf = ''; this.cb = cb; this.starting = true;
+    Sound.stop(); this.buf = ''; this.cb = cb; this.starting = true; setTimeout(() => { this.starting = false; }, 4000);
     this.d.start().catch(e => {
       this.starting = false;
       if (this.cb !== cb) return; this.cb = null;
