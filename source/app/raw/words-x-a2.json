@@ -112,7 +112,7 @@
 {"w":"medium","pos":"adj","ipa":"/ˈmiːdiəm/","ja":"中くらいの、M サイズの","ex":"Can I get a medium coffee with milk, please?","exja":"ミルク入りの M サイズのコーヒーをください。","lv":"A2","f":1,"tp":"買い物","nt":"服や飲み物のサイズは small, medium, large と言います。"},
 {"w":"part-time","pos":"adj","ipa":"/ˌpɑːrt ˈtaɪm/","ja":"パートタイムの、アルバイトの","ex":"She has a part-time job at a coffee shop.","exja":"彼女はコーヒーショップでアルバイトをしています。","lv":"A2","f":2,"tp":"仕事","nt":"「アルバイト」はドイツ語から来た言葉で、英語では a part-time job と言います。"},
 {"w":"full-time","pos":"adj","ipa":"/ˌfʊl ˈtaɪm/","ja":"フルタイムの、常勤の","ex":"He is looking for a full-time job after college.","exja":"彼は大学を出た後のフルタイムの仕事を探しています。","lv":"A2","f":3,"tp":"仕事"},
-{"w":"one-way","pos":"adj","ipa":"/ˌwʌn ˈweɪ/","ja":"片道の、一方通行の","ex":"A one-way ticket to Boston, please.","exja":"ボストンまでの片道切符を 1 枚お願いします。","lv":"A2","f":3,"tp":"旅行","nt":"往復は round-trip と言います。"},
+{"w":"one-way","pos":"adj","ipa":"/ˌwʌn ˈweɪ/","ja":"片道の、一方通行の","ex":"Be careful. This is a one-way street.","exja":"気をつけて。ここは一方通行の道です。","lv":"A2","f":3,"tp":"旅行","nt":"往復は round-trip と言います。"},
 {"w":"ahead","pos":"adv","ipa":"/əˈhed/","ja":"前方に、先に","ex":"Go straight ahead and turn left at the bank.","exja":"まっすぐ進んで、銀行のところで左に曲がってください。","lv":"A2","f":1,"tp":"場所","nt":"Go ahead. は「どうぞ」と相手に先を譲るときの定番表現です。"},
 {"w":"apart","pos":"adv","ipa":"/əˈpɑːrt/","ja":"離れて","ex":"My best friend and I live far apart now.","exja":"親友と私は今、遠く離れて暮らしています。","lv":"A2","f":5,"tp":"場所"},
 {"w":"backward","pos":"adv","ipa":"/ˈbækwərd/","ja":"後ろへ、逆に","ex":"Can you count backward from ten to one?","exja":"10 から 1 まで逆に数えられますか?","lv":"A2","f":5,"tp":"場所"},

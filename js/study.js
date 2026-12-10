@@ -10,7 +10,7 @@ const SRS = {
     const t = today();
     if (g === 0) { reps = 0; iv = 0; laps++; ease = Math.max(1.3, ease - 0.2); due = t; }
     else {
-      if (g === 1) { iv = reps === 0 ? 1 : Math.max(1, Math.round(iv * 1.2)); ease = Math.max(1.3, ease - 0.15); }
+      if (g === 1) { iv = reps === 0 ? 1 : Math.max(iv + 1, Math.round(iv * 1.2)); ease = Math.max(1.3, ease - 0.15); }
       else if (g === 2) iv = reps === 0 ? 1 : reps === 1 ? 3 : Math.max(iv + 1, Math.round(iv * ease));
       else { iv = reps === 0 ? 4 : Math.max(iv + 2, Math.round(Math.max(iv, 1) * ease * 1.3)); ease += 0.15; }
       if (iv > 3) iv = Math.round(iv * (0.95 + Math.random() * 0.1));
@@ -88,7 +88,8 @@ async function vocabSession(root, opt) {
     reviews = opt.noReview ? [] : await SRS.dueWords(60);
     news = await SRS.newWords(opt.lv, opt.newCount);
     pool = await Data.words(opt.lv);
-  } catch (e) { root.replaceChildren(h('div', { class: 'card empty' }, '単語データを読み込めませんでした。通信を確認して、もう一度開いてください。')); return; }
+  } catch (e) { if (root.isConnected) root.replaceChildren(h('div', { class: 'card empty' }, '単語データを読み込めませんでした。通信を確認して、もう一度開いてください。')); return; }
+  if (!root.isConnected) return; // 読み込み中に別の画面へ移った
   const q = reviews.map(w => ({ w, k: 'rev' }));
   for (let i = 0; i < news.length; i += 4) {
     const g = news.slice(i, i + 4);
@@ -110,7 +111,7 @@ async function vocabSession(root, opt) {
   const requeue = (item, gap) => q.splice(Math.min(q.length, pos + gap), 0, item);
   const auto = t => { if (Store.p.autoplay && Sound.ok) Sound.say(t); };
 
-  function next() { pos++; show(); }
+  function next() { if (!stage.isConnected) return; pos++; show(); }
   function finish() {
     App.keys = null; Sound.stop(); Store.saveP();
     stage.replaceChildren(doneBox('おつかれさまでした', [
@@ -200,7 +201,7 @@ async function vocabSession(root, opt) {
     }
     const reverse = !it.again && c[3] >= 3 && Math.random() < 0.35;
     // 音だけで思い出す復習: 文字を見れば分かる語を、聞いても分かる語にする
-    const hear = !reverse && !it.again && c[3] >= 1 && Sound.ok && Math.random() < 0.3;
+    const hear = !reverse && !it.again && c[3] >= 1 && Sound.sure && Math.random() < 0.3;
     const front = reverse
       ? h('div', { class: 'card wordcard' }, h('div', { class: 'small muted' }, '英語で言うと?'), h('div', { class: 'meaning', style: { fontSize: '1.6rem' } }, w.ja), h('span', { class: 'pos' }, POS[w.pos] || w.pos))
       : hear ? h('div', { class: 'card wordcard' }, h('div', { class: 'small muted' }, '文字を見ずに、音だけで意味を思い出しましょう'), h('button', { class: 'play-big', 'aria-label': 'もう一度聞く', onclick: () => Sound.say(w.w) }, icon('speaker')), h('button', { class: 'btn ghost small', onclick: () => Sound.say(w.ex) }, '例文も聞く'))
@@ -209,7 +210,7 @@ async function vocabSession(root, opt) {
     showBtn.onclick = () => { stage.replaceChildren(h('div', { class: 'eyebrow' }, it.again ? 'もう一度' : '復習'), wordCard(w), gradeRow()); if (reverse) auto(w.w); };
     stage.replaceChildren(h('div', { class: 'eyebrow' }, it.again ? 'もう一度' : hear ? '復習 ・ 聞いて思い出す' : '復習 ・ 意味を思い出してから答えを見る'), front, showBtn);
     App.keys = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showBtn.click(); } };
-    if (hear) Sound.say(w.w); else if (!reverse) auto(w.w);
+    if (hear) Promise.resolve(Sound.say(w.w)).then(ok => { if (ok === false && front.isConnected && !Sound.playing) front.append(h('div', { class: 'headword' }, w.w), h('div', { class: 'small muted' }, '音声が出なかったので、文字を表示しました')); }); else if (!reverse) auto(w.w);
   }
   show();
 }
@@ -223,6 +224,7 @@ function feedback(ok, answer, why, extra) {
 }
 /* drills: [{t:'mc'|'fill'|'order'|'tr', ...}]。opt: {onDone(pct, right, total), onExit, test, onAnswer(drill, ok), title} */
 function runDrills(root, drills, opt = {}) {
+  if (!root.isConnected) return; // 読み込み中に別の画面へ移った
   const q = drills.map(d => ({ d, first: true }));
   const total = q.length; let pos = 0, right = 0;
   const bar = h('i'), stage = h('div', { class: 'stack' });
@@ -269,7 +271,7 @@ function runDrills(root, drills, opt = {}) {
       const ok = i >= 0 && order[i] === d.a;
       btns.forEach((b, j) => { b.disabled = true; if (order[j] === d.a && !opt.test) b.classList.add('ok'); else if (j === i && !opt.test) b.classList.add('ng'); });
       if (dunno) dunno.remove();
-      if (opt.test) { if (it.first) { if (ok) right++; if (opt.onAnswer) opt.onAnswer(d, ok); } pos++; setTimeout(show, 150); return; }
+      if (opt.test) { if (it.first) { if (ok) right++; if (opt.onAnswer) opt.onAnswer(d, ok); } pos++; setTimeout(() => { if (stage.isConnected) show(); }, 150); return; }
       answered(it, ok, feedback(ok, ok ? null : d.c[d.a], d.why));
     }
     stage.append(d.pre ? h('div', { class: 'eyebrow' }, d.pre) : null, d.ctx ? d.ctx() : null, h('div', { class: 'q-prompt' + (isJa(d.q) ? '' : ' en') }, d.q, d.say ? [' ', spk(d.say, { small: true })] : null), h('div', { class: 'choices' }, btns), dunno);
@@ -389,13 +391,13 @@ function textCtx(it, open) {
 }
 const Miss = {
   add(lessonId, i) { if (i >= 0) this.addKey(lessonId + ':' + i); },
-  addKey(k) { Store.p.miss[k] = { d: today() + 1, n: 0 }; },
+  addKey(k) { Store.p.miss[k] = { d: today() + 1, n: 0 }; Store.touch(); },
   /* 話す・書くで直された文をためる (新しい順に 40 件まで) */
   addFix(bad, good, note) {
     bad = String(bad || '').trim(); good = String(good || '').trim();
     if (!bad || !good || sameText(bad, good) || good.length > 300) return;
     const f = Store.p.fix; if (f.some(x => sameText(x.bad, bad))) return;
-    f.unshift({ id: Date.now().toString(36) + f.length, bad, good, note: String(note || '').trim().slice(0, 200), d: today() + 1, n: 0 }); if (f.length > 40) f.length = 40;
+    f.unshift({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 6), bad, good, note: String(note || '').trim().slice(0, 200), d: today() + 1, n: 0 }); if (f.length > 40) f.length = 40;
   },
   due() { const t = today(), m = Store.p.miss || {}; return Object.keys(m).filter(k => m[k].d <= t).concat((Store.p.fix || []).filter(x => x.d <= t).map(x => 'F|' + x.id)); },
   count() { return Object.keys(Store.p.miss || {}).length + (Store.p.fix || []).length; },
@@ -422,7 +424,8 @@ const Miss = {
     root.replaceChildren(h('div', { class: 'empty' }, h('span', { class: 'spinner' })));
     const keys = this.due().slice(0, 15), drills = [];
     try { for (const k of keys) { const d = await this.build(k); if (d) { d._k = k; drills.push(d); } else this.drop(k); } }
-    catch (e) { root.replaceChildren(h('div', { class: 'card empty' }, '問題を読み込めませんでした。')); return; }
+    catch (e) { if (root.isConnected) root.replaceChildren(h('div', { class: 'card empty' }, '問題を読み込めませんでした。')); return; }
+    if (!root.isConnected) return;
     if (!drills.length) { Store.saveP(); root.replaceChildren(h('div', { class: 'session' }, doneBox('やり直す問題はありません', h('p', { class: 'muted' }, '間違えた問題は、翌日からここに出てきます。'), [h('button', { class: 'btn primary', onclick: onExit }, '戻る')]))); return; }
     runDrills(root, drills, {
       onExit,

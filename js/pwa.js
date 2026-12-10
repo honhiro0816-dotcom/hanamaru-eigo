@@ -29,7 +29,7 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
   const init = Mic.init; Mic.init = function () { init.call(this); this.attach(shim); };
 })();
 
-/* フォントを端末に保存する(初回からオフラインでも同じ書体で表示するため) */
+/* 表示に使ったフォントを端末に保存する。まだ表示していない字は、オフラインでは端末の書体になる */
 (function () {
   if (!('serviceWorker' in navigator) || !window.caches) return;
   const keep = async () => {
@@ -54,12 +54,12 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
   Views.home = function (root, id) {
     const r = home.call(this, root, id);
     const add = () => {
-      if (standalone() || localStorage.getItem(KEY) || root.querySelector('.pwa-hint')) return;
+      if (!root.isConnected || standalone() || localStorage.getItem(KEY) || root.querySelector('.pwa-hint')) return;
       const wrap = root.querySelector('.wrap'); if (!wrap) return;
       const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
       const card = h('div', { class: 'card stack pwa-hint' },
         h('h2', { class: 'h-sec' }, 'ホーム画面に追加すると、電波がなくても使えます'),
-        h('p', { class: 'small' }, ask ? '下のボタンで、アプリとして入れられます。' : ios ? 'Safari の共有ボタン(四角から矢印が出ている印)を押し、「ホーム画面に追加」を選んでください。' : 'ブラウザのメニューから「アプリをインストール」または「ホーム画面に追加」を選んでください。'),
+        h('p', { class: 'small' }, ask ? '下のボタンで、アプリとして入れられます。' : ios ? 'Safari の共有ボタン(四角から矢印が出ている印)を押し、「ホーム画面に追加」を選んでください。追加したアプリは、Safari とは別の場所に記録を持ちます。すでに学習を進めている場合は、先に「記録」→「記録の持ち運び」でコードをコピーし、追加したアプリで貼り付けてください。追加後は一度、電波のある所で開いてください。' : 'ブラウザのメニューから「アプリをインストール」または「ホーム画面に追加」を選んでください。'),
         h('div', { class: 'row' },
           ask ? h('button', { class: 'btn small', onclick: () => { const a = ask; ask = null; a.prompt(); card.remove(); } }, 'アプリとして入れる') : null,
           h('button', { class: 'btn small ghost', onclick: () => { localStorage.setItem(KEY, '1'); card.remove(); } }, '今後は表示しない')));

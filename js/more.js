@@ -2,28 +2,36 @@
 /* 追加の機能: 録音して聞き比べる、役になって話す、模範解答つき英作文、おさらい、週の目標、進み具合、記録の持ち運び */
 
 /* ---------- 録音して聞き比べる ---------- */
-const Rec = { ok: !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder) };
+const Rec = { ok: !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder), live: new Set(),
+  /* 画面を移るとき・次のせりふへ進むときに、録音中のマイクを放す */
+  stopAll() { this.live.forEach(f => { try { f(); } catch (e) {} }); this.live.clear(); } };
 function recBtn() {
   if (!Rec.ok) return null;
-  let url = null, mr = null, stream = null;
+  let url = null, mr = null, busy = false;
   const play = h('button', { class: 'icon-btn s', type: 'button', hidden: true, 'aria-label': '自分の声を聞く', title: '自分の声を聞く', onclick: () => { Sound.stop(); try { new Audio(url).play().catch(() => {}); } catch (e) {} } }, icon('play'));
   const b = h('button', { class: 'icon-btn s rec', type: 'button', 'aria-label': '自分の声を録音する', title: '自分の声を録音する' }, h('span', { class: 'rec-dot' }));
   b.onclick = async () => {
     if (mr && mr.state === 'recording') { mr.stop(); return; }
-    Sound.stop();
+    if (busy) return; busy = true;
+    Sound.stop(); let stream;
     try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
-    catch (e) { toast('マイクを使えませんでした。マイクの使用を許可してください'); return; }
-    const chunks = [];
-    try { mr = new MediaRecorder(stream); } catch (e) { stream.getTracks().forEach(t => t.stop()); toast('この機種では録音できません'); return; }
-    mr.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
-    mr.onstop = () => {
-      stream.getTracks().forEach(t => t.stop()); b.classList.remove('on'); b.setAttribute('aria-label', '自分の声を録音する');
+    catch (e) { busy = false; toast('マイクを使えませんでした。マイクの使用を許可してください'); return; }
+    busy = false;
+    const off = () => stream.getTracks().forEach(t => t.stop());
+    if (!b.isConnected) { off(); return; }
+    const chunks = []; let rec, timer;
+    try { rec = new MediaRecorder(stream); } catch (e) { off(); toast('この機種では録音できません'); return; }
+    const halt = () => { if (rec.state === 'recording') rec.stop(); else off(); };
+    rec.ondataavailable = e => { if (e.data && e.data.size) chunks.push(e.data); };
+    rec.onstop = () => {
+      clearTimeout(timer); Rec.live.delete(halt); off(); b.classList.remove('on'); b.setAttribute('aria-label', '自分の声を録音する');
       if (!chunks.length) return;
       if (url) URL.revokeObjectURL(url);
-      url = URL.createObjectURL(new Blob(chunks, { type: mr.mimeType || 'audio/webm' })); play.hidden = false;
+      url = URL.createObjectURL(new Blob(chunks, { type: rec.mimeType || 'audio/webm' })); play.hidden = false;
     };
-    mr.start(); b.classList.add('on'); b.setAttribute('aria-label', '録音を止める');
-    setTimeout(() => { if (mr.state === 'recording') mr.stop(); }, 60000);
+    try { rec.start(); } catch (e) { off(); toast('この機種では録音できません'); return; }
+    mr = rec; Rec.live.add(halt); b.classList.add('on'); b.setAttribute('aria-label', '録音を止める');
+    timer = setTimeout(halt, 60000);
   };
   return h('span', { class: 'rec-wrap' }, b, play);
 }
@@ -31,7 +39,8 @@ function recBtn() {
 /* ---------- 役になって話す ---------- */
 async function rolePlay(root) {
   loading(root);
-  let all; try { all = (await Data.listening()).filter(x => !x.lines.every(l => l.sp === x.lines[0].sp)); } catch (e) { return loadFail(root); }
+  let all; try { all = (await Data.listening()).filter(x => !x.lines.every(l => l.sp === x.lines[0].sp)); } catch (e) { return root.isConnected && loadFail(root); }
+  if (!root.isConnected) return;
   let lv = Views._rlv || P().level;
   const roleName = (it, sp) => { const l = it.lines.find(x => x.sp === sp); return (l && l.role) || sp; };
   const list = () => {
@@ -89,29 +98,31 @@ async function rolePlay(root) {
 
 /* ---------- 英作文の気づきチェック: よくある誤りだけを機械的に探す (見逃しも、まれに誤検出もある) ---------- */
 const ing = v => (/[^e]e$/.test(v) ? v.slice(0, -1) : v) + 'ing';
+const prevW = m => (m.input.slice(0, m.index).trim().split(/\s+/).pop() || '').toLowerCase().replace(/[^a-z']/g, '');
+const AUX = /^(do|does|did|can|could|will|would|should|must|may|might|to|let|lets|make|makes|made|help|helps|helped|don't|doesn't|didn't|won't|can't)$/;
 const LINT = [
-  [/(^|[a-z]{2}[.!?] +)([a-z])/g, m => '文の最初は大文字にします: 「' + m[0].trim().slice(-12) + '…」', 'cap'],
+  [/(^|[a-z]{2}[.!?] +)([a-z])/g, m => /^i[A-Z]/.test(m.input.slice(m.index + m[0].length - 1, m.index + m[0].length + 1)) ? null : '文の最初は大文字にします: 「' + m[0].trim().slice(-12) + '…」', 'cap'],
   [/(^|\s)i(?=\s|'|$)/g, () => '「私」の I は、文の途中でもいつも大文字です。', 'i'],
-  [/\ba ([aeio]\w*)/gi, m => /^(one|once|uni|use|usu|eu|ewe)/i.test(m[1]) ? null : '母音の音で始まる語の前は an です: a ' + m[1] + ' → an ' + m[1]],
-  [/\ban ([b-df-gj-np-tv-z]\w*)/gi, m => /^[A-Z]{2,}/.test(m[1]) || /^(hour|honest|honor|heir)/i.test(m[1]) ? null : '子音の音で始まる語の前は a です: an ' + m[1] + ' → a ' + m[1]],
+  [/\ba ([aeio]\w*)/gi, m => /^(one|once|uni|use|usu|eu|ewe)/i.test(m[1]) || (m[0][0] === 'A' && m.index > 0 && !/[.!?]["')]?\s+$/.test(m.input.slice(0, m.index))) ? null : '母音の音で始まる語の前は an です: a ' + m[1] + ' → an ' + m[1]],
+  [/\ban ([b-df-gj-np-tv-z]\w*)/gi, m => m[1].length === 1 || /^[A-Z]{2,}/.test(m[1]) || /^(hour|honest|honor|heir)/i.test(m[1]) ? null : '子音の音で始まる語の前は a です: an ' + m[1] + ' → a ' + m[1]],
   [/(?:^|[.!?,]\s+|\b(?:and|but|because|so)\s+)(he|she|it)\s+(go|like|want|have|do|live|work|play|study|need|make|take|come|get|know|think|say|love|eat|drink|watch|use|feel|look|speak|teach|help|enjoy)\b(?!\w)/gi, m => '主語が ' + m[1].toLowerCase() + ' で現在のことなら、動詞に s が付きます: ' + m[1] + ' ' + m[2] + ' → ' + ({ have: 'has', do: 'does', go: 'goes', study: 'studies', watch: 'watches', teach: 'teaches' }[m[2].toLowerCase()] || m[2] + 's')],
-  [/\b(am|is|are|was|were)\s+(agree|think|want|go|have|know|live|study|understand)\b(?![\w-])/gi, m => 'be 動詞と動詞の原形は並べません: ' + m[0] + ' → ' + m[2] + ' (進行形なら ' + m[1] + ' ' + ing(m[2]) + ')'],
+  [/\b(am|is|are|was|were)\s+(agree|think|want|go|have|know|study|understand)\b(?![\w-])/gi, m => /^(do|did|does|done)$/.test(prevW(m)) ? null : 'be 動詞と動詞の原形は並べません: ' + m[0] + ' → ' + m[2] + ' (進行形なら ' + m[1] + ' ' + ing(m[2]) + ')'],
   [/\b(informations|advices|furnitures|homeworks|equipments|knowledges|luggages|baggages|feedbacks|sceneries|evidences|softwares)\b/gi, m => m[1] + ': この名詞は数えられないので、s を付けません。'],
-  [/\b(didn't|did not|doesn't|does not|don't|do not|to)\s+(went|saw|came|had|took|made|got|ate|said|bought|did|was|were|gave|found|knew|thought)\b/gi, m => m[1] + ' の後は動詞の原形です: 「' + m[0] + '」'],
-  [/\b(doesn't|does not)\s+(\w+[^s\W]s)\b/gi, m => /^(miss|pass|discuss|focus|guess|cross|press|kiss|toss|dress|stress|express|address|access|process|impress|possess|witness)$/i.test(m[2]) ? null : m[1] + ' の後は原形です (s は付けません): 「' + m[0] + '」'],
-  [/\bmore (better|easier|bigger|smaller|faster|cheaper|older|younger|harder|happier|worse)\b/gi, m => m[1] + ' はそれだけで比較級です。more は要りません。'],
+  [/\b(didn't|did not|doesn't|does not|don't|do not)\s+(went|saw|came|had|took|made|got|ate|said|bought|did|was|were|gave|found|knew|thought)\b/gi, m => m[1] + ' の後は動詞の原形です: 「' + m[0] + '」'],
+  [/\b(doesn't|does not)\s+(\w+[^s\W]s)\b/gi, m => /^(miss|pass|discuss|focus|guess|cross|press|kiss|toss|dress|stress|express|address|access|process|impress|possess|witness|always|sometimes|perhaps|this|his|its|us|yes|as|is|was|has|does|plus|thus|besides|nowadays|afterwards|towards|upstairs|downstairs|overseas|regardless)$/i.test(m[2]) ? null : m[1] + ' の後は原形です (s は付けません): 「' + m[0] + '」'],
+  [/\bmore (better|easier|bigger|smaller|faster|cheaper|harder|happier|worse)\b/gi, m => m[1] + ' はそれだけで比較級です。more は要りません。'],
   [/(?:^|[.!?]\s+)(people|children|they|we)\s+(is|was|has|does)\b/gi, m => m[1] + ' は複数扱いです: 「' + m[1] + ' ' + m[2] + '」'],
-  [/\b(everyone|everybody|someone|somebody|each of \w+|every \w+)\s+(are|were|have|do)\b/gi, m => m[1] + ' は単数扱いです: 「' + m[0] + '」'],
+  [/\b(everyone|everybody|someone|somebody|each of \w+|every \w+)\s+(are|were|have|do)\b/gi, m => AUX.test(prevW(m)) ? null : m[1] + ' は単数扱いです: 「' + m[0] + '」'],
   [/\bdiscuss(ed|es|ing)? about\b/gi, () => 'discuss は about を付けず、すぐ後に話題を置きます: discuss the plan'],
-  [/\b(explain|explained|tell|suggest|suggested|recommend|recommended)\s+(me|him|her|us|them)\s+(to|that|about|the|a|how|why)\b/gi, m => /^tell/i.test(m[1]) ? null : m[1] + ' の直後に人は置けません: explain it to me / suggest that he ...'],
-  [/\bgo(es|ing)? to (home|there|here|abroad|downtown|upstairs)\b/gi, m => m[2] + ' の前に to は要りません: go ' + m[2]],
+  [/\b(explain|explained|tell|suggest|suggested|recommend|recommended)\s+(me|him|her|us|them)\s+(to|that|about|the|a|how|why)\b/gi, m => /^tell/i.test(m[1]) || (/^recommend/i.test(m[1]) && /^to$/i.test(m[3])) ? null : m[1] + ' の直後に人は置けません: explain it to me / suggest that he ...'],
+  [/\bgo(es|ing)? to (home|there|here|abroad|upstairs)\b(?! (?:of|for|to)\b)/gi, m => m[2] + ' の前に to は要りません: go ' + m[2]],
   [/\b(went|come|came|get|got) to (home|there|here|abroad)\b/gi, m => m[2] + ' の前に to は要りません: ' + m[1] + ' ' + m[2]],
-  [/\bin (last|next|this|every) (week|month|year|morning|night|weekend|summer|winter|spring|fall)\b/gi, m => m[1] + ' ' + m[2] + ' の前に in は要りません。'],
-  [/\b(enjoy|enjoyed|finish|finished|avoid|consider|mind|keep|kept|practice|practiced|suggest)\s+to\s+\w+/gi, m => m[1] + ' の後の動詞は to ではなく ing 形です: 「' + m[0] + '」'],
+  [/\bin (last|next|this|every) (week|month|year|morning|night|weekend|summer|winter|spring|fall)\b(?!')/gi, m => m[1] + ' ' + m[2] + ' の前に in は要りません。'],
+  [/\b(enjoy|enjoyed|finish|finished|avoid|consider|practice|practiced|suggest)\s+to\s+\w+/gi, m => m[1] + ' の後の動詞は to ではなく ing 形です: 「' + m[0] + '」'],
   [/\blook(s|ed|ing)? forward to (see|meet|hear|work|visit|receive|talk|get|join|speak)\b(?!\w)/gi, m => 'look forward to の後は ing 形です: to ' + ing(m[2])],
-  [/\balmost (people|students|japanese|all people|companies|children)\b/gi, m => 'almost は名詞を直接修飾できません: most ' + m[1] + ' / almost all ' + m[1]],
+  [/\balmost (people|students|japanese|companies|children)\b/gi, m => 'almost は名詞を直接修飾できません: most ' + m[1] + ' / almost all ' + m[1]],
   [/\b(depend|depends|depended) of\b/gi, () => 'depend の後は on です: depend on'],
-  [/\b(married|marry) with\b/gi, () => '「〜と結婚する」は marry + 人、または be married to + 人 です。'],
+  [/\b(married|marry) with\b(?! (?:(?:a|an|one|two|three|four|five|six|no|\d+) |(?:young |small |grown )?(?:child|children|kids)))/gi, () => '「〜と結婚する」は marry + 人、または be married to + 人 です。'],
   [/\bdifferent with\b/gi, () => '「〜と違う」は different from です。'],
   [/\bcan able to\b/gi, () => 'can と be able to は一緒に使いません。どちらか 1 つにします。'],
   [/\b(?:I|we|they|you) very (like|love|enjoy|want|agree)\b/gi, m => 'very は動詞を直接強められません: really ' + m[1] + ' / ' + m[1] + ' ... very much'],
@@ -119,8 +130,8 @@ const LINT = [
   [/(?:^|[.!?]\s+)(he|she|it) (were)\b/gi, m => '主語と be 動詞が合っていません: 「' + m[1] + ' ' + m[2] + '」'],
   [/ {2,}/g, () => '語と語の間の空白が 2 つ以上あります。', 'sp'],
   [/[A-Za-z] +[,.!?](?!\.)/g, () => 'コンマやピリオドの前に空白は入れません。', 'punc'],
-  [/[,.!?][A-Za-z]/g, m => /\d/.test(m[0]) ? null : 'コンマやピリオドの後には空白を 1 つ入れます: 「' + m[0] + '」', 'punc2'],
-  [/\b(\w+) \1\b/gi, m => /^(that|had|very|so|no|bye|ha|is|one|two|three|four|five|six|seven|eight|nine|zero|oh|really|long|much|many)$/i.test(m[1]) ? null : '同じ語が続いています: 「' + m[0] + '」']
+   [/[,.!?][A-Za-z]/g, m => { const a = m.input.slice(0, m.index + 1).split(/\s/).pop(), b = m.input.slice(m.index + 1).split(/\s/)[0]; if (/@|\.\.|^www\b|^https?:/i.test(a + b) || /^(?:[A-Za-z]{1,3}\.)+[A-Za-z]{1,3}\.?$/.test((a + b).replace(/[,;:!?)]+$/, '')) || /\.(com|org|net|jp|io|uk|edu)\b/i.test(a + b)) return null; return /\d/.test(m[0]) ? null : 'コンマやピリオドの後には空白を 1 つ入れます: 「' + m[0] + '」'; }, 'punc2'],
+  [/\b(\w+) \1\b/gi, m => /^(that|had|her|very|so|no|bye|ha|is|one|two|three|four|five|six|seven|eight|nine|zero|oh|really|long|much|many)$/i.test(m[1]) ? null : '同じ語が続いています: 「' + m[0] + '」']
 ];
 function lint(text) {
   const out = [], seen = new Set();
@@ -138,7 +149,8 @@ function lint(text) {
 /* ---------- 英作文 (模範解答つき) ---------- */
 async function essay(root) {
   loading(root);
-  let W; try { W = await Data.json('data/writing.json'); } catch (e) { return loadFail(root); }
+  let W; try { W = await Data.json('data/writing.json'); } catch (e) { return root.isConnected && loadFail(root); }
+  if (!root.isConnected) return;
   let lv = Views._wlv || P().level;
   const list = () => {
     Views._wlv = lv;
@@ -200,7 +212,7 @@ const Review = {
       const x = (await Data.listening()).find(y => y.id === it.id); if (!x) return [];
       const ks = some(x.qs.length, 1).map(i => 'L|' + it.id + '|' + i);
       const short = x.lines.map((l, i) => [l, i]).filter(([l]) => { const n = l.en.split(/\s+/).length; return n >= 4 && n <= 14; });
-      if (Sound.ok && short.length) ks.push('D|' + it.id + '|' + shuffle(short)[0][1]);
+      if (Sound.sure && short.length) ks.push('D|' + it.id + '|' + shuffle(short)[0][1]);
       return ks;
     }
     const x = (await Data.reading()).find(y => y.id === it.id); return x ? some(x.qs.length, 2).map(i => 'R|' + it.id + '|' + i) : [];
@@ -209,7 +221,8 @@ const Review = {
     root.replaceChildren(h('div', { class: 'empty' }, h('span', { class: 'spinner' })));
     const items = this.pick(3), drills = [], res = {};
     try { for (const it of items) for (const k of await this.keys(it)) { const d = await Miss.build(k); if (d) { d._k = k; d._it = it.kind + '|' + it.id; d.pre = 'おさらい ・ ' + (d.pre || ''); drills.push(d); } } }
-    catch (e) { root.replaceChildren(h('div', { class: 'card empty' }, '問題を読み込めませんでした。')); return; }
+    catch (e) { if (root.isConnected) root.replaceChildren(h('div', { class: 'card empty' }, '問題を読み込めませんでした。')); return; }
+    if (!root.isConnected) return;
     if (!drills.length) { root.replaceChildren(h('div', { class: 'session' }, doneBox('おさらいする項目はありません', h('p', { class: 'muted' }, 'レッスンを終えると、3 日後からここに出てきます。'), [h('button', { class: 'btn primary', onclick: onExit }, '戻る')]))); return; }
     runDrills(root, drills, {
       onExit,
@@ -272,7 +285,17 @@ function progressCards() {
 /* ---------- 記録の持ち運び (ファイルまたはコード) ---------- */
 const Backup = {
   dump() { const o = {}; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.indexOf(LS) === 0) o[k] = localStorage.getItem(k); } return JSON.stringify({ app: 'hanamaru', v: 1, data: o }); },
-  parse(text) { let j = null; try { j = JSON.parse(text); } catch (e) {} return j && j.app === 'hanamaru' && j.data && typeof j.data === 'object' ? j.data : null; },
+  parse(text) {
+    let j = null; try { j = JSON.parse(text); } catch (e) {}
+    if (!(j && j.app === 'hanamaru' && j.data && typeof j.data === 'object')) return null;
+    /* 中身が壊れた記録を入れると画面が出なくなるので、読み込む前に形を確かめる */
+    try {
+      for (const k in j.data) { if (k.indexOf(LS) !== 0) continue; const v = JSON.parse(j.data[k]); if (!v || typeof v !== 'object') return null; }
+      const p = JSON.parse(j.data[LS + 'profile'] || 'null');
+      if (p) { if (!LEVELS.includes(p.level)) return null; for (const k of ['days', 'g', 'l', 'rd']) if (!p[k] || typeof p[k] !== 'object' || Array.isArray(p[k])) return null; p.t = Date.now(); j.data[LS + 'profile'] = JSON.stringify(p); } // 読み込んだ記録を「いちばん新しい」扱いにし、アカウント側の古い記録に負けないようにする
+    } catch (e) { return null; }
+    return j.data;
+  },
   apply(data) {
     const old = []; for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.indexOf(LS) === 0) old.push(k); }
     old.forEach(k => localStorage.removeItem(k));
@@ -293,7 +316,12 @@ const Backup = {
     inp.onchange = () => { const f = inp.files[0]; inp.value = ''; if (!f) return; const r = new FileReader(); r.onload = () => { const d = self.parse(String(r.result)); if (d) ask(d); else toast('このファイルは読み込めません'); }; r.readAsText(f); };
     const save = () => {
       const d = new Date(), name = 'hanamaru-' + d.getFullYear() + String(d.getMonth() + 1).padStart(2, '0') + String(d.getDate()).padStart(2, '0') + '.json';
-      try { const a = h('a', { href: URL.createObjectURL(new Blob([self.dump()], { type: 'application/json' })), download: name }); document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast('記録を書き出しました'); }
+      try {
+        const file = typeof File === 'function' ? new File([self.dump()], name, { type: 'application/json' }) : null;
+        const alone = (window.matchMedia && matchMedia('(display-mode: standalone)').matches) || navigator.standalone === true;
+        /* ホーム画面のアプリではダウンロードが効かない機種があるので、共有の画面から保存する */
+        if (alone && file && navigator.canShare && navigator.canShare({ files: [file] })) { navigator.share({ files: [file], title: name }).then(() => toast('記録を書き出しました'), () => {}); return; }
+        const a = h('a', { href: URL.createObjectURL(new Blob([self.dump()], { type: 'application/json' })), download: name }); document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 5000); toast('記録を書き出しました'); }
       catch (e) { toast('書き出せませんでした。「コードで移す」を使ってください'); }
     };
     const code = () => {
@@ -348,7 +376,7 @@ Views.check = function (root) {
   const row = (title, state, body) => h('div', { class: 'card stack-s' }, h('div', { class: 'row between' }, h('b', null, title), h('span', { class: 'small muted' }, state)), body);
   const o1 = h('div'), o2 = h('div'), o3 = h('div'), o4 = h('div'), heard = h('div', { class: 'en' });
   const info = {
-    音声: Sound.tts ? 'Claude の音声' : Sound.syn ? '端末の音声 (英語の声 ' + voices() + ' 個)' : 'なし',
+    音声: Sound.tts ? 'Claude の音声' : Sound.syn ? '端末の音声' + (voices() ? ' (英語の声 ' + voices() + ' 個)' : '') : 'なし',
     声の入力: Mic.d ? 'あり' : 'なし', 録音: Rec.ok ? 'あり' : 'なし', AI: AI.s ? 'あり' : 'なし',
     保存: Cloud.on ? 'アカウントに保存' : 'この端末の中だけ',
     オフライン: ('serviceWorker' in navigator && navigator.serviceWorker.controller) ? '使えます' : 'この開き方では使えません',
@@ -395,7 +423,8 @@ const Note = {
 /* ---------- 聞き流し: 教材を続けて再生し、聞く量を増やす ---------- */
 async function listenLoop(root) {
   loading(root);
-  let all; try { all = await Data.listening(); } catch (e) { return loadFail(root); }
+  let all; try { all = await Data.listening(); } catch (e) { return root.isConnected && loadFail(root); }
+  if (!root.isConnected) return;
   let lv = Views._llv2 || P().level, onlyDone = false, idx = 0, playing = false, token = 0, showJa = false;
   const title = h('b'), sub = h('div', { class: 'small muted en' }), lineEn = h('div', { class: 'en', style: { fontSize: '1.15rem', minHeight: '3.4em' } }), lineJa = h('div', { class: 'small muted' }), count = h('span', { class: 'small muted num' });
   const btn = h('button', { class: 'btn primary', onclick: () => (playing ? stop() : play()) });
@@ -407,7 +436,7 @@ async function listenLoop(root) {
     while (my === token && root.isConnected) {
       const xs = list(); if (!xs.length) break; if (idx >= xs.length) idx = 0; const it = xs[idx]; draw();
       const ok = await Sound.lines(scriptLines(it), { onLine: i => { if (my !== token) return; lineEn.textContent = it.lines[i].en; lineJa.textContent = showJa ? it.lines[i].ja : ''; } });
-      if (my !== token) return;
+      if (my !== token || !root.isConnected) return;
       if (!ok) { if (!heardAny) toast('音声を再生できませんでした'); break; }
       heardAny = true; Store.addXp(2); Store.saveP(); idx++; await sleep(900);
     }

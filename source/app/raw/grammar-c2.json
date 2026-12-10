@@ -1,14 +1,2851 @@
 [
-{"id":"c2-articles","lv":"C2","title":"冠詞の感覚 (a / the / 無冠詞)","goal":"規則の暗記ではなく、ネイティブが a・the・無冠詞を選ぶときの「頭の中のイメージ」で冠詞を使い分けられるようになる","intro":"冠詞は日本語にないため、上級者でも最後まで迷うところです。ネイティブは規則を思い出して選んでいるのではなく、「聞き手はどれのことか分かるかな?」「形のある 1 つとして見ているかな?」という感覚で瞬時に選んでいます。このレッスンでは、その感覚を言葉にしていきます。","points":[{"h":"a は「たくさんあるうちの 1 つ」","body":"a / an は、同じ種類のものがいくつもある中から「どれでもいい 1 つ」を取り出すイメージです。聞き手はまだ「どれのことか」を知りません。\n・初めて話に出すもの\n・「〜という種類の 1 人 / 1 つ」(職業など)\n・どれでもいいから 1 つ欲しいとき\nつまり a は「あなたはまだ知らないと思うけど」という合図でもあります。","ex":[{"en":"I saw a great movie last night.","ja":"昨日の夜、すごくいい映画を見たんです。(どの映画かは相手はまだ知らない)"},{"en":"My sister is a nurse.","ja":"姉は看護師です。(看護師という人たちの 1 人)"},{"en":"Do you have a pen I could borrow?","ja":"ペンを貸してもらえますか?(どのペンでもいい)"}]},{"h":"the は「どれのことか分かるよね」","body":"the は、話し手と聞き手のあいだで「どれのことか」が 1 つに決まるときに使います。大事なのは物そのものではなく、「相手と共有できているか」です。\n・すでに話に出た\n・その場に 1 つしかない、見れば分かる\n・常識的に 1 つに決まる (the sun, the first, the same)\n・すでに出たものから自然に連想できる (タクシー → the driver)","ex":[{"en":"Could you close the door?","ja":"ドアを閉めてもらえますか?(この部屋のあのドア)"},{"en":"I saw a great movie last night. The ending was a total surprise.","ja":"昨日いい映画を見ました。結末がまったく予想外でした。(その映画の結末)"},{"en":"We took a taxi, and the driver told us about a good ramen place.","ja":"タクシーに乗ったら、運転手さんがおいしいラーメン屋を教えてくれました。"}]},{"h":"無冠詞は「概念・機能」","body":"数えられる名詞なのに冠詞がないときは、形のある「物」ではなく、その「働き・目的」を見ています。\n・go to school = 授業を受けに行く (学校の機能) / go to the school = 学校という建物・場所に行く\n・go to bed = 寝る / sit on the bed = そのベッドに座る\n・by car, by train = 交通「手段」として\n・have breakfast / lunch / dinner = 食事という行為","ex":[{"en":"My kids go to school by bus.","ja":"うちの子たちはバスで通学しています。"},{"en":"I went to the school to talk to my son's teacher.","ja":"息子の先生と話すために学校へ行きました。(建物としての学校)"},{"en":"What time do you usually go to bed?","ja":"ふだん何時に寝ますか?"},{"en":"He's still at work.","ja":"彼はまだ仕事中です。"}]},{"h":"「〜というもの」は無冠詞の複数形が基本","body":"「犬というもの全般」「音楽というもの」のように一般論を言うときは、数えられる名詞なら無冠詞の複数形、数えられない名詞ならそのままの形にします。the をつけると「特定のあの〜」になってしまいます。\n・I like dogs. = 犬が好き\n・I like the dogs. = (あの) 犬たちが好き\n・I like dog. = 犬の肉が好き (輪郭のない「材料」として聞こえる)","ex":[{"en":"Kids grow up so fast.","ja":"子どもって本当にあっという間に大きくなりますね。"},{"en":"Life is short.","ja":"人生は短い。"},{"en":"I love music, but the music at that club was way too loud.","ja":"音楽は大好きですが、あのクラブの音楽はうるさすぎました。"}]},{"h":"迷ったら「相手の頭の中」を想像する","body":"a か the かで迷ったら、聞き手が「どれ?」と聞き返しそうかどうかを考えます。聞き返されそうなら a、聞き返されないなら the です。\n同じ場面でも、話し手の見方によって両方ありえます。I went to a bank. は「とある銀行」、I went to the bank. は「いつもの銀行・銀行という用事」という感覚です。the store, the gym, the doctor なども「自分がふだん行くあそこ」という気持ちで the になります。","ex":[{"en":"I need to stop by the bank on my way home.","ja":"帰りに銀行に寄らないといけません。"},{"en":"Is there a bank around here?","ja":"この辺りに銀行はありますか?(どれでもいいから 1 つ)"},{"en":"You should see a doctor about that cough.","ja":"その咳、お医者さんに診てもらったほうがいいですよ。"}]}],"mistakes":[{"ng":"I like dog.","ok":"I like dogs.","why":"無冠詞の単数形にすると輪郭のない「材料」に聞こえ、「犬の肉が好き」という意味に取られかねません。一般論は複数形にします。"},{"ng":"I went to the bed at eleven.","ok":"I went to bed at eleven.","why":"「寝る」というベッドの機能を言うときは無冠詞です。the をつけると家具としてのベッドのところへ移動した、という意味になります。"},{"ng":"The life is hard.","ok":"Life is hard.","why":"「人生というもの」全般を言うときは無冠詞です。the life は the life of a musician のように限定されるときに使います。"},{"ng":"She is teacher.","ok":"She is a teacher.","why":"職業は「その職業の人たちの 1 人」という感覚なので a が必要です。"}],"drills":[{"t":"mc","q":"(食卓で) Could you pass me ___ salt?","c":["a","the","some of","(何も入れない)"],"a":1,"why":"食卓にある「あの塩」で、どれのことか相手にも分かるので the です。"},{"t":"mc","q":"A: What did you do last night?\nB: I watched ___ movie with my roommate.","c":["the","(何も入れない)","a","some"],"a":2,"why":"相手はどの映画かまだ知らないので、「たくさんある映画のうちの 1 本」として a を使います。"},{"t":"mc","q":"「犬が好きです」(犬という動物全般) として最も自然なのはどれですか?","c":["I like dog.","I like the dog.","I like a dog.","I like dogs."],"a":3,"why":"一般論は無冠詞の複数形です。I like dog. は「犬の肉」、the dog は特定の犬に聞こえます。"},{"t":"fill","q":"We got in a taxi, and ___ driver was really friendly.","a":["the"],"why":"タクシーと言えば運転手が 1 人いると連想できるので、初めて出てきても the になります。"},{"t":"mc","q":"保護者が先生との面談のために学校へ行きます。最も自然なのはどれですか?","c":["I have to go to the school this afternoon.","I have to go to school this afternoon.","I have to go to a school this afternoon.","I have to go to schools this afternoon."],"a":0,"why":"授業を受けるのではなく建物・場所としての学校へ行くので the school です。go to school だと「通学する・授業を受ける」意味になります。"},{"t":"mc","q":"He's in prison. と He's in the prison. の違いとして正しいのはどれですか?","c":["意味は同じで、the があるほうが丁寧","前者は「服役している」、後者は「(面会や仕事などで) その刑務所の建物の中にいる」","前者は「刑務所で働いている」、後者は「服役している」","後者は文法的に誤り"],"a":1,"why":"無冠詞は「機能」(刑務所本来の目的=服役) を、the は「建物・場所」を表します。school や bed と同じ感覚です。"},{"t":"mc","q":"「人生は短いんだから、楽しまなきゃ」として最も自然なのはどれですか?","c":["The life is short, so enjoy it.","A life is short, so enjoy it.","Life is short, so enjoy it.","Lives is short, so enjoy it."],"a":2,"why":"「人生というもの」という概念全般を言うので無冠詞です。"},{"t":"order","ja":"あなたが言っていたホテルの名前は何ですか?","en":"What's the name of the hotel you mentioned?","why":"「あなたが言っていた」で 1 つに決まるので the hotel、そのホテルの名前も 1 つに決まるので the name です。"},{"t":"tr","ja":"私は車で通勤しています。","a":["I go to work by car.","I drive to work.","I commute by car.","I commute to work by car.","I get to work by car."],"why":"交通「手段」としての車は無冠詞で by car、仕事という「機能」も無冠詞で to work です。会話では I drive to work. が最も自然です。"},{"t":"tr","ja":"朝ごはんは食べましたか?","a":["Did you have breakfast?","Have you had breakfast?","Did you eat breakfast?","Have you eaten breakfast?","Have you had breakfast yet?","Did you have breakfast yet?"],"why":"食事という「行為」を言うときの breakfast / lunch / dinner は無冠詞です。a big breakfast のように形容詞がつくと a が現れます。"}]},
-{"id":"c2-prepositions","lv":"C2","title":"前置詞のコアイメージ","goal":"in / on / at / by / for / to / with / over / through の核心のイメージから、熟語や抽象的な使い方まで自分で推測できるようになる","intro":"前置詞を「in = 〜の中に」のように日本語訳で 1 つずつ覚えると、すぐに例外だらけに見えてきます。ネイティブは 1 つの前置詞に 1 つの空間的なイメージを持ち、それを時間や気持ち、人間関係にも当てはめています。核心のイメージさえつかめば、初めて見る表現でも意味の見当がつくようになります。","points":[{"h":"in は「囲まれた中」、on は「接触」、at は「点」","body":"・in: 空間や枠に囲まれている → in the room, in July, in love, in trouble, in a hurry (状態の中にいる)\n・on: 面にくっついている。上でなくてもよい → on the wall, on the ceiling。接触 → 支え・依存 (depend on, rely on)、継続・作動中 (on duty, on sale, on the phone)\n・at: 地図上の 1 点、時刻の 1 点 → at the station, at 7:00。1 点を狙う → look at, laugh at, good at\n乗り物は、中を歩き回れる大きなもの (bus, train, plane) は「床に乗る」感覚で on、乗り込んで座るだけの小さなもの (car, taxi) は in です。","ex":[{"en":"There's a spider on the ceiling.","ja":"天井にクモがいます。"},{"en":"I'm on the train. I'll call you back.","ja":"いま電車の中なので、かけ直します。"},{"en":"Let's meet at the station at six.","ja":"6 時に駅で待ち合わせましょう。"},{"en":"She's in a meeting right now.","ja":"彼女はいま会議中です。"}]},{"h":"to は「到達点」、for は「向かう方向・相手のため」","body":"・to: 矢印が相手や目的地まで届く → go to Osaka, give it to her, talk to him, from 9 to 5\n・for: そちらを向いているが、届いたかどうかは言わない → leave for Osaka (大阪に向けて出発)、a present for you (あなたのため)、look for (求める方向)、for three days (その期間に向けて)\ngive / send / show など「相手に届く」動詞は to、buy / make / cook など「相手のためにしてあげる」動詞は for を取ります。","ex":[{"en":"I sent the file to you this morning.","ja":"今朝、ファイルを送りました。(相手に届く)"},{"en":"I made some soup for you.","ja":"あなたのためにスープを作りました。"},{"en":"She left for the airport an hour ago.","ja":"彼女は 1 時間前に空港へ向かいました。(着いたかは分からない)"}]},{"h":"by は「そば」、with は「一緒に」","body":"・by: すぐそば → sit by the window。そばを通る → 経由・手段 (by car, by email)。「〜のそばまでに」→ 期限 (by Friday)。そばにいる行為者 → 受け身の by\n・with: 一緒にある → with my friends。手に持って一緒に → 道具 (cut it with a knife)。伴っている様子 → with a smile, a girl with long hair\n「〜で」と訳せても、手段・方法は by、手に持つ道具は with です。\nまた by は「その時点までに完了」、until は「その時点までずっと続く」です。","ex":[{"en":"Can you finish it by Friday?","ja":"金曜日までに終わらせられますか?(期限)"},{"en":"I'll be at the office until seven.","ja":"7 時までオフィスにいます。(継続)"},{"en":"He opened the box with a pair of scissors.","ja":"彼はハサミで箱を開けました。"},{"en":"You can pay by credit card.","ja":"クレジットカードで払えます。"}]},{"h":"over は「弧を描いて越える・覆う」、through は「通り抜ける」","body":"・over: 上を越えていく弧のイメージ → jump over the fence。覆う → all over the world。数量を越える → over 100 people。越え終わる → The game is over.、get over a cold。何かをはさんで向き合う → talk over coffee\n・through: トンネルのように中を通って反対側へ出る → walk through the park。最初から最後まで → read through the report。困難を通り抜ける → go through a hard time。〜を経由して → I got the job through a friend.","ex":[{"en":"Let's talk about it over lunch.","ja":"お昼を食べながら話しましょう。"},{"en":"It took me a month to get over the jet lag.","ja":"時差ぼけが治るのに 1 か月かかりました。"},{"en":"We drove through a long tunnel.","ja":"長いトンネルを車で通り抜けました。"},{"en":"She's going through a lot right now.","ja":"彼女はいま、いろいろと大変な時期なんです。"}]},{"h":"イメージで選ぶと意味の違いが見えてくる","body":"同じ動詞でも、前置詞のイメージが意味を変えます。\n・throw the ball to him (彼に届くように投げる) / throw the ball at him (彼を的として投げつける)\n・shout to him (聞こえるように呼びかける) / shout at him (怒鳴りつける)\n・arrive in Tokyo (広がりのある場所の中に) / arrive at the hotel (地点に)\n・be made of wood (材料が見て分かる) / be made from grapes (元の形から離れて変化している)","ex":[{"en":"Don't shout at me. I'm doing my best.","ja":"怒鳴らないでください。精いっぱいやっているんです。"},{"en":"I shouted to him from across the street.","ja":"通りの向こうから彼に大声で呼びかけました。"},{"en":"Wine is made from grapes.","ja":"ワインはブドウから作られます。"}]}],"mistakes":[{"ng":"I'll finish the report until Friday.","ok":"I'll finish the report by Friday.","why":"until は「その時までずっと続く」、by は「その時までに完了する」です。finish のような完了の動詞には by を使います。"},{"ng":"Please cut it by a knife.","ok":"Please cut it with a knife.","why":"手に持って使う道具は「一緒に」の with です。by は by car / by email のような手段・方法に使います。"},{"ng":"She got married with a doctor.","ok":"She got married to a doctor.","why":"結婚は相手に「到達して結びつく」イメージなので to です。動詞 marry なら前置詞なしで She married a doctor. と言います。"},{"ng":"I bought a present to my mother.","ok":"I bought a present for my mother.","why":"buy は「相手のためにしてあげる」動詞なので for を取ります。give や send なら to です。"}],"drills":[{"t":"mc","q":"There's a nice painting ___ the wall.","c":["in","at","on","over"],"a":2,"why":"壁の面に「接触」しているので on です。on は上でなくても、くっついていれば使えます。"},{"t":"mc","q":"Let's meet ___ the station ___ six.","c":["at / at","in / on","on / at","at / in"],"a":0,"why":"待ち合わせ場所は地図上の「点」、時刻も時間の「点」なので、どちらも at です。"},{"t":"mc","q":"Please submit your report ___ Friday. (締め切りは金曜日)","c":["until","by","in","for"],"a":1,"why":"「その時までに完了」は by です。until は「その時までずっと続ける」という意味になります。"},{"t":"fill","q":"She signed the contract ___ a fountain pen.","a":["with","using"],"why":"手に持って使う道具なので with です。"},{"t":"mc","q":"怒った彼は、私をめがけて本を投げつけました。最も適切なのはどれですか?","c":["He threw a book to me.","He threw a book for me.","He threw a book on me.","He threw a book at me."],"a":3,"why":"at は「点を狙う」イメージなので、的として投げつけるときは at です。to me は受け取れるように投げ渡す感じになります。"},{"t":"mc","q":"We discussed the idea ___ coffee. (コーヒーを飲みながら)","c":["over","through","by","at"],"a":0,"why":"コーヒーをはさんで向かい合うイメージで over を使います。over lunch, over a drink も同じです。"},{"t":"mc","q":"I found my apartment ___ a friend of mine. (友人の紹介で)","c":["by","over","through","to"],"a":2,"why":"「〜を通り抜けて目的に達する」through は、人や組織を経由する意味に広がります。"},{"t":"order","ja":"私たちは、あなたの助けのおかげでその危機を乗り越えました。","en":"We got through the crisis with your help.","why":"get through は困難を「通り抜ける」、with your help は「あなたの助けと一緒に」というイメージです。"},{"t":"tr","ja":"金曜日までにお返事します。","a":["I'll get back to you by Friday.","I will get back to you by Friday.","I'll reply by Friday.","I'll let you know by Friday.","I'll give you an answer by Friday.","I'll respond by Friday.","I'll answer by Friday.","I'll get back to you by Friday at the latest."],"why":"期限は by です。until Friday にすると「金曜日までずっと返事をし続ける」という奇妙な意味になります。"},{"t":"tr","ja":"彼は私の姉と結婚しています。","a":["He's married to my sister.","He is married to my sister.","He's married to my older sister.","He is married to my older sister.","He's married to my big sister."],"why":"be married の相手は「結びつく到達点」の to で表します。with は使いません。"}]},
-{"id":"c2-aspect","lv":"C2","title":"時制とアスペクトの感覚","goal":"進行形の「一時的・途中」、完了形の「今とのつながり」という感覚をつかみ、I'm loving it や I was wondering のような表現の気持ちが分かるようになる","intro":"「現在進行形は今していること、現在完了形は継続・経験・完了」という説明だけでは、ネイティブが実際に使う I'm loving it. や I was wondering if ... は説明できません。時制とアスペクトは、出来事そのものではなく「話し手がその出来事をどう見ているか」を表します。このレッスンでは、その見方の違いを感じ取れるようにします。","points":[{"h":"進行形は「一時的・途中」","body":"進行形の核心は「始まりと終わりがあって、いまその途中にいる」です。そこから次のようなニュアンスが生まれます。\n・一時的: I live in Tokyo. (ずっと住んでいる) / I'm living in Tokyo. (今のところは)\n・いつもと違う一時的なふるまい: He's being rude. (今日に限って失礼)\n・変化の途中: It's getting cold.\n・生き生きした「今まさに」: 状態動詞の love や like も、今この瞬間に味わっている気持ちを強調するなら進行形にできます (I'm loving this weather.)。","ex":[{"en":"I'm staying with my parents until I find a place.","ja":"部屋が見つかるまで、実家にいさせてもらっています。"},{"en":"You're being awfully quiet today. Is everything okay?","ja":"今日はやけに静かだね。大丈夫?"},{"en":"I'm loving this new job so far.","ja":"今のところ、新しい仕事がすごく楽しいです。"}]},{"h":"完了形は「今とのつながり」","body":"過去形は「過去のある時点の出来事」として今と切り離して見ます。現在完了形は、過去の出来事を「今の状況に関係があること」として見ます。\n・I lost my keys. = なくした (過去の出来事の報告。今は見つかったかもしれない)\n・I've lost my keys. = なくして、今もない (だから困っている)\nそのため yesterday や last year のような「切り離された過去」を示す語とは一緒に使えません。\nなお、アメリカ英語の会話では just / already / yet と一緒でも過去形をよく使います (Did you eat yet?)。","ex":[{"en":"I've already seen that movie, so let's watch something else.","ja":"その映画はもう見たので、別のを見ましょう。"},{"en":"She's gone to the store. She'll be back in ten minutes.","ja":"彼女は買い物に出ています。10 分で戻ります。(今ここにいない)"},{"en":"Have you ever been to Okinawa?","ja":"沖縄に行ったことはありますか?(今までの人生で)"}]},{"h":"完了進行形は「ずっと〜していて、今もその余韻がある」","body":"have been -ing は「今とのつながり」と「途中・一時的」を合わせた形です。過去から今まで続いてきた活動を、まだ生々しいものとして伝えます。\n・I've been waiting for an hour. (待たされている気持ちがこもる)\n・I've been meaning to call you. (ずっと電話しようと思っていた、でもまだできていなかった)\n・I've been thinking. (最近ずっと考えていたんだけど、と切り出す)\n結果より「費やしてきた時間や活動そのもの」に光が当たります。","ex":[{"en":"I've been meaning to try that new Thai place.","ja":"あの新しいタイ料理屋、ずっと行ってみようと思っていたんです。"},{"en":"Sorry about the mess. I've been cleaning out the closet.","ja":"散らかっていてごめんなさい。クローゼットを片づけていたところなんです。"},{"en":"How long have you been learning English?","ja":"英語はどのくらい勉強しているんですか?"}]},{"h":"過去形・進行形は「距離」を作る","body":"時制は時間だけでなく「心理的な距離」も表します。今の気持ちを過去形にすると、現実から 1 歩引いた控えめな言い方になります。さらに進行形にすると「まだ決めていない、途中の気持ち」になり、押しつけがましさが消えます。\n・I wonder if you can help me. → I was wondering if you could help me.\n・I hope you can come. → I was hoping you could come.\n・I want to ask you something. → I wanted to ask you something.\nどれも今の気持ちの話で、過去の話ではありません。","ex":[{"en":"I was wondering if you had a minute to talk.","ja":"少しお話しする時間はありますでしょうか。"},{"en":"I was hoping you could give me some advice.","ja":"アドバイスをいただけたらと思っていたのですが。"},{"en":"Did you want cream with that?","ja":"クリームはおつけしますか?(店員の丁寧な言い方)"}]}],"mistakes":[{"ng":"I have seen him yesterday.","ok":"I saw him yesterday.","why":"yesterday は今と切り離された過去の時点を示すので、今とのつながりを表す現在完了形とは一緒に使えません。"},{"ng":"I'm living in Tokyo for ten years.","ok":"I've lived in Tokyo for ten years.","why":"過去から今まで続いていることは現在完了形 (または I've been living) で表します。現在進行形は「今のところ一時的に」という意味です。"},{"ng":"I'm knowing him well.","ok":"I know him well.","why":"know は「途中」のない状態なので進行形にしません。進行形にできる状態動詞は、love や think など一時的な気持ち・活動として見られるものに限られます。"},{"ng":"How long are you in Japan?","ok":"How long have you been in Japan?","why":"これまでの滞在期間を聞くなら現在完了形です。How long are you in Japan (for)? は「いつまで日本にいる予定ですか」という未来の質問に聞こえます。"}],"drills":[{"t":"mc","q":"I ___ him since high school.","c":["know","am knowing","knew","have known"],"a":3,"why":"高校時代から今まで続く関係なので現在完了形です。know は状態動詞なので進行形にはしません。"},{"t":"mc","q":"A: Where's Emma?\nB: She's ___ to the store. She'll be back soon.","c":["been","gone","went","go"],"a":1,"why":"has gone は「行って、今ここにいない」、has been は「行って戻ってきた (経験)」です。She's の後ろに went や go は置けません。"},{"t":"mc","q":"You're being very quiet today. のニュアンスとして最も近いのはどれですか?","c":["いつもと違って、今日は静かだ","あなたは物静かな性格だ","あなたはこれから静かになるだろう","静かにしなさい"],"a":0,"why":"be 動詞の進行形は「一時的なふるまい」を表します。性格を言う You're very quiet. とは違います。"},{"t":"fill","q":"Sorry I'm late. How long have you been ___ (wait)?","a":["waiting"],"why":"過去から今まで続いている活動なので have been -ing の形にします。待たせた時間に焦点が当たります。"},{"t":"mc","q":"I ___ with a friend for now, but I'm looking for my own place.","c":["stay","have stayed","'m staying","stayed"],"a":2,"why":"for now (今のところ) が示すように一時的な状況なので、現在進行形が自然です。"},{"t":"mc","q":"I was wondering if you had a minute. の was について正しい説明はどれですか?","c":["さっきまで考えていたが、今はもう考えていないことを表す","過去の習慣を表す","相手が過去に時間があったかを尋ねている","過去の話ではなく、今の依頼を控えめにするための過去形である"],"a":3,"why":"過去形は現実からの「距離」を作り、依頼を控えめにします。今の気持ちを表しています。"},{"t":"mc","q":"友人が新しいドラマについて I'm loving it! と言いました。I love it. と比べたニュアンスはどれですか?","c":["文法的な誤りで、意味は同じ","今まさに夢中で楽しんでいる最中だという生き生きした気持ち","以前は好きだったが今は違う","これから好きになるつもりだ"],"a":1,"why":"状態動詞をあえて進行形にすると、「今この時期、味わっている最中」という臨場感が出ます。"},{"t":"order","ja":"ずっとあなたに聞こうと思っていたことがあるんです。","en":"I've been meaning to ask you something.","why":"I've been meaning to ... は「ずっと〜しようと思っていた (がまだできていなかった)」という定番表現です。"},{"t":"tr","ja":"ここに住んで 5 年になります。","a":["I've lived here for five years.","I've been living here for five years.","I have lived here for five years.","I have been living here for five years.","I've lived here for 5 years.","I've been living here for 5 years.","It's been five years since I moved here."],"why":"5 年前から今まで続いているので現在完了形か現在完了進行形にします。I live here for five years. とは言えません。"},{"t":"tr","ja":"ずっとあなたに連絡しようと思っていたんです。","a":["I've been meaning to contact you.","I've been meaning to get in touch with you.","I've been meaning to reach out to you.","I have been meaning to contact you.","I've been meaning to call you.","I've been meaning to get in touch.","I have been meaning to get in touch with you.","I've been meaning to reach out."],"why":"「しようと思いながら今までできていなかった」という気持ちは I've been meaning to ... がぴったりです。"}]},
-{"id":"c2-politeness","lv":"C2","title":"丁寧さの階段","goal":"命令形から I was wondering if you could ... まで、相手と場面に合った丁寧さの段を選べるようになる","intro":"英語には敬語がないと言われますが、丁寧さの度合いははっきり存在します。仕組みは「相手との距離を置くほど丁寧」です。過去形・進行形・仮定法・疑問形を重ねて、依頼を現実から遠ざけ、相手に断る余地を残します。ただし丁寧すぎると、よそよそしさや皮肉に聞こえることもあるので、段の選び方が大切です。","points":[{"h":"丁寧さは「距離」で作る","body":"同じ依頼でも、下へ行くほど距離が大きく、丁寧になります。\n1. Open the window. (命令)\n2. Can you open the window? (できる?と気軽に聞く)\n3. Could you open the window? (仮定の形で 1 歩引く)\n4. Would you mind opening the window? (相手の気持ちを尋ねる)\n5. I was wondering if you could open the window. (過去形 + 進行形 + 仮定で最大限ぼかす)\n基本は「頼みごとが重いほど、相手が遠いほど、段を上げる」です。塩を取ってもらう程度なら 2 か 3、休日出勤を頼むなら 5 が合います。","ex":[{"en":"Can you grab me a napkin?","ja":"ナプキン取ってくれる?"},{"en":"Could you send me the file when you get a chance?","ja":"お手すきのときにファイルを送っていただけますか?"},{"en":"I was wondering if you could cover my shift on Saturday.","ja":"土曜日のシフトを代わっていただけないかと思いまして。"}]},{"h":"please をつけても命令は命令","body":"日本語の「〜してください」の感覚で Please + 命令形を使うと、指示や命令に聞こえることがあります。please は丁寧さを足しますが、命令形そのものは「断る余地のない形」だからです。\n・Please sit down. → 指示。丁寧に勧めるなら Please have a seat. / Why don't you have a seat?\n・Please send me the data. → 上司から部下への指示のよう。Could you send me the data? のほうが安全\n一方、相手の得になること (Please help yourself. / Have a great weekend.) は命令形で言うほうが温かく聞こえます。","ex":[{"en":"Please have a seat. The doctor will be right with you.","ja":"どうぞおかけください。先生はすぐに参ります。"},{"en":"Could you take a look at this when you have a moment?","ja":"お時間のあるときに、これを見ていただけますか?"},{"en":"Help yourself to some coffee.","ja":"コーヒーをご自由にどうぞ。"}]},{"h":"断る・反対するときはクッションを置く","body":"No. や I can't. だけでは突き放した印象になります。ネイティブは次のような型でやわらげます。\n・前置き: I'm afraid ... / Unfortunately, ... / I'd love to, but ...\n・ぼかし: I'm not sure that's a good idea. / That might be a little difficult.\n・should の代わりに: You might want to ... / It might be a good idea to ...\nhad better は「そうしないとまずいことになる」という警告の響きがあるので、目上の人や初対面の相手への助言には向きません。","ex":[{"en":"I'd love to, but I already have plans that night.","ja":"ぜひ行きたいのですが、その夜はもう予定がありまして。"},{"en":"I'm afraid we're fully booked this weekend.","ja":"申し訳ありませんが、今週末は満席でございます。"},{"en":"You might want to double-check those numbers.","ja":"その数字、もう一度確認されたほうがいいかもしれません。"}]},{"h":"丁寧すぎると皮肉・よそよそしさになる","body":"丁寧さは「距離」なので、親しい相手に使いすぎると「距離を置かれた」と感じさせます。小さな頼みごとに最上段の表現を使ったり、明らかにいら立っている場面でばか丁寧に言ったりすると、皮肉になります。\n・(親友に) Would you be so kind as to pass the salt? → 冗談か、怒っているかのどちらか\n・Could you possibly lower your voice? → 口調によっては「いいかげん静かにして」\n・店での注文に I was wondering if ... は大げさ。Can I get ...? / I'll have ... で十分丁寧です。","ex":[{"en":"Can I get a medium latte, please?","ja":"ラテの M サイズをお願いします。"},{"en":"Would it kill you to say thank you once in a while?","ja":"たまにはありがとうくらい言えないの?(皮肉)"},{"en":"If it's not too much trouble, could you maybe do the dishes for once?","ja":"もしお手数でなければ、たまには皿洗いをしていただけます?(皮肉)"}]}],"mistakes":[{"ng":"Please sit down.","ok":"Please have a seat.","why":"来客に Please sit down. と言うと、先生が生徒に指示しているように聞こえることがあります。勧めるときは have a seat が自然です。"},{"ng":"I want you to check this document.","ok":"Could you take a look at this document?","why":"I want you to ... は自分の要求をそのまま突きつける形で、上司から部下への指示のように聞こえます。依頼は疑問形にして相手に選択の余地を残します。"},{"ng":"You had better see a doctor.","ok":"You should probably see a doctor.","why":"had better は「そうしないと困ったことになるよ」という警告の響きがあります。助言には should や might want to を使います。"},{"ng":"Who are you?","ok":"May I ask who's calling?","why":"Who are you? は「あんた誰?」と問い詰めるように聞こえます。電話では May I ask who's calling?、対面では Sorry, I didn't catch your name. などと言います。"}],"drills":[{"t":"mc","q":"次のうち、最も丁寧で控えめな依頼はどれですか?","c":["Can you help me with this?","Help me with this, please.","I was wondering if you could help me with this.","Will you help me with this?"],"a":2,"why":"過去形・進行形・仮定の could を重ねて、依頼を現実から最も遠ざけています。"},{"t":"mc","q":"カフェのカウンターで注文します。最も自然なのはどれですか?","c":["Can I get a small coffee, please?","Give me a small coffee.","I want a small coffee.","I was wondering if it might be possible to have a small coffee."],"a":0,"why":"注文は軽い依頼なので Can I get ...? がちょうどよい丁寧さです。最上段の表現は大げさ、命令形や I want は横柄に聞こえます。"},{"t":"mc","q":"A: Would you mind if I sat here?\nB: ___ (どうぞ、と伝えたい)","c":["Yes, I would.","Yes, please.","No, you can't.","Not at all. Go ahead."],"a":3,"why":"mind は「気にする」なので、「気にしません」= Not at all. が承諾の返事になります。Yes は「気にします」の意味になってしまいます。"},{"t":"fill","q":"Would you mind ___ (turn) the music down a little?","a":["turning"],"why":"mind の後ろは動名詞です。「〜することを気にしますか」と相手の気持ちを尋ねる、丁寧な依頼になります。"},{"t":"mc","q":"上司からの飲み会の誘いを、感じよく断ります。最も適切なのはどれですか?","c":["No, I can't go.","I'd love to, but I'm afraid I already have plans.","I don't want to go tonight.","It is impossible for me."],"a":1,"why":"まず行きたい気持ちを伝え、I'm afraid でクッションを置いてから理由を言うのが定番の断り方です。"},{"t":"mc","q":"親しい同僚に、明日の資料を 1 部コピーしてほしいと頼みます。丁寧さがちょうどよいのはどれですか?","c":["Copy this for me.","I would be eternally grateful if you would be so kind as to copy this.","Could you make a copy of this for me?","You had better copy this for me."],"a":2,"why":"小さな頼みごとには Could you ...? で十分です。丁寧すぎる表現は冗談か皮肉に聞こえ、had better は脅しのように響きます。"},{"t":"mc","q":"貸した本をなかなか返してくれない親友に、本の持ち主が Would you be so kind as to return my book sometime this century? と言いました。真意はどれですか?","c":["心からていねいにお願いしている","今世紀中ならいつでもよいと言っている","本をプレゼントすると言っている","わざと大げさに丁寧にして、皮肉まじりに催促している"],"a":3,"why":"親しい相手への過剰な丁寧さと this century という誇張が、いら立ちをユーモアで包んだ皮肉になっています。"},{"t":"order","ja":"車で送っていただけないかと思いまして。","en":"I was wondering if you could give me a ride.","why":"I was wondering if you could ... は最も控えめな依頼の型です。give someone a ride は「車で送る」です。"},{"t":"tr","ja":"窓を開けていただけませんか?","a":["Could you open the window?","Could you open the window, please?","Could you please open the window?","Would you mind opening the window?","Would you open the window?","Can you open the window, please?","Could you open the window for me?","Would you mind opening the window, please?"],"why":"丁寧な依頼は Could you ...? や Would you mind -ing? が基本です。Please open the window. は指示に聞こえることがあります。"},{"t":"tr","ja":"申し訳ありませんが、明日は伺えません。","a":["I'm afraid I can't make it tomorrow.","I'm afraid I can't come tomorrow.","I'm sorry, but I can't make it tomorrow.","I'm sorry, but I can't come tomorrow.","Unfortunately, I can't make it tomorrow.","I'm afraid I won't be able to make it tomorrow.","I'm sorry, but I won't be able to make it tomorrow.","Unfortunately, I can't come tomorrow.","Unfortunately, I won't be able to make it tomorrow.","I'm afraid I won't be able to come tomorrow."],"why":"断るときは I'm afraid や Unfortunately などのクッションを置きます。make it は「都合をつけて行く」という自然な言い方です。"}]},
-{"id":"c2-countability","lv":"C2","title":"可算・不可算の感覚","goal":"名詞を「輪郭のある 1 つ」と見るか「輪郭のない素材・概念」と見るかという感覚で、a の有無や複数形を使い分けられるようになる","intro":"英語の名詞は、辞書で「可算」「不可算」と決まっているというより、話し手がそれを「形のはっきりした 1 つ」と見ているか、「切り分けられない素材や概念」と見ているかで形が変わります。同じ chicken でも見方しだいで意味が変わるのはそのためです。あわせて、日本人が数えてしまいがちな advice や information などの語も整理します。","points":[{"h":"輪郭があれば可算、なければ不可算","body":"a をつけたり複数形にしたりできるのは、「ここからここまでが 1 つ」という輪郭が見えるときです。輪郭が消えて素材・材料になると不可算になります。\n・a chicken = ニワトリ 1 羽 / chicken = 鶏肉\n・a cake = ホールケーキ 1 個 / cake = 切り分けられたケーキ (some cake)\n・an egg = 卵 1 個 / egg = シャツについた卵のよごれなど\nだから I ate a chicken. は「1 羽まるごと食べた」、I like dog. は「犬の肉が好き」に聞こえてしまいます。","ex":[{"en":"We had chicken for dinner last night.","ja":"昨日の夕食は鶏肉でした。"},{"en":"My grandparents keep a few chickens in their backyard.","ja":"祖父母は裏庭でニワトリを数羽飼っています。"},{"en":"Would you like some cake?","ja":"ケーキはいかがですか?"}]},{"h":"同じ語でも a がつくと意味が変わる","body":"抽象的な語も、a がつくと「具体的な 1 回・1 つ」になります。\n・experience = 経験 (積み重ねた蓄積) / an experience = 1 回の体験\n・paper = 紙 / a paper = 論文、新聞、レポート\n・room = 空間、余地 / a room = 部屋\n・time = 時間 / a time = ある時期、1 回 (have a good time)\n・work = 仕事 / a work = 作品\n・glass = ガラス / a glass = コップ","ex":[{"en":"Do you have any experience in sales?","ja":"営業の経験はありますか?"},{"en":"Seeing the northern lights was an unforgettable experience.","ja":"オーロラを見たのは忘れられない体験でした。"},{"en":"Is there room for one more in your car?","ja":"あなたの車にもう 1 人乗れる余裕はありますか?"},{"en":"She's writing a paper on sleep and memory.","ja":"彼女は睡眠と記憶についての論文を書いています。"}]},{"h":"日本人が数えてしまう不可算名詞","body":"次の語は、英語では「まとまり・かたまり」として見るので、a もつかず複数形にもなりません。\nadvice (助言), information (情報), furniture (家具), equipment (機器), luggage / baggage (荷物), homework (宿題), research (研究), feedback (意見・感想), news (知らせ), evidence (証拠), software, traffic\n・量を言う: some / a lot of / a little / much\n・数えたいとき: a piece of advice, two pieces of furniture, a piece of information\n・別の可算名詞を使う: a suggestion / a tip (助言)、a suitcase / a bag (荷物)、an assignment (宿題)、a study (研究)","ex":[{"en":"Can I give you some advice?","ja":"少しアドバイスしてもいいですか?"},{"en":"We need more information before we decide.","ja":"決める前に、もっと情報が必要です。"},{"en":"How much luggage are you bringing?","ja":"荷物はどのくらい持っていきますか?"},{"en":"Thanks for the feedback. It was really helpful.","ja":"ご意見ありがとうございます。とても参考になりました。"}]},{"h":"不可算名詞を数えるとき","body":"ふだん不可算の語も、次の場合は可算になります。\n・1 杯・1 つの注文: a coffee, two beers (カフェやバーでの注文)\n・種類: a great wine, French cheeses\n・形容詞がついて「ある種の〜」になる: a deep knowledge of history, a good education\n反対に、可算・不可算で使う語が変わるものにも注意します。\n・many / few / fewer + 可算、much / little / less + 不可算\n・a number of + 可算、an amount of + 不可算","ex":[{"en":"Can I get two coffees to go?","ja":"コーヒーを 2 つ、持ち帰りでお願いします。"},{"en":"She has a good knowledge of Japanese history.","ja":"彼女は日本史にかなり詳しいです。"},{"en":"I'm trying to eat less sugar and fewer snacks.","ja":"砂糖とおやつを減らそうとしています。"}]}],"mistakes":[{"ng":"Thank you for many informations.","ok":"Thank you for all the information.","why":"information は不可算名詞なので複数形にならず、many も使えません。a lot of information や all the information と言います。"},{"ng":"He gave me a good advice.","ok":"He gave me some good advice.","why":"advice は不可算なので a はつきません。1 つと言いたいときは a piece of advice か a good tip を使います。"},{"ng":"I have many homeworks today.","ok":"I have a lot of homework today.","why":"homework は不可算名詞です。数えたいときは assignments を使います。"},{"ng":"I ate a chicken for lunch.","ok":"I had chicken for lunch.","why":"a chicken は「ニワトリ 1 羽まるごと」です。食材としての鶏肉は輪郭がないので無冠詞にします。"}],"drills":[{"t":"mc","q":"Can I give you ___?","c":["an advice","some advices","some advice","advices"],"a":2,"why":"advice は不可算名詞なので、a も複数形の -s もつきません。"},{"t":"mc","q":"We need to buy some new ___ for the living room.","c":["furniture","furnitures","a furniture","furniture's"],"a":0,"why":"furniture は机や椅子などをまとめた不可算名詞です。"},{"t":"mc","q":"「夕食に鶏肉を食べました」として自然なのはどれですか?","c":["I had a chicken for dinner.","I had chickens for dinner.","I had the chickens for dinner.","I had chicken for dinner."],"a":3,"why":"食材としての鶏肉は輪郭のない不可算です。a chicken は 1 羽まるごとを意味します。"},{"t":"fill","q":"How ___ luggage do you have?","a":["much"],"why":"luggage は不可算名詞なので、量を尋ねるときは How much を使います。"},{"t":"mc","q":"Is there ___ for my suitcase in the trunk?","c":["a room","room","rooms","the rooms"],"a":1,"why":"無冠詞の room は「空間・余地」です。a room にすると「部屋」になります。"},{"t":"mc","q":"Living abroad for a year was ___ I'll never forget.","c":["experience","experiences","an experience","the experiences"],"a":2,"why":"「1 つの具体的な体験」なので an experience です。無冠詞の experience は積み重ねた「経験」を表します。"},{"t":"mc","q":"次のうち、「彼女は気候変動についての論文を発表した」の意味になるのはどれですか?","c":["She published paper on climate change.","She published a paper on climate change.","She published some paper on climate change.","She published much paper on climate change."],"a":1,"why":"a paper で「論文」です。無冠詞や some paper では素材としての「紙」になってしまいます。"},{"t":"order","ja":"いろいろとご意見をいただき、ありがとうございます。","en":"Thanks for all the feedback you gave me.","why":"feedback は不可算名詞なので、たくさんあっても複数形にせず all the feedback と言います。"},{"t":"tr","ja":"宿題がたくさんあります。","a":["I have a lot of homework.","I have lots of homework.","I've got a lot of homework.","I have so much homework.","I have a ton of homework.","I've got lots of homework."],"why":"homework は不可算名詞です。many homeworks とは言わず、a lot of や so much を使います。"},{"t":"tr","ja":"一つアドバイスをしてもいいですか?","a":["Can I give you some advice?","Can I give you a piece of advice?","May I give you some advice?","Could I give you a piece of advice?","Can I offer you some advice?","May I give you a piece of advice?","Could I give you some advice?"],"why":"advice は不可算なので an advice とは言えません。「一つ」は a piece of advice か some advice で表します。"}]},
-{"id":"c2-natural-english","lv":"C2","title":"正しいけれど不自然な英語を卒業する","goal":"日本人がやりがちな「文法的には正しいが不自然な英語」に気づき、ネイティブが実際に使う言い方に置き換えられるようになる","intro":"文法的に正しい英語が、いつも自然な英語とは限りません。日本語をそのまま英語に置き換えたり、学校で習った定型文に頼りすぎたりすると、意味は通じても「教科書のよう」「少し変」という印象になります。ここでは、上級者でも残りやすい代表的なくせを取り上げ、自然な言い方に直していきます。","points":[{"h":"I think を連発しない","body":"日本語の「〜と思います」を全部 I think that ... にすると、単調で自信がなさそうに聞こえます。会話では that は省くのがふつうで、確信の度合いや気持ちに合わせて言い方を変えます。\n・軽い推測: I guess ... / I suppose ...\n・感覚: I feel like ... / It seems like ...\n・確信: I'm pretty sure ... / I bet ...\n・意見: I'd say ... / If you ask me, ...\n・事実や感想はそのまま言い切る: It was great. (I think it was great. と言う必要はない)","ex":[{"en":"I feel like we've met somewhere before.","ja":"どこかでお会いしたことがある気がします。"},{"en":"I'm pretty sure the store closes at nine.","ja":"その店は確か 9 時に閉まるはずです。"},{"en":"I'd say it takes about twenty minutes on foot.","ja":"歩いて 20 分くらいですかね。"}]},{"h":"very に頼らず、強い語を選ぶ","body":"very + 形容詞を何度もくり返すと幼い印象になります。ネイティブは、もともと意味の強い形容詞を選んだり、強調の語を使い分けたりします。\n・very tired → exhausted / very hungry → starving / very cold → freezing\n・very good → great, amazing / very bad → awful, terrible / very big → huge\n・会話の強調は really, so, pretty, super が中心\n意味の強い形容詞には very ではなく absolutely や totally を合わせます (absolutely freezing)。","ex":[{"en":"I'm starving. Let's grab something to eat.","ja":"お腹ぺこぺこです。何か食べに行きましょう。"},{"en":"It's absolutely freezing outside.","ja":"外は凍えるほど寒いですよ。"},{"en":"That was a really good movie.","ja":"あれは本当にいい映画でした。"}]},{"h":"教科書の定型文をアップデートする","body":"・How are you? ― I'm fine, thank you. And you? → 間違いではありませんが、型どおりで冷たく聞こえることも。Good, thanks. How about you? / Pretty good. / Not bad. などが自然です。\n・How do you think? → What do you think? (how は「方法」を尋ねるので、「どうやって考えるの?」になります)\n・play with friends → 大人は hang out with friends。play は子どもの遊びやスポーツ・ゲームに使います。\n・My hobby is ... → I'm into ... / I like ... のほうが会話らしい言い方です。\n・Please teach me your address. → Could you tell me your address? (teach は知識や技能を教えるとき)","ex":[{"en":"I hung out with some friends from college last night.","ja":"昨日の夜は大学時代の友達と遊びました。"},{"en":"What do you think of the new logo?","ja":"新しいロゴ、どう思いますか?"},{"en":"I'm really into hiking these days.","ja":"最近ハイキングにはまっています。"}]},{"h":"和製英語・意味のずれに注意する","body":"カタカナ語は、英語では意味が違うことがよくあります。\n・「チャレンジする」→ try。challenge は「(人に) 挑む、異議を唱える」。名詞の a challenge は「難題」\n・「クレーム」→ complaint / complain。claim は「主張する、請求する」\n・「マンション」→ apartment / condo。mansion は「大豪邸」\n・「テンションが高い」→ excited / hyper。tension は「緊張、張りつめた空気」\n・「ナイーブ」→ sensitive。naive は「世間知らず、考えが甘い」\n・「スマート」→ slim。smart は「頭がいい」","ex":[{"en":"I want to try something new this year.","ja":"今年は何か新しいことに挑戦したいです。"},{"en":"A customer complained about the noise.","ja":"お客さんから騒音についてクレームがありました。"},{"en":"We live in a small apartment near the station.","ja":"駅の近くの小さなマンションに住んでいます。"}]},{"h":"日本語の発想をそのまま訳さない","body":"日本語の決まり文句には、英語では別の発想で言うものがあります。\n・「頑張って!」→ Good luck! / You've got this! (Do your best! は「せいぜい頑張りなさい」と上から聞こえることがある)\n・「約束がある」→ I have plans. (promise は誓いの意味)\n・「お疲れさまです」→ 決まった訳はなく、See you tomorrow. / Good work today. / Thanks for your help. など場面で言い分ける\n・「よろしくお願いします」→ Nice to meet you. / Thanks in advance. / I look forward to working with you.","ex":[{"en":"Good luck on your interview tomorrow!","ja":"明日の面接、頑張ってね。"},{"en":"Sorry, I already have plans on Friday.","ja":"ごめんなさい、金曜日はもう約束があるんです。"},{"en":"I'm looking forward to working with you.","ja":"これからよろしくお願いします。(仕事相手に)"}]}],"mistakes":[{"ng":"How do you think about this plan?","ok":"What do you think about this plan?","why":"how は「方法」を尋ねるので、「どうやって考えるのか」という意味になってしまいます。意見の中身を尋ねるのは what です。"},{"ng":"I played with my friends in Shibuya on Saturday.","ok":"I hung out with my friends in Shibuya on Saturday.","why":"大人が play with friends と言うと、子どものようにおもちゃなどで遊んだように聞こえます。大人の「遊ぶ」は hang out です。"},{"ng":"I live in a mansion in Yokohama.","ok":"I live in an apartment in Yokohama.","why":"英語の mansion は何十部屋もあるような大豪邸のことです。集合住宅の一室は apartment、分譲なら condo と言います。"},{"ng":"I want to challenge the marathon next year.","ok":"I want to try running a marathon next year.","why":"動詞の challenge は「人に勝負を挑む」「(考えなどに) 異議を唱える」という意味で、「物事に挑戦する」の意味では使いません。「挑戦する」は try や take on です。"}],"drills":[{"t":"mc","q":"同僚に Hey, how's it going? と声をかけられました。最も自然な返事はどれですか?","c":["I'm fine, thank you. And you?","Pretty good. How about you?","Yes, it is going.","I am going to the office."],"a":1,"why":"How's it going? は「元気?」という軽いあいさつです。Pretty good. などと軽く返して、相手にも聞き返すのが自然です。"},{"t":"mc","q":"大人が「週末は友達と遊びました」と言うとき、最も自然なのはどれですか?","c":["I played with my friends over the weekend.","I enjoyed playing with my friends over the weekend.","I hung out with some friends over the weekend.","I did play with friends over the weekend."],"a":2,"why":"大人が友達と時間を過ごすことは hang out with と言います。play with は子どもの遊びを連想させます。"},{"t":"mc","q":"I live in a mansion. と聞いたネイティブは、ふつうどう受け取りますか?","c":["プールや広い庭がありそうな大豪邸に住んでいる","鉄筋コンクリートの集合住宅に住んでいる","社宅に住んでいる","ホテルに長期滞在している"],"a":0,"why":"英語の mansion は大金持ちの住む大邸宅のことです。日本語の「マンション」は apartment や condo に当たります。"},{"t":"fill","q":"A: Are you hungry?\nB: Hungry? I'm ___! I haven't eaten anything all day. (very hungry を 1 語で)","a":["starving","famished","ravenous","starved"],"why":"very hungry を何度も使う代わりに、意味の強い形容詞 starving を使うと自然で生き生きした言い方になります。"},{"t":"mc","q":"「店にクレームをつけました」として正しいのはどれですか?","c":["I claimed to the store.","I made a claim at the store.","I said a claim to the store.","I complained to the store."],"a":3,"why":"「苦情を言う」は complain です。claim は「主張する」「(保険金などを) 請求する」という意味です。"},{"t":"mc","q":"「新しいことに挑戦したい」として最も自然なのはどれですか?","c":["I want to challenge new things.","I want to try new things.","I want to challenge to new things.","I want to do a challenge of new things."],"a":1,"why":"動詞の challenge は人や考えに「挑む・異議を唱える」という意味です。物事に挑戦するのは try です。"},{"t":"mc","q":"知り合ったばかりの人に連絡先を聞きます。最も自然なのはどれですか?","c":["Please teach me your phone number.","Teach me your number, please.","Can I get your number?","I want you to teach me your number."],"a":2,"why":"teach は知識や技能を教えるときに使います。情報を伝えてもらうときは tell や Can I get ...? を使います。"},{"t":"order","ja":"私の新しい髪型、どう思う?","en":"What do you think of my new haircut?","why":"意見を尋ねるときは How ではなく What do you think ...? です。"},{"t":"tr","ja":"どう思いますか?","a":["What do you think?","What's your opinion?","What are your thoughts?","What do you think about it?","What do you think of it?","What's your take?"],"why":"「どう」につられて How do you think? としないように注意します。意見の中身を聞くので what を使います。"},{"t":"tr","ja":"すみません、今夜は約束があるんです。","a":["Sorry, I have plans tonight.","I'm sorry, I have plans tonight.","Sorry, I already have plans tonight.","Sorry, I've got plans tonight.","I'm sorry, but I have plans tonight.","Sorry, but I have plans tonight.","I'm sorry, I already have plans tonight.","I'm sorry, but I already have plans tonight."],"why":"人と会う「約束」は plans で表します。promise は「誓い」、appointment は医者や仕事の「予約・面会」です。"}]},
-{"id":"c2-inanimate-subjects","lv":"C2","title":"無生物主語と動詞中心の文","goal":"物・出来事・理由を主語にした、英語らしい引き締まった文を作れるようになる","intro":"日本語は「私は〜なので〜した」と人を中心に語りますが、英語は「原因が人を〜させる」という形を好みます。人ばかりを主語にした文は間違いではありませんが、長くなりがちで、because や if だらけになります。物や出来事を主語に立てると、短く、力強く、ぐっと英語らしい文になります。","points":[{"h":"「物・事が人を〜させる」","body":"英語は「原因 → 結果」を、主語 + 動詞 + 目的語の 1 文で言い切るのが得意です。make (〜させる), let (〜させてくれる), allow / enable (〜できるようにする), help (〜する助けになる), keep / stop / prevent ... from (〜させない) などが活躍します。\n・If you take this medicine, you will feel better. → This medicine will make you feel better.\n・Because it rained, we couldn't go out. → The rain kept us from going out.","ex":[{"en":"This medicine will make you feel better.","ja":"この薬を飲めば気分がよくなりますよ。"},{"en":"This app lets you track your spending.","ja":"このアプリを使えば支出を管理できます。"},{"en":"A good night's sleep will help you think more clearly.","ja":"ぐっすり眠れば、頭がもっとすっきりしますよ。"},{"en":"The snow kept us from leaving on time.","ja":"雪のせいで時間どおりに出発できませんでした。"}]},{"h":"What を主語にして理由を尋ねる","body":"Why did you ...? は、場面によっては「なんで〜したの?」と問い詰めるように聞こえます。What を主語にすると、「何があなたを〜させたのですか」と原因のほうに目を向ける形になり、やわらかく聞こえます。\n・Why did you come to Japan? → What brought you to Japan?\n・Why do you think so? → What makes you think so?\n・Why did you change your mind? → What made you change your mind?","ex":[{"en":"What brings you here today?","ja":"今日はどうされましたか?(受付や診察室で)"},{"en":"What made you decide to become a teacher?","ja":"どうして教師になろうと思ったんですか?"},{"en":"What makes you say that?","ja":"どうしてそう思うんですか?"}]},{"h":"感情は「原因が人を動かす」","body":"英語の感情動詞の多くは「原因が人を〜させる」という向きです。surprise (驚かせる), bother (悩ませる), remind (思い出させる), worry (心配させる), impress (感心させる) など。日本語の「〜に驚いた」「〜で思い出した」を、原因を主語にして言えると表現の幅が広がります。\n受け身の I was surprised by the news. も正しい文ですが、The news surprised me. のほうが短く、ニュースそのものに焦点が当たります。","ex":[{"en":"The news surprised everyone.","ja":"その知らせにみんなが驚きました。"},{"en":"This song reminds me of my college days.","ja":"この歌を聞くと大学時代を思い出します。"},{"en":"It really bothers me when people talk during movies.","ja":"映画の最中に話されると本当に気になります。"},{"en":"His attitude drives me crazy.","ja":"彼の態度には本当にいらいらします。"}]},{"h":"情報源・時・場所も主語になる","body":"看板・記事・データなども、人のように「言う」「示す」ことができます。\n・It is written on the sign that ... → The sign says ...\n・According to the data, ... → The data shows ...\n時や場所を主語にする言い方は、ニュースや文章でよく使われます。\n・The 1990s saw rapid changes in technology. (1990 年代には〜が起きた)\n・This road will take you to the station. (この道を行けば駅に着く)\n・Ten minutes' walk brought us to the lake.","ex":[{"en":"The sign says the museum is closed on Mondays.","ja":"看板には、博物館は月曜休館と書いてあります。"},{"en":"The forecast says it's going to rain all weekend.","ja":"予報では週末ずっと雨だそうです。"},{"en":"This bus will take you straight to the airport.","ja":"このバスに乗れば空港まで直行で行けます。"},{"en":"Last year saw a sharp rise in housing prices.","ja":"昨年は住宅価格が急上昇しました。"}]}],"mistakes":[{"ng":"Why did you come to Japan?","ok":"What brought you to Japan?","why":"文法的には正しいのですが、初対面で言うと「なぜ来たのか」と問い詰めるように響くことがあります。What を主語にすると、きっかけをやわらかく尋ねられます。"},{"ng":"It is written on the sign that we can't park here.","ok":"The sign says we can't park here.","why":"誤りではありませんが、回りくどい言い方です。英語では看板や記事、メールも say の主語になれます。"},{"ng":"When I listen to this song, I remember my high school days.","ok":"This song reminds me of my high school days.","why":"正しい文ですが、人を主語にすると長くなります。「原因が思い出させる」remind を使うと、1 文で引き締まります。"},{"ng":"If you use this road, you can go to the station.","ok":"This road will take you to the station.","why":"日本語の発想の直訳で、やや不自然です。道や乗り物が「人を連れていく」と考え、take を使います。"}],"drills":[{"t":"mc","q":"(初対面の相手に、来日のきっかけを尋ねる) What ___ you to Japan?","c":["came","brought","went","arrived"],"a":1,"why":"「何があなたを日本に連れてきたのですか」という無生物主語の定番表現です。"},{"t":"mc","q":"The sign ___ 'No Parking.'","c":["says","speaks","talks","is saying"],"a":0,"why":"看板や記事など、書かれた情報が「言っている」ときは say を使います。"},{"t":"mc","q":"This photo ___ me of my childhood.","c":["remembers","memorizes","recalls","reminds"],"a":3,"why":"「物が人に〜を思い出させる」は remind 人 of 〜です。remember は人が主語になります。"},{"t":"fill","q":"What ___ (make) you think so?","a":["makes","made"],"why":"What が主語で三人称単数扱いなので makes です。「何があなたにそう思わせるのか」と理由をやわらかく尋ねます。"},{"t":"mc","q":"This app ___ you track how much water you drink.","c":["allows","enables","lets","gets"],"a":2,"why":"後ろが原形 track なので let です。allow と enable は to track の形を取ります。"},{"t":"mc","q":"The heavy traffic ___ us from getting there on time.","c":["made","kept","let","took"],"a":1,"why":"keep 人 from -ing で「人に〜させない」です。渋滞が原因で間に合わなかったことを 1 文で表せます。"},{"t":"mc","q":"道を尋ねられました。「この道を行けば駅に着きますよ」として最も英語らしいのはどれですか?","c":["This road will take you to the station.","If this road goes, you arrive at the station.","This road will bring the station to you.","The station will take this road to you."],"a":0,"why":"道や乗り物が「人を連れていく」と考えて take を使います。"},{"t":"order","ja":"この薬を飲めば気分がよくなりますよ。","en":"This medicine will make you feel better.","why":"薬を主語にして make 人 + 原形 (人に〜させる) の形にします。If 節を使わずに言えます。"},{"t":"tr","ja":"なぜそう思うのですか?(What を主語にして)","a":["What makes you think so?","What makes you think that?","What makes you say that?","What made you think so?","What made you think that?","What makes you say so?"],"why":"Why do you think so? より、What makes you think so? のほうが問い詰める感じが弱く、理由を知りたいという気持ちが伝わります。"},{"t":"tr","ja":"その知らせに私は驚きました。(The news を主語にして)","a":["The news surprised me.","The news took me by surprise.","The news came as a surprise to me.","The news shocked me.","The news really surprised me."],"why":"surprise は「驚かせる」という動詞なので、原因の The news を主語にすると短く言えます。"}]},
-{"id":"c2-phrasal-vs-latinate","lv":"C2","title":"句動詞とラテン語系の語の使い分け","goal":"会話では句動詞、フォーマルな文書ではラテン語系の語、という使い分けができ、場面に合った硬さの英語を選べるようになる","intro":"英語には、同じ意味を表す語が「日常的でくだけた語」と「硬くて公式な語」の 2 層で存在します。古くからの短い語や句動詞 (find out, put off) が前者、フランス語・ラテン語から入った長めの語 (discover, postpone) が後者です。日本の学習者は後者を先に覚えることが多いため、会話が堅苦しくなりがちです。場面に合った層を選べると、一気に自然になります。","points":[{"h":"英語の語彙は 2 層になっている","body":"意味はほぼ同じでも、響きが違います。短い日常語は温かく直接的で、ラテン語系の語は客観的で改まった印象です。\n・ask / inquire (尋ねる)\n・buy / purchase (買う)\n・help / assist (手伝う)\n・get / obtain (手に入れる)\n・need / require (必要とする)\n・start / commence (始める)\n・tell / inform (知らせる)\n日本語の「買う / 購入する」「始める / 開始する」の違いによく似ています。","ex":[{"en":"I need to buy a new charger.","ja":"新しい充電器を買わないと。"},{"en":"Tickets may be purchased online or at the box office.","ja":"チケットはオンラインまたは窓口でご購入いただけます。"},{"en":"Can you help me move this table?","ja":"このテーブルを動かすのを手伝ってくれる?"}]},{"h":"句動詞とラテン語系の対応","body":"会話で使う句動詞の多くに、フォーマルな 1 語の言い換えがあります。\n・find out → discover (知る、突き止める)\n・put off → postpone (延期する)\n・go up / go down → increase / decrease (増える / 減る)\n・look into → investigate (調べる)\n・come up with → devise (考え出す)\n・set up → establish (設立する)\n・put up with → tolerate (我慢する)\n・get rid of → eliminate (取り除く)\n・call off → cancel (中止する)\n・turn down → reject / decline (断る)\n・bring up → raise (話題に出す)","ex":[{"en":"I just found out that my flight was canceled.","ja":"たった今、フライトが欠航になったと知りました。"},{"en":"Researchers discovered a link between sleep and memory.","ja":"研究者たちは睡眠と記憶の関連を発見した。"},{"en":"Let's put it off until next week.","ja":"来週に延ばしましょう。"},{"en":"The launch has been postponed until further notice.","ja":"発売は追って通知があるまで延期となりました。"}]},{"h":"会話でラテン語系を使いすぎると堅苦しい","body":"友人との会話で I will purchase some milk. や I cannot tolerate this noise. と言うと、文法は正しくても、書類を読み上げているように聞こえます。会話では句動詞や短い語を選びます。\n・I'll pick up some milk.\n・I can't stand this noise. / I can't put up with this noise.\n・We'll get started when he gets here. (commence, arrive は硬い)\nラテン語系の語をわざと会話で使うと、冗談めかした大げさな響きにもなります。","ex":[{"en":"I'll pick up some milk on my way home.","ja":"帰りに牛乳を買っていくよ。"},{"en":"I can't put up with his excuses anymore.","ja":"彼の言い訳にはもう我慢できません。"},{"en":"Let's get started when everyone gets here.","ja":"みんながそろったら始めましょう。"}]},{"h":"フォーマルな文書ではラテン語系で引き締める","body":"論文、報告書、契約書、公式なお知らせでは、句動詞はくだけすぎて見えることがあります。1 語のラテン語系の語のほうが正確で引き締まります。\n・Prices went up a lot. → Prices increased significantly.\n・We looked into the problem. → We investigated the issue.\nふだんのビジネスメールはその中間で、find out や set up などの句動詞もふつうに使います。相手との関係と文書の公式さに合わせて混ぜるのがコツです。\nなお、wake up, grow up, check in のように、句動詞がいちばん普通の言い方で、言い換えのないものもたくさんあります。","ex":[{"en":"Sales increased by 12 percent compared with the previous year.","ja":"売上高は前年比 12 パーセント増加した。"},{"en":"The committee will investigate the cause of the accident.","ja":"委員会が事故の原因を調査する。"},{"en":"Applicants are required to submit two letters of recommendation.","ja":"応募者は推薦状を 2 通提出する必要があります。"}]}],"mistakes":[{"ng":"I will purchase some snacks at the convenience store.","ok":"I'll grab some snacks at the convenience store.","why":"purchase は「購入する」に当たる硬い語で、友人との会話では浮いてしまいます。会話では buy, get, grab, pick up を使います。"},{"ng":"I can't tolerate this heat anymore!","ok":"I can't stand this heat anymore!","why":"誤りではありませんが、感情をこめた会話では硬すぎます。can't stand や can't put up with のほうが気持ちが伝わります。"},{"ng":"(報告書で) The number of users went up a lot last year.","ok":"The number of users increased significantly last year.","why":"went up a lot は会話的で、公式な文書には軽すぎます。increased significantly のようにラテン語系の語で書きます。"}],"drills":[{"t":"mc","q":"put off とほぼ同じ意味の、フォーマルな語はどれですか?","c":["cancel","postpone","reject","continue"],"a":1,"why":"put off は「延期する」で、フォーマルな 1 語は postpone です。cancel は call off に当たります。"},{"t":"mc","q":"友人との会話として最も自然なのはどれですか?","c":["I have discovered that she is relocating.","I ascertained that she is moving.","It was discovered by me that she is moving.","I just found out she's moving."],"a":3,"why":"会話では句動詞の find out が自然です。discover や ascertain は書き言葉向きで、友人相手には堅苦しく聞こえます。"},{"t":"mc","q":"年次報告書の一文です。最も適切なのはどれですか?\nNet sales ___ by 8 percent in the second quarter.","c":["increased","went up","got bigger","shot up"],"a":0,"why":"公式な文書ではラテン語系の increase が適切です。went up や got bigger は会話的すぎます。"},{"t":"fill","q":"The game was called ___ because of the storm.","a":["off"],"why":"call off で「中止する」という句動詞です。フォーマルには cancel と言います。"},{"t":"mc","q":"友人へのメッセージとして最も自然なのはどれですか?","c":["I shall endeavor to arrive punctually.","I will attempt to arrive at the designated time.","I'll try to get there on time.","I intend to commence my journey promptly."],"a":2,"why":"友人には短い日常語を使います。endeavor, commence などのラテン語系の語を並べると、冗談か公式文書のように聞こえます。"},{"t":"mc","q":"契約書の一文として最も適切なのはどれですか?","c":["The tenant has to get the owner's OK before changing stuff.","The tenant must obtain the owner's written consent before making any alterations.","The tenant should ask the owner before fixing things up.","The tenant needs to check with the owner before doing things over."],"a":1,"why":"契約書では obtain, consent, alterations のような硬い語で正確に書きます。get, stuff, fix up は会話的です。"},{"t":"mc","q":"We need to get rid of unnecessary costs. をフォーマルな文書向けに言い換えるとき、get rid of の代わりに最も適切な語はどれですか?","c":["tolerate","establish","devise","eliminate"],"a":3,"why":"get rid of (取り除く) のフォーマルな言い方は eliminate です。"},{"t":"order","ja":"今年は物価がずいぶん上がりました。","en":"Prices have gone up a lot this year.","why":"会話では increase より go up が自然です。今年という、まだ続いている期間の話なので現在完了形にします。"},{"t":"tr","ja":"何があったのか調べてみます。(会話で)","a":["I'll find out what happened.","I will find out what happened.","I'll look into what happened.","I'm going to find out what happened.","Let me find out what happened.","I'll look into it."],"why":"会話では investigate より find out や look into が自然です。"},{"t":"tr","ja":"会議は来週に延期されました。(フォーマルな通知で)","a":["The meeting has been postponed until next week.","The meeting was postponed until next week.","The meeting has been postponed to next week.","The meeting was postponed to next week.","The meeting has been rescheduled for next week."],"why":"公式な通知では put off ではなく postpone を使います。"}]},
-{"id":"c2-understatement","lv":"C2","title":"控えめな表現・皮肉・ユーモア","goal":"not bad や Oh, great. のような、文字どおりに取ってはいけない表現の真意を読み取り、自分でも使えるようになる","intro":"英語の会話では、思っていることをそのまま言わず、わざと控えめに言ったり、反対のことを言ったりする場面がよくあります。文字どおりに受け取ると、ほめられたのに気づかなかったり、皮肉を本気にしたりしてしまいます。言葉と状況のギャップ、そして声のトーンが手がかりです。","points":[{"h":"控えめに言って、かえって強める (understatement)","body":"大げさに言う代わりに、わざと小さく言うのが understatement です。落ち着きやユーモアが感じられる、こなれた言い方です。\n・not bad = なかなかいい。Not bad at all. ならかなりのほめ言葉\n・a bit of a problem = (実はけっこう) 困った問題\n・I've had better. = (正直) いまいちだった\n・not exactly cheap = かなり高い\n・It could be worse. = まあ悪くはない\n・not the best idea = やめたほうがいい\nnot + 反対の語 (not bad, not uncommon) の形がよく使われます。","ex":[{"en":"Hey, this pasta's not bad at all.","ja":"お、このパスタ、けっこうおいしいじゃない。"},{"en":"We have a bit of a problem. The server's been down since this morning.","ja":"ちょっと困ったことになりまして。今朝からサーバーが落ちているんです。"},{"en":"That place isn't exactly cheap.","ja":"あの店は、まあ安くはないですね。(=かなり高い)"}]},{"h":"反対のことを言う皮肉 (sarcasm)","body":"悪い状況でわざと良い言葉を使うのが皮肉です。見分けるポイントは次の 2 つです。\n・状況と言葉が合っていない (電車が止まったのに Oh, great.)\n・平坦で低いトーン、またはわざとらしく伸ばした言い方\nよく使われるもの:\n・Oh, great. / Perfect. / Wonderful. = 最悪だ\n・Nice going. / Good job. = (失敗した相手に) やってくれたね\n・Thanks a lot. = (迷惑をかけられて) まったく、ありがたいことで\n親しい間柄の軽口として使うのが基本で、よく知らない相手には誤解のもとになります。","ex":[{"en":"Oh, great. My phone just died.","ja":"最悪。スマホの電池が切れちゃった。"},{"en":"Nice going. Now we're locked out.","ja":"やってくれたね。これで閉め出されちゃったよ。"},{"en":"Another meeting at five on a Friday? Perfect.","ja":"金曜の 5 時にまた会議?最高だね。(皮肉)"}]},{"h":"文字どおりではない共感のフレーズ","body":"次の表現は、文字どおりの意味ではなく「強い同意・共感」を表します。\n・Tell me about it. = 本当にそうだよね (「話して」ではない)\n・You can say that again. = まったくそのとおり\n・No kidding. = ほんとだよね / (分かりきったことに) そりゃそうだ\n・You're telling me. = 言われなくても身にしみて分かってるよ\n・Don't ask. = 聞かないで (ひどかったから)\n・I know, right? = だよね","ex":[{"en":"\"This week has been exhausting.\" \"Tell me about it.\"","ja":"「今週は本当に疲れた」「ほんとだよね」"},{"en":"\"That exam was brutal.\" \"You can say that again.\"","ja":"「あの試験はきつかった」「まったくだよ」"},{"en":"\"How was your date?\" \"Don't ask.\"","ja":"「デートはどうだった?」「聞かないで」"}]},{"h":"遠回しな否定を読み取る","body":"はっきり No と言わずに、やんわり否定することもよくあります。言葉のうえでは肯定や保留に見えるので注意が必要です。\n・I'm not sure about that. = 賛成できない\n・That's an interesting idea. = (トーンによっては) あまりいいとは思わない\n・I'll think about it. = たぶん断る\n・It's not really my thing. = 好きではない\n・I wouldn't say that. = それは違うと思う\n・With all due respect, ... = 失礼ながら (この後に反対意見が来る)\n自分が反対するときにも、これらを使うと角が立ちません。","ex":[{"en":"I'm not sure that's the best approach.","ja":"それが最善のやり方かどうかは、ちょっと分かりませんね。(=賛成できない)"},{"en":"Horror movies aren't really my thing.","ja":"ホラー映画はあまり得意じゃないんです。"},{"en":"I'm not exactly a morning person.","ja":"私、朝はあまり強くないんですよ。(=朝がとても苦手)"}]}],"mistakes":[{"ng":"A: This heat is unbearable.\nB: Tell me about it.\nA: Well, the temperature is 35 degrees and the humidity is ...","ok":"A: This heat is unbearable.\nB: Tell me about it.\nA: Right? I can't wait for fall.","why":"Tell me about it. は「詳しく話して」ではなく「本当にそうだよね」という共感です。説明を始めず、同じ気持ちで返します。"},{"ng":"Your idea is bad.","ok":"I'm not sure that would work.","why":"直接的すぎて相手を傷つけます。反対意見は I'm not sure ... のように控えめに言うのが大人の言い方です。"},{"ng":"Thanks a lot. (平坦な低い声で)","ok":"Thanks so much. I really appreciate it.","why":"Thanks a lot. は、抑揚なく言うと「まったく迷惑な」という皮肉に聞こえることがあります。感謝は明るいトーンで、具体的に伝えます。"}],"drills":[{"t":"mc","q":"A: How was the new ramen place?\nB: Not bad at all.\nB の真意に最も近いのはどれですか?","c":["かなりおいしかった","まずくはないが、もう行かない","悪かった","まったく味がしなかった"],"a":0,"why":"not bad は控えめなほめ言葉で、at all がつくと「かなり良い」という意味になります。"},{"t":"mc","q":"雨が降り出し、目の前でバスも行ってしまいました。そのときの Oh, great. の意味はどれですか?","c":["すばらしい","助かった","最悪だ","大きいなあ"],"a":2,"why":"悪い状況で良い言葉を言うのは皮肉です。状況と言葉のギャップから真意を読み取ります。"},{"t":"mc","q":"A: Mondays are the worst.\nB: Tell me about it.\nB の真意はどれですか?","c":["月曜日について詳しく教えて","本当にそうだよね","そんなことは言わないで","そうは思わない"],"a":1,"why":"Tell me about it. は「言われなくてもよく分かる」という強い共感の表現です。"},{"t":"fill","q":"A: That was the longest meeting ever.\nB: You can say that ___. (まったくそのとおり)","a":["again"],"why":"You can say that again. は「もう 1 回言ってもいいくらいだ」= 強い同意を表す決まり文句です。"},{"t":"mc","q":"A: How was the hotel?\nB: Well, I've had better.\nB の真意はどれですか?","c":["今までで一番よかった","もっと良くなってきた","前より元気になった","あまり良くなかった"],"a":3,"why":"「もっと良いのを経験したことがある」= いまいちだった、という控えめな不満の言い方です。"},{"t":"mc","q":"上司が真剣な顔で We have a bit of a situation. と言いました。どう受け取るべきですか?","c":["小さなことなので気にしなくてよい","深刻な問題が起きている可能性が高い","良い知らせがある","状況は少しずつ良くなっている"],"a":1,"why":"a bit of a ... は問題を控えめに言う定番の言い方で、実際にはかなり深刻なことがよくあります。"},{"t":"mc","q":"会議で同僚の案にやんわり反対します。最も適切なのはどれですか?","c":["That's a terrible idea.","You're wrong.","I'm not sure that's the best approach.","Oh, great idea. (平坦な声で)"],"a":2,"why":"I'm not sure ... は反対意見を角を立てずに伝える定番です。皮肉の Oh, great idea. は職場では避けます。"},{"t":"order","ja":"人生最高の日、というわけではなかったね。","en":"It wasn't exactly the best day of my life.","why":"not exactly + 良い言葉で「ひどい 1 日だった」ことを控えめに、ユーモアをこめて言っています。"},{"t":"tr","ja":"悪くないね。(=なかなかいい)","a":["Not bad.","Not bad at all.","That's not bad.","It's not bad.","Not too bad.","That's not bad at all."],"why":"not bad は「悪くない」以上の、控えめなほめ言葉としてよく使われます。"},{"t":"tr","ja":"ちょっと問題がありまして。","a":["We have a bit of a problem.","We've got a bit of a problem.","There's a bit of a problem.","We have a slight problem.","We have a little problem.","There's a slight problem."],"why":"問題を切り出すときは a bit of a や slight で控えめにするのが自然です。実際には深刻な場合にも使われます。"}]},
-{"id":"c2-emphasis-word-order","lv":"C2","title":"強調と語順の感覚","goal":"only / even / just の位置、形容詞の順序、文末に重い情報を置く感覚、really / actually / literally の本当の使い方を身につける","intro":"英語は語順で意味が決まる言語です。同じ単語でも、置く場所が変わると意味や強調点が変わります。ネイティブは「聞き手が知っていることから始めて、いちばん伝えたいことを最後に置く」という流れを自然に作っています。このレッスンでは、語順が伝えるニュアンスを感じ取れるようにします。","points":[{"h":"only / even / just は「かかる語の直前」","body":"これらの語は、直後の語句に光を当てます。\n・Only Sarah called me yesterday. (電話してきたのはサラだけ)\n・Sarah only called me yesterday. (電話しただけで、会いには来なかった)\n・Sarah called only me yesterday. (電話した相手は私だけ)\n会話では only を動詞の前に置き、強く読む語でどこにかかるかを示すことも多いのですが、書くときはかかる語の直前に置くと誤解がありません。\neven も同じで、Even I knew that. (私でさえ) と I even knew that. (そんなことまで知っていた) は意味が違います。","ex":[{"en":"Only my brother knows the password.","ja":"パスワードを知っているのは兄だけです。"},{"en":"I only had coffee this morning.","ja":"今朝はコーヒーしか飲んでいません。"},{"en":"Even the teacher couldn't solve the problem.","ja":"先生でさえその問題が解けませんでした。"},{"en":"I just wanted to say thank you.","ja":"ただお礼が言いたかっただけなんです。"}]},{"h":"形容詞は「主観から客観へ」並べる","body":"名詞の前に形容詞をいくつか並べるときは、ほぼ決まった順序があります。\n意見 → 大きさ → 新旧 → 形 → 色 → 出身 → 素材 → 目的 → 名詞\n感覚としては、話し手の主観的な評価 (nice, cute) ほど名詞から遠く、その物の本質に近い性質 (素材、用途) ほど名詞のすぐそばに置きます。\n・a nice little Italian restaurant\n・a big red apple (a red big apple とは言わない)\nふつうは 2〜3 個までで、それ以上は文を分けるほうが自然です。","ex":[{"en":"She was wearing a cute little black dress.","ja":"彼女はかわいい黒のドレスを着ていました。"},{"en":"We found a nice little Italian place near the hotel.","ja":"ホテルの近くに感じのいい小さなイタリア料理店を見つけました。"},{"en":"He drives a big old white pickup truck.","ja":"彼は大きくて古い白のピックアップトラックに乗っています。"}]},{"h":"重い情報・新しい情報は文末へ","body":"英語の文は「相手がもう知っていること」から始まり、「新しくて大事なこと」で終わるのが自然です。また、長くて重い語句は後ろに回します。\n・長い主語を避ける: To learn a language in a few months is hard. → It's hard to learn a language in a few months.\n・新情報を最後に: I gave Tom the book. (何をあげたかが焦点) / I gave the book to Tom. (誰にあげたかが焦点)\n・1 点を際立たせる: What I need is a vacation. / It was Tom who called.\n・動詞そのものを強める: I do like it. (本当に好きなんですよ)","ex":[{"en":"It's amazing how quickly kids pick up new words.","ja":"子どもが新しい言葉を覚える速さには驚かされます。"},{"en":"What I really need right now is a good night's sleep.","ja":"今の私に本当に必要なのは、ぐっすり眠ることです。"},{"en":"I do appreciate your help. I just can't accept the offer.","ja":"ご協力には本当に感謝しています。ただ、その申し出はお受けできないんです。"}]},{"h":"really / actually / literally の本当の使い方","body":"・really: 位置で意味が変わります。I really don't like it. (本当に嫌い) / I don't really like it. (あまり好きじゃない)。後者はやんわり言うときの定番です。\n・actually: 「現在」という意味ではありません。「実は」「いや、そうではなくて」と、相手の予想とのずれを示します。訂正をやわらげたり、意外な事実を切り出したりするときに使います。「現在」は currently や right now です。\n・literally: 本来は「文字どおり」。会話では I literally died. のように、単なる強調・誇張としてもよく使われます。フォーマルな文章では本来の意味だけにします。","ex":[{"en":"I don't really feel like going out tonight.","ja":"今夜はあまり出かける気分じゃないんです。"},{"en":"Actually, I'm from Osaka, not Tokyo.","ja":"実は、東京ではなく大阪の出身なんです。"},{"en":"The station is literally two minutes from my door.","ja":"駅はうちの玄関から本当に 2 分なんです。"},{"en":"I was literally shaking before the presentation.","ja":"発表の前は本当に震えていました。"}]}],"mistakes":[{"ng":"I bought a red big suitcase.","ok":"I bought a big red suitcase.","why":"形容詞は「大きさ → 色」の順に並べます。逆にすると、ネイティブにははっきり不自然に聞こえます。"},{"ng":"I really don't like natto. (やんわり言いたいのに)","ok":"I don't really like natto.","why":"really を not の前に置くと「本当に嫌い」という強い否定になります。やわらげたいときは not の後ろに置きます。"},{"ng":"Actually, I'm working at a bank. (「現在は」の意味で)","ok":"Currently, I'm working at a bank.","why":"actually は「実は」という意味で、「現在」ではありません。「現在」は currently や right now を使います。"},{"ng":"To find a good apartment near the station in Tokyo is really difficult.","ok":"It's really difficult to find a good apartment near the station in Tokyo.","why":"長い主語は頭でっかちで不自然です。It で文を始め、重い部分を文末に回します。"}],"drills":[{"t":"mc","q":"形容詞の順序が自然なのはどれですか?","c":["a wooden old beautiful table","an old beautiful wooden table","a beautiful old wooden table","a wooden beautiful old table"],"a":2,"why":"「意見 (beautiful) → 新旧 (old) → 素材 (wooden)」の順に並べます。主観的なものほど名詞から遠くなります。"},{"t":"mc","q":"I don't really like coffee. の意味に最も近いのはどれですか?","c":["コーヒーが本当に大嫌いだ","コーヒーはあまり好きではない","コーヒーが本当に好きだ","コーヒーを飲んだことがない"],"a":1,"why":"not の後ろの really は否定をやわらげます。I really don't like coffee. なら「本当に嫌い」です。"},{"t":"mc","q":"Only Sarah called me yesterday. の意味はどれですか?","c":["昨日電話してきたのはサラだけだった","サラは昨日、電話しかしてこなかった","サラが昨日電話した相手は私だけだった","サラが電話してきたのは昨日だけだった"],"a":0,"why":"only は直後の語にかかります。ここでは Sarah の直前なので「サラだけが」です。"},{"t":"fill","q":"I ___ like your idea. I'm just worried about the cost. (動詞を強調する 1 語)","a":["do","really","genuinely","honestly","truly","definitely","certainly"],"why":"肯定文で動詞を強めるときは do + 原形を使います。「本当に気に入ってはいるんですよ」という気持ちになります。"},{"t":"mc","q":"A: So you're from Tokyo, right?\nB: Actually, I'm from Osaka.\nこの Actually の働きはどれですか?","c":["「現在は」という時を表す","「たぶん」と自信のなさを表す","話題を終わらせる","相手の思い込みを、やんわりと訂正する"],"a":3,"why":"actually は「実は」と、相手の予想とのずれを示す語です。訂正の角を取る働きがあります。"},{"t":"mc","q":"友人が That joke was so funny, I literally died. と言いました。この literally はどういう使い方ですか?","c":["本当に死んだという事実を述べている","「文字どおりではなく」という否定の意味","誇張を強めるための、会話的な強調","「文学的に」という意味"],"a":2,"why":"会話では literally を単なる強調として使うことがよくあります。もちろん実際に死んだわけではありません。"},{"t":"mc","q":"次のうち、最も自然な文はどれですか?","c":["How quickly kids learn new languages is amazing to me really.","It's amazing how quickly kids learn new languages.","That kids learn new languages quickly is amazing.","Amazing is how quickly kids learn new languages."],"a":1,"why":"長くて重い内容は文末に回し、It で文を始めるのが英語の自然な流れです。"},{"t":"order","ja":"彼女はかわいい黒のドレスを買いました。","en":"She bought a cute little black dress.","why":"形容詞は「意見 (cute) → 大きさ (little) → 色 (black)」の順に並べます。ここの little は「ちょっとした、かわいらしい」という気持ちを添える語です。"},{"t":"tr","ja":"彼女でさえ答えを知りませんでした。","a":["Even she didn't know the answer.","Even she did not know the answer.","Not even she knew the answer.","Even she had no idea what the answer was."],"why":"even は強調したい語の直前に置きます。「彼女でさえ」なので she の前です。"},{"t":"tr","ja":"私に必要なのは時間です。(What で始めて)","a":["What I need is time.","What I need is some time.","What I need is more time.","What I really need is time."],"why":"What I need is ... の形にすると、いちばん伝えたい time が文末に来て際立ちます。"}]},
-{"id":"c2-discourse-markers","lv":"C2","title":"つなぎ言葉と会話の流れ","goal":"well / so / I mean / you know / like などのつなぎ言葉の働きを理解し、相づちやターンの受け渡しを含めて、途切れない自然な会話ができるようになる","intro":"well や you know は意味のない雑音に見えますが、実は「これから言いにくいことを言います」「話題を変えます」「まだ話している途中です」といった合図を送る大切な言葉です。これらがないと、内容が正しくても、会話はぶつ切りでぶっきらぼうに聞こえます。黙って考え込む代わりに、言葉で間を埋めるのが英語の会話の流儀です。","points":[{"h":"話の方向を示す: well / so / anyway","body":"・well: 「単純な答えではないですよ」という合図。答えにくい質問、反対意見、ためらいの前に置きます。話を切り上げるときにも使います (Well, I should get going.)。\n・so: 「それで」「ということは」。本題に入るとき、結論をまとめるとき、相手に話を振るときに使います (So, how was your trip?)。\n・anyway: 「それはともかく」。脱線から本題に戻すとき、話題を変えるとき、会話を終わらせるときに使います。\n・by the way: 「ところで」。それまでと関係のない話題を持ち出すときに使います。本題に入るときには使いません。","ex":[{"en":"Well, it wasn't exactly what I expected.","ja":"うーん、思っていたのとはちょっと違いましたね。"},{"en":"So, what have you been up to lately?","ja":"それで、最近はどうしてたの?"},{"en":"Anyway, as I was saying, we need to book the tickets soon.","ja":"とにかく、さっき言いかけたけど、早くチケットを予約しないと。"}]},{"h":"言い直す・共感を求める: I mean / you know","body":"・I mean: 直前の発言を言い直す、補足する、和らげるときに使います。「つまり」「というか」。\n・you know: 「ほら」「分かるでしょ」と相手を話に巻き込みます。言葉を探しているときの間つなぎにもなります。\n・You know what? = 「ねえ聞いて」「そうだ」と切り出す\n・(Do) you know what I mean? = 「言いたいこと分かる?」\nどちらも使いすぎると、まとまりのない話し方に聞こえるので、ここぞというところで使います。","ex":[{"en":"He's nice. I mean, he's a little quiet, but he's really kind.","ja":"彼はいい人ですよ。というか、少し無口だけど、本当に優しいんです。"},{"en":"It's one of those places, you know, where everybody knows everybody.","ja":"ほら、みんなが顔見知りっていう、ああいう場所なんですよ。"},{"en":"You know what? Let's just order pizza.","ja":"そうだ、もうピザを頼んじゃおうよ。"}]},{"h":"ぼかす: kind of / sort of / like","body":"断定を避けて当たりをやわらげるのも、自然な会話の大事な技術です。\n・kind of / sort of: 「ちょっと」「なんとなく」。形容詞や動詞の前に置きます。言いにくいことを和らげたり、ぴったりの言葉がないときに使います。\n・like: 「〜みたいな」「だいたい」。数字の前では about の意味 (like 20 people)。be like は引用で「〜って言った / 〜って感じだった」(She was like, \"Seriously?\")。\n・or something / and stuff: 「〜か何か」「〜とか」\nlike はとてもくだけた言い方なので、面接やプレゼンでは控えます。","ex":[{"en":"I'm kind of tired today, to be honest.","ja":"正直、今日はちょっと疲れてるんです。"},{"en":"It's sort of like a pancake, but thinner.","ja":"パンケーキみたいなものだけど、もっと薄いんです。"},{"en":"And he was like, \"No way!\"","ja":"そしたら彼が「うそでしょ!」って。"},{"en":"Do you want to grab a coffee or something?","ja":"コーヒーか何か飲みに行かない?"}]},{"h":"相づちで「聞いているよ」と伝える","body":"英語の相づちは日本語より少なめですが、種類を変えるのが大切です。I see. だけをくり返すと機械的に、Yes, yes, yes. と早口で重ねると「分かったからもういい」と急かしているように聞こえます。\n・聞いている合図: Uh-huh. / Mm-hmm. / Right. / Yeah.\n・驚き・関心: Really? / No way! / Seriously? / Wow.\n・共感: That makes sense. / That sounds tough. / I bet. / Good for you!\n・相手の言葉を短く返す: \"I went to Peru.\" \"Peru? Wow.\"\n相手の話の内容に合った相づちを選ぶと、会話がはずみます。","ex":[{"en":"\"I finally passed my driving test!\" \"No way! Good for you!\"","ja":"「ついに運転免許の試験に受かったよ」「うそ!やったね!」"},{"en":"\"I worked until midnight all week.\" \"That sounds exhausting.\"","ja":"「今週はずっと夜中まで働いてたんだ」「それは大変だったね」"},{"en":"\"So I decided to quit.\" \"Oh, really? What happened?\"","ja":"「それで辞めることにしたんだ」「え、そうなの?何があったの?」"}]},{"h":"沈黙を埋める・ターンを受け渡す","body":"英語の会話では、数秒の沈黙でも「聞こえなかった?」「怒っている?」と受け取られることがあります。考える時間が欲しいときは、黙らずに声に出します。\n・時間をかせぐ: Um, ... / Let me think. / Let me see. / That's a good question. / How should I put it?\n・話に入る: Can I just say something? / Sorry to interrupt, but ...\n・話し続ける合図: And another thing is ... / What I mean is ...\n・相手に渡す: What about you? / What do you think? / Does that make sense?\n質問されたら答えて終わりにせず、How about you? と返すのが会話を続けるコツです。","ex":[{"en":"Hmm, let me think. I guess it was about three years ago.","ja":"うーん、そうですね。3 年くらい前だったと思います。"},{"en":"That's a good question. I've never really thought about it.","ja":"いい質問ですね。あまり考えたことがありませんでした。"},{"en":"I've been pretty busy with work. What about you?","ja":"仕事でかなり忙しくしていました。あなたはどうですか?"}]}],"mistakes":[{"ng":"A: What do you think about the plan?\nB: ............ (10 秒の沈黙) I think it is good.","ok":"A: What do you think about the plan?\nB: Hmm, let me think. I'd say it's pretty good overall.","why":"黙って考え込むと、相手は不安になります。Let me think. などで「いま考えています」と声に出して伝えます。"},{"ng":"I see. I see. I see.","ok":"Uh-huh. ... Oh, really? ... That makes sense.","why":"同じ相づちのくり返しは、聞き流しているように聞こえます。内容に合わせて相づちを変えます。"},{"ng":"By the way, let's start today's meeting.","ok":"OK, so let's get started.","why":"by the way は関係のない話題を持ち出すときの言葉です。本題に入るときは so や OK, so を使います。"},{"ng":"A: How was the movie?\nB: So-so.","ok":"A: How was the movie?\nB: It was okay. Kind of slow in the middle, though.","why":"so-so は間違いではありませんが、ネイティブはあまり使わず、そっけなく聞こえます。It was okay. などと言って、ひとこと理由を添えると会話が続きます。"}],"drills":[{"t":"mc","q":"質問されて、少し考える時間が欲しいとき、最も自然なのはどれですか?","c":["(黙って考える)","Hmm, let me think.","Wait. Silence, please.","I can't answer."],"a":1,"why":"英語の会話では沈黙を避け、Let me think. のように「考えています」と声に出します。"},{"t":"mc","q":"話が脱線したので本題に戻します。最も適切なつなぎ言葉はどれですか?\n___, where were we? Oh right, the budget.","c":["By the way","You know","Actually","Anyway"],"a":3,"why":"anyway は「それはともかく」と脱線から本題に戻す合図です。by the way は逆に、別の話題へそれるときに使います。"},{"t":"mc","q":"It's kind of expensive. の kind of の働きはどれですか?","c":["「ちょっと」と断定をやわらげる","「種類」という意味を表す","「とても」と強調する","「親切な」という意味を表す"],"a":0,"why":"形容詞の前の kind of は「ちょっと」「なんとなく」というぼかしの表現です。"},{"t":"fill","q":"I didn't love the movie. I ___, it wasn't bad, but it wasn't great either. (言い直しのつなぎ言葉)","a":["mean"],"why":"I mean は直前の発言を言い直したり補足したりするときの合図です。"},{"t":"mc","q":"A: Did you like the restaurant?\nB: Well, ...\nこの Well から予想できることはどれですか?","c":["とても気に入ったという答えが続く","質問が聞こえなかった","単純な Yes ではない、少し言いにくい答えが続く","話を終わらせようとしている"],"a":2,"why":"答えの最初の well は「単純な答えではないですよ」という合図で、ためらいや控えめな否定の前によく置かれます。"},{"t":"mc","q":"友人が I got the job! とうれしそうに言いました。最も自然な反応はどれですか?","c":["I see.","Yes, yes, yes.","Is that so.","No way! That's awesome!"],"a":3,"why":"うれしい知らせには、驚きと喜びを表す相づちで応えます。I see. では関心がないように聞こえます。"},{"t":"mc","q":"And she was like, \"Are you serious?\" の was like に最も近い意味はどれですか?","c":["was similar to","said","liked","looked like"],"a":1,"why":"くだけた会話の be like は、発言や反応を引用する「〜って言った」という意味です。"},{"t":"order","ja":"それで、最近はどうしてたの?","en":"So what have you been up to lately?","why":"So で相手に話を振ります。What have you been up to? は「最近どうしてた?」という定番表現です。"},{"t":"tr","ja":"ところで、週末は何か予定ある?","a":["By the way, do you have any plans for the weekend?","By the way, do you have any plans this weekend?","By the way, any plans for the weekend?","By the way, are you doing anything this weekend?","By the way, do you have plans this weekend?","By the way, got any plans for the weekend?"],"why":"それまでと関係のない話題を持ち出すときは by the way を使います。"},{"t":"tr","ja":"ええと、何と言えばいいかな。","a":["Well, how should I put it?","Well, how should I put this?","Um, how should I put it?","Well, how do I put this?","Let me see, how should I put it?","Well, how can I put this?","Um, how should I put this?","Well, how shall I put it?","Hmm, how should I put it?","Hmm, how should I put this?"],"why":"言葉を探しているときは、黙らずに How should I put it? と言って間を埋めます。この put は「言い表す」という意味です。"}]},
-{"id":"c2-near-synonyms","lv":"C2","title":"微妙な類義語の使い分け","goal":"say / tell、see / look / watch、fun / funny、borrow / lend、bring / take など、日本語では同じ訳になる語をイメージの違いで使い分けられるようになる","intro":"「言う」「見る」「大きい」のように、日本語では 1 語でも、英語では場面によって語を使い分けるものがたくさんあります。訳語で覚えていると、いつまでも迷ってしまいます。それぞれの語が「何に注目しているか」というイメージの違いをつかめば、迷わず選べるようになります。","points":[{"h":"say / tell / speak / talk","body":"・say: 言葉そのものに注目。「何と言ったか」→ say something, say (that) ...。相手を言うなら say to 人\n・tell: 情報を相手に伝える。必ず「誰に」が必要 → tell 人 (that) ...。tell the truth / a lie / a story / a joke は決まった言い方\n・speak: 声を出して話す行為、言語を話す能力。一方向でやや改まった感じ → speak English, speak at a conference\n・talk: 相手とやり取りしながら話す。会話 → talk to / with 人, talk about 〜","ex":[{"en":"She said she'd be a little late.","ja":"彼女は少し遅れると言っていました。"},{"en":"She told me she'd be a little late.","ja":"彼女は私に、少し遅れると言いました。"},{"en":"Could you speak a little more slowly?","ja":"もう少しゆっくり話していただけますか?"},{"en":"We talked for hours about our plans.","ja":"私たちは今後の計画について何時間も話しました。"}]},{"h":"see / look / watch と hear / listen","body":"「自然に入ってくる」か「自分から注意を向ける」かの違いです。\n・see: 自然に目に入る、見える / hear: 自然に耳に入る、聞こえる\n・look (at): 視線を向ける / listen (to): 耳を傾ける\n・watch: 動いているもの・変化するものを、しばらく注意して見る\n映画やスポーツは、テレビや画面で見るなら watch、映画館や会場へ行って見るなら see が自然です。\n「聞こえますか?」は Can you hear me?、「聞いてください」は Listen to me. です。","ex":[{"en":"I looked everywhere, but I didn't see my keys.","ja":"あちこち探しましたが、鍵は見当たりませんでした。"},{"en":"We watched the sunset from the beach.","ja":"浜辺から夕日が沈むのを眺めました。"},{"en":"I was listening, but I couldn't hear anything.","ja":"耳をすましていましたが、何も聞こえませんでした。"}]},{"h":"big / large / great と small / little","body":"・big: 最も日常的。大きさだけでなく重要さにも使う (a big decision, a big mistake)。気持ちがこもる\n・large: 客観的な寸法・数量。服のサイズ、a large number of, a large amount of など。big よりやや硬い\n・great: 物理的な大きさより「すばらしい」「偉大な」「程度がはなはだしい」(a great idea, a great deal of)\n・small: 客観的に小さい\n・little: 「小さくてかわいい」「ささやかな」など気持ちがこもる。ほかの形容詞の後ろによく置く (a cute little dog, a nice little cafe)","ex":[{"en":"That's a big decision. Take your time.","ja":"それは大きな決断です。じっくり考えてください。"},{"en":"A large number of people attended the event.","ja":"多くの人がそのイベントに参加しました。"},{"en":"What a cute little puppy!","ja":"なんてかわいい子犬でしょう!"},{"en":"Do you have this in a small?","ja":"これの S サイズはありますか?"}]},{"h":"fun / funny / interesting","body":"どれも「おもしろい」と訳せますが、中身が違います。\n・fun: 楽しい (わくわくする、遊んで楽しい) → The party was fun.\n・funny: 笑える、こっけいな。または「変な、妙な」 → He's so funny. / This milk tastes funny.\n・interesting: 興味深い、知的関心をひく → an interesting article\n「旅行はおもしろかった」のつもりで The trip was funny. と言うと、「笑える旅行だった」「変な旅行だった」になります。\nfun はもともと名詞なので、強調するときは a lot of fun や so much fun と言います。","ex":[{"en":"The trip was so much fun.","ja":"旅行はすごく楽しかったです。"},{"en":"My uncle is really funny. He always makes us laugh.","ja":"おじは本当におもしろい人で、いつもみんなを笑わせてくれます。"},{"en":"That's an interesting point. I hadn't thought of that.","ja":"それは興味深い指摘ですね。考えたことがありませんでした。"}]},{"h":"borrow / lend / rent、bring / take、wear / put on","body":"・borrow: 借りる (無料で、持っていく) / lend: 貸す / rent: お金を払って借りる (または貸す)\n・トイレや電話のように、その場で使わせてもらうものは borrow ではなく use → Can I use your bathroom?\n・bring: 話し手か聞き手のいる場所へ持って「くる」 / take: そこから離れた別の場所へ持って「いく」。相手の所へ行くときは come / bring を使います (I'm coming. / I'll bring some wine.)\n・wear: 身につけている「状態」 / put on: 身につける「動作」。反対は take off","ex":[{"en":"Can I borrow your charger for a minute?","ja":"充電器をちょっと借りてもいい?"},{"en":"We rented a car for the weekend.","ja":"週末用に車を借りました。"},{"en":"I'm coming to your party. Should I bring anything?","ja":"パーティーに行くよ。何か持っていこうか?"},{"en":"Put on a jacket. It's cold out.","ja":"上着を着なさい。外は寒いよ。"}]}],"mistakes":[{"ng":"He said me that he was busy.","ok":"He told me that he was busy.","why":"say は直後に「人」を置けません。「誰に」を言うなら tell 人、または say to 人の形にします。"},{"ng":"The school trip was very funny.","ok":"The school trip was a lot of fun.","why":"funny は「笑える」「変な」という意味です。「楽しかった」は fun で表します。"},{"ng":"Can I borrow your bathroom?","ok":"Can I use your bathroom?","why":"borrow は借りて持っていけるものに使います。その場で使わせてもらうものには use を使います。"},{"ng":"I'm going to your office now. I'll take the documents.","ok":"I'm coming to your office now. I'll bring the documents.","why":"英語では、聞き手のいる場所へ向かうときは come と bring を使います。go と take は、話し手からも聞き手からも離れる動きです。"}],"drills":[{"t":"mc","q":"She ___ me she was tired.","c":["said","spoke","told","talked"],"a":2,"why":"直後に「人」(me) を取って情報を伝えるのは tell です。say なら She said she was tired. となります。"},{"t":"mc","q":"「パーティーは本当に楽しかった」として正しいのはどれですか?","c":["The party was really fun.","The party was really funny.","The party was really interesting.","The party was really enjoying."],"a":0,"why":"「楽しい」は fun です。funny は「笑える・変な」、interesting は「興味深い」という意味です。"},{"t":"mc","q":"Can I ___ your pen for a second?","c":["lend","rent","take on","borrow"],"a":3,"why":"自分が「借りる」のは borrow です。lend は「貸す」なので、Can you lend me your pen? なら正しくなります。"},{"t":"fill","q":"Hurry up and ___ on your shoes. We're leaving in two minutes.","a":["put"],"why":"身につける「動作」は put on です。wear は身につけている「状態」を表します。"},{"t":"mc","q":"I stayed home and ___ TV all evening.","c":["saw","watched","looked","looked at"],"a":1,"why":"動いているものをしばらく注意して見るのは watch です。"},{"t":"mc","q":"(友人の家のパーティーに行くと電話で伝えて) I'm coming over at seven. Should I ___ anything?","c":["take","carry out","bring","fetch"],"a":2,"why":"聞き手のいる場所へ持っていくときは bring を使います。日本語の「持っていく」につられて take にしないよう注意します。"},{"t":"mc","q":"(オンライン会議で音声を確認する) 「聞こえますか?」として正しいのはどれですか?","c":["Can you listen to me?","Can you hear me?","Are you listening me?","Do you listen me?"],"a":1,"why":"音が自然に耳に届くかどうかは hear です。listen は「注意して耳を傾ける」という意味になります。"},{"t":"order","ja":"なんてかわいい子犬でしょう!","en":"What a cute little puppy you have!","why":"little は「小さくてかわいい」という気持ちのこもる語で、cute のような意見の形容詞の後ろに置きます。"},{"t":"tr","ja":"彼は本当のことを言いました。","a":["He told the truth.","He told me the truth.","He was telling the truth.","He spoke the truth.","He told us the truth."],"why":"「本当のことを言う」は tell the truth という決まった言い方です。say the truth とは言いません。"},{"t":"tr","ja":"傘を貸してくれませんか?","a":["Can I borrow your umbrella?","Could I borrow your umbrella?","Can you lend me your umbrella?","Could you lend me your umbrella?","May I borrow your umbrella?","Could you lend me an umbrella?","Can I borrow an umbrella?","Can you lend me an umbrella?","Could I borrow an umbrella?","Would you lend me your umbrella?"],"why":"自分を主語にするなら borrow (借りる)、相手を主語にするなら lend (貸す) を使います。"}]}
+ {
+  "id": "c2-articles",
+  "lv": "C2",
+  "title": "冠詞の感覚 (a / the / 無冠詞)",
+  "goal": "規則の暗記ではなく、ネイティブが a・the・無冠詞を選ぶときの「頭の中のイメージ」で冠詞を使い分けられるようになる",
+  "intro": "冠詞は日本語にないため、上級者でも最後まで迷うところです。ネイティブは規則を思い出して選んでいるのではなく、「聞き手はどれのことか分かるかな?」「形のある 1 つとして見ているかな?」という感覚で瞬時に選んでいます。このレッスンでは、その感覚を言葉にしていきます。",
+  "points": [
+   {
+    "h": "a は「たくさんあるうちの 1 つ」",
+    "body": "a / an は、同じ種類のものがいくつもある中から「どれでもいい 1 つ」を取り出すイメージです。聞き手はまだ「どれのことか」を知りません。\n・初めて話に出すもの\n・「〜という種類の 1 人 / 1 つ」(職業など)\n・どれでもいいから 1 つ欲しいとき\nつまり a は「あなたはまだ知らないと思うけど」という合図でもあります。",
+    "ex": [
+     {
+      "en": "I saw a great movie last night.",
+      "ja": "昨日の夜、すごくいい映画を見たんです。(どの映画かは相手はまだ知らない)"
+     },
+     {
+      "en": "My sister is a nurse.",
+      "ja": "姉は看護師です。(看護師という人たちの 1 人)"
+     },
+     {
+      "en": "Do you have a pen I could borrow?",
+      "ja": "ペンを貸してもらえますか?(どのペンでもいい)"
+     }
+    ]
+   },
+   {
+    "h": "the は「どれのことか分かるよね」",
+    "body": "the は、話し手と聞き手のあいだで「どれのことか」が 1 つに決まるときに使います。大事なのは物そのものではなく、「相手と共有できているか」です。\n・すでに話に出た\n・その場に 1 つしかない、見れば分かる\n・常識的に 1 つに決まる (the sun, the first, the same)\n・すでに出たものから自然に連想できる (タクシー → the driver)",
+    "ex": [
+     {
+      "en": "Could you close the door?",
+      "ja": "ドアを閉めてもらえますか?(この部屋のあのドア)"
+     },
+     {
+      "en": "I saw a great movie last night. The ending was a total surprise.",
+      "ja": "昨日いい映画を見ました。結末がまったく予想外でした。(その映画の結末)"
+     },
+     {
+      "en": "We took a taxi, and the driver told us about a good ramen place.",
+      "ja": "タクシーに乗ったら、運転手さんがおいしいラーメン屋を教えてくれました。"
+     }
+    ]
+   },
+   {
+    "h": "無冠詞は「概念・機能」",
+    "body": "数えられる名詞なのに冠詞がないときは、形のある「物」ではなく、その「働き・目的」を見ています。\n・go to school = 授業を受けに行く (学校の機能) / go to the school = 学校という建物・場所に行く\n・go to bed = 寝る / sit on the bed = そのベッドに座る\n・by car, by train = 交通「手段」として\n・have breakfast / lunch / dinner = 食事という行為",
+    "ex": [
+     {
+      "en": "My kids go to school by bus.",
+      "ja": "うちの子たちはバスで通学しています。"
+     },
+     {
+      "en": "I went to the school to talk to my son's teacher.",
+      "ja": "息子の先生と話すために学校へ行きました。(建物としての学校)"
+     },
+     {
+      "en": "What time do you usually go to bed?",
+      "ja": "ふだん何時に寝ますか?"
+     },
+     {
+      "en": "He's still at work.",
+      "ja": "彼はまだ仕事中です。"
+     }
+    ]
+   },
+   {
+    "h": "「〜というもの」は無冠詞の複数形が基本",
+    "body": "「犬というもの全般」「音楽というもの」のように一般論を言うときは、数えられる名詞なら無冠詞の複数形、数えられない名詞ならそのままの形にします。the をつけると「特定のあの〜」になってしまいます。\n・I like dogs. = 犬が好き\n・I like the dogs. = (あの) 犬たちが好き\n・I like dog. = 犬の肉が好き (輪郭のない「材料」として聞こえる)",
+    "ex": [
+     {
+      "en": "Kids grow up so fast.",
+      "ja": "子どもって本当にあっという間に大きくなりますね。"
+     },
+     {
+      "en": "Life is short.",
+      "ja": "人生は短い。"
+     },
+     {
+      "en": "I love music, but the music at that club was way too loud.",
+      "ja": "音楽は大好きですが、あのクラブの音楽はうるさすぎました。"
+     }
+    ]
+   },
+   {
+    "h": "迷ったら「相手の頭の中」を想像する",
+    "body": "a か the かで迷ったら、聞き手が「どれ?」と聞き返しそうかどうかを考えます。聞き返されそうなら a、聞き返されないなら the です。\n同じ場面でも、話し手の見方によって両方ありえます。I went to a bank. は「とある銀行」、I went to the bank. は「いつもの銀行・銀行という用事」という感覚です。the store, the gym, the doctor なども「自分がふだん行くあそこ」という気持ちで the になります。",
+    "ex": [
+     {
+      "en": "I need to stop by the bank on my way home.",
+      "ja": "帰りに銀行に寄らないといけません。"
+     },
+     {
+      "en": "Is there a bank around here?",
+      "ja": "この辺りに銀行はありますか?(どれでもいいから 1 つ)"
+     },
+     {
+      "en": "You should see a doctor about that cough.",
+      "ja": "その咳、お医者さんに診てもらったほうがいいですよ。"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "I like dog.",
+    "ok": "I like dogs.",
+    "why": "無冠詞の単数形にすると輪郭のない「材料」に聞こえ、「犬の肉が好き」という意味に取られかねません。一般論は複数形にします。"
+   },
+   {
+    "ng": "I went to the bed at eleven.",
+    "ok": "I went to bed at eleven.",
+    "why": "「寝る」というベッドの機能を言うときは無冠詞です。the をつけると家具としてのベッドのところへ移動した、という意味になります。"
+   },
+   {
+    "ng": "The life is hard.",
+    "ok": "Life is hard.",
+    "why": "「人生というもの」全般を言うときは無冠詞です。the life は the life of a musician のように限定されるときに使います。"
+   },
+   {
+    "ng": "She is teacher.",
+    "ok": "She is a teacher.",
+    "why": "職業は「その職業の人たちの 1 人」という感覚なので a が必要です。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "(食卓で) Could you pass me ___ salt?",
+    "c": [
+     "a",
+     "the",
+     "some of",
+     "(何も入れない)"
+    ],
+    "a": 1,
+    "why": "食卓にある「あの塩」で、どれのことか相手にも分かるので the です。"
+   },
+   {
+    "t": "mc",
+    "q": "A: What did you do last night?\nB: I watched ___ movie with my roommate.",
+    "c": [
+     "the",
+     "(何も入れない)",
+     "a",
+     "some"
+    ],
+    "a": 2,
+    "why": "相手はどの映画かまだ知らないので、「たくさんある映画のうちの 1 本」として a を使います。"
+   },
+   {
+    "t": "mc",
+    "q": "「犬が好きです」(犬という動物全般) として最も自然なのはどれですか?",
+    "c": [
+     "I like dog.",
+     "I like the dog.",
+     "I like a dog.",
+     "I like dogs."
+    ],
+    "a": 3,
+    "why": "一般論は無冠詞の複数形です。I like dog. は「犬の肉」、the dog は特定の犬に聞こえます。"
+   },
+   {
+    "t": "fill",
+    "q": "We got in a taxi, and ___ driver was really friendly.",
+    "a": [
+     "the"
+    ],
+    "why": "タクシーと言えば運転手が 1 人いると連想できるので、初めて出てきても the になります。"
+   },
+   {
+    "t": "mc",
+    "q": "保護者が先生との面談のために学校へ行きます。最も自然なのはどれですか?",
+    "c": [
+     "I have to go to the school this afternoon.",
+     "I have to go to school this afternoon.",
+     "I have to go to a school this afternoon.",
+     "I have to go to schools this afternoon."
+    ],
+    "a": 0,
+    "why": "授業を受けるのではなく建物・場所としての学校へ行くので the school です。go to school だと「通学する・授業を受ける」意味になります。"
+   },
+   {
+    "t": "mc",
+    "q": "He's in prison. と He's in the prison. の違いとして正しいのはどれですか?",
+    "c": [
+     "意味は同じで、the があるほうが丁寧",
+     "前者は「服役している」、後者は「(面会や仕事などで) その刑務所の建物の中にいる」",
+     "前者は「刑務所で働いている」、後者は「服役している」",
+     "後者は文法的に誤り"
+    ],
+    "a": 1,
+    "why": "無冠詞は「機能」(刑務所本来の目的=服役) を、the は「建物・場所」を表します。school や bed と同じ感覚です。"
+   },
+   {
+    "t": "mc",
+    "q": "「人生は短いんだから、楽しまなきゃ」として最も自然なのはどれですか?",
+    "c": [
+     "The life is short, so enjoy it.",
+     "A life is short, so enjoy it.",
+     "Life is short, so enjoy it.",
+     "Lives is short, so enjoy it."
+    ],
+    "a": 2,
+    "why": "「人生というもの」という概念全般を言うので無冠詞です。"
+   },
+   {
+    "t": "order",
+    "ja": "あなたが言っていたホテルの名前は何ですか?",
+    "en": "What's the name of the hotel you mentioned?",
+    "why": "「あなたが言っていた」で 1 つに決まるので the hotel、そのホテルの名前も 1 つに決まるので the name です。"
+   },
+   {
+    "t": "tr",
+    "ja": "私は車で通勤しています。",
+    "a": [
+     "I go to work by car.",
+     "I drive to work.",
+     "I commute by car.",
+     "I commute to work by car.",
+     "I get to work by car.",
+     "I travel to work by car.",
+     "I go to the office by car."
+    ],
+    "why": "交通「手段」としての車は無冠詞で by car、仕事という「機能」も無冠詞で to work です。会話では I drive to work. が最も自然です。"
+   },
+   {
+    "t": "tr",
+    "ja": "朝ごはんは食べましたか?",
+    "a": [
+     "Did you have breakfast?",
+     "Have you had breakfast?",
+     "Did you eat breakfast?",
+     "Have you eaten breakfast?",
+     "Have you had breakfast yet?",
+     "Did you have breakfast yet?",
+     "Have you eaten breakfast yet?",
+     "Did you eat breakfast yet?",
+     "Have you already had breakfast?",
+     "Have you had breakfast already?",
+     "Have you already eaten breakfast?",
+     "Did you already eat breakfast?"
+    ],
+    "why": "食事という「行為」を言うときの breakfast / lunch / dinner は無冠詞です。a big breakfast のように形容詞がつくと a が現れます。"
+   }
+  ]
+ },
+ {
+  "id": "c2-prepositions",
+  "lv": "C2",
+  "title": "前置詞のコアイメージ",
+  "goal": "in / on / at / by / for / to / with / over / through の核心のイメージから、熟語や抽象的な使い方まで自分で推測できるようになる",
+  "intro": "前置詞を「in = 〜の中に」のように日本語訳で 1 つずつ覚えると、すぐに例外だらけに見えてきます。ネイティブは 1 つの前置詞に 1 つの空間的なイメージを持ち、それを時間や気持ち、人間関係にも当てはめています。核心のイメージさえつかめば、初めて見る表現でも意味の見当がつくようになります。",
+  "points": [
+   {
+    "h": "in は「囲まれた中」、on は「接触」、at は「点」",
+    "body": "・in: 空間や枠に囲まれている → in the room, in July, in love, in trouble, in a hurry (状態の中にいる)\n・on: 面にくっついている。上でなくてもよい → on the wall, on the ceiling。接触 → 支え・依存 (depend on, rely on)、継続・作動中 (on duty, on sale, on the phone)\n・at: 地図上の 1 点、時刻の 1 点 → at the station, at 7:00。1 点を狙う → look at, laugh at, good at\n乗り物は、中を歩き回れる大きなもの (bus, train, plane) は「床に乗る」感覚で on、乗り込んで座るだけの小さなもの (car, taxi) は in です。",
+    "ex": [
+     {
+      "en": "There's a spider on the ceiling.",
+      "ja": "天井にクモがいます。"
+     },
+     {
+      "en": "I'm on the train. I'll call you back.",
+      "ja": "いま電車の中なので、かけ直します。"
+     },
+     {
+      "en": "Let's meet at the station at six.",
+      "ja": "6 時に駅で待ち合わせましょう。"
+     },
+     {
+      "en": "She's in a meeting right now.",
+      "ja": "彼女はいま会議中です。"
+     }
+    ]
+   },
+   {
+    "h": "to は「到達点」、for は「向かう方向・相手のため」",
+    "body": "・to: 矢印が相手や目的地まで届く → go to Osaka, give it to her, talk to him, from 9 to 5\n・for: そちらを向いているが、届いたかどうかは言わない → leave for Osaka (大阪に向けて出発)、a present for you (あなたのため)、look for (求める方向)、for three days (その期間に向けて)\ngive / send / show など「相手に届く」動詞は to、buy / make / cook など「相手のためにしてあげる」動詞は for を取ります。",
+    "ex": [
+     {
+      "en": "I sent the file to you this morning.",
+      "ja": "今朝、ファイルを送りました。(相手に届く)"
+     },
+     {
+      "en": "I made some soup for you.",
+      "ja": "あなたのためにスープを作りました。"
+     },
+     {
+      "en": "She left for the airport an hour ago.",
+      "ja": "彼女は 1 時間前に空港へ向かいました。(着いたかは分からない)"
+     }
+    ]
+   },
+   {
+    "h": "by は「そば」、with は「一緒に」",
+    "body": "・by: すぐそば → sit by the window。そばを通る → 経由・手段 (by car, by email)。「〜のそばまでに」→ 期限 (by Friday)。そばにいる行為者 → 受け身の by\n・with: 一緒にある → with my friends。手に持って一緒に → 道具 (cut it with a knife)。伴っている様子 → with a smile, a girl with long hair\n「〜で」と訳せても、手段・方法は by、手に持つ道具は with です。\nまた by は「その時点までに完了」、until は「その時点までずっと続く」です。",
+    "ex": [
+     {
+      "en": "Can you finish it by Friday?",
+      "ja": "金曜日までに終わらせられますか?(期限)"
+     },
+     {
+      "en": "I'll be at the office until seven.",
+      "ja": "7 時までオフィスにいます。(継続)"
+     },
+     {
+      "en": "He opened the box with a pair of scissors.",
+      "ja": "彼はハサミで箱を開けました。"
+     },
+     {
+      "en": "You can pay by credit card.",
+      "ja": "クレジットカードで払えます。"
+     }
+    ]
+   },
+   {
+    "h": "over は「弧を描いて越える・覆う」、through は「通り抜ける」",
+    "body": "・over: 上を越えていく弧のイメージ → jump over the fence。覆う → all over the world。数量を越える → over 100 people。越え終わる → The game is over.、get over a cold。何かをはさんで向き合う → talk over coffee\n・through: トンネルのように中を通って反対側へ出る → walk through the park。最初から最後まで → read through the report。困難を通り抜ける → go through a hard time。〜を経由して → I got the job through a friend.",
+    "ex": [
+     {
+      "en": "Let's talk about it over lunch.",
+      "ja": "お昼を食べながら話しましょう。"
+     },
+     {
+      "en": "It took me a month to get over the jet lag.",
+      "ja": "時差ぼけが治るのに 1 か月かかりました。"
+     },
+     {
+      "en": "We drove through a long tunnel.",
+      "ja": "長いトンネルを車で通り抜けました。"
+     },
+     {
+      "en": "She's going through a lot right now.",
+      "ja": "彼女はいま、いろいろと大変な時期なんです。"
+     }
+    ]
+   },
+   {
+    "h": "イメージで選ぶと意味の違いが見えてくる",
+    "body": "同じ動詞でも、前置詞のイメージが意味を変えます。\n・throw the ball to him (彼に届くように投げる) / throw the ball at him (彼を的として投げつける)\n・shout to him (聞こえるように呼びかける) / shout at him (怒鳴りつける)\n・arrive in Tokyo (広がりのある場所の中に) / arrive at the hotel (地点に)\n・be made of wood (材料が見て分かる) / be made from grapes (元の形から離れて変化している)",
+    "ex": [
+     {
+      "en": "Don't shout at me. I'm doing my best.",
+      "ja": "怒鳴らないでください。精いっぱいやっているんです。"
+     },
+     {
+      "en": "I shouted to him from across the street.",
+      "ja": "通りの向こうから彼に大声で呼びかけました。"
+     },
+     {
+      "en": "Wine is made from grapes.",
+      "ja": "ワインはブドウから作られます。"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "I'll finish the report until Friday.",
+    "ok": "I'll finish the report by Friday.",
+    "why": "until は「その時までずっと続く」、by は「その時までに完了する」です。finish のような完了の動詞には by を使います。"
+   },
+   {
+    "ng": "Please cut it by a knife.",
+    "ok": "Please cut it with a knife.",
+    "why": "手に持って使う道具は「一緒に」の with です。by は by car / by email のような手段・方法に使います。"
+   },
+   {
+    "ng": "She got married with a doctor.",
+    "ok": "She got married to a doctor.",
+    "why": "結婚は相手に「到達して結びつく」イメージなので to です。動詞 marry なら前置詞なしで She married a doctor. と言います。"
+   },
+   {
+    "ng": "I bought a present to my mother.",
+    "ok": "I bought a present for my mother.",
+    "why": "buy は「相手のためにしてあげる」動詞なので for を取ります。give や send なら to です。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "There's a nice painting ___ the wall.",
+    "c": [
+     "in",
+     "at",
+     "on",
+     "over"
+    ],
+    "a": 2,
+    "why": "壁の面に「接触」しているので on です。on は上でなくても、くっついていれば使えます。"
+   },
+   {
+    "t": "mc",
+    "q": "Let's meet ___ the station ___ six.",
+    "c": [
+     "at / at",
+     "in / on",
+     "on / at",
+     "at / in"
+    ],
+    "a": 0,
+    "why": "待ち合わせ場所は地図上の「点」、時刻も時間の「点」なので、どちらも at です。"
+   },
+   {
+    "t": "mc",
+    "q": "Please submit your report ___ Friday. (締め切りは金曜日)",
+    "c": [
+     "until",
+     "by",
+     "in",
+     "for"
+    ],
+    "a": 1,
+    "why": "「その時までに完了」は by です。until は「その時までずっと続ける」という意味になります。"
+   },
+   {
+    "t": "fill",
+    "q": "She signed the contract ___ a fountain pen.",
+    "a": [
+     "with",
+     "using"
+    ],
+    "why": "手に持って使う道具なので with です。"
+   },
+   {
+    "t": "mc",
+    "q": "怒った彼は、私をめがけて本を投げつけました。最も適切なのはどれですか?",
+    "c": [
+     "He threw a book to me.",
+     "He threw a book for me.",
+     "He threw a book on me.",
+     "He threw a book at me."
+    ],
+    "a": 3,
+    "why": "at は「点を狙う」イメージなので、的として投げつけるときは at です。to me は受け取れるように投げ渡す感じになります。"
+   },
+   {
+    "t": "mc",
+    "q": "We discussed the idea ___ coffee. (コーヒーを飲みながら)",
+    "c": [
+     "over",
+     "through",
+     "by",
+     "at"
+    ],
+    "a": 0,
+    "why": "コーヒーをはさんで向かい合うイメージで over を使います。over lunch, over a drink も同じです。"
+   },
+   {
+    "t": "mc",
+    "q": "I found my apartment ___ a friend of mine. (友人の紹介で)",
+    "c": [
+     "by",
+     "over",
+     "through",
+     "to"
+    ],
+    "a": 2,
+    "why": "「〜を通り抜けて目的に達する」through は、人や組織を経由する意味に広がります。"
+   },
+   {
+    "t": "order",
+    "ja": "私たちは、あなたの助けのおかげでその危機を乗り越えました。",
+    "en": "We got through the crisis with your help.",
+    "why": "get through は困難を「通り抜ける」、with your help は「あなたの助けと一緒に」というイメージです。"
+   },
+   {
+    "t": "tr",
+    "ja": "金曜日までにお返事します。",
+    "a": [
+     "I'll get back to you by Friday.",
+     "I will get back to you by Friday.",
+     "I'll reply by Friday.",
+     "I'll let you know by Friday.",
+     "I'll give you an answer by Friday.",
+     "I'll respond by Friday.",
+     "I'll answer by Friday.",
+     "I'll get back to you by Friday at the latest.",
+     "I'll reply to you by Friday.",
+     "I'll give you my answer by Friday.",
+     "I'll give you a reply by Friday.",
+     "We'll get back to you by Friday."
+    ],
+    "why": "期限は by です。until Friday にすると「金曜日までずっと返事をし続ける」という奇妙な意味になります。"
+   },
+   {
+    "t": "tr",
+    "ja": "彼は私の姉と結婚しています。",
+    "a": [
+     "He's married to my sister.",
+     "He is married to my sister.",
+     "He's married to my older sister.",
+     "He is married to my older sister.",
+     "He's married to my big sister.",
+     "He's married to my elder sister."
+    ],
+    "why": "be married の相手は「結びつく到達点」の to で表します。with は使いません。"
+   }
+  ]
+ },
+ {
+  "id": "c2-aspect",
+  "lv": "C2",
+  "title": "時制とアスペクトの感覚",
+  "goal": "進行形の「一時的・途中」、完了形の「今とのつながり」という感覚をつかみ、I'm loving it や I was wondering のような表現の気持ちが分かるようになる",
+  "intro": "「現在進行形は今していること、現在完了形は継続・経験・完了」という説明だけでは、ネイティブが実際に使う I'm loving it. や I was wondering if ... は説明できません。時制とアスペクトは、出来事そのものではなく「話し手がその出来事をどう見ているか」を表します。このレッスンでは、その見方の違いを感じ取れるようにします。",
+  "points": [
+   {
+    "h": "進行形は「一時的・途中」",
+    "body": "進行形の核心は「始まりと終わりがあって、いまその途中にいる」です。そこから次のようなニュアンスが生まれます。\n・一時的: I live in Tokyo. (ずっと住んでいる) / I'm living in Tokyo. (今のところは)\n・いつもと違う一時的なふるまい: He's being rude. (今日に限って失礼)\n・変化の途中: It's getting cold.\n・生き生きした「今まさに」: 状態動詞の love や like も、今この瞬間に味わっている気持ちを強調するなら進行形にできます (I'm loving this weather.)。",
+    "ex": [
+     {
+      "en": "I'm staying with my parents until I find a place.",
+      "ja": "部屋が見つかるまで、実家にいさせてもらっています。"
+     },
+     {
+      "en": "You're being awfully quiet today. Is everything okay?",
+      "ja": "今日はやけに静かだね。大丈夫?"
+     },
+     {
+      "en": "I'm loving this new job so far.",
+      "ja": "今のところ、新しい仕事がすごく楽しいです。"
+     }
+    ]
+   },
+   {
+    "h": "完了形は「今とのつながり」",
+    "body": "過去形は「過去のある時点の出来事」として今と切り離して見ます。現在完了形は、過去の出来事を「今の状況に関係があること」として見ます。\n・I lost my keys. = なくした (過去の出来事の報告。今は見つかったかもしれない)\n・I've lost my keys. = なくして、今もない (だから困っている)\nそのため yesterday や last year のような「切り離された過去」を示す語とは一緒に使えません。\nなお、アメリカ英語の会話では just / already / yet と一緒でも過去形をよく使います (Did you eat yet?)。",
+    "ex": [
+     {
+      "en": "I've already seen that movie, so let's watch something else.",
+      "ja": "その映画はもう見たので、別のを見ましょう。"
+     },
+     {
+      "en": "She's gone to the store. She'll be back in ten minutes.",
+      "ja": "彼女は買い物に出ています。10 分で戻ります。(今ここにいない)"
+     },
+     {
+      "en": "Have you ever been to Okinawa?",
+      "ja": "沖縄に行ったことはありますか?(今までの人生で)"
+     }
+    ]
+   },
+   {
+    "h": "完了進行形は「ずっと〜していて、今もその余韻がある」",
+    "body": "have been -ing は「今とのつながり」と「途中・一時的」を合わせた形です。過去から今まで続いてきた活動を、まだ生々しいものとして伝えます。\n・I've been waiting for an hour. (待たされている気持ちがこもる)\n・I've been meaning to call you. (ずっと電話しようと思っていた、でもまだできていなかった)\n・I've been thinking. (最近ずっと考えていたんだけど、と切り出す)\n結果より「費やしてきた時間や活動そのもの」に光が当たります。",
+    "ex": [
+     {
+      "en": "I've been meaning to try that new Thai place.",
+      "ja": "あの新しいタイ料理屋、ずっと行ってみようと思っていたんです。"
+     },
+     {
+      "en": "Sorry about the mess. I've been cleaning out the closet.",
+      "ja": "散らかっていてごめんなさい。クローゼットを片づけていたところなんです。"
+     },
+     {
+      "en": "How long have you been learning English?",
+      "ja": "英語はどのくらい勉強しているんですか?"
+     }
+    ]
+   },
+   {
+    "h": "過去形・進行形は「距離」を作る",
+    "body": "時制は時間だけでなく「心理的な距離」も表します。今の気持ちを過去形にすると、現実から 1 歩引いた控えめな言い方になります。さらに進行形にすると「まだ決めていない、途中の気持ち」になり、押しつけがましさが消えます。\n・I wonder if you can help me. → I was wondering if you could help me.\n・I hope you can come. → I was hoping you could come.\n・I want to ask you something. → I wanted to ask you something.\nどれも今の気持ちの話で、過去の話ではありません。",
+    "ex": [
+     {
+      "en": "I was wondering if you had a minute to talk.",
+      "ja": "少しお話しする時間はありますでしょうか。"
+     },
+     {
+      "en": "I was hoping you could give me some advice.",
+      "ja": "アドバイスをいただけたらと思っていたのですが。"
+     },
+     {
+      "en": "Did you want cream with that?",
+      "ja": "クリームはおつけしますか?(店員の丁寧な言い方)"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "I have seen him yesterday.",
+    "ok": "I saw him yesterday.",
+    "why": "yesterday は今と切り離された過去の時点を示すので、今とのつながりを表す現在完了形とは一緒に使えません。"
+   },
+   {
+    "ng": "I'm living in Tokyo for ten years.",
+    "ok": "I've lived in Tokyo for ten years.",
+    "why": "過去から今まで続いていることは現在完了形 (または I've been living) で表します。現在進行形は「今のところ一時的に」という意味です。"
+   },
+   {
+    "ng": "I'm knowing him well.",
+    "ok": "I know him well.",
+    "why": "know は「途中」のない状態なので進行形にしません。進行形にできる状態動詞は、love や think など一時的な気持ち・活動として見られるものに限られます。"
+   },
+   {
+    "ng": "How long are you in Japan?",
+    "ok": "How long have you been in Japan?",
+    "why": "これまでの滞在期間を聞くなら現在完了形です。How long are you in Japan (for)? は「いつまで日本にいる予定ですか」という未来の質問に聞こえます。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "I ___ him since high school.",
+    "c": [
+     "know",
+     "am knowing",
+     "knew",
+     "have known"
+    ],
+    "a": 3,
+    "why": "高校時代から今まで続く関係なので現在完了形です。know は状態動詞なので進行形にはしません。"
+   },
+   {
+    "t": "mc",
+    "q": "A: Where's Emma?\nB: She's ___ to the store. She'll be back soon.",
+    "c": [
+     "been",
+     "gone",
+     "went",
+     "go"
+    ],
+    "a": 1,
+    "why": "has gone は「行って、今ここにいない」、has been は「行って戻ってきた (経験)」です。She's の後ろに went や go は置けません。"
+   },
+   {
+    "t": "mc",
+    "q": "You're being very quiet today. のニュアンスとして最も近いのはどれですか?",
+    "c": [
+     "いつもと違って、今日は静かだ",
+     "あなたは物静かな性格だ",
+     "あなたはこれから静かになるだろう",
+     "静かにしなさい"
+    ],
+    "a": 0,
+    "why": "be 動詞の進行形は「一時的なふるまい」を表します。性格を言う You're very quiet. とは違います。"
+   },
+   {
+    "t": "fill",
+    "q": "Sorry I'm late. How long have you been ___ (wait)?",
+    "a": [
+     "waiting"
+    ],
+    "why": "過去から今まで続いている活動なので have been -ing の形にします。待たせた時間に焦点が当たります。"
+   },
+   {
+    "t": "mc",
+    "q": "I ___ with a friend for now, but I'm looking for my own place.",
+    "c": [
+     "stay",
+     "have stayed",
+     "'m staying",
+     "stayed"
+    ],
+    "a": 2,
+    "why": "for now (今のところ) が示すように一時的な状況なので、現在進行形が自然です。"
+   },
+   {
+    "t": "mc",
+    "q": "I was wondering if you had a minute. の was について正しい説明はどれですか?",
+    "c": [
+     "さっきまで考えていたが、今はもう考えていないことを表す",
+     "過去の習慣を表す",
+     "相手が過去に時間があったかを尋ねている",
+     "過去の話ではなく、今の依頼を控えめにするための過去形である"
+    ],
+    "a": 3,
+    "why": "過去形は現実からの「距離」を作り、依頼を控えめにします。今の気持ちを表しています。"
+   },
+   {
+    "t": "mc",
+    "q": "友人が新しいドラマについて I'm loving it! と言いました。I love it. と比べたニュアンスはどれですか?",
+    "c": [
+     "文法的な誤りで、意味は同じ",
+     "今まさに夢中で楽しんでいる最中だという生き生きした気持ち",
+     "以前は好きだったが今は違う",
+     "これから好きになるつもりだ"
+    ],
+    "a": 1,
+    "why": "状態動詞をあえて進行形にすると、「今この時期、味わっている最中」という臨場感が出ます。"
+   },
+   {
+    "t": "order",
+    "ja": "ずっとあなたに聞こうと思っていたことがあるんです。",
+    "en": "I've been meaning to ask you something.",
+    "why": "I've been meaning to ... は「ずっと〜しようと思っていた (がまだできていなかった)」という定番表現です。"
+   },
+   {
+    "t": "tr",
+    "ja": "ここに住んで 5 年になります。",
+    "a": [
+     "I've lived here for five years.",
+     "I've been living here for five years.",
+     "I have lived here for five years.",
+     "I have been living here for five years.",
+     "I've lived here for 5 years.",
+     "I've been living here for 5 years.",
+     "It's been five years since I moved here.",
+     "I've been here for five years.",
+     "I've been here for 5 years.",
+     "It's been 5 years since I moved here.",
+     "I've lived here for five years now."
+    ],
+    "why": "5 年前から今まで続いているので現在完了形か現在完了進行形にします。I live here for five years. とは言えません。"
+   },
+   {
+    "t": "tr",
+    "ja": "ずっとあなたに連絡しようと思っていたんです。",
+    "a": [
+     "I've been meaning to contact you.",
+     "I've been meaning to get in touch with you.",
+     "I've been meaning to reach out to you.",
+     "I have been meaning to contact you.",
+     "I've been meaning to call you.",
+     "I've been meaning to get in touch.",
+     "I have been meaning to get in touch with you.",
+     "I've been meaning to reach out.",
+     "I've been meaning to contact you for a while.",
+     "I've been meaning to get in touch with you for a while.",
+     "I've been meaning to get in contact with you."
+    ],
+    "why": "「しようと思いながら今までできていなかった」という気持ちは I've been meaning to ... がぴったりです。"
+   }
+  ]
+ },
+ {
+  "id": "c2-politeness",
+  "lv": "C2",
+  "title": "丁寧さの階段",
+  "goal": "命令形から I was wondering if you could ... まで、相手と場面に合った丁寧さの段を選べるようになる",
+  "intro": "英語には敬語がないと言われますが、丁寧さの度合いははっきり存在します。仕組みは「相手との距離を置くほど丁寧」です。過去形・進行形・仮定法・疑問形を重ねて、依頼を現実から遠ざけ、相手に断る余地を残します。ただし丁寧すぎると、よそよそしさや皮肉に聞こえることもあるので、段の選び方が大切です。",
+  "points": [
+   {
+    "h": "丁寧さは「距離」で作る",
+    "body": "同じ依頼でも、下へ行くほど距離が大きく、丁寧になります。\n1. Open the window. (命令)\n2. Can you open the window? (できる?と気軽に聞く)\n3. Could you open the window? (仮定の形で 1 歩引く)\n4. Would you mind opening the window? (相手の気持ちを尋ねる)\n5. I was wondering if you could open the window. (過去形 + 進行形 + 仮定で最大限ぼかす)\n基本は「頼みごとが重いほど、相手が遠いほど、段を上げる」です。塩を取ってもらう程度なら 2 か 3、休日出勤を頼むなら 5 が合います。",
+    "ex": [
+     {
+      "en": "Can you grab me a napkin?",
+      "ja": "ナプキン取ってくれる?"
+     },
+     {
+      "en": "Could you send me the file when you get a chance?",
+      "ja": "お手すきのときにファイルを送っていただけますか?"
+     },
+     {
+      "en": "I was wondering if you could cover my shift on Saturday.",
+      "ja": "土曜日のシフトを代わっていただけないかと思いまして。"
+     }
+    ]
+   },
+   {
+    "h": "please をつけても命令は命令",
+    "body": "日本語の「〜してください」の感覚で Please + 命令形を使うと、指示や命令に聞こえることがあります。please は丁寧さを足しますが、命令形そのものは「断る余地のない形」だからです。\n・Please sit down. → 指示。丁寧に勧めるなら Please have a seat. / Why don't you have a seat?\n・Please send me the data. → 上司から部下への指示のよう。Could you send me the data? のほうが安全\n一方、相手の得になること (Please help yourself. / Have a great weekend.) は命令形で言うほうが温かく聞こえます。",
+    "ex": [
+     {
+      "en": "Please have a seat. The doctor will be right with you.",
+      "ja": "どうぞおかけください。先生はすぐに参ります。"
+     },
+     {
+      "en": "Could you take a look at this when you have a moment?",
+      "ja": "お時間のあるときに、これを見ていただけますか?"
+     },
+     {
+      "en": "Help yourself to some coffee.",
+      "ja": "コーヒーをご自由にどうぞ。"
+     }
+    ]
+   },
+   {
+    "h": "断る・反対するときはクッションを置く",
+    "body": "No. や I can't. だけでは突き放した印象になります。ネイティブは次のような型でやわらげます。\n・前置き: I'm afraid ... / Unfortunately, ... / I'd love to, but ...\n・ぼかし: I'm not sure that's a good idea. / That might be a little difficult.\n・should の代わりに: You might want to ... / It might be a good idea to ...\nhad better は「そうしないとまずいことになる」という警告の響きがあるので、目上の人や初対面の相手への助言には向きません。",
+    "ex": [
+     {
+      "en": "I'd love to, but I already have plans that night.",
+      "ja": "ぜひ行きたいのですが、その夜はもう予定がありまして。"
+     },
+     {
+      "en": "I'm afraid we're fully booked this weekend.",
+      "ja": "申し訳ありませんが、今週末は満席でございます。"
+     },
+     {
+      "en": "You might want to double-check those numbers.",
+      "ja": "その数字、もう一度確認されたほうがいいかもしれません。"
+     }
+    ]
+   },
+   {
+    "h": "丁寧すぎると皮肉・よそよそしさになる",
+    "body": "丁寧さは「距離」なので、親しい相手に使いすぎると「距離を置かれた」と感じさせます。小さな頼みごとに最上段の表現を使ったり、明らかにいら立っている場面でばか丁寧に言ったりすると、皮肉になります。\n・(親友に) Would you be so kind as to pass the salt? → 冗談か、怒っているかのどちらか\n・Could you possibly lower your voice? → 口調によっては「いいかげん静かにして」\n・店での注文に I was wondering if ... は大げさ。Can I get ...? / I'll have ... で十分丁寧です。",
+    "ex": [
+     {
+      "en": "Can I get a medium latte, please?",
+      "ja": "ラテの M サイズをお願いします。"
+     },
+     {
+      "en": "Would it kill you to say thank you once in a while?",
+      "ja": "たまにはありがとうくらい言えないの?(皮肉)"
+     },
+     {
+      "en": "If it's not too much trouble, could you maybe do the dishes for once?",
+      "ja": "もしお手数でなければ、たまには皿洗いをしていただけます?(皮肉)"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "Please sit down.",
+    "ok": "Please have a seat.",
+    "why": "来客に Please sit down. と言うと、先生が生徒に指示しているように聞こえることがあります。勧めるときは have a seat が自然です。"
+   },
+   {
+    "ng": "I want you to check this document.",
+    "ok": "Could you take a look at this document?",
+    "why": "I want you to ... は自分の要求をそのまま突きつける形で、上司から部下への指示のように聞こえます。依頼は疑問形にして相手に選択の余地を残します。"
+   },
+   {
+    "ng": "You had better see a doctor.",
+    "ok": "You should probably see a doctor.",
+    "why": "had better は「そうしないと困ったことになるよ」という警告の響きがあります。助言には should や might want to を使います。"
+   },
+   {
+    "ng": "Who are you?",
+    "ok": "May I ask who's calling?",
+    "why": "Who are you? は「あんた誰?」と問い詰めるように聞こえます。電話では May I ask who's calling?、対面では Sorry, I didn't catch your name. などと言います。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "次のうち、最も丁寧で控えめな依頼はどれですか?",
+    "c": [
+     "Can you help me with this?",
+     "Help me with this, please.",
+     "I was wondering if you could help me with this.",
+     "Will you help me with this?"
+    ],
+    "a": 2,
+    "why": "過去形・進行形・仮定の could を重ねて、依頼を現実から最も遠ざけています。"
+   },
+   {
+    "t": "mc",
+    "q": "カフェのカウンターで注文します。最も自然なのはどれですか?",
+    "c": [
+     "Can I get a small coffee, please?",
+     "Give me a small coffee.",
+     "I want a small coffee.",
+     "I was wondering if it might be possible to have a small coffee."
+    ],
+    "a": 0,
+    "why": "注文は軽い依頼なので Can I get ...? がちょうどよい丁寧さです。最上段の表現は大げさ、命令形や I want は横柄に聞こえます。"
+   },
+   {
+    "t": "mc",
+    "q": "A: Would you mind if I sat here?\nB: ___ (どうぞ、と伝えたい)",
+    "c": [
+     "Yes, I would.",
+     "Yes, please.",
+     "No, you can't.",
+     "Not at all. Go ahead."
+    ],
+    "a": 3,
+    "why": "mind は「気にする」なので、「気にしません」= Not at all. が承諾の返事になります。Yes は「気にします」の意味になってしまいます。"
+   },
+   {
+    "t": "fill",
+    "q": "Would you mind ___ (turn) the music down a little?",
+    "a": [
+     "turning"
+    ],
+    "why": "mind の後ろは動名詞です。「〜することを気にしますか」と相手の気持ちを尋ねる、丁寧な依頼になります。"
+   },
+   {
+    "t": "mc",
+    "q": "上司からの飲み会の誘いを、感じよく断ります。最も適切なのはどれですか?",
+    "c": [
+     "No, I can't go.",
+     "I'd love to, but I'm afraid I already have plans.",
+     "I don't want to go tonight.",
+     "It is impossible for me."
+    ],
+    "a": 1,
+    "why": "まず行きたい気持ちを伝え、I'm afraid でクッションを置いてから理由を言うのが定番の断り方です。"
+   },
+   {
+    "t": "mc",
+    "q": "親しい同僚に、明日の資料を 1 部コピーしてほしいと頼みます。丁寧さがちょうどよいのはどれですか?",
+    "c": [
+     "Copy this for me.",
+     "I would be eternally grateful if you would be so kind as to copy this.",
+     "Could you make a copy of this for me?",
+     "You had better copy this for me."
+    ],
+    "a": 2,
+    "why": "小さな頼みごとには Could you ...? で十分です。丁寧すぎる表現は冗談か皮肉に聞こえ、had better は脅しのように響きます。"
+   },
+   {
+    "t": "mc",
+    "q": "貸した本をなかなか返してくれない親友に、本の持ち主が Would you be so kind as to return my book sometime this century? と言いました。真意はどれですか?",
+    "c": [
+     "心からていねいにお願いしている",
+     "今世紀中ならいつでもよいと言っている",
+     "本をプレゼントすると言っている",
+     "わざと大げさに丁寧にして、皮肉まじりに催促している"
+    ],
+    "a": 3,
+    "why": "親しい相手への過剰な丁寧さと this century という誇張が、いら立ちをユーモアで包んだ皮肉になっています。"
+   },
+   {
+    "t": "order",
+    "ja": "車で送っていただけないかと思いまして。",
+    "en": "I was wondering if you could give me a ride.",
+    "why": "I was wondering if you could ... は最も控えめな依頼の型です。give someone a ride は「車で送る」です。"
+   },
+   {
+    "t": "tr",
+    "ja": "窓を開けていただけませんか?",
+    "a": [
+     "Could you open the window?",
+     "Could you open the window, please?",
+     "Could you please open the window?",
+     "Would you mind opening the window?",
+     "Would you open the window?",
+     "Can you open the window, please?",
+     "Could you open the window for me?",
+     "Would you mind opening the window, please?",
+     "Would you open the window, please?",
+     "Would you please open the window?",
+     "Could I ask you to open the window?",
+     "Do you mind opening the window?"
+    ],
+    "why": "丁寧な依頼は Could you ...? や Would you mind -ing? が基本です。Please open the window. は指示に聞こえることがあります。"
+   },
+   {
+    "t": "tr",
+    "ja": "申し訳ありませんが、明日は伺えません。",
+    "a": [
+     "I'm afraid I can't make it tomorrow.",
+     "I'm afraid I can't come tomorrow.",
+     "I'm sorry, but I can't make it tomorrow.",
+     "I'm sorry, but I can't come tomorrow.",
+     "Unfortunately, I can't make it tomorrow.",
+     "I'm afraid I won't be able to make it tomorrow.",
+     "I'm sorry, but I won't be able to make it tomorrow.",
+     "Unfortunately, I can't come tomorrow.",
+     "Unfortunately, I won't be able to make it tomorrow.",
+     "I'm afraid I won't be able to come tomorrow.",
+     "I'm sorry, but I won't be able to come tomorrow.",
+     "Unfortunately, I won't be able to come tomorrow.",
+     "I'm sorry, I can't make it tomorrow.",
+     "I'm sorry, I can't come tomorrow."
+    ],
+    "why": "断るときは I'm afraid や Unfortunately などのクッションを置きます。make it は「都合をつけて行く」という自然な言い方です。"
+   }
+  ]
+ },
+ {
+  "id": "c2-countability",
+  "lv": "C2",
+  "title": "可算・不可算の感覚",
+  "goal": "名詞を「輪郭のある 1 つ」と見るか「輪郭のない素材・概念」と見るかという感覚で、a の有無や複数形を使い分けられるようになる",
+  "intro": "英語の名詞は、辞書で「可算」「不可算」と決まっているというより、話し手がそれを「形のはっきりした 1 つ」と見ているか、「切り分けられない素材や概念」と見ているかで形が変わります。同じ chicken でも見方しだいで意味が変わるのはそのためです。あわせて、日本人が数えてしまいがちな advice や information などの語も整理します。",
+  "points": [
+   {
+    "h": "輪郭があれば可算、なければ不可算",
+    "body": "a をつけたり複数形にしたりできるのは、「ここからここまでが 1 つ」という輪郭が見えるときです。輪郭が消えて素材・材料になると不可算になります。\n・a chicken = ニワトリ 1 羽 / chicken = 鶏肉\n・a cake = ホールケーキ 1 個 / cake = 切り分けられたケーキ (some cake)\n・an egg = 卵 1 個 / egg = シャツについた卵のよごれなど\nだから I ate a chicken. は「1 羽まるごと食べた」、I like dog. は「犬の肉が好き」に聞こえてしまいます。",
+    "ex": [
+     {
+      "en": "We had chicken for dinner last night.",
+      "ja": "昨日の夕食は鶏肉でした。"
+     },
+     {
+      "en": "My grandparents keep a few chickens in their backyard.",
+      "ja": "祖父母は裏庭でニワトリを数羽飼っています。"
+     },
+     {
+      "en": "Would you like some cake?",
+      "ja": "ケーキはいかがですか?"
+     }
+    ]
+   },
+   {
+    "h": "同じ語でも a がつくと意味が変わる",
+    "body": "抽象的な語も、a がつくと「具体的な 1 回・1 つ」になります。\n・experience = 経験 (積み重ねた蓄積) / an experience = 1 回の体験\n・paper = 紙 / a paper = 論文、新聞、レポート\n・room = 空間、余地 / a room = 部屋\n・time = 時間 / a time = ある時期、1 回 (have a good time)\n・work = 仕事 / a work = 作品\n・glass = ガラス / a glass = コップ",
+    "ex": [
+     {
+      "en": "Do you have any experience in sales?",
+      "ja": "営業の経験はありますか?"
+     },
+     {
+      "en": "Seeing the northern lights was an unforgettable experience.",
+      "ja": "オーロラを見たのは忘れられない体験でした。"
+     },
+     {
+      "en": "Is there room for one more in your car?",
+      "ja": "あなたの車にもう 1 人乗れる余裕はありますか?"
+     },
+     {
+      "en": "She's writing a paper on sleep and memory.",
+      "ja": "彼女は睡眠と記憶についての論文を書いています。"
+     }
+    ]
+   },
+   {
+    "h": "日本人が数えてしまう不可算名詞",
+    "body": "次の語は、英語では「まとまり・かたまり」として見るので、a もつかず複数形にもなりません。\nadvice (助言), information (情報), furniture (家具), equipment (機器), luggage / baggage (荷物), homework (宿題), research (研究), feedback (意見・感想), news (知らせ), evidence (証拠), software, traffic\n・量を言う: some / a lot of / a little / much\n・数えたいとき: a piece of advice, two pieces of furniture, a piece of information\n・別の可算名詞を使う: a suggestion / a tip (助言)、a suitcase / a bag (荷物)、an assignment (宿題)、a study (研究)",
+    "ex": [
+     {
+      "en": "Can I give you some advice?",
+      "ja": "少しアドバイスしてもいいですか?"
+     },
+     {
+      "en": "We need more information before we decide.",
+      "ja": "決める前に、もっと情報が必要です。"
+     },
+     {
+      "en": "How much luggage are you bringing?",
+      "ja": "荷物はどのくらい持っていきますか?"
+     },
+     {
+      "en": "Thanks for the feedback. It was really helpful.",
+      "ja": "ご意見ありがとうございます。とても参考になりました。"
+     }
+    ]
+   },
+   {
+    "h": "不可算名詞を数えるとき",
+    "body": "ふだん不可算の語も、次の場合は可算になります。\n・1 杯・1 つの注文: a coffee, two beers (カフェやバーでの注文)\n・種類: a great wine, French cheeses\n・形容詞がついて「ある種の〜」になる: a deep knowledge of history, a good education\n反対に、可算・不可算で使う語が変わるものにも注意します。\n・many / few / fewer + 可算、much / little / less + 不可算\n・a number of + 可算、an amount of + 不可算",
+    "ex": [
+     {
+      "en": "Can I get two coffees to go?",
+      "ja": "コーヒーを 2 つ、持ち帰りでお願いします。"
+     },
+     {
+      "en": "She has a good knowledge of Japanese history.",
+      "ja": "彼女は日本史にかなり詳しいです。"
+     },
+     {
+      "en": "I'm trying to eat less sugar and fewer snacks.",
+      "ja": "砂糖とおやつを減らそうとしています。"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "Thank you for many informations.",
+    "ok": "Thank you for all the information.",
+    "why": "information は不可算名詞なので複数形にならず、many も使えません。a lot of information や all the information と言います。"
+   },
+   {
+    "ng": "He gave me a good advice.",
+    "ok": "He gave me some good advice.",
+    "why": "advice は不可算なので a はつきません。1 つと言いたいときは a piece of advice か a good tip を使います。"
+   },
+   {
+    "ng": "I have many homeworks today.",
+    "ok": "I have a lot of homework today.",
+    "why": "homework は不可算名詞です。数えたいときは assignments を使います。"
+   },
+   {
+    "ng": "I ate a chicken for lunch.",
+    "ok": "I had chicken for lunch.",
+    "why": "a chicken は「ニワトリ 1 羽まるごと」です。食材としての鶏肉は輪郭がないので無冠詞にします。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "Can I give you ___?",
+    "c": [
+     "an advice",
+     "some advices",
+     "some advice",
+     "advices"
+    ],
+    "a": 2,
+    "why": "advice は不可算名詞なので、a も複数形の -s もつきません。"
+   },
+   {
+    "t": "mc",
+    "q": "We need to buy some new ___ for the living room.",
+    "c": [
+     "furniture",
+     "furnitures",
+     "a furniture",
+     "furniture's"
+    ],
+    "a": 0,
+    "why": "furniture は机や椅子などをまとめた不可算名詞です。"
+   },
+   {
+    "t": "mc",
+    "q": "「夕食に鶏肉を食べました」として自然なのはどれですか?",
+    "c": [
+     "I had a chicken for dinner.",
+     "I had chickens for dinner.",
+     "I had the chickens for dinner.",
+     "I had chicken for dinner."
+    ],
+    "a": 3,
+    "why": "食材としての鶏肉は輪郭のない不可算です。a chicken は 1 羽まるごとを意味します。"
+   },
+   {
+    "t": "fill",
+    "q": "How ___ luggage do you have?",
+    "a": [
+     "much"
+    ],
+    "why": "luggage は不可算名詞なので、量を尋ねるときは How much を使います。"
+   },
+   {
+    "t": "mc",
+    "q": "Is there ___ for my suitcase in the trunk?",
+    "c": [
+     "a room",
+     "room",
+     "rooms",
+     "the rooms"
+    ],
+    "a": 1,
+    "why": "無冠詞の room は「空間・余地」です。a room にすると「部屋」になります。"
+   },
+   {
+    "t": "mc",
+    "q": "Living abroad for a year was ___ I'll never forget.",
+    "c": [
+     "experience",
+     "experiences",
+     "an experience",
+     "the experiences"
+    ],
+    "a": 2,
+    "why": "「1 つの具体的な体験」なので an experience です。無冠詞の experience は積み重ねた「経験」を表します。"
+   },
+   {
+    "t": "mc",
+    "q": "次のうち、「彼女は気候変動についての論文を発表した」の意味になるのはどれですか?",
+    "c": [
+     "She published paper on climate change.",
+     "She published a paper on climate change.",
+     "She published some paper on climate change.",
+     "She published much paper on climate change."
+    ],
+    "a": 1,
+    "why": "a paper で「論文」です。無冠詞や some paper では素材としての「紙」になってしまいます。"
+   },
+   {
+    "t": "order",
+    "ja": "いろいろとご意見をいただき、ありがとうございます。",
+    "en": "Thanks for all the feedback you gave me.",
+    "why": "feedback は不可算名詞なので、たくさんあっても複数形にせず all the feedback と言います。"
+   },
+   {
+    "t": "tr",
+    "ja": "宿題がたくさんあります。",
+    "a": [
+     "I have a lot of homework.",
+     "I have lots of homework.",
+     "I've got a lot of homework.",
+     "I have so much homework.",
+     "I have a ton of homework.",
+     "I've got lots of homework.",
+     "I have a lot of homework to do.",
+     "I've got a lot of homework to do.",
+     "I have tons of homework.",
+     "I've got so much homework."
+    ],
+    "why": "homework は不可算名詞です。many homeworks とは言わず、a lot of や so much を使います。"
+   },
+   {
+    "t": "tr",
+    "ja": "一つアドバイスをしてもいいですか?",
+    "a": [
+     "Can I give you some advice?",
+     "Can I give you a piece of advice?",
+     "May I give you some advice?",
+     "Could I give you a piece of advice?",
+     "Can I offer you some advice?",
+     "May I give you a piece of advice?",
+     "Could I give you some advice?",
+     "May I offer you some advice?",
+     "Could I offer you some advice?",
+     "Can I offer you a piece of advice?",
+     "Can I give you a bit of advice?"
+    ],
+    "why": "advice は不可算なので an advice とは言えません。「一つ」は a piece of advice か some advice で表します。"
+   }
+  ]
+ },
+ {
+  "id": "c2-natural-english",
+  "lv": "C2",
+  "title": "正しいけれど不自然な英語を卒業する",
+  "goal": "日本人がやりがちな「文法的には正しいが不自然な英語」に気づき、ネイティブが実際に使う言い方に置き換えられるようになる",
+  "intro": "文法的に正しい英語が、いつも自然な英語とは限りません。日本語をそのまま英語に置き換えたり、学校で習った定型文に頼りすぎたりすると、意味は通じても「教科書のよう」「少し変」という印象になります。ここでは、上級者でも残りやすい代表的なくせを取り上げ、自然な言い方に直していきます。",
+  "points": [
+   {
+    "h": "I think を連発しない",
+    "body": "日本語の「〜と思います」を全部 I think that ... にすると、単調で自信がなさそうに聞こえます。会話では that は省くのがふつうで、確信の度合いや気持ちに合わせて言い方を変えます。\n・軽い推測: I guess ... / I suppose ...\n・感覚: I feel like ... / It seems like ...\n・確信: I'm pretty sure ... / I bet ...\n・意見: I'd say ... / If you ask me, ...\n・事実や感想はそのまま言い切る: It was great. (I think it was great. と言う必要はない)",
+    "ex": [
+     {
+      "en": "I feel like we've met somewhere before.",
+      "ja": "どこかでお会いしたことがある気がします。"
+     },
+     {
+      "en": "I'm pretty sure the store closes at nine.",
+      "ja": "その店は確か 9 時に閉まるはずです。"
+     },
+     {
+      "en": "I'd say it takes about twenty minutes on foot.",
+      "ja": "歩いて 20 分くらいですかね。"
+     }
+    ]
+   },
+   {
+    "h": "very に頼らず、強い語を選ぶ",
+    "body": "very + 形容詞を何度もくり返すと幼い印象になります。ネイティブは、もともと意味の強い形容詞を選んだり、強調の語を使い分けたりします。\n・very tired → exhausted / very hungry → starving / very cold → freezing\n・very good → great, amazing / very bad → awful, terrible / very big → huge\n・会話の強調は really, so, pretty, super が中心\n意味の強い形容詞には very ではなく absolutely や totally を合わせます (absolutely freezing)。",
+    "ex": [
+     {
+      "en": "I'm starving. Let's grab something to eat.",
+      "ja": "お腹ぺこぺこです。何か食べに行きましょう。"
+     },
+     {
+      "en": "It's absolutely freezing outside.",
+      "ja": "外は凍えるほど寒いですよ。"
+     },
+     {
+      "en": "That was a really good movie.",
+      "ja": "あれは本当にいい映画でした。"
+     }
+    ]
+   },
+   {
+    "h": "教科書の定型文をアップデートする",
+    "body": "・How are you? ― I'm fine, thank you. And you? → 間違いではありませんが、型どおりで冷たく聞こえることも。Good, thanks. How about you? / Pretty good. / Not bad. などが自然です。\n・How do you think? → What do you think? (how は「方法」を尋ねるので、「どうやって考えるの?」になります)\n・play with friends → 大人は hang out with friends。play は子どもの遊びやスポーツ・ゲームに使います。\n・My hobby is ... → I'm into ... / I like ... のほうが会話らしい言い方です。\n・Please teach me your address. → Could you tell me your address? (teach は知識や技能を教えるとき)",
+    "ex": [
+     {
+      "en": "I hung out with some friends from college last night.",
+      "ja": "昨日の夜は大学時代の友達と遊びました。"
+     },
+     {
+      "en": "What do you think of the new logo?",
+      "ja": "新しいロゴ、どう思いますか?"
+     },
+     {
+      "en": "I'm really into hiking these days.",
+      "ja": "最近ハイキングにはまっています。"
+     }
+    ]
+   },
+   {
+    "h": "和製英語・意味のずれに注意する",
+    "body": "カタカナ語は、英語では意味が違うことがよくあります。\n・「チャレンジする」→ try。challenge は「(人に) 挑む、異議を唱える」。名詞の a challenge は「難題」\n・「クレーム」→ complaint / complain。claim は「主張する、請求する」\n・「マンション」→ apartment / condo。mansion は「大豪邸」\n・「テンションが高い」→ excited / hyper。tension は「緊張、張りつめた空気」\n・「ナイーブ」→ sensitive。naive は「世間知らず、考えが甘い」\n・「スマート」→ slim。smart は「頭がいい」",
+    "ex": [
+     {
+      "en": "I want to try something new this year.",
+      "ja": "今年は何か新しいことに挑戦したいです。"
+     },
+     {
+      "en": "A customer complained about the noise.",
+      "ja": "お客さんから騒音についてクレームがありました。"
+     },
+     {
+      "en": "We live in a small apartment near the station.",
+      "ja": "駅の近くの小さなマンションに住んでいます。"
+     }
+    ]
+   },
+   {
+    "h": "日本語の発想をそのまま訳さない",
+    "body": "日本語の決まり文句には、英語では別の発想で言うものがあります。\n・「頑張って!」→ Good luck! / You've got this! (Do your best! は「せいぜい頑張りなさい」と上から聞こえることがある)\n・「約束がある」→ I have plans. (promise は誓いの意味)\n・「お疲れさまです」→ 決まった訳はなく、See you tomorrow. / Good work today. / Thanks for your help. など場面で言い分ける\n・「よろしくお願いします」→ Nice to meet you. / Thanks in advance. / I look forward to working with you.",
+    "ex": [
+     {
+      "en": "Good luck on your interview tomorrow!",
+      "ja": "明日の面接、頑張ってね。"
+     },
+     {
+      "en": "Sorry, I already have plans on Friday.",
+      "ja": "ごめんなさい、金曜日はもう約束があるんです。"
+     },
+     {
+      "en": "I'm looking forward to working with you.",
+      "ja": "これからよろしくお願いします。(仕事相手に)"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "How do you think about this plan?",
+    "ok": "What do you think about this plan?",
+    "why": "how は「方法」を尋ねるので、「どうやって考えるのか」という意味になってしまいます。意見の中身を尋ねるのは what です。"
+   },
+   {
+    "ng": "I played with my friends in Shibuya on Saturday.",
+    "ok": "I hung out with my friends in Shibuya on Saturday.",
+    "why": "大人が play with friends と言うと、子どものようにおもちゃなどで遊んだように聞こえます。大人の「遊ぶ」は hang out です。"
+   },
+   {
+    "ng": "I live in a mansion in Yokohama.",
+    "ok": "I live in an apartment in Yokohama.",
+    "why": "英語の mansion は何十部屋もあるような大豪邸のことです。集合住宅の一室は apartment、分譲なら condo と言います。"
+   },
+   {
+    "ng": "I want to challenge the marathon next year.",
+    "ok": "I want to try running a marathon next year.",
+    "why": "動詞の challenge は「人に勝負を挑む」「(考えなどに) 異議を唱える」という意味で、「物事に挑戦する」の意味では使いません。「挑戦する」は try や take on です。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "同僚に Hey, how's it going? と声をかけられました。最も自然な返事はどれですか?",
+    "c": [
+     "I'm fine, thank you. And you?",
+     "Pretty good. How about you?",
+     "Yes, it is going.",
+     "I am going to the office."
+    ],
+    "a": 1,
+    "why": "How's it going? は「元気?」という軽いあいさつです。Pretty good. などと軽く返して、相手にも聞き返すのが自然です。"
+   },
+   {
+    "t": "mc",
+    "q": "大人が「週末は友達と遊びました」と言うとき、最も自然なのはどれですか?",
+    "c": [
+     "I played with my friends over the weekend.",
+     "I enjoyed playing with my friends over the weekend.",
+     "I hung out with some friends over the weekend.",
+     "I did play with friends over the weekend."
+    ],
+    "a": 2,
+    "why": "大人が友達と時間を過ごすことは hang out with と言います。play with は子どもの遊びを連想させます。"
+   },
+   {
+    "t": "mc",
+    "q": "I live in a mansion. と聞いたネイティブは、ふつうどう受け取りますか?",
+    "c": [
+     "プールや広い庭がありそうな大豪邸に住んでいる",
+     "鉄筋コンクリートの集合住宅に住んでいる",
+     "社宅に住んでいる",
+     "ホテルに長期滞在している"
+    ],
+    "a": 0,
+    "why": "英語の mansion は大金持ちの住む大邸宅のことです。日本語の「マンション」は apartment や condo に当たります。"
+   },
+   {
+    "t": "fill",
+    "q": "A: Are you hungry?\nB: Hungry? I'm ___! I haven't eaten anything all day. (very hungry を 1 語で)",
+    "a": [
+     "starving",
+     "famished",
+     "ravenous",
+     "starved"
+    ],
+    "why": "very hungry を何度も使う代わりに、意味の強い形容詞 starving を使うと自然で生き生きした言い方になります。"
+   },
+   {
+    "t": "mc",
+    "q": "「店にクレームをつけました」として正しいのはどれですか?",
+    "c": [
+     "I claimed to the store.",
+     "I made a claim at the store.",
+     "I said a claim to the store.",
+     "I complained to the store."
+    ],
+    "a": 3,
+    "why": "「苦情を言う」は complain です。claim は「主張する」「(保険金などを) 請求する」という意味です。"
+   },
+   {
+    "t": "mc",
+    "q": "「新しいことに挑戦したい」として最も自然なのはどれですか?",
+    "c": [
+     "I want to challenge new things.",
+     "I want to try new things.",
+     "I want to challenge to new things.",
+     "I want to do a challenge of new things."
+    ],
+    "a": 1,
+    "why": "動詞の challenge は人や考えに「挑む・異議を唱える」という意味です。物事に挑戦するのは try です。"
+   },
+   {
+    "t": "mc",
+    "q": "知り合ったばかりの人に連絡先を聞きます。最も自然なのはどれですか?",
+    "c": [
+     "Please teach me your phone number.",
+     "Teach me your number, please.",
+     "Can I get your number?",
+     "I want you to teach me your number."
+    ],
+    "a": 2,
+    "why": "teach は知識や技能を教えるときに使います。情報を伝えてもらうときは tell や Can I get ...? を使います。"
+   },
+   {
+    "t": "order",
+    "ja": "私の新しい髪型、どう思う?",
+    "en": "What do you think of my new haircut?",
+    "why": "意見を尋ねるときは How ではなく What do you think ...? です。"
+   },
+   {
+    "t": "tr",
+    "ja": "どう思いますか?",
+    "a": [
+     "What do you think?",
+     "What's your opinion?",
+     "What are your thoughts?",
+     "What do you think about it?",
+     "What do you think of it?",
+     "What's your take?",
+     "What do you think about this?",
+     "What do you think of this?",
+     "What do you think about that?",
+     "What do you reckon?"
+    ],
+    "why": "「どう」につられて How do you think? としないように注意します。意見の中身を聞くので what を使います。"
+   },
+   {
+    "t": "tr",
+    "ja": "すみません、今夜は約束があるんです。",
+    "a": [
+     "Sorry, I have plans tonight.",
+     "I'm sorry, I have plans tonight.",
+     "Sorry, I already have plans tonight.",
+     "Sorry, I've got plans tonight.",
+     "I'm sorry, but I have plans tonight.",
+     "Sorry, but I have plans tonight.",
+     "I'm sorry, I already have plans tonight.",
+     "I'm sorry, but I already have plans tonight.",
+     "Sorry, I have plans for tonight.",
+     "I'm sorry, I have plans for tonight.",
+     "Sorry, I have other plans tonight.",
+     "I'm sorry, I've got plans tonight."
+    ],
+    "why": "人と会う「約束」は plans で表します。promise は「誓い」、appointment は医者や仕事の「予約・面会」です。"
+   }
+  ]
+ },
+ {
+  "id": "c2-inanimate-subjects",
+  "lv": "C2",
+  "title": "無生物主語と動詞中心の文",
+  "goal": "物・出来事・理由を主語にした、英語らしい引き締まった文を作れるようになる",
+  "intro": "日本語は「私は〜なので〜した」と人を中心に語りますが、英語は「原因が人を〜させる」という形を好みます。人ばかりを主語にした文は間違いではありませんが、長くなりがちで、because や if だらけになります。物や出来事を主語に立てると、短く、力強く、ぐっと英語らしい文になります。",
+  "points": [
+   {
+    "h": "「物・事が人を〜させる」",
+    "body": "英語は「原因 → 結果」を、主語 + 動詞 + 目的語の 1 文で言い切るのが得意です。make (〜させる), let (〜させてくれる), allow / enable (〜できるようにする), help (〜する助けになる), keep / stop / prevent ... from (〜させない) などが活躍します。\n・If you take this medicine, you will feel better. → This medicine will make you feel better.\n・Because it rained, we couldn't go out. → The rain kept us from going out.",
+    "ex": [
+     {
+      "en": "This medicine will make you feel better.",
+      "ja": "この薬を飲めば気分がよくなりますよ。"
+     },
+     {
+      "en": "This app lets you track your spending.",
+      "ja": "このアプリを使えば支出を管理できます。"
+     },
+     {
+      "en": "A good night's sleep will help you think more clearly.",
+      "ja": "ぐっすり眠れば、頭がもっとすっきりしますよ。"
+     },
+     {
+      "en": "The snow kept us from leaving on time.",
+      "ja": "雪のせいで時間どおりに出発できませんでした。"
+     }
+    ]
+   },
+   {
+    "h": "What を主語にして理由を尋ねる",
+    "body": "Why did you ...? は、場面によっては「なんで〜したの?」と問い詰めるように聞こえます。What を主語にすると、「何があなたを〜させたのですか」と原因のほうに目を向ける形になり、やわらかく聞こえます。\n・Why did you come to Japan? → What brought you to Japan?\n・Why do you think so? → What makes you think so?\n・Why did you change your mind? → What made you change your mind?",
+    "ex": [
+     {
+      "en": "What brings you here today?",
+      "ja": "今日はどうされましたか?(受付や診察室で)"
+     },
+     {
+      "en": "What made you decide to become a teacher?",
+      "ja": "どうして教師になろうと思ったんですか?"
+     },
+     {
+      "en": "What makes you say that?",
+      "ja": "どうしてそう思うんですか?"
+     }
+    ]
+   },
+   {
+    "h": "感情は「原因が人を動かす」",
+    "body": "英語の感情動詞の多くは「原因が人を〜させる」という向きです。surprise (驚かせる), bother (悩ませる), remind (思い出させる), worry (心配させる), impress (感心させる) など。日本語の「〜に驚いた」「〜で思い出した」を、原因を主語にして言えると表現の幅が広がります。\n受け身の I was surprised by the news. も正しい文ですが、The news surprised me. のほうが短く、ニュースそのものに焦点が当たります。",
+    "ex": [
+     {
+      "en": "The news surprised everyone.",
+      "ja": "その知らせにみんなが驚きました。"
+     },
+     {
+      "en": "This song reminds me of my college days.",
+      "ja": "この歌を聞くと大学時代を思い出します。"
+     },
+     {
+      "en": "It really bothers me when people talk during movies.",
+      "ja": "映画の最中に話されると本当に気になります。"
+     },
+     {
+      "en": "His attitude drives me crazy.",
+      "ja": "彼の態度には本当にいらいらします。"
+     }
+    ]
+   },
+   {
+    "h": "情報源・時・場所も主語になる",
+    "body": "看板・記事・データなども、人のように「言う」「示す」ことができます。\n・It is written on the sign that ... → The sign says ...\n・According to the data, ... → The data shows ...\n時や場所を主語にする言い方は、ニュースや文章でよく使われます。\n・The 1990s saw rapid changes in technology. (1990 年代には〜が起きた)\n・This road will take you to the station. (この道を行けば駅に着く)\n・Ten minutes' walk brought us to the lake.",
+    "ex": [
+     {
+      "en": "The sign says the museum is closed on Mondays.",
+      "ja": "看板には、博物館は月曜休館と書いてあります。"
+     },
+     {
+      "en": "The forecast says it's going to rain all weekend.",
+      "ja": "予報では週末ずっと雨だそうです。"
+     },
+     {
+      "en": "This bus will take you straight to the airport.",
+      "ja": "このバスに乗れば空港まで直行で行けます。"
+     },
+     {
+      "en": "Last year saw a sharp rise in housing prices.",
+      "ja": "昨年は住宅価格が急上昇しました。"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "Why did you come to Japan?",
+    "ok": "What brought you to Japan?",
+    "why": "文法的には正しいのですが、初対面で言うと「なぜ来たのか」と問い詰めるように響くことがあります。What を主語にすると、きっかけをやわらかく尋ねられます。"
+   },
+   {
+    "ng": "It is written on the sign that we can't park here.",
+    "ok": "The sign says we can't park here.",
+    "why": "誤りではありませんが、回りくどい言い方です。英語では看板や記事、メールも say の主語になれます。"
+   },
+   {
+    "ng": "When I listen to this song, I remember my high school days.",
+    "ok": "This song reminds me of my high school days.",
+    "why": "正しい文ですが、人を主語にすると長くなります。「原因が思い出させる」remind を使うと、1 文で引き締まります。"
+   },
+   {
+    "ng": "If you use this road, you can go to the station.",
+    "ok": "This road will take you to the station.",
+    "why": "日本語の発想の直訳で、やや不自然です。道や乗り物が「人を連れていく」と考え、take を使います。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "(初対面の相手に、来日のきっかけを尋ねる) What ___ you to Japan?",
+    "c": [
+     "came",
+     "brought",
+     "went",
+     "arrived"
+    ],
+    "a": 1,
+    "why": "「何があなたを日本に連れてきたのですか」という無生物主語の定番表現です。"
+   },
+   {
+    "t": "mc",
+    "q": "The sign ___ 'No Parking.'",
+    "c": [
+     "says",
+     "speaks",
+     "talks",
+     "is saying"
+    ],
+    "a": 0,
+    "why": "看板や記事など、書かれた情報が「言っている」ときは say を使います。"
+   },
+   {
+    "t": "mc",
+    "q": "This photo ___ me of my childhood.",
+    "c": [
+     "remembers",
+     "memorizes",
+     "recalls",
+     "reminds"
+    ],
+    "a": 3,
+    "why": "「物が人に〜を思い出させる」は remind 人 of 〜です。remember は人が主語になります。"
+   },
+   {
+    "t": "fill",
+    "q": "What ___ (make) you think so?",
+    "a": [
+     "makes",
+     "made"
+    ],
+    "why": "What が主語で三人称単数扱いなので makes です。「何があなたにそう思わせるのか」と理由をやわらかく尋ねます。"
+   },
+   {
+    "t": "mc",
+    "q": "This app ___ you track how much water you drink.",
+    "c": [
+     "allows",
+     "enables",
+     "lets",
+     "gets"
+    ],
+    "a": 2,
+    "why": "後ろが原形 track なので let です。allow と enable は to track の形を取ります。"
+   },
+   {
+    "t": "mc",
+    "q": "The heavy traffic ___ us from getting there on time.",
+    "c": [
+     "made",
+     "kept",
+     "let",
+     "took"
+    ],
+    "a": 1,
+    "why": "keep 人 from -ing で「人に〜させない」です。渋滞が原因で間に合わなかったことを 1 文で表せます。"
+   },
+   {
+    "t": "mc",
+    "q": "道を尋ねられました。「この道を行けば駅に着きますよ」として最も英語らしいのはどれですか?",
+    "c": [
+     "This road will take you to the station.",
+     "If this road goes, you arrive at the station.",
+     "This road will bring the station to you.",
+     "The station will take this road to you."
+    ],
+    "a": 0,
+    "why": "道や乗り物が「人を連れていく」と考えて take を使います。"
+   },
+   {
+    "t": "order",
+    "ja": "この薬を飲めば気分がよくなりますよ。",
+    "en": "This medicine will make you feel better.",
+    "why": "薬を主語にして make 人 + 原形 (人に〜させる) の形にします。If 節を使わずに言えます。"
+   },
+   {
+    "t": "tr",
+    "ja": "なぜそう思うのですか?(What を主語にして)",
+    "a": [
+     "What makes you think so?",
+     "What makes you think that?",
+     "What makes you say that?",
+     "What made you think so?",
+     "What made you think that?",
+     "What makes you say so?",
+     "What makes you think that way?",
+     "What made you say that?"
+    ],
+    "why": "Why do you think so? より、What makes you think so? のほうが問い詰める感じが弱く、理由を知りたいという気持ちが伝わります。"
+   },
+   {
+    "t": "tr",
+    "ja": "その知らせに私は驚きました。(The news を主語にして)",
+    "a": [
+     "The news surprised me.",
+     "The news took me by surprise.",
+     "The news came as a surprise to me.",
+     "The news shocked me.",
+     "The news really surprised me.",
+     "The news came as a surprise.",
+     "The news was a surprise to me.",
+     "The news caught me by surprise."
+    ],
+    "why": "surprise は「驚かせる」という動詞なので、原因の The news を主語にすると短く言えます。"
+   }
+  ]
+ },
+ {
+  "id": "c2-phrasal-vs-latinate",
+  "lv": "C2",
+  "title": "句動詞とラテン語系の語の使い分け",
+  "goal": "会話では句動詞、フォーマルな文書ではラテン語系の語、という使い分けができ、場面に合った硬さの英語を選べるようになる",
+  "intro": "英語には、同じ意味を表す語が「日常的でくだけた語」と「硬くて公式な語」の 2 層で存在します。古くからの短い語や句動詞 (find out, put off) が前者、フランス語・ラテン語から入った長めの語 (discover, postpone) が後者です。日本の学習者は後者を先に覚えることが多いため、会話が堅苦しくなりがちです。場面に合った層を選べると、一気に自然になります。",
+  "points": [
+   {
+    "h": "英語の語彙は 2 層になっている",
+    "body": "意味はほぼ同じでも、響きが違います。短い日常語は温かく直接的で、ラテン語系の語は客観的で改まった印象です。\n・ask / inquire (尋ねる)\n・buy / purchase (買う)\n・help / assist (手伝う)\n・get / obtain (手に入れる)\n・need / require (必要とする)\n・start / commence (始める)\n・tell / inform (知らせる)\n日本語の「買う / 購入する」「始める / 開始する」の違いによく似ています。",
+    "ex": [
+     {
+      "en": "I need to buy a new charger.",
+      "ja": "新しい充電器を買わないと。"
+     },
+     {
+      "en": "Tickets may be purchased online or at the box office.",
+      "ja": "チケットはオンラインまたは窓口でご購入いただけます。"
+     },
+     {
+      "en": "Can you help me move this table?",
+      "ja": "このテーブルを動かすのを手伝ってくれる?"
+     }
+    ]
+   },
+   {
+    "h": "句動詞とラテン語系の対応",
+    "body": "会話で使う句動詞の多くに、フォーマルな 1 語の言い換えがあります。\n・find out → discover (知る、突き止める)\n・put off → postpone (延期する)\n・go up / go down → increase / decrease (増える / 減る)\n・look into → investigate (調べる)\n・come up with → devise (考え出す)\n・set up → establish (設立する)\n・put up with → tolerate (我慢する)\n・get rid of → eliminate (取り除く)\n・call off → cancel (中止する)\n・turn down → reject / decline (断る)\n・bring up → raise (話題に出す)",
+    "ex": [
+     {
+      "en": "I just found out that my flight was canceled.",
+      "ja": "たった今、フライトが欠航になったと知りました。"
+     },
+     {
+      "en": "Researchers discovered a link between sleep and memory.",
+      "ja": "研究者たちは睡眠と記憶の関連を発見した。"
+     },
+     {
+      "en": "Let's put it off until next week.",
+      "ja": "来週に延ばしましょう。"
+     },
+     {
+      "en": "The launch has been postponed until further notice.",
+      "ja": "発売は追って通知があるまで延期となりました。"
+     }
+    ]
+   },
+   {
+    "h": "会話でラテン語系を使いすぎると堅苦しい",
+    "body": "友人との会話で I will purchase some milk. や I cannot tolerate this noise. と言うと、文法は正しくても、書類を読み上げているように聞こえます。会話では句動詞や短い語を選びます。\n・I'll pick up some milk.\n・I can't stand this noise. / I can't put up with this noise.\n・We'll get started when he gets here. (commence, arrive は硬い)\nラテン語系の語をわざと会話で使うと、冗談めかした大げさな響きにもなります。",
+    "ex": [
+     {
+      "en": "I'll pick up some milk on my way home.",
+      "ja": "帰りに牛乳を買っていくよ。"
+     },
+     {
+      "en": "I can't put up with his excuses anymore.",
+      "ja": "彼の言い訳にはもう我慢できません。"
+     },
+     {
+      "en": "Let's get started when everyone gets here.",
+      "ja": "みんながそろったら始めましょう。"
+     }
+    ]
+   },
+   {
+    "h": "フォーマルな文書ではラテン語系で引き締める",
+    "body": "論文、報告書、契約書、公式なお知らせでは、句動詞はくだけすぎて見えることがあります。1 語のラテン語系の語のほうが正確で引き締まります。\n・Prices went up a lot. → Prices increased significantly.\n・We looked into the problem. → We investigated the issue.\nふだんのビジネスメールはその中間で、find out や set up などの句動詞もふつうに使います。相手との関係と文書の公式さに合わせて混ぜるのがコツです。\nなお、wake up, grow up, check in のように、句動詞がいちばん普通の言い方で、言い換えのないものもたくさんあります。",
+    "ex": [
+     {
+      "en": "Sales increased by 12 percent compared with the previous year.",
+      "ja": "売上高は前年比 12 パーセント増加した。"
+     },
+     {
+      "en": "The committee will investigate the cause of the accident.",
+      "ja": "委員会が事故の原因を調査する。"
+     },
+     {
+      "en": "Applicants are required to submit two letters of recommendation.",
+      "ja": "応募者は推薦状を 2 通提出する必要があります。"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "I will purchase some snacks at the convenience store.",
+    "ok": "I'll grab some snacks at the convenience store.",
+    "why": "purchase は「購入する」に当たる硬い語で、友人との会話では浮いてしまいます。会話では buy, get, grab, pick up を使います。"
+   },
+   {
+    "ng": "I can't tolerate this heat anymore!",
+    "ok": "I can't stand this heat anymore!",
+    "why": "誤りではありませんが、感情をこめた会話では硬すぎます。can't stand や can't put up with のほうが気持ちが伝わります。"
+   },
+   {
+    "ng": "(報告書で) The number of users went up a lot last year.",
+    "ok": "The number of users increased significantly last year.",
+    "why": "went up a lot は会話的で、公式な文書には軽すぎます。increased significantly のようにラテン語系の語で書きます。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "put off とほぼ同じ意味の、フォーマルな語はどれですか?",
+    "c": [
+     "cancel",
+     "postpone",
+     "reject",
+     "continue"
+    ],
+    "a": 1,
+    "why": "put off は「延期する」で、フォーマルな 1 語は postpone です。cancel は call off に当たります。"
+   },
+   {
+    "t": "mc",
+    "q": "友人との会話として最も自然なのはどれですか?",
+    "c": [
+     "I have discovered that she is relocating.",
+     "I ascertained that she is moving.",
+     "It was discovered by me that she is moving.",
+     "I just found out she's moving."
+    ],
+    "a": 3,
+    "why": "会話では句動詞の find out が自然です。discover や ascertain は書き言葉向きで、友人相手には堅苦しく聞こえます。"
+   },
+   {
+    "t": "mc",
+    "q": "年次報告書の一文です。最も適切なのはどれですか?\nNet sales ___ by 8 percent in the second quarter.",
+    "c": [
+     "increased",
+     "went up",
+     "got bigger",
+     "shot up"
+    ],
+    "a": 0,
+    "why": "公式な文書ではラテン語系の increase が適切です。went up や got bigger は会話的すぎます。"
+   },
+   {
+    "t": "fill",
+    "q": "The game was called ___ because of the storm.",
+    "a": [
+     "off"
+    ],
+    "why": "call off で「中止する」という句動詞です。フォーマルには cancel と言います。"
+   },
+   {
+    "t": "mc",
+    "q": "友人へのメッセージとして最も自然なのはどれですか?",
+    "c": [
+     "I shall endeavor to arrive punctually.",
+     "I will attempt to arrive at the designated time.",
+     "I'll try to get there on time.",
+     "I intend to commence my journey promptly."
+    ],
+    "a": 2,
+    "why": "友人には短い日常語を使います。endeavor, commence などのラテン語系の語を並べると、冗談か公式文書のように聞こえます。"
+   },
+   {
+    "t": "mc",
+    "q": "契約書の一文として最も適切なのはどれですか?",
+    "c": [
+     "The tenant has to get the owner's OK before changing stuff.",
+     "The tenant must obtain the owner's written consent before making any alterations.",
+     "The tenant should ask the owner before fixing things up.",
+     "The tenant needs to check with the owner before doing things over."
+    ],
+    "a": 1,
+    "why": "契約書では obtain, consent, alterations のような硬い語で正確に書きます。get, stuff, fix up は会話的です。"
+   },
+   {
+    "t": "mc",
+    "q": "We need to get rid of unnecessary costs. をフォーマルな文書向けに言い換えるとき、get rid of の代わりに最も適切な語はどれですか?",
+    "c": [
+     "tolerate",
+     "establish",
+     "devise",
+     "eliminate"
+    ],
+    "a": 3,
+    "why": "get rid of (取り除く) のフォーマルな言い方は eliminate です。"
+   },
+   {
+    "t": "order",
+    "ja": "今年は物価がずいぶん上がりました。",
+    "en": "Prices have gone up a lot this year.",
+    "why": "会話では increase より go up が自然です。今年という、まだ続いている期間の話なので現在完了形にします。"
+   },
+   {
+    "t": "tr",
+    "ja": "何があったのか調べてみます。(会話で)",
+    "a": [
+     "I'll find out what happened.",
+     "I will find out what happened.",
+     "I'll look into what happened.",
+     "I'm going to find out what happened.",
+     "Let me find out what happened.",
+     "I'll look into it.",
+     "Let me look into what happened.",
+     "I'll try to find out what happened.",
+     "I'm going to look into what happened.",
+     "I'll check what happened."
+    ],
+    "why": "会話では investigate より find out や look into が自然です。"
+   },
+   {
+    "t": "tr",
+    "ja": "会議は来週に延期されました。(フォーマルな通知で)",
+    "a": [
+     "The meeting has been postponed until next week.",
+     "The meeting was postponed until next week.",
+     "The meeting has been postponed to next week.",
+     "The meeting was postponed to next week.",
+     "The meeting has been rescheduled for next week.",
+     "The meeting was rescheduled for next week.",
+     "The meeting has been rescheduled to next week.",
+     "The meeting is postponed until next week."
+    ],
+    "why": "公式な通知では put off ではなく postpone を使います。"
+   }
+  ]
+ },
+ {
+  "id": "c2-understatement",
+  "lv": "C2",
+  "title": "控えめな表現・皮肉・ユーモア",
+  "goal": "not bad や Oh, great. のような、文字どおりに取ってはいけない表現の真意を読み取り、自分でも使えるようになる",
+  "intro": "英語の会話では、思っていることをそのまま言わず、わざと控えめに言ったり、反対のことを言ったりする場面がよくあります。文字どおりに受け取ると、ほめられたのに気づかなかったり、皮肉を本気にしたりしてしまいます。言葉と状況のギャップ、そして声のトーンが手がかりです。",
+  "points": [
+   {
+    "h": "控えめに言って、かえって強める (understatement)",
+    "body": "大げさに言う代わりに、わざと小さく言うのが understatement です。落ち着きやユーモアが感じられる、こなれた言い方です。\n・not bad = なかなかいい。Not bad at all. ならかなりのほめ言葉\n・a bit of a problem = (実はけっこう) 困った問題\n・I've had better. = (正直) いまいちだった\n・not exactly cheap = かなり高い\n・It could be worse. = まあ悪くはない\n・not the best idea = やめたほうがいい\nnot + 反対の語 (not bad, not uncommon) の形がよく使われます。",
+    "ex": [
+     {
+      "en": "Hey, this pasta's not bad at all.",
+      "ja": "お、このパスタ、けっこうおいしいじゃない。"
+     },
+     {
+      "en": "We have a bit of a problem. The server's been down since this morning.",
+      "ja": "ちょっと困ったことになりまして。今朝からサーバーが落ちているんです。"
+     },
+     {
+      "en": "That place isn't exactly cheap.",
+      "ja": "あの店は、まあ安くはないですね。(=かなり高い)"
+     }
+    ]
+   },
+   {
+    "h": "反対のことを言う皮肉 (sarcasm)",
+    "body": "悪い状況でわざと良い言葉を使うのが皮肉です。見分けるポイントは次の 2 つです。\n・状況と言葉が合っていない (電車が止まったのに Oh, great.)\n・平坦で低いトーン、またはわざとらしく伸ばした言い方\nよく使われるもの:\n・Oh, great. / Perfect. / Wonderful. = 最悪だ\n・Nice going. / Good job. = (失敗した相手に) やってくれたね\n・Thanks a lot. = (迷惑をかけられて) まったく、ありがたいことで\n親しい間柄の軽口として使うのが基本で、よく知らない相手には誤解のもとになります。",
+    "ex": [
+     {
+      "en": "Oh, great. My phone just died.",
+      "ja": "最悪。スマホの電池が切れちゃった。"
+     },
+     {
+      "en": "Nice going. Now we're locked out.",
+      "ja": "やってくれたね。これで閉め出されちゃったよ。"
+     },
+     {
+      "en": "Another meeting at five on a Friday? Perfect.",
+      "ja": "金曜の 5 時にまた会議?最高だね。(皮肉)"
+     }
+    ]
+   },
+   {
+    "h": "文字どおりではない共感のフレーズ",
+    "body": "次の表現は、文字どおりの意味ではなく「強い同意・共感」を表します。\n・Tell me about it. = 本当にそうだよね (「話して」ではない)\n・You can say that again. = まったくそのとおり\n・No kidding. = ほんとだよね / (分かりきったことに) そりゃそうだ\n・You're telling me. = 言われなくても身にしみて分かってるよ\n・Don't ask. = 聞かないで (ひどかったから)\n・I know, right? = だよね",
+    "ex": [
+     {
+      "en": "\"This week has been exhausting.\" \"Tell me about it.\"",
+      "ja": "「今週は本当に疲れた」「ほんとだよね」"
+     },
+     {
+      "en": "\"That exam was brutal.\" \"You can say that again.\"",
+      "ja": "「あの試験はきつかった」「まったくだよ」"
+     },
+     {
+      "en": "\"How was your date?\" \"Don't ask.\"",
+      "ja": "「デートはどうだった?」「聞かないで」"
+     }
+    ]
+   },
+   {
+    "h": "遠回しな否定を読み取る",
+    "body": "はっきり No と言わずに、やんわり否定することもよくあります。言葉のうえでは肯定や保留に見えるので注意が必要です。\n・I'm not sure about that. = 賛成できない\n・That's an interesting idea. = (トーンによっては) あまりいいとは思わない\n・I'll think about it. = たぶん断る\n・It's not really my thing. = 好きではない\n・I wouldn't say that. = それは違うと思う\n・With all due respect, ... = 失礼ながら (この後に反対意見が来る)\n自分が反対するときにも、これらを使うと角が立ちません。",
+    "ex": [
+     {
+      "en": "I'm not sure that's the best approach.",
+      "ja": "それが最善のやり方かどうかは、ちょっと分かりませんね。(=賛成できない)"
+     },
+     {
+      "en": "Horror movies aren't really my thing.",
+      "ja": "ホラー映画はあまり得意じゃないんです。"
+     },
+     {
+      "en": "I'm not exactly a morning person.",
+      "ja": "私、朝はあまり強くないんですよ。(=朝がとても苦手)"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "A: This heat is unbearable.\nB: Tell me about it.\nA: Well, the temperature is 35 degrees and the humidity is ...",
+    "ok": "A: This heat is unbearable.\nB: Tell me about it.\nA: Right? I can't wait for fall.",
+    "why": "Tell me about it. は「詳しく話して」ではなく「本当にそうだよね」という共感です。説明を始めず、同じ気持ちで返します。"
+   },
+   {
+    "ng": "Your idea is bad.",
+    "ok": "I'm not sure that would work.",
+    "why": "直接的すぎて相手を傷つけます。反対意見は I'm not sure ... のように控えめに言うのが大人の言い方です。"
+   },
+   {
+    "ng": "Thanks a lot. (平坦な低い声で)",
+    "ok": "Thanks so much. I really appreciate it.",
+    "why": "Thanks a lot. は、抑揚なく言うと「まったく迷惑な」という皮肉に聞こえることがあります。感謝は明るいトーンで、具体的に伝えます。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "A: How was the new ramen place?\nB: Not bad at all.\nB の真意に最も近いのはどれですか?",
+    "c": [
+     "かなりおいしかった",
+     "まずくはないが、もう行かない",
+     "悪かった",
+     "まったく味がしなかった"
+    ],
+    "a": 0,
+    "why": "not bad は控えめなほめ言葉で、at all がつくと「かなり良い」という意味になります。"
+   },
+   {
+    "t": "mc",
+    "q": "雨が降り出し、目の前でバスも行ってしまいました。そのときの Oh, great. の意味はどれですか?",
+    "c": [
+     "すばらしい",
+     "助かった",
+     "最悪だ",
+     "大きいなあ"
+    ],
+    "a": 2,
+    "why": "悪い状況で良い言葉を言うのは皮肉です。状況と言葉のギャップから真意を読み取ります。"
+   },
+   {
+    "t": "mc",
+    "q": "A: Mondays are the worst.\nB: Tell me about it.\nB の真意はどれですか?",
+    "c": [
+     "月曜日について詳しく教えて",
+     "本当にそうだよね",
+     "そんなことは言わないで",
+     "そうは思わない"
+    ],
+    "a": 1,
+    "why": "Tell me about it. は「言われなくてもよく分かる」という強い共感の表現です。"
+   },
+   {
+    "t": "fill",
+    "q": "A: That was the longest meeting ever.\nB: You can say that ___. (まったくそのとおり)",
+    "a": [
+     "again"
+    ],
+    "why": "You can say that again. は「もう 1 回言ってもいいくらいだ」= 強い同意を表す決まり文句です。"
+   },
+   {
+    "t": "mc",
+    "q": "A: How was the hotel?\nB: Well, I've had better.\nB の真意はどれですか?",
+    "c": [
+     "今までで一番よかった",
+     "もっと良くなってきた",
+     "前より元気になった",
+     "あまり良くなかった"
+    ],
+    "a": 3,
+    "why": "「もっと良いのを経験したことがある」= いまいちだった、という控えめな不満の言い方です。"
+   },
+   {
+    "t": "mc",
+    "q": "上司が真剣な顔で We have a bit of a situation. と言いました。どう受け取るべきですか?",
+    "c": [
+     "小さなことなので気にしなくてよい",
+     "深刻な問題が起きている可能性が高い",
+     "良い知らせがある",
+     "状況は少しずつ良くなっている"
+    ],
+    "a": 1,
+    "why": "a bit of a ... は問題を控えめに言う定番の言い方で、実際にはかなり深刻なことがよくあります。"
+   },
+   {
+    "t": "mc",
+    "q": "会議で同僚の案にやんわり反対します。最も適切なのはどれですか?",
+    "c": [
+     "That's a terrible idea.",
+     "You're wrong.",
+     "I'm not sure that's the best approach.",
+     "Oh, great idea. (平坦な声で)"
+    ],
+    "a": 2,
+    "why": "I'm not sure ... は反対意見を角を立てずに伝える定番です。皮肉の Oh, great idea. は職場では避けます。"
+   },
+   {
+    "t": "order",
+    "ja": "人生最高の日、というわけではなかったね。",
+    "en": "It wasn't exactly the best day of my life.",
+    "why": "not exactly + 良い言葉で「ひどい 1 日だった」ことを控えめに、ユーモアをこめて言っています。"
+   },
+   {
+    "t": "tr",
+    "ja": "悪くないね。(=なかなかいい)",
+    "a": [
+     "Not bad.",
+     "Not bad at all.",
+     "That's not bad.",
+     "It's not bad.",
+     "Not too bad.",
+     "That's not bad at all.",
+     "That's not too bad.",
+     "It's not bad at all.",
+     "It's not too bad."
+    ],
+    "why": "not bad は「悪くない」以上の、控えめなほめ言葉としてよく使われます。"
+   },
+   {
+    "t": "tr",
+    "ja": "ちょっと問題がありまして。",
+    "a": [
+     "We have a bit of a problem.",
+     "We've got a bit of a problem.",
+     "There's a bit of a problem.",
+     "We have a slight problem.",
+     "We have a little problem.",
+     "There's a slight problem.",
+     "I have a bit of a problem.",
+     "I've got a bit of a problem.",
+     "We have a small problem.",
+     "There's a small problem."
+    ],
+    "why": "問題を切り出すときは a bit of a や slight で控えめにするのが自然です。実際には深刻な場合にも使われます。"
+   }
+  ]
+ },
+ {
+  "id": "c2-emphasis-word-order",
+  "lv": "C2",
+  "title": "強調と語順の感覚",
+  "goal": "only / even / just の位置、形容詞の順序、文末に重い情報を置く感覚、really / actually / literally の本当の使い方を身につける",
+  "intro": "英語は語順で意味が決まる言語です。同じ単語でも、置く場所が変わると意味や強調点が変わります。ネイティブは「聞き手が知っていることから始めて、いちばん伝えたいことを最後に置く」という流れを自然に作っています。このレッスンでは、語順が伝えるニュアンスを感じ取れるようにします。",
+  "points": [
+   {
+    "h": "only / even / just は「かかる語の直前」",
+    "body": "これらの語は、直後の語句に光を当てます。\n・Only Sarah called me yesterday. (電話してきたのはサラだけ)\n・Sarah only called me yesterday. (電話しただけで、会いには来なかった)\n・Sarah called only me yesterday. (電話した相手は私だけ)\n会話では only を動詞の前に置き、強く読む語でどこにかかるかを示すことも多いのですが、書くときはかかる語の直前に置くと誤解がありません。\neven も同じで、Even I knew that. (私でさえ) と I even knew that. (そんなことまで知っていた) は意味が違います。",
+    "ex": [
+     {
+      "en": "Only my brother knows the password.",
+      "ja": "パスワードを知っているのは兄だけです。"
+     },
+     {
+      "en": "I only had coffee this morning.",
+      "ja": "今朝はコーヒーしか飲んでいません。"
+     },
+     {
+      "en": "Even the teacher couldn't solve the problem.",
+      "ja": "先生でさえその問題が解けませんでした。"
+     },
+     {
+      "en": "I just wanted to say thank you.",
+      "ja": "ただお礼が言いたかっただけなんです。"
+     }
+    ]
+   },
+   {
+    "h": "形容詞は「主観から客観へ」並べる",
+    "body": "名詞の前に形容詞をいくつか並べるときは、ほぼ決まった順序があります。\n意見 → 大きさ → 新旧 → 形 → 色 → 出身 → 素材 → 目的 → 名詞\n感覚としては、話し手の主観的な評価 (nice, cute) ほど名詞から遠く、その物の本質に近い性質 (素材、用途) ほど名詞のすぐそばに置きます。\n・a nice little Italian restaurant\n・a big red apple (a red big apple とは言わない)\nふつうは 2〜3 個までで、それ以上は文を分けるほうが自然です。",
+    "ex": [
+     {
+      "en": "She was wearing a cute little black dress.",
+      "ja": "彼女はかわいい黒のドレスを着ていました。"
+     },
+     {
+      "en": "We found a nice little Italian place near the hotel.",
+      "ja": "ホテルの近くに感じのいい小さなイタリア料理店を見つけました。"
+     },
+     {
+      "en": "He drives a big old white pickup truck.",
+      "ja": "彼は大きくて古い白のピックアップトラックに乗っています。"
+     }
+    ]
+   },
+   {
+    "h": "重い情報・新しい情報は文末へ",
+    "body": "英語の文は「相手がもう知っていること」から始まり、「新しくて大事なこと」で終わるのが自然です。また、長くて重い語句は後ろに回します。\n・長い主語を避ける: To learn a language in a few months is hard. → It's hard to learn a language in a few months.\n・新情報を最後に: I gave Tom the book. (何をあげたかが焦点) / I gave the book to Tom. (誰にあげたかが焦点)\n・1 点を際立たせる: What I need is a vacation. / It was Tom who called.\n・動詞そのものを強める: I do like it. (本当に好きなんですよ)",
+    "ex": [
+     {
+      "en": "It's amazing how quickly kids pick up new words.",
+      "ja": "子どもが新しい言葉を覚える速さには驚かされます。"
+     },
+     {
+      "en": "What I really need right now is a good night's sleep.",
+      "ja": "今の私に本当に必要なのは、ぐっすり眠ることです。"
+     },
+     {
+      "en": "I do appreciate your help. I just can't accept the offer.",
+      "ja": "ご協力には本当に感謝しています。ただ、その申し出はお受けできないんです。"
+     }
+    ]
+   },
+   {
+    "h": "really / actually / literally の本当の使い方",
+    "body": "・really: 位置で意味が変わります。I really don't like it. (本当に嫌い) / I don't really like it. (あまり好きじゃない)。後者はやんわり言うときの定番です。\n・actually: 「現在」という意味ではありません。「実は」「いや、そうではなくて」と、相手の予想とのずれを示します。訂正をやわらげたり、意外な事実を切り出したりするときに使います。「現在」は currently や right now です。\n・literally: 本来は「文字どおり」。会話では I literally died. のように、単なる強調・誇張としてもよく使われます。フォーマルな文章では本来の意味だけにします。",
+    "ex": [
+     {
+      "en": "I don't really feel like going out tonight.",
+      "ja": "今夜はあまり出かける気分じゃないんです。"
+     },
+     {
+      "en": "Actually, I'm from Osaka, not Tokyo.",
+      "ja": "実は、東京ではなく大阪の出身なんです。"
+     },
+     {
+      "en": "The station is literally two minutes from my door.",
+      "ja": "駅はうちの玄関から本当に 2 分なんです。"
+     },
+     {
+      "en": "I was literally shaking before the presentation.",
+      "ja": "発表の前は本当に震えていました。"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "I bought a red big suitcase.",
+    "ok": "I bought a big red suitcase.",
+    "why": "形容詞は「大きさ → 色」の順に並べます。逆にすると、ネイティブにははっきり不自然に聞こえます。"
+   },
+   {
+    "ng": "I really don't like natto. (やんわり言いたいのに)",
+    "ok": "I don't really like natto.",
+    "why": "really を not の前に置くと「本当に嫌い」という強い否定になります。やわらげたいときは not の後ろに置きます。"
+   },
+   {
+    "ng": "Actually, I'm working at a bank. (「現在は」の意味で)",
+    "ok": "Currently, I'm working at a bank.",
+    "why": "actually は「実は」という意味で、「現在」ではありません。「現在」は currently や right now を使います。"
+   },
+   {
+    "ng": "To find a good apartment near the station in Tokyo is really difficult.",
+    "ok": "It's really difficult to find a good apartment near the station in Tokyo.",
+    "why": "長い主語は頭でっかちで不自然です。It で文を始め、重い部分を文末に回します。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "形容詞の順序が自然なのはどれですか?",
+    "c": [
+     "a wooden old beautiful table",
+     "an old beautiful wooden table",
+     "a beautiful old wooden table",
+     "a wooden beautiful old table"
+    ],
+    "a": 2,
+    "why": "「意見 (beautiful) → 新旧 (old) → 素材 (wooden)」の順に並べます。主観的なものほど名詞から遠くなります。"
+   },
+   {
+    "t": "mc",
+    "q": "I don't really like coffee. の意味に最も近いのはどれですか?",
+    "c": [
+     "コーヒーが本当に大嫌いだ",
+     "コーヒーはあまり好きではない",
+     "コーヒーが本当に好きだ",
+     "コーヒーを飲んだことがない"
+    ],
+    "a": 1,
+    "why": "not の後ろの really は否定をやわらげます。I really don't like coffee. なら「本当に嫌い」です。"
+   },
+   {
+    "t": "mc",
+    "q": "Only Sarah called me yesterday. の意味はどれですか?",
+    "c": [
+     "昨日電話してきたのはサラだけだった",
+     "サラは昨日、電話しかしてこなかった",
+     "サラが昨日電話した相手は私だけだった",
+     "サラが電話してきたのは昨日だけだった"
+    ],
+    "a": 0,
+    "why": "only は直後の語にかかります。ここでは Sarah の直前なので「サラだけが」です。"
+   },
+   {
+    "t": "fill",
+    "q": "I ___ like your idea. I'm just worried about the cost. (動詞を強調する 1 語)",
+    "a": [
+     "do",
+     "really",
+     "genuinely",
+     "honestly",
+     "truly",
+     "definitely",
+     "certainly"
+    ],
+    "why": "肯定文で動詞を強めるときは do + 原形を使います。「本当に気に入ってはいるんですよ」という気持ちになります。"
+   },
+   {
+    "t": "mc",
+    "q": "A: So you're from Tokyo, right?\nB: Actually, I'm from Osaka.\nこの Actually の働きはどれですか?",
+    "c": [
+     "「現在は」という時を表す",
+     "「たぶん」と自信のなさを表す",
+     "話題を終わらせる",
+     "相手の思い込みを、やんわりと訂正する"
+    ],
+    "a": 3,
+    "why": "actually は「実は」と、相手の予想とのずれを示す語です。訂正の角を取る働きがあります。"
+   },
+   {
+    "t": "mc",
+    "q": "友人が That joke was so funny, I literally died. と言いました。この literally はどういう使い方ですか?",
+    "c": [
+     "本当に死んだという事実を述べている",
+     "「文字どおりではなく」という否定の意味",
+     "誇張を強めるための、会話的な強調",
+     "「文学的に」という意味"
+    ],
+    "a": 2,
+    "why": "会話では literally を単なる強調として使うことがよくあります。もちろん実際に死んだわけではありません。"
+   },
+   {
+    "t": "mc",
+    "q": "次のうち、最も自然な文はどれですか?",
+    "c": [
+     "How quickly kids learn new languages is amazing to me really.",
+     "It's amazing how quickly kids learn new languages.",
+     "That kids learn new languages quickly is amazing.",
+     "Amazing is how quickly kids learn new languages."
+    ],
+    "a": 1,
+    "why": "長くて重い内容は文末に回し、It で文を始めるのが英語の自然な流れです。"
+   },
+   {
+    "t": "order",
+    "ja": "彼女はかわいい黒のドレスを買いました。",
+    "en": "She bought a cute little black dress.",
+    "why": "形容詞は「意見 (cute) → 大きさ (little) → 色 (black)」の順に並べます。ここの little は「ちょっとした、かわいらしい」という気持ちを添える語です。"
+   },
+   {
+    "t": "tr",
+    "ja": "彼女でさえ答えを知りませんでした。",
+    "a": [
+     "Even she didn't know the answer.",
+     "Even she did not know the answer.",
+     "Not even she knew the answer.",
+     "Even she had no idea what the answer was."
+    ],
+    "why": "even は強調したい語の直前に置きます。「彼女でさえ」なので she の前です。"
+   },
+   {
+    "t": "tr",
+    "ja": "私に必要なのは時間です。(What で始めて)",
+    "a": [
+     "What I need is time.",
+     "What I need is some time.",
+     "What I need is more time.",
+     "What I really need is time."
+    ],
+    "why": "What I need is ... の形にすると、いちばん伝えたい time が文末に来て際立ちます。"
+   }
+  ]
+ },
+ {
+  "id": "c2-discourse-markers",
+  "lv": "C2",
+  "title": "つなぎ言葉と会話の流れ",
+  "goal": "well / so / I mean / you know / like などのつなぎ言葉の働きを理解し、相づちやターンの受け渡しを含めて、途切れない自然な会話ができるようになる",
+  "intro": "well や you know は意味のない雑音に見えますが、実は「これから言いにくいことを言います」「話題を変えます」「まだ話している途中です」といった合図を送る大切な言葉です。これらがないと、内容が正しくても、会話はぶつ切りでぶっきらぼうに聞こえます。黙って考え込む代わりに、言葉で間を埋めるのが英語の会話の流儀です。",
+  "points": [
+   {
+    "h": "話の方向を示す: well / so / anyway",
+    "body": "・well: 「単純な答えではないですよ」という合図。答えにくい質問、反対意見、ためらいの前に置きます。話を切り上げるときにも使います (Well, I should get going.)。\n・so: 「それで」「ということは」。本題に入るとき、結論をまとめるとき、相手に話を振るときに使います (So, how was your trip?)。\n・anyway: 「それはともかく」。脱線から本題に戻すとき、話題を変えるとき、会話を終わらせるときに使います。\n・by the way: 「ところで」。それまでと関係のない話題を持ち出すときに使います。本題に入るときには使いません。",
+    "ex": [
+     {
+      "en": "Well, it wasn't exactly what I expected.",
+      "ja": "うーん、思っていたのとはちょっと違いましたね。"
+     },
+     {
+      "en": "So, what have you been up to lately?",
+      "ja": "それで、最近はどうしてたの?"
+     },
+     {
+      "en": "Anyway, as I was saying, we need to book the tickets soon.",
+      "ja": "とにかく、さっき言いかけたけど、早くチケットを予約しないと。"
+     }
+    ]
+   },
+   {
+    "h": "言い直す・共感を求める: I mean / you know",
+    "body": "・I mean: 直前の発言を言い直す、補足する、和らげるときに使います。「つまり」「というか」。\n・you know: 「ほら」「分かるでしょ」と相手を話に巻き込みます。言葉を探しているときの間つなぎにもなります。\n・You know what? = 「ねえ聞いて」「そうだ」と切り出す\n・(Do) you know what I mean? = 「言いたいこと分かる?」\nどちらも使いすぎると、まとまりのない話し方に聞こえるので、ここぞというところで使います。",
+    "ex": [
+     {
+      "en": "He's nice. I mean, he's a little quiet, but he's really kind.",
+      "ja": "彼はいい人ですよ。というか、少し無口だけど、本当に優しいんです。"
+     },
+     {
+      "en": "It's one of those places, you know, where everybody knows everybody.",
+      "ja": "ほら、みんなが顔見知りっていう、ああいう場所なんですよ。"
+     },
+     {
+      "en": "You know what? Let's just order pizza.",
+      "ja": "そうだ、もうピザを頼んじゃおうよ。"
+     }
+    ]
+   },
+   {
+    "h": "ぼかす: kind of / sort of / like",
+    "body": "断定を避けて当たりをやわらげるのも、自然な会話の大事な技術です。\n・kind of / sort of: 「ちょっと」「なんとなく」。形容詞や動詞の前に置きます。言いにくいことを和らげたり、ぴったりの言葉がないときに使います。\n・like: 「〜みたいな」「だいたい」。数字の前では about の意味 (like 20 people)。be like は引用で「〜って言った / 〜って感じだった」(She was like, \"Seriously?\")。\n・or something / and stuff: 「〜か何か」「〜とか」\nlike はとてもくだけた言い方なので、面接やプレゼンでは控えます。",
+    "ex": [
+     {
+      "en": "I'm kind of tired today, to be honest.",
+      "ja": "正直、今日はちょっと疲れてるんです。"
+     },
+     {
+      "en": "It's sort of like a pancake, but thinner.",
+      "ja": "パンケーキみたいなものだけど、もっと薄いんです。"
+     },
+     {
+      "en": "And he was like, \"No way!\"",
+      "ja": "そしたら彼が「うそでしょ!」って。"
+     },
+     {
+      "en": "Do you want to grab a coffee or something?",
+      "ja": "コーヒーか何か飲みに行かない?"
+     }
+    ]
+   },
+   {
+    "h": "相づちで「聞いているよ」と伝える",
+    "body": "英語の相づちは日本語より少なめですが、種類を変えるのが大切です。I see. だけをくり返すと機械的に、Yes, yes, yes. と早口で重ねると「分かったからもういい」と急かしているように聞こえます。\n・聞いている合図: Uh-huh. / Mm-hmm. / Right. / Yeah.\n・驚き・関心: Really? / No way! / Seriously? / Wow.\n・共感: That makes sense. / That sounds tough. / I bet. / Good for you!\n・相手の言葉を短く返す: \"I went to Peru.\" \"Peru? Wow.\"\n相手の話の内容に合った相づちを選ぶと、会話がはずみます。",
+    "ex": [
+     {
+      "en": "\"I finally passed my driving test!\" \"No way! Good for you!\"",
+      "ja": "「ついに運転免許の試験に受かったよ」「うそ!やったね!」"
+     },
+     {
+      "en": "\"I worked until midnight all week.\" \"That sounds exhausting.\"",
+      "ja": "「今週はずっと夜中まで働いてたんだ」「それは大変だったね」"
+     },
+     {
+      "en": "\"So I decided to quit.\" \"Oh, really? What happened?\"",
+      "ja": "「それで辞めることにしたんだ」「え、そうなの?何があったの?」"
+     }
+    ]
+   },
+   {
+    "h": "沈黙を埋める・ターンを受け渡す",
+    "body": "英語の会話では、数秒の沈黙でも「聞こえなかった?」「怒っている?」と受け取られることがあります。考える時間が欲しいときは、黙らずに声に出します。\n・時間をかせぐ: Um, ... / Let me think. / Let me see. / That's a good question. / How should I put it?\n・話に入る: Can I just say something? / Sorry to interrupt, but ...\n・話し続ける合図: And another thing is ... / What I mean is ...\n・相手に渡す: What about you? / What do you think? / Does that make sense?\n質問されたら答えて終わりにせず、How about you? と返すのが会話を続けるコツです。",
+    "ex": [
+     {
+      "en": "Hmm, let me think. I guess it was about three years ago.",
+      "ja": "うーん、そうですね。3 年くらい前だったと思います。"
+     },
+     {
+      "en": "That's a good question. I've never really thought about it.",
+      "ja": "いい質問ですね。あまり考えたことがありませんでした。"
+     },
+     {
+      "en": "I've been pretty busy with work. What about you?",
+      "ja": "仕事でかなり忙しくしていました。あなたはどうですか?"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "A: What do you think about the plan?\nB: ............ (10 秒の沈黙) I think it is good.",
+    "ok": "A: What do you think about the plan?\nB: Hmm, let me think. I'd say it's pretty good overall.",
+    "why": "黙って考え込むと、相手は不安になります。Let me think. などで「いま考えています」と声に出して伝えます。"
+   },
+   {
+    "ng": "I see. I see. I see.",
+    "ok": "Uh-huh. ... Oh, really? ... That makes sense.",
+    "why": "同じ相づちのくり返しは、聞き流しているように聞こえます。内容に合わせて相づちを変えます。"
+   },
+   {
+    "ng": "By the way, let's start today's meeting.",
+    "ok": "OK, so let's get started.",
+    "why": "by the way は関係のない話題を持ち出すときの言葉です。本題に入るときは so や OK, so を使います。"
+   },
+   {
+    "ng": "A: How was the movie?\nB: So-so.",
+    "ok": "A: How was the movie?\nB: It was okay. Kind of slow in the middle, though.",
+    "why": "so-so は間違いではありませんが、ネイティブはあまり使わず、そっけなく聞こえます。It was okay. などと言って、ひとこと理由を添えると会話が続きます。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "質問されて、少し考える時間が欲しいとき、最も自然なのはどれですか?",
+    "c": [
+     "(黙って考える)",
+     "Hmm, let me think.",
+     "Wait. Silence, please.",
+     "I can't answer."
+    ],
+    "a": 1,
+    "why": "英語の会話では沈黙を避け、Let me think. のように「考えています」と声に出します。"
+   },
+   {
+    "t": "mc",
+    "q": "話が脱線したので本題に戻します。最も適切なつなぎ言葉はどれですか?\n___, where were we? Oh right, the budget.",
+    "c": [
+     "By the way",
+     "You know",
+     "Actually",
+     "Anyway"
+    ],
+    "a": 3,
+    "why": "anyway は「それはともかく」と脱線から本題に戻す合図です。by the way は逆に、別の話題へそれるときに使います。"
+   },
+   {
+    "t": "mc",
+    "q": "It's kind of expensive. の kind of の働きはどれですか?",
+    "c": [
+     "「ちょっと」と断定をやわらげる",
+     "「種類」という意味を表す",
+     "「とても」と強調する",
+     "「親切な」という意味を表す"
+    ],
+    "a": 0,
+    "why": "形容詞の前の kind of は「ちょっと」「なんとなく」というぼかしの表現です。"
+   },
+   {
+    "t": "fill",
+    "q": "I didn't love the movie. I ___, it wasn't bad, but it wasn't great either. (言い直しのつなぎ言葉)",
+    "a": [
+     "mean"
+    ],
+    "why": "I mean は直前の発言を言い直したり補足したりするときの合図です。"
+   },
+   {
+    "t": "mc",
+    "q": "A: Did you like the restaurant?\nB: Well, ...\nこの Well から予想できることはどれですか?",
+    "c": [
+     "とても気に入ったという答えが続く",
+     "質問が聞こえなかった",
+     "単純な Yes ではない、少し言いにくい答えが続く",
+     "話を終わらせようとしている"
+    ],
+    "a": 2,
+    "why": "答えの最初の well は「単純な答えではないですよ」という合図で、ためらいや控えめな否定の前によく置かれます。"
+   },
+   {
+    "t": "mc",
+    "q": "友人が I got the job! とうれしそうに言いました。最も自然な反応はどれですか?",
+    "c": [
+     "I see.",
+     "Yes, yes, yes.",
+     "Is that so.",
+     "No way! That's awesome!"
+    ],
+    "a": 3,
+    "why": "うれしい知らせには、驚きと喜びを表す相づちで応えます。I see. では関心がないように聞こえます。"
+   },
+   {
+    "t": "mc",
+    "q": "And she was like, \"Are you serious?\" の was like に最も近い意味はどれですか?",
+    "c": [
+     "was similar to",
+     "said",
+     "liked",
+     "looked like"
+    ],
+    "a": 1,
+    "why": "くだけた会話の be like は、発言や反応を引用する「〜って言った」という意味です。"
+   },
+   {
+    "t": "order",
+    "ja": "それで、最近はどうしてたの?",
+    "en": "So what have you been up to lately?",
+    "why": "So で相手に話を振ります。What have you been up to? は「最近どうしてた?」という定番表現です。"
+   },
+   {
+    "t": "tr",
+    "ja": "ところで、週末は何か予定ある?",
+    "a": [
+     "By the way, do you have any plans for the weekend?",
+     "By the way, do you have any plans this weekend?",
+     "By the way, any plans for the weekend?",
+     "By the way, are you doing anything this weekend?",
+     "By the way, do you have plans this weekend?",
+     "By the way, got any plans for the weekend?",
+     "By the way, do you have any plans for this weekend?",
+     "By the way, do you have plans for the weekend?",
+     "By the way, have you got any plans for the weekend?",
+     "By the way, have you got any plans this weekend?",
+     "By the way, any plans this weekend?",
+     "By the way, do you have anything planned for the weekend?"
+    ],
+    "why": "それまでと関係のない話題を持ち出すときは by the way を使います。"
+   },
+   {
+    "t": "tr",
+    "ja": "ええと、何と言えばいいかな。",
+    "a": [
+     "Well, how should I put it?",
+     "Well, how should I put this?",
+     "Um, how should I put it?",
+     "Well, how do I put this?",
+     "Let me see, how should I put it?",
+     "Well, how can I put this?",
+     "Um, how should I put this?",
+     "Well, how shall I put it?",
+     "Hmm, how should I put it?",
+     "Hmm, how should I put this?",
+     "Well, how shall I put this?",
+     "Well, how can I put it?",
+     "Well, how should I say this?",
+     "Let me see, how should I put this?"
+    ],
+    "why": "言葉を探しているときは、黙らずに How should I put it? と言って間を埋めます。この put は「言い表す」という意味です。"
+   }
+  ]
+ },
+ {
+  "id": "c2-near-synonyms",
+  "lv": "C2",
+  "title": "微妙な類義語の使い分け",
+  "goal": "say / tell、see / look / watch、fun / funny、borrow / lend、bring / take など、日本語では同じ訳になる語をイメージの違いで使い分けられるようになる",
+  "intro": "「言う」「見る」「大きい」のように、日本語では 1 語でも、英語では場面によって語を使い分けるものがたくさんあります。訳語で覚えていると、いつまでも迷ってしまいます。それぞれの語が「何に注目しているか」というイメージの違いをつかめば、迷わず選べるようになります。",
+  "points": [
+   {
+    "h": "say / tell / speak / talk",
+    "body": "・say: 言葉そのものに注目。「何と言ったか」→ say something, say (that) ...。相手を言うなら say to 人\n・tell: 情報を相手に伝える。必ず「誰に」が必要 → tell 人 (that) ...。tell the truth / a lie / a story / a joke は決まった言い方\n・speak: 声を出して話す行為、言語を話す能力。一方向でやや改まった感じ → speak English, speak at a conference\n・talk: 相手とやり取りしながら話す。会話 → talk to / with 人, talk about 〜",
+    "ex": [
+     {
+      "en": "She said she'd be a little late.",
+      "ja": "彼女は少し遅れると言っていました。"
+     },
+     {
+      "en": "She told me she'd be a little late.",
+      "ja": "彼女は私に、少し遅れると言いました。"
+     },
+     {
+      "en": "Could you speak a little more slowly?",
+      "ja": "もう少しゆっくり話していただけますか?"
+     },
+     {
+      "en": "We talked for hours about our plans.",
+      "ja": "私たちは今後の計画について何時間も話しました。"
+     }
+    ]
+   },
+   {
+    "h": "see / look / watch と hear / listen",
+    "body": "「自然に入ってくる」か「自分から注意を向ける」かの違いです。\n・see: 自然に目に入る、見える / hear: 自然に耳に入る、聞こえる\n・look (at): 視線を向ける / listen (to): 耳を傾ける\n・watch: 動いているもの・変化するものを、しばらく注意して見る\n映画やスポーツは、テレビや画面で見るなら watch、映画館や会場へ行って見るなら see が自然です。\n「聞こえますか?」は Can you hear me?、「聞いてください」は Listen to me. です。",
+    "ex": [
+     {
+      "en": "I looked everywhere, but I didn't see my keys.",
+      "ja": "あちこち探しましたが、鍵は見当たりませんでした。"
+     },
+     {
+      "en": "We watched the sunset from the beach.",
+      "ja": "浜辺から夕日が沈むのを眺めました。"
+     },
+     {
+      "en": "I was listening, but I couldn't hear anything.",
+      "ja": "耳をすましていましたが、何も聞こえませんでした。"
+     }
+    ]
+   },
+   {
+    "h": "big / large / great と small / little",
+    "body": "・big: 最も日常的。大きさだけでなく重要さにも使う (a big decision, a big mistake)。気持ちがこもる\n・large: 客観的な寸法・数量。服のサイズ、a large number of, a large amount of など。big よりやや硬い\n・great: 物理的な大きさより「すばらしい」「偉大な」「程度がはなはだしい」(a great idea, a great deal of)\n・small: 客観的に小さい\n・little: 「小さくてかわいい」「ささやかな」など気持ちがこもる。ほかの形容詞の後ろによく置く (a cute little dog, a nice little cafe)",
+    "ex": [
+     {
+      "en": "That's a big decision. Take your time.",
+      "ja": "それは大きな決断です。じっくり考えてください。"
+     },
+     {
+      "en": "A large number of people attended the event.",
+      "ja": "多くの人がそのイベントに参加しました。"
+     },
+     {
+      "en": "What a cute little puppy!",
+      "ja": "なんてかわいい子犬でしょう!"
+     },
+     {
+      "en": "Do you have this in a small?",
+      "ja": "これの S サイズはありますか?"
+     }
+    ]
+   },
+   {
+    "h": "fun / funny / interesting",
+    "body": "どれも「おもしろい」と訳せますが、中身が違います。\n・fun: 楽しい (わくわくする、遊んで楽しい) → The party was fun.\n・funny: 笑える、こっけいな。または「変な、妙な」 → He's so funny. / This milk tastes funny.\n・interesting: 興味深い、知的関心をひく → an interesting article\n「旅行はおもしろかった」のつもりで The trip was funny. と言うと、「笑える旅行だった」「変な旅行だった」になります。\nfun はもともと名詞なので、強調するときは a lot of fun や so much fun と言います。",
+    "ex": [
+     {
+      "en": "The trip was so much fun.",
+      "ja": "旅行はすごく楽しかったです。"
+     },
+     {
+      "en": "My uncle is really funny. He always makes us laugh.",
+      "ja": "おじは本当におもしろい人で、いつもみんなを笑わせてくれます。"
+     },
+     {
+      "en": "That's an interesting point. I hadn't thought of that.",
+      "ja": "それは興味深い指摘ですね。考えたことがありませんでした。"
+     }
+    ]
+   },
+   {
+    "h": "borrow / lend / rent、bring / take、wear / put on",
+    "body": "・borrow: 借りる (無料で、持っていく) / lend: 貸す / rent: お金を払って借りる (または貸す)\n・トイレや電話のように、その場で使わせてもらうものは borrow ではなく use → Can I use your bathroom?\n・bring: 話し手か聞き手のいる場所へ持って「くる」 / take: そこから離れた別の場所へ持って「いく」。相手の所へ行くときは come / bring を使います (I'm coming. / I'll bring some wine.)\n・wear: 身につけている「状態」 / put on: 身につける「動作」。反対は take off",
+    "ex": [
+     {
+      "en": "Can I borrow your charger for a minute?",
+      "ja": "充電器をちょっと借りてもいい?"
+     },
+     {
+      "en": "We rented a car for the weekend.",
+      "ja": "週末用に車を借りました。"
+     },
+     {
+      "en": "I'm coming to your party. Should I bring anything?",
+      "ja": "パーティーに行くよ。何か持っていこうか?"
+     },
+     {
+      "en": "Put on a jacket. It's cold out.",
+      "ja": "上着を着なさい。外は寒いよ。"
+     }
+    ]
+   }
+  ],
+  "mistakes": [
+   {
+    "ng": "He said me that he was busy.",
+    "ok": "He told me that he was busy.",
+    "why": "say は直後に「人」を置けません。「誰に」を言うなら tell 人、または say to 人の形にします。"
+   },
+   {
+    "ng": "The school trip was very funny.",
+    "ok": "The school trip was a lot of fun.",
+    "why": "funny は「笑える」「変な」という意味です。「楽しかった」は fun で表します。"
+   },
+   {
+    "ng": "Can I borrow your bathroom?",
+    "ok": "Can I use your bathroom?",
+    "why": "borrow は借りて持っていけるものに使います。その場で使わせてもらうものには use を使います。"
+   },
+   {
+    "ng": "I'm going to your office now. I'll take the documents.",
+    "ok": "I'm coming to your office now. I'll bring the documents.",
+    "why": "英語では、聞き手のいる場所へ向かうときは come と bring を使います。go と take は、話し手からも聞き手からも離れる動きです。"
+   }
+  ],
+  "drills": [
+   {
+    "t": "mc",
+    "q": "She ___ me she was tired.",
+    "c": [
+     "said",
+     "spoke",
+     "told",
+     "talked"
+    ],
+    "a": 2,
+    "why": "直後に「人」(me) を取って情報を伝えるのは tell です。say なら She said she was tired. となります。"
+   },
+   {
+    "t": "mc",
+    "q": "「パーティーは本当に楽しかった」として正しいのはどれですか?",
+    "c": [
+     "The party was really fun.",
+     "The party was really funny.",
+     "The party was really interesting.",
+     "The party was really enjoying."
+    ],
+    "a": 0,
+    "why": "「楽しい」は fun です。funny は「笑える・変な」、interesting は「興味深い」という意味です。"
+   },
+   {
+    "t": "mc",
+    "q": "Can I ___ your pen for a second?",
+    "c": [
+     "lend",
+     "rent",
+     "take on",
+     "borrow"
+    ],
+    "a": 3,
+    "why": "自分が「借りる」のは borrow です。lend は「貸す」なので、Can you lend me your pen? なら正しくなります。"
+   },
+   {
+    "t": "fill",
+    "q": "Hurry up and ___ on your shoes. We're leaving in two minutes.",
+    "a": [
+     "put"
+    ],
+    "why": "身につける「動作」は put on です。wear は身につけている「状態」を表します。"
+   },
+   {
+    "t": "mc",
+    "q": "I stayed home and ___ TV all evening.",
+    "c": [
+     "saw",
+     "watched",
+     "looked",
+     "looked at"
+    ],
+    "a": 1,
+    "why": "動いているものをしばらく注意して見るのは watch です。"
+   },
+   {
+    "t": "mc",
+    "q": "(友人の家のパーティーに行くと電話で伝えて) I'm coming over at seven. Should I ___ anything?",
+    "c": [
+     "take",
+     "carry out",
+     "bring",
+     "fetch"
+    ],
+    "a": 2,
+    "why": "聞き手のいる場所へ持っていくときは bring を使います。日本語の「持っていく」につられて take にしないよう注意します。"
+   },
+   {
+    "t": "mc",
+    "q": "(オンライン会議で音声を確認する) 「聞こえますか?」として正しいのはどれですか?",
+    "c": [
+     "Can you listen to me?",
+     "Can you hear me?",
+     "Are you listening me?",
+     "Do you listen me?"
+    ],
+    "a": 1,
+    "why": "音が自然に耳に届くかどうかは hear です。listen は「注意して耳を傾ける」という意味になります。"
+   },
+   {
+    "t": "order",
+    "ja": "なんてかわいい子犬でしょう!",
+    "en": "What a cute little puppy you have!",
+    "why": "little は「小さくてかわいい」という気持ちのこもる語で、cute のような意見の形容詞の後ろに置きます。"
+   },
+   {
+    "t": "tr",
+    "ja": "彼は本当のことを言いました。",
+    "a": [
+     "He told the truth.",
+     "He told me the truth.",
+     "He was telling the truth.",
+     "He spoke the truth.",
+     "He told us the truth."
+    ],
+    "why": "「本当のことを言う」は tell the truth という決まった言い方です。say the truth とは言いません。"
+   },
+   {
+    "t": "tr",
+    "ja": "傘を貸してくれませんか?",
+    "a": [
+     "Can I borrow your umbrella?",
+     "Could I borrow your umbrella?",
+     "Can you lend me your umbrella?",
+     "Could you lend me your umbrella?",
+     "May I borrow your umbrella?",
+     "Could you lend me an umbrella?",
+     "Can I borrow an umbrella?",
+     "Can you lend me an umbrella?",
+     "Could I borrow an umbrella?",
+     "Would you lend me your umbrella?",
+     "May I borrow an umbrella?",
+     "Would you mind lending me your umbrella?",
+     "Will you lend me your umbrella?",
+     "Would you lend me an umbrella?"
+    ],
+    "why": "自分を主語にするなら borrow (借りる)、相手を主語にするなら lend (貸す) を使います。"
+   }
+  ]
+ }
 ]

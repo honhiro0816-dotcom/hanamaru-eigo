@@ -122,11 +122,11 @@ const Sheet = {
 
 /* ---------- text comparison ---------- */
 function norm(s) {
-  return String(s || '').toLowerCase().replace(/[‘’ʼ`]/g, "'").replace(/[^a-z0-9'\s-]/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
+  return String(s || '').replace(/[‘’ʼ`´′＇]/g, "'").normalize('NFKC').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\b([a-z])\.([a-z])\./g, '$1$2').replace(/[^a-z0-9'\s-]/g, ' ').replace(/-/g, ' ').replace(/\s+/g, ' ').trim();
 }
 const CONTR = [[/\bcan't\b/g, 'cannot'], [/\bcan not\b/g, 'cannot'], [/\bwon't\b/g, 'will not'], [/\bshan't\b/g, 'shall not'], [/\blet's\b/g, 'let us'], [/\bi'm\b/g, 'i am'],
   [/n't\b/g, ' not'], [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'], [/'d\b/g, ' would'], [/\b(he|she|it|that|there|what|who|where|how|here|when)'s\b/g, '$1 is'],
-  [/\bgonna\b/g, 'going to'], [/\bwanna\b/g, 'want to'], [/\bokay\b/g, 'ok']];
+  [/\b(\w+) is (been|got)\b/g, '$1 has $2'], [/\be mail/g, 'email'], [/\bgonna\b/g, 'going to'], [/\bwanna\b/g, 'want to'], [/\bokay\b/g, 'ok']];
 function canon(s) { let t = norm(s); for (const [re, to] of CONTR) t = t.replace(re, to); // I'd は would とも had とも読めるので、代名詞の後の had は would と同じ扱いにする
   t = t.replace(/\b(i|you|he|she|it|we|they|who|that|there) had\b/g, '$1 would');
   return t.replace(/'/g, '').replace(/\s+/g, ' ').trim(); }
@@ -134,19 +134,20 @@ const sameText = (a, b) => canon(a) === canon(b);
 /* 目標の文と入力を単語単位で比べる。parts は目標側の単語ごとの一致 */
 function wordDiff(target, said) {
   const disp = String(target).split(/\s+/).filter(Boolean);
-  const A = disp.map(w => canon(w)), B = canon(said).split(' ').filter(Boolean);
-  const n = A.length, m = B.length, L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
-  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] || A[i].split(' ').join('') === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
-  const parts = []; let i = 0, j = 0, hit = 0, real = 0;
-  while (i < n) {
-    if (!A[i]) { parts.push({ t: disp[i], ok: true }); i++; continue; }
-    if (j < m && (A[i] === B[j])) { parts.push({ t: disp[i], ok: true }); hit++; real++; i++; j++; }
-    else if (j < m && L[i][j + 1] >= L[i + 1][j]) j++;
-    else { parts.push({ t: disp[i], ok: false }); real++; i++; }
-  }
-  // 短縮形を展開すると 1 語が 2 語になるので、文全体が一致するなら満点にする
   if (canon(target) === canon(said)) return { parts: disp.map(t => ({ t, ok: true })), score: 1 };
-  return { parts, score: real ? hit / real : 0 };
+  // 短縮形は展開すると 2 語になるので、展開後の語の並びで比べ、表示の 1 語は中身が全部合えば正解にする
+  const A = [], own = [], need = disp.map(() => 0);
+  disp.forEach((w, k) => canon(w).split(' ').filter(Boolean).forEach(x => { A.push(x); own.push(k); need[k]++; }));
+  const B = canon(said).split(' ').filter(Boolean);
+  const n = A.length, m = B.length, L = Array.from({ length: n + 1 }, () => new Uint16Array(m + 1));
+  for (let i = n - 1; i >= 0; i--) for (let j = m - 1; j >= 0; j--) L[i][j] = A[i] === B[j] ? L[i + 1][j + 1] + 1 : Math.max(L[i + 1][j], L[i][j + 1]);
+  const got = disp.map(() => 0); let i = 0, j = 0;
+  while (i < n && j < m) { if (A[i] === B[j]) { got[own[i]]++; i++; j++; } else if (L[i][j + 1] >= L[i + 1][j]) j++; else i++; }
+  let hit = 0, real = 0;
+  const parts = disp.map((t, k) => { if (!need[k]) return { t, ok: true }; real++; const ok = got[k] === need[k]; if (ok) hit++; return { t, ok }; });
+  // 余分な語をたくさん足しても満点にはならない
+  const extra = Math.max(0, m - n);
+  return { parts, score: real ? hit / (real + extra) : 0 };
 }
 function diffView(target, said) {
   const d = wordDiff(target, said);
@@ -194,6 +195,8 @@ const Store = {
   load() {
     this.p = Object.assign(defProfile(), readLS('profile') || {});
     for (const l of LEVELS) this.srs[l] = readLS('srs-' + l) || {};
+    const D = defProfile(); if (!LEVELS.includes(this.p.level)) this.p.level = D.level;
+    for (const k of ['days', 'g', 'l', 'rd', 'pr', 'wr', 'rv']) if (!this.p[k] || typeof this.p[k] !== 'object' || Array.isArray(this.p[k])) this.p[k] = {};
     if (!Array.isArray(this.p.fix)) this.p.fix = []; if (!this.p.exam) this.p.exam = {}; if (!this.p.miss) this.p.miss = {};
     this.rollDay(); this.applyFont();
   },
@@ -202,7 +205,9 @@ const Store = {
   get(name) { return name === 'profile' ? this.p : name === 'gen' ? Gen.load() : name === 'my' ? Mine.load() : this.srs[name.slice(4)]; },
   save(name) { if (name === 'profile') this.p.t = Date.now(); writeLS(name, this.get(name)); Cloud.push(name); },
   saveP() { this.save('profile'); },
-  addXp(n) { this.rollDay(); const k = String(today()); const d = this.p.days[k] || (this.p.days[k] = { x: 0 }); d.x += n; this.p.xp += n; },
+  addXp(n) { this.rollDay(); const k = String(today()); const d = this.p.days[k] || (this.p.days[k] = { x: 0 }); d.x += n; this.p.xp += n; this.touch(); },
+  /* 途中でやめても消えないように、点や苦手が変わったらすぐ端末に書く (クラウドへはまとめて送る) */
+  touch() { this.p.t = Date.now(); clearTimeout(this._tt); this._tt = setTimeout(() => this.saveP(), 400); },
   mark(kind, id, score) {
     this.rollDay();
     const m = this.p[kind], prev = m[id];
@@ -210,30 +215,38 @@ const Store = {
     const tl = this.p.today[kind]; if (tl && !tl.includes(id)) tl.push(id);
   },
   streak() { let t = today(), n = 0; if (!(this.p.days[t] && this.p.days[t].x)) t--; while (this.p.days[t] && this.p.days[t].x) { n++; t--; } return n; },
-  merge(name, remote) {
+  merge(name, remote, preferRemote) {
     if (!remote) return false;
     if (name === 'profile') {
-      const local = this.p, remoteNewer = (remote.t || 0) > (local.t || 0);
-      const base = remoteNewer ? remote : local, other = remoteNewer ? local : remote;
+      const local = this.p, rz = Math.max(local.rz || 0, remote.rz || 0);
+      if (rz && (remote.t || 0) < rz) { this.seenT = Math.max(this.seenT || 0, remote.t || 0); return false; } // 「記録を消す」より前の記録は取り込まない
+      const wiped = rz && (local.t || 0) < rz;
+      const remoteNewer = wiped || preferRemote || (remote.t || 0) > (local.t || 0);
+      this.seenT = Math.max(this.seenT || 0, remote.t || 0);
+      const base = remoteNewer ? remote : local, other = wiped ? {} : remoteNewer ? local : remote;
       const m = Object.assign(defProfile(), base);
       m.rv = Object.assign({}, other.rv, base.rv);
+      if (!Array.isArray(m.rep) || !m.rep.length) m.rep = Array.isArray(other.rep) ? other.rep : m.rep;
       for (const k of ['g', 'l', 'rd', 'pr', 'wr']) { m[k] = Object.assign({}, other[k], base[k]); for (const id in other[k] || {}) if (m[k][id].s < other[k][id].s) m[k][id] = other[k][id]; }
       m.days = Object.assign({}, other.days, base.days);
       for (const d in other.days || {}) if ((m.days[d].x || 0) < (other.days[d].x || 0)) m.days[d] = other.days[d];
       m.xp = Math.max(base.xp || 0, other.xp || 0);
       m.miss = Object.assign({}, base.miss); m.fix = Array.isArray(base.fix) ? base.fix : [];
       m.exam = Object.assign({}, other.exam, base.exam); for (const k in other.exam || {}) if ((m.exam[k].s || 0) < (other.exam[k].s || 0)) m.exam[k] = other.exam[k];
-      this.p = m; this.rollDay(); writeLS('profile', m);
+      m.rz = rz; m.t = Math.max(local.t || 0, remote.t || 0);
+      for (const k in local) delete local[k]; Object.assign(local, m); // 画面が握っている参照を生かしたまま中身を入れ替える
+      if (wiped) for (const l of LEVELS) { this.srs[l] = {}; writeLS('srs-' + l, {}); }
+      this.rollDay(); this.applyFont(); writeLS('profile', local);
       return remoteNewer;
     }
     if (name === 'gen') return Gen.merge(remote);
     if (name === 'my') return Mine.merge(remote);
-    const local = this.get(name); let changed = false;
-    for (const w in remote) if (!local[w] || (remote[w][5] || 0) > (local[w][5] || 0)) { local[w] = remote[w]; changed = true; }
+    const local = this.get(name), rz0 = this.p.rz || 0; let changed = false;
+    for (const w in remote) if ((remote[w][5] || 0) >= rz0 && (!local[w] || (remote[w][5] || 0) > (local[w][5] || 0))) { local[w] = remote[w]; changed = true; }
     if (changed) writeLS(name, local);
     return changed;
   },
-  reset() { this.p = defProfile(); this.rollDay(); for (const l of LEVELS) this.srs[l] = {}; Gen.clear(); Mine.load().words = {}; for (const d of DOCS) { writeLS(d, this.get(d)); Cloud.push(d, true); } }
+  reset() { const z = defProfile(); for (const k in this.p) delete this.p[k]; Object.assign(this.p, z, { rz: Date.now(), t: Date.now() }); this.rollDay(); for (const l of LEVELS) this.srs[l] = {}; Gen.clear(); Mine.load().words = {}; for (const d of DOCS) { writeLS(d, this.get(d)); Cloud.push(d, true); } }
 };
 
 /* クラウド保存: 自分だけが読める場所に置き、別の端末でも続きから学べる */
@@ -245,10 +258,19 @@ const Cloud = {
       if (!db || !user) return;
       const uid = await user.id(); if (!uid) return;
       this.col = db.collection('data/users/' + uid);
-      const changed = await Promise.all(DOCS.map(d => this.pull(d)));
-      this.on = DOCS.some(d => this.ready[d]);
-      App.onSync(changed.some(Boolean));
+      await this.sync();
     } catch (e) { /* 端末内の保存だけで続ける */ }
+  },
+  /* 起動時と、画面に戻ってきたときに呼ぶ。別の端末で進めた分を先に取り込む */
+  async sync() {
+    if (!this.col || this.syncing) return; this.syncing = true;
+    try {
+      const first = await this.pull('profile');
+      const changed = await Promise.all(DOCS.filter(d => d !== 'profile').map(d => this.pull(d)));
+      this.on = DOCS.some(d => this.ready[d]); this.last = Date.now();
+      App.onSync(first || changed.some(Boolean));
+    } catch (e) {}
+    this.syncing = false;
   },
   async pull(name) {
     try {
@@ -272,7 +294,17 @@ const Cloud = {
   async flush(name) {
     if (this.busy[name]) { this.again[name] = true; return; }
     this.busy[name] = true;
-    try { await this.col.doc(name).set({ json: JSON.stringify(Store.get(name)), t: Date.now() }); } catch (e) { /* 次の保存でやり直す */ }
+    try {
+      // 送る前に読み直す。開いたままの古い画面が、別の端末の新しい記録を上書きしないようにする
+      try {
+        const snap = await timeout(this.col.doc(name).get(), 6000);
+        const d = snap.exists ? snap.data() : null, remote = d && d.json ? JSON.parse(d.json) : null;
+        if (remote) { const stale = name === 'profile' && (remote.t || 0) > (Store.seenT || 0); if (Store.merge(name, remote, stale) || stale) App.onSync(true); }
+      } catch (e) {}
+      const v = Store.get(name);
+      await this.col.doc(name).set({ json: JSON.stringify(v), t: Date.now() });
+      if (name === 'profile') Store.seenT = Math.max(Store.seenT || 0, v.t || 0);
+    } catch (e) { /* 次の保存でやり直す */ }
     this.busy[name] = false;
     if (this.again[name]) { this.again[name] = false; this.flush(name); }
   }
@@ -284,20 +316,27 @@ const Sound = {
   tts: null, off: false, seq: 0, lineCb: null, syn: null, playing: false,
   init() {
     this.syn = ('speechSynthesis' in window) ? window.speechSynthesis : null;
-    if (this.syn) { document.body.classList.add('has-tts'); try { this.syn.getVoices(); } catch (e) {} }
+    if (this.syn) {
+      document.body.classList.add('has-tts');
+      const chk = () => { try { this.noVoice = this.syn.getVoices().length === 0; } catch (e) {} };
+      try { this.syn.getVoices(); this.syn.addEventListener('voiceschanged', chk); } catch (e) {}
+      setTimeout(chk, 2500); // 声が 1 つも無い端末では、音だけの問題を出さない
+    }
     use('tts').then(t => {
       if (!t) return;
       this.tts = t; document.body.classList.add('has-tts');
       try { t.onLine(ev => { if (this.lineCb) this.lineCb(ev && ev.id != null ? +ev.id : ev && ev.line); }); } catch (e) {}
     });
   },
-  get ok() { return !!(this.tts || this.syn); },
+  get ok() { return !!((this.tts && !this.off) || this.syn); },
+  /* 音が出ると見てよいか。声が 1 つも無い端末では、音だけで答える問題を出さない */
+  get sure() { return !!((this.tts && !this.off) || (this.syn && !this.noVoice)); },
   get ttsLang() { return Store.p.accent === 'uk' ? 'en-GB' : 'en'; },
   rate(r) { return Math.min(1.5, Math.max(0.7, (r || 1) * (Store.p.rate || 1))); },
   stop() { this.seq++; this.lineCb = null; this.playing = false; try { if (this.tts) this.tts.stop(); } catch (e) {} try { if (this.syn) this.syn.cancel(); } catch (e) {} },
   say(text, o = {}) { return this.lines([{ text, voice: o.voice }], o); },
   async lines(lines, o = {}) {
-    this.seq++; const my = this.seq; try { if (this.syn) this.syn.cancel(); } catch (e) {}
+    this.seq++; const my = this.seq; try { if (this.tts && this.playing) this.tts.stop(); } catch (e) {} try { if (this.syn) this.syn.cancel(); } catch (e) {}
     lines = lines.map(l => Object.assign({}, l, { text: String(l.text).replace(/\s*\((?:US|UK)\b[^)]*\)/g, '') })); // 「(US)」「(UK /…/)」の注記は読み上げない
     const rate = this.rate(o.rate); this.lineCb = o.onLine || null; this.playing = true;
     const end = v => { if (my === this.seq) { this.playing = false; this.lineCb = null; } return v; };
@@ -305,12 +344,13 @@ const Sound = {
       try {
         if (lines.length === 1 && !o.onLine) { const opt = { language: this.ttsLang, rate }; if (lines[0].voice) opt.voice = lines[0].voice; await this.tts.speak(lines[0].text, opt); }
         else await this.tts.speak(lines.map((l, i) => { const x = { text: l.text, id: String(i), language: this.ttsLang, rate }; if (l.voice) x.voice = l.voice; return x; }));
+        if (my !== this.seq) return false; // 途中で止められた
         return end(true);
       } catch (e) {
         if (my !== this.seq) return false;
         const c = e && e.code;
         if (c === 'not_granted') this.off = true;
-        if (c !== 'not_granted' && c !== 'rate_limited') return end(false);
+        if (c !== 'not_granted' && c !== 'rate_limited' && !this.syn) return end(false);
       }
     }
     return end(await this.browser(lines, rate, my, o.onLine));
@@ -324,8 +364,9 @@ const Sound = {
     const score = v => (/natural|neural|enhanced|premium|siri/i.test(v.name) ? 6 : 0) + (/google/i.test(v.name) ? 3 : 0) + (/samantha|ava|allison|susan|daniel|kate|serena|karen|aaron|nicky|arthur|martha/i.test(v.name) ? 2 : 0)
       - (/compact|eloquence|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|ralph|kathy|grandma|grandpa|eddy|flo|reed|rocko|sandy|shelley/i.test(v.name) ? 9 : 0);
     vs = vs.map((v, i) => [v, score(v), i]).sort((x, y) => y[1] - x[1] || x[2] - y[2]).map(x => x[0]);
-    for (let i = 0; i < lines.length; i++) {
+    for (let i = 0; i <= lines.length; i++) {
       if (my !== this.seq) return false;
+      if (i === lines.length) break;
       if (onLine) onLine(i);
       await new Promise(res => {
         const u = new SpeechSynthesisUtterance(lines[i].text); u.lang = this.lang; u.rate = rate;
@@ -354,16 +395,22 @@ const Mic = {
     d.onPartial(({ text }) => fire((this.buf + ' ' + (text || '')).trim()));
     d.onFinal(({ text }) => { this.buf = (this.buf + ' ' + (text || '')).trim(); fire(this.buf); });
     d.onState(({ state }) => {
-      const was = this.on; this.on = state === 'listening';
+      const was = this.on; this.on = state === 'listening'; if (this.on) this.starting = false;
+      if (this.on && !this.cb) { d.stop().catch(() => {}); return; } // 画面を離れた後に始まった聞き取りは止める
       if (this.on && this.cb && this.cb.start) this.cb.start();
-      if (was && !this.on) { const cb = this.cb; this.cb = null; if (cb && cb.done) cb.done(this.buf); }
+      // 止めた直後に最後の確定分が届くことがあるので、少し待ってから渡す
+      if (was && !this.on) { const cb = this.cb; this.cb = null; if (cb && cb.done) setTimeout(() => cb.done(this.buf), 250); }
     });
   },
+  /* 画面を移るときに呼ぶ。聞き取りを止め、前の画面には何も渡さない */
+  halt() { if (!this.d) return; this.cb = null; this.starting = false; if (this.on) this.d.stop().catch(() => {}); },
   toggle(cb) {
     if (!this.d) return;
     if (this.on) { this.d.stop().catch(() => {}); return; }
-    Sound.stop(); this.buf = ''; this.cb = cb;
+    if (this.starting) return;
+    Sound.stop(); this.buf = ''; this.cb = cb; this.starting = true;
     this.d.start().catch(e => {
+      this.starting = false;
       if (this.cb !== cb) return; this.cb = null;
       if (e && e.code === 'not_granted') { document.body.classList.remove('has-mic'); toast('マイクが使えません。文字入力で続けられます'); }
       if (cb.done) cb.done('', e);

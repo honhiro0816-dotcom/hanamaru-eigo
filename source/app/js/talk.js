@@ -94,16 +94,19 @@ function chatPick(root) {
 }
 const LEVEL_STYLE = { A1: 'Use only very simple words and short sentences (5-8 words). Present tense mostly. Speak slowly and kindly.', A2: 'Use simple everyday words and short sentences. Avoid idioms.', B1: 'Use clear everyday English at a natural pace. A few common phrasal verbs are fine.', B2: 'Speak naturally as you would to a fluent non-native colleague. Idioms are fine.', C1: 'Speak completely naturally, as to a native speaker, with idioms and nuance.', C2: 'Speak completely naturally with wit, idiom, cultural references and subtle nuance.' };
 function parseTurn(text) {
-  const get = k => { const m = text.match(new RegExp('(?:^|\\n)\\s*' + k + ':\\s*([\\s\\S]*?)(?=\\n\\s*(?:REPLY|JA|FIX|NOTE):|$)')); return m ? m[1].trim() : ''; };
-  const reply = get('REPLY') || text.replace(/\n\s*(JA|FIX|NOTE):[\s\S]*/, '').trim();
-  let fix = get('FIX'); if (/^(ok|ok\.|none|-)$/i.test(fix)) fix = '';
-  return { reply, ja: get('JA'), fix, note: get('NOTE') };
+  text = String(text || '').replace(/^[ \t]*(?:[-*#>]+[ \t]*)*\**(REPLY|JA|FIX|NOTE)\**[ \t]*[:：]\**/gim, '$1:'); // Markdown の飾りが付いても読めるようにする
+  const has = k => new RegExp('(?:^|\\n)' + k + ':').test(text);
+  const get = k => { const m = text.match(new RegExp('(?:^|\\n)' + k + ':\\s*([\\s\\S]*?)(?=\\n(?:REPLY|JA|FIX|NOTE):|$)')); return m ? m[1].trim() : ''; };
+  const reply = get('REPLY') || text.replace(/(?:^|\n)(JA|FIX|NOTE):[\s\S]*/, '').trim();
+  let fix = get('FIX').replace(/^["“]|["”]$/g, '').trim();
+  if (!fix || /^[("']*\s*(ok|okay|none|n\/a|なし|-)\s*[.!。]*\s*(\(.*\))?\s*$/i.test(fix) || /[—–-]\s*ok\W*$/i.test(fix)) fix = '';
+  return { reply, ja: get('JA'), fix, note: get('NOTE'), checked: has('FIX') };
 }
 function chat(root, scene) {
   const lv = P().level;
   const sys = 'You are a friendly American English conversation partner for a Japanese learner whose level is CEFR ' + lv + '. ' + LEVEL_STYLE[lv] + '\nScene: ' + scene.p + '\nRules: Stay in character. Keep each reply to 1-3 sentences and usually end with a question so the conversation continues. Never lecture. If the learner writes in Japanese, help them say it in English.\nAfter your reply, check the learner\'s LAST message for grammar, word choice and naturalness.\nOutput EXACTLY this format and nothing else:\nREPLY: <your in-character reply in English>\nJA: <natural Japanese translation of your reply>\nFIX: <the learner\'s last message rewritten in correct, natural English; write OK if it was already correct and natural, or if there is no learner message yet>\nNOTE: <if FIX is not OK: one or two short sentences in Japanese explaining the main correction; otherwise leave empty>';
   const msgs = [{ role: 'user', content: sys + '\n\n(The conversation starts now. You speak first.)' }];
-  const log = h('div', { class: 'chat' }); let turns = 0, busy = false, counted = false;
+  const log = h('div', { class: 'chat' }); let turns = 0, busy = false, counted = false, started = false;
   const ta = h('textarea', { class: 'field', id: 'chat-in', rows: '1', placeholder: '英語で返事を書く', 'aria-label': '英語で返事を書く', autocapitalize: 'off' });
   const send = h('button', { class: 'icon-btn', 'aria-label': '送る', style: { background: 'var(--btn)', color: 'var(--btn-ink)', borderColor: 'var(--btn)' } }, icon('send'));
   const mic = micBtn(t => { ta.value = t; ta.focus(); }, t => { ta.value = t; });
@@ -113,15 +116,16 @@ function chat(root, scene) {
     busy = true; send.disabled = true;
     const wait = h('div', { class: 'msg' }, h('div', { class: 'bubble' }, h('span', { class: 'spinner' }))); log.append(wait); scroll();
     try {
-      const raw = await AI.ask(msgs); msgs.push({ role: 'assistant', content: raw });
+      const raw = await AI.ask(msgs); if (!String(raw || '').trim()) throw new Error('empty');
+      msgs.push({ role: 'assistant', content: raw }); started = true;
       const t = parseTurn(raw);
       if (userBubble && t.fix && !sameText(t.fix, userBubble._text) && !isJa(userBubble._text)) { Miss.addFix(userBubble._text, t.fix, t.note); Store.saveP(); }
-      if (userBubble) userBubble.append(t.fix && !sameText(t.fix, userBubble._text) ? h('div', { class: 'fix' }, h('b', null, 'こう言うともっと自然'), h('div', { class: 'row', style: { flexWrap: 'nowrap' } }, h('div', { class: 'en grow' }, t.fix), spk(t.fix, { small: true })), t.note ? h('div', null, t.note) : null) : h('div', { class: 'sub', style: { color: 'var(--ok)' } }, '○ 自然な英語です'));
+      if (userBubble) userBubble.append(t.fix && !sameText(t.fix, userBubble._text) ? h('div', { class: 'fix' }, h('b', null, 'こう言うともっと自然'), h('div', { class: 'row', style: { flexWrap: 'nowrap' } }, h('div', { class: 'en grow' }, t.fix), spk(t.fix, { small: true })), t.note ? h('div', null, t.note) : null) : t.checked && !isJa(userBubble._text) ? h('div', { class: 'sub', style: { color: 'var(--ok)' } }, '○ 自然な英語です') : null);
       const ja = h('div', { class: 'sub', hidden: true }, t.ja);
       wait.replaceChildren(h('div', { class: 'bubble' }, t.reply), h('div', { class: 'row', style: { gap: '6px' } }, spk(t.reply, { small: true }), t.ja ? h('button', { class: 'btn ghost small', onclick: () => { ja.hidden = !ja.hidden; } }, '和訳') : null), ja);
-      if (Store.p.autoplay) Sound.say(t.reply);
-    } catch (e) { wait.replaceChildren(h('div', { class: 'sub' }, AI.err(e))); if (msgs[msgs.length - 1].role === 'user' && msgs.length > 1) msgs.pop(); }
-    busy = false; send.disabled = false; scroll();
+      if (Store.p.autoplay && log.isConnected) Sound.say(t.reply);
+    } catch (e) { wait.replaceChildren(h('div', { class: 'sub' }, AI.err(e)), started ? null : h('button', { class: 'btn small', onclick: () => { wait.remove(); turn(null); } }, 'もう一度')); if (msgs[msgs.length - 1].role === 'user' && msgs.length > 1) msgs.pop(); }
+    busy = false; send.disabled = false; if (log.isConnected) scroll();
   }
   function submit() {
     const text = ta.value.trim(); if (!text || busy) return;
@@ -132,7 +136,7 @@ function chat(root, scene) {
   }
   send.onclick = submit;
   hint.onclick = async () => {
-    if (busy) return; hint.disabled = true;
+    if (busy || !started) return; hint.disabled = true;
     const box = h('div', { class: 'msg', style: { maxWidth: '100%' } }, h('div', { class: 'sub' }, h('span', { class: 'spinner' }))); log.append(box); scroll();
     try {
       const last = parseTurn(msgs[msgs.length - 1].content).reply;
@@ -160,10 +164,12 @@ function writing(root) {
     const text = ta.value.trim(); if (text.length < 3) { toast('英文を書いてから押してください'); return; }
     go.disabled = true; const box = h('div', { class: 'card prose' }, h('span', { class: 'spinner' })); out.replaceChildren(box);
     try {
-      const res = await AI.ask('あなたは日本人に英語を教える、経験豊富で親切なネイティブの先生です。学習者 (CEFR ' + lv + ') が書いた英作文を添削してください。\n\nお題: ' + topic + '\n学習者の英文:\n' + text + '\n\n次の見出しをこの順番で使い、日本語で答えてください。Markdown の記号 (#, *, ` など) は使わないでください。\n\n【よかった点】\n1〜2 文で具体的に。\n\n【添削後の英文】\n学習者の文をできるだけ生かして、誤りを直した全文 (英語)。\n\n【直した所】\n「元の表現 → 直した表現: 理由」を 1 行ずつ。重要なものから最大 6 個。\n\n【もっと自然な言い方】\nネイティブならこう書く、という全文 (英語)。レベル ' + lv + ' の学習者が次に目指せる範囲で。\n\n【次に意識すること】\n1 つだけ、短く。\n\n最後に、学習者がもう一度練習すべき文を最大 3 つ選び、1 行ずつ次の形で書いてください (この行は画面には出ません)。文法や語法の誤りがあった文だけを選び、誤りがなければ 1 行も書かないでください。\nFIX: 学習者の元の 1 文 || 直した 1 文 || 理由 (日本語で 1 文)', { onText: ({ text }) => { if (text) box.textContent = text.replace(/\n\s*FIX:[\s\S]*$/, ''); }, modelTier: 'default' });
-      const fixes = res.split('\n').filter(l => /^\s*FIX:/.test(l)).map(l => l.replace(/^\s*FIX:\s*/, '').split('||').map(x => x.trim())).filter(f => f.length >= 2).slice(0, 3);
+      const res = await AI.ask('あなたは日本人に英語を教える、経験豊富で親切なネイティブの先生です。学習者 (CEFR ' + lv + ') が書いた英作文を添削してください。\n\nお題: ' + topic + '\n学習者の英文:\n' + text + '\n\n次の見出しをこの順番で使い、日本語で答えてください。Markdown の記号 (#, *, ` など) は使わないでください。\n\n【よかった点】\n1〜2 文で具体的に。\n\n【添削後の英文】\n学習者の文をできるだけ生かして、誤りを直した全文 (英語)。\n\n【直した所】\n「元の表現 → 直した表現: 理由」を 1 行ずつ。重要なものから最大 6 個。\n\n【もっと自然な言い方】\nネイティブならこう書く、という全文 (英語)。レベル ' + lv + ' の学習者が次に目指せる範囲で。\n\n【次に意識すること】\n1 つだけ、短く。\n\n最後に、学習者がもう一度練習すべき文を最大 3 つ選び、1 行ずつ次の形で書いてください (この行は画面には出ません)。文法や語法の誤りがあった文だけを選び、誤りがなければ 1 行も書かないでください。\nFIX: 学習者の元の 1 文 || 直した 1 文 || 理由 (日本語で 1 文)', { onText: ({ text }) => { if (text) box.textContent = text.replace(/\n\s*(?:[-*・]|\d+[.)])?\s*\**FIX\**\s*[:：][\s\S]*$/i, ''); }, modelTier: 'default' });
+      if (!String(res || '').trim()) throw new Error('empty');
+      const FIXRE = /^\s*(?:[-*・]|\d+[.)])?\s*\**FIX\**\s*[:：]\**\s*/i, lab = x => x.trim().replace(/^(?:学習者の)?(?:元の|直した|添削後の)\s*\d*\s*文\s*[:：]\s*|^理由\s*[:：]\s*/, '');
+      const fixes = res.split('\n').filter(l => FIXRE.test(l)).map(l => l.replace(FIXRE, '').split(/\s*\|{1,2}\s*/).map(lab)).filter(f => f.length >= 2).slice(0, 3);
       fixes.forEach(f => Miss.addFix(f[0], f[1], f[2]));
-      box.textContent = res.split('\n').filter(l => !/^\s*FIX:/.test(l)).join('\n').trim();
+      box.textContent = res.split('\n').filter(l => !FIXRE.test(l)).join('\n').trim();
       if (fixes.length) out.append(h('div', { class: 'small muted' }, '直された文 ' + fixes.length + ' つを「苦手のやり直し」に入れました。明日、もう一度書いてみましょう。'));
       Store.saveP(); if (!go._x) { go._x = 1; P().today.sp++; Store.addXp(20); Store.saveP(); toast('添削 +20 XP'); }
     } catch (e) { box.textContent = AI.err(e); }

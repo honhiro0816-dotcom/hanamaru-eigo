@@ -42,7 +42,7 @@ Views.home = function (root) {
   const rvDue = typeof Review !== 'undefined' ? Review.due().length : 0;
   if (rvDue || t.rv) steps.push({ k: 'grammar', ic: 'check', t: t.rv ? 'おさらい' : 'おさらいを 1 回', d: t.rv ? '今日のおさらいは終わりました' : '前に終えた文法・聞く・読むから、忘れかけた頃に数問だけ', done: !!t.rv, go: () => App.go('review') });
   steps.push({ k: 'words', ic: 'cards', t: newLeft ? '新しい単語を ' + newLeft + ' 語覚える' : '新しい単語', d: lv + ' の単語と表現。音声と例文つき', done: !newLeft, go: () => App.go('words-new') });
-  if (g) steps.push({ k: 'grammar', ic: 'pencil', t: '文法: ' + g.title, d: g.goal, done: t.g.length > 0, go: () => App.go('grammar-' + g.id) });
+  if (g) steps.push({ k: 'grammar', ic: 'pencil', t: '文法: ' + g.title, d: g.goal, done: t.g.some(x => isDone('g', x)), go: () => App.go('grammar-' + g.id) });
   if (l) steps.push({ k: 'listen', ic: 'ear', t: 'リスニング: ' + l.title, d: l.lv + ' ・ まず聞いて、内容の質問に答える', done: t.l.length > 0, go: () => App.go('listen-' + l.id) });
   if (today() % 2 && s) steps.push({ k: 'sound', ic: 'wave', t: '発音: ' + s.title, d: s.goal, done: t.pr.length > 0, go: () => App.go('sound-' + s.id) });
   else if (r) steps.push({ k: 'read', ic: 'book', t: 'リーディング: ' + (r.titleJa || r.title), d: r.lv + ' ・ ' + r.genre + ' ・ 約 ' + r.wc + ' 語', done: t.rd.length > 0, go: () => App.go('read-' + r.id) });
@@ -93,9 +93,9 @@ Views.home = function (root) {
 /* ---------- レベル診断 ---------- */
 /* やさしいレベルから 6 問ずつ。4 問以上正解なら次のレベルへ進み、届かなかったレベルがスタート地点になる */
 Views.placement = async function (root) {
-  const body = h('div'), score = {}, hear = Sound.ok, N = hear ? 7 : 6, PASS = hear ? 5 : 4;
+  const body = h('div'), score = {}, hear = Sound.sure, N = hear ? 7 : 6, PASS = hear ? 5 : 4;
   const finish = res => {
-    P().level = res; P().onboarded = true; Store.saveP();
+    P().level = res; P().onboarded = true; Store.saveP(); App.nav();
     body.replaceChildren(h('div', { class: 'session' }, h('div', { class: 'card done-box' },
       h('div', { class: 'eyebrow' }, 'あなたのスタート地点'), h('div', { class: 'big-score' }, res), h('p', null, h('b', null, LEVEL_INFO[res].name), ' ・ ', LEVEL_INFO[res].desc),
       h('div', { class: 'stack-s', style: { width: '100%', maxWidth: '320px' } }, LEVELS.filter(l => score[l] != null).map(l => h('div', { class: 'kv' }, h('span', { class: 'en' }, l), h('div', { class: 'bar' }, h('i', { style: { width: score[l] / N * 100 + '%' } })), h('span', { class: 'num small' }, score[l] + ' / ' + N)))),
@@ -162,7 +162,7 @@ Views.guide = function (root) {
 /* ---------- 修了テスト ---------- */
 /* いまのレベルの単語・文法・聞き取り・読解をまとめて出す。8 割で合格し、次のレベルへ進む */
 Views.exam = async function (root, id) {
-  const lv = LEVELS.includes(id) ? id : P().level, li = LEVELS.indexOf(lv), I = App.idx, hear = Sound.ok;
+  const lv = LEVELS.includes(id) ? id : P().level, li = LEVELS.indexOf(lv), I = App.idx, hear = Sound.sure;
   const SEC = { v: '単語', g: '文法', l: '聞き取り', r: '読解' };
   const start = async () => {
     loading(root);
@@ -219,7 +219,8 @@ Views.words = function (root, sub) {
     const filtered = list.filter(w => (kind === 'all' || (kind === 'word' ? !['phr', 'idiom', 'col', 'exp'].includes(w.pos) : w.pos === kind)) && (!query || w.w.toLowerCase().includes(query) || w.ja.includes(query)));
     const rows = h('div', { class: 'wlist' }, filtered.slice(0, shown).map(w => h('button', { class: 'wrow', onclick: () => wordSheet(w, draw) }, h('span', { class: 'en' }, w.w), h('span', { class: 'ja' }, w.ja), h('span', { class: 'dotst s' + SRS.status(w), title: ['まだ', '学習中', '定着'][SRS.status(w)] }))));
     const search = h('input', { class: 'field jp', id: 'word-search', type: 'search', placeholder: '英語か日本語で探す', 'aria-label': '単語を探す', value: query });
-    search.oninput = () => { query = search.value.trim().toLowerCase(); shown = 60; clearTimeout(search._t); search._t = setTimeout(async () => { await draw(); const s = document.getElementById('word-search'); if (s) { s.focus(); s.setSelectionRange(s.value.length, s.value.length); } }, 250); };
+    search.addEventListener('compositionstart', () => { search._ime = true; }); search.addEventListener('compositionend', () => { search._ime = false; search.oninput(); });
+    search.oninput = () => { if (search._ime) return; query = search.value.trim().toLowerCase(); shown = 60; clearTimeout(search._t); search._t = setTimeout(async () => { await draw(); const s = document.getElementById('word-search'); if (s) { s.focus(); s.setSelectionRange(s.value.length, s.value.length); } }, 250); };
     body.replaceChildren(
       h('div', { class: 'card stack' },
         h('div', { class: 'row between' }, h('h2', { class: 'h-sec' }, h('span', { class: 'en' }, lv), LEVEL_INFO[lv].name + 'の単語・表現'), h('span', { class: 'small muted num' }, c.seen + ' / ' + total)),
@@ -266,7 +267,7 @@ Views.grammar = async function (root, id) {
     return draw();
   }
   loading(root);
-  const meta = App.idx.grammar.find(x => x.id === id); if (!meta) return App.go('grammar');
+  const meta = App.idx.grammar.find(x => x.id === id); if (!meta) return location.replace('#grammar');
   let L; try { L = (await Data.grammar(meta.lv)).find(x => x.id === id); } catch (e) { return loadFail(root); }
   if (!L) return loadFail(root);
   const lesson = () => {
@@ -309,7 +310,7 @@ Views.listen = async function (root, id) {
   if (!id) return listView(root, 'リスニング', '文字を見ずにまず聞き、質問に答えてからスクリプトで確かめます。', App.idx.listening, 'l', 'listen', x => [x.titleEn, x.mono ? 'ひとり語り' : '会話', x.n + ' 行'].filter(Boolean).join(' ・ '), '_llv');
   loading(root);
   let it; try { it = id.startsWith('ai-') ? Gen.find('l', id) : (await Data.listening()).find(x => x.id === id); } catch (e) { return loadFail(root); }
-  if (!it) return App.go('listen');
+  if (!it) return location.replace('#listen');
   const mono = it.lines.every(l => l.sp === it.lines[0].sp);
   const say = i => ({ text: it.lines[i].en, voice: mono ? undefined : VOICE[it.lines[i].sp] });
   let tab = 'hear', speed = 1, curLine = -1;
@@ -383,7 +384,7 @@ function listView(root, title, sub, items, kind, route, desc, memo) {
   const make = h('button', { class: 'btn primary' }, '作ってもらう');
   make.onclick = async () => {
     make.disabled = true; genMsg.replaceChildren(h('span', { class: 'spinner' }), ' 作っています。30 秒ほどかかります…');
-    try { const it = await Gen.make(kind, lv, topic.value.trim()); App.go(route + '-' + it.id); }
+    try { const it = await Gen.make(kind, lv, topic.value.trim()); if (make.isConnected) App.go(route + '-' + it.id); else toast('教材ができました。一覧から開けます'); }
     catch (e) { genMsg.textContent = e && e.code ? AI.err(e) : 'うまく作れませんでした。もう一度押してください。'; make.disabled = false; }
   };
   const gen = h('div', { class: 'ai-only' }, h('div', { class: 'card stack' }, h('h2', { class: 'h-sec' }, '新しい教材を AI に作ってもらう'), h('p', { class: 'small muted' }, 'いま選んでいるレベル (', genLv, ') に合わせて、好きな題材でその場で作ります。上の教材を全部終えても、練習を続けられます。'), topic, h('div', { class: 'row' }, make), genMsg));
@@ -406,7 +407,7 @@ Views.read = async function (root, id) {
   if (!id) return listView(root, 'リーディング', 'わからない単語は押すと意味が出ます。和訳は読み終えてから確かめましょう。', App.idx.reading, 'rd', 'read', x => [x.titleJa ? x.title : '', x.genre, '約 ' + x.wc + ' 語'].filter(Boolean).join(' ・ '), '_rlv');
   loading(root);
   let it; try { it = id === 'my' ? myText() : id.startsWith('ai-') ? Gen.find('rd', id) : (await Data.reading()).find(x => x.id === id); } catch (e) { return loadFail(root); }
-  if (!it) return App.go('read');
+  if (!it) return location.replace('#read');
   const own = id === 'my';
   const t0 = Date.now(), wc = it.paras.reduce((a, p) => a + p.en.split(/\s+/).length, 0);
   const paras = h('div', { class: 'stack hide-ja', style: { gap: '18px' } }, it.paras.map(p => {
@@ -464,7 +465,7 @@ Views.sound = async function (root, id) {
   }
   loading(root);
   let it; try { it = (await Data.pron()).find(x => x.id === id); } catch (e) { return loadFail(root); }
-  if (!it) return App.go('sound');
+  if (!it) return location.replace('#sound');
   const complete = s => { Store.mark('pr', id, s); Store.addXp(15); Store.saveP(); };
   const quizBox = h('div');
   const quiz = () => {
@@ -473,7 +474,7 @@ Views.sound = async function (root, id) {
       if (n >= N) { const pct = Math.round(right / N * 100); complete(pct); return resultBox(quizBox, pct, right, N, { passMsg: '+15 XP。耳が音の違いをつかんでいます。', failMsg: '+15 XP。上のペアを何度か聞き比べてから、もう一度挑戦しましょう。', buttons: [h('button', { class: 'btn', onclick: quiz }, 'もう一度'), h('button', { class: 'btn primary', onclick: () => App.go('sound') }, '一覧へ')] }); }
       const pi = Math.floor(Math.random() * it.pairs.length), pr = it.pairs[pi], ans = Math.random() < 0.5 ? 'a' : 'b';
       const play = () => Sound.say(pr[ans]);
-      const btns = ['a', 'b'].map(k => h('button', { class: 'choice', style: { gridTemplateColumns: 'minmax(0,1fr)', textAlign: 'center' }, onclick: () => { const ok = k === ans; if (ok) right++; else Miss.addKey('P|' + id + '|' + pi); btns.forEach((b, j) => { b.disabled = true; if (['a', 'b'][j] === ans) b.classList.add('ok'); else if (!ok) b.classList.add('ng'); }); n++; setTimeout(round, ok ? 600 : 1500); } }, h('span', { class: 'en', style: { fontSize: '1.4rem' } }, pr[k]), h('div', { class: 'ipa' }, pr['i' + k])));
+      const btns = ['a', 'b'].map(k => h('button', { class: 'choice', style: { gridTemplateColumns: 'minmax(0,1fr)', textAlign: 'center' }, onclick: () => { const ok = k === ans; if (ok) right++; else Miss.addKey('P|' + id + '|' + pi); btns.forEach((b, j) => { b.disabled = true; if (['a', 'b'][j] === ans) b.classList.add('ok'); else if (!ok) b.classList.add('ng'); }); n++; setTimeout(() => { if (quizBox.isConnected) round(); }, ok ? 600 : 1500); } }, h('span', { class: 'en', style: { fontSize: '1.4rem' } }, pr[k]), h('div', { class: 'ipa' }, pr['i' + k])));
       quizBox.replaceChildren(h('div', { class: 'card stack' }, h('div', { class: 'row between' }, h('h2', { class: 'h-sec' }, 'どちらに聞こえますか?'), h('span', { class: 'small muted num' }, (n + 1) + ' / ' + N)),
         h('div', { class: 'row', style: { justifyContent: 'center' } }, h('button', { class: 'play-big', 'aria-label': 'もう一度聞く', onclick: play }, icon('speaker'))), h('div', { class: 'grid2' }, btns)));
       play();
@@ -530,7 +531,7 @@ Views.stats = function (root) {
   const start = t - 7 * 15 - new Date(t * 864e5).getUTCDay();
   const cells = []; for (let d = start; d <= t; d++) { const x = (p.days[d] && p.days[d].x) || 0; cells.push(h('i', { class: x >= 80 ? 'l3' : x >= 30 ? 'l2' : x > 0 ? 'l1' : '', title: dayLabel(d) + ' ' + x + ' XP' })); }
   const row = (label, a, b) => h('div', { class: 'kv' }, h('span', { class: 'en' }, label), h('div', { class: 'bar' }, h('i', { style: { width: (b ? a / b * 100 : 0) + '%' } })), h('span', { class: 'num small' }, a + ' / ' + b));
-  const sel = (id, opts, cur, on) => { const s = h('select', { class: 'field', id }, opts.map(([v, tx]) => h('option', { value: v, selected: String(v) === String(cur) }, tx))); s.onchange = () => { on(s.value); Store.saveP(); toast('保存しました'); }; return s; };
+  const sel = (id, opts, cur, on) => { const s = h('select', { class: 'field', id }, opts.map(([v, tx]) => h('option', { value: v, selected: String(v) === String(cur) }, tx))); s.onchange = () => { on(s.value); Store.saveP(); toast('保存しました'); if (id === 'set-level') App.render(); }; return s; };
   const confirmBox = h('div');
   root.replaceChildren(h('div', { class: 'wrap' }, pageHead('記録'),
     h('div', { class: 'stats3' }, h('div', { class: 'card flat stat k-listen' }, h('b', null, Store.streak()), h('span', null, '日連続')), h('div', { class: 'card flat stat k-grammar' }, h('b', null, Object.keys(p.days).filter(d => p.days[d].x).length), h('span', null, '学習日数')), h('div', { class: 'card flat stat k-read' }, h('b', null, p.xp), h('span', null, 'XP'))),
