@@ -1,0 +1,251 @@
+250
+0 | ill | adj | /ɪl/ | 病気の、具合が悪い | He felt ill, so he went home early. | 彼は具合が悪かったので、早めに家に帰りました。 | 健康 | アメリカの日常会話では sick のほうがよく使われます。
+1 | illness | n | /ˈɪlnəs/ | 病気 | She missed a week of school because of a bad illness. | 彼女はひどい病気で学校を1週間休みました。 | 健康 | 
+2 | imagine | v | /ɪˈmædʒɪn/ | 想像する | I can't imagine my life without my phone. | スマホのない生活なんて想像できません。 | 思考 | 
+3 | immediately | adv | /ɪˈmiːdiətli/ | すぐに、ただちに | Please call me immediately when you get this message. | このメッセージを見たら、すぐに電話してください。 | 時間 | right away とほぼ同じ意味ですが、少しかたい響きです。
+4 | impossible | adj | /ɪmˈpɑːsəbl/ | 不可能な、ありえない | It's impossible to finish all this work by five. | 5時までにこの仕事を全部終わらせるのは無理です。 | 思考 | 
+5 | improve | v | /ɪmˈpruːv/ | 上達する、よくする | I want to improve my English before my trip. | 旅行の前に英語を上達させたいです。 | 学校 | 「英語力を上げる」は up ではなく improve を使います。
+6 | include | v | /ɪnˈkluːd/ | 含む | Does the price of the room include breakfast? | 部屋の料金に朝食は含まれていますか。 | 買い物 | 
+7 | insect | n | /ˈɪnsekt/ | 昆虫、虫 | My little brother loves to catch insects in the park. | 弟は公園で虫をつかまえるのが大好きです。 | 自然 | 会話では bug と言うことも多いです。
+8 | inside | prep | /ˌɪnˈsaɪd/ | 〜の中に、中で | It's raining, so let's eat inside the house. | 雨が降っているので、家の中で食べましょう。 | 場所 | 
+9 | instead | adv | /ɪnˈsted/ | その代わりに | We had no coffee, so I drank tea instead. | コーヒーがなかったので、代わりに紅茶を飲みました。 | 日常 | 「〜の代わりに」と名詞を続けるときは instead of 〜 にします。
+10 | instrument | n | /ˈɪnstrəmənt/ | 楽器、器具 | Do you play any musical instruments, like the piano or guitar? | ピアノやギターなど、何か楽器を弾きますか。 | 趣味 | 
+11 | interested | adj | /ˈɪntrəstɪd/ | 興味がある | I'm really interested in Japanese history and old temples. | 私は日本の歴史や古いお寺にとても興味があります。 | 感情 | 人が「興味がある」は interested、物事が「おもしろい」は interesting です。
+12 | international | adj | /ˌɪntərˈnæʃənl/ | 国際的な | There are many international students at my school. | 私の学校には留学生がたくさんいます。 | 社会 | 
+13 | interview | n | /ˈɪntərvjuː/ | 面接、インタビュー | I have a job interview tomorrow morning. | 明日の朝、仕事の面接があります。 | 仕事 | 
+14 | introduce | v | /ˌɪntrəˈduːs/ | 紹介する | Let me introduce you to my sister. | 私の姉を紹介させてください。 | 人間関係 | introduce A to B で「A を B に紹介する」です。
+15 | invite | v | /ɪnˈvaɪt/ | 招待する、誘う | They invited us to their house for dinner. | 彼らは私たちを家での夕食に招いてくれました。 | 人間関係 | 
+16 | invitation | n | /ˌɪnvɪˈteɪʃn/ | 招待、招待状 | Thank you for the invitation to your party. | パーティーに招待してくれてありがとう。 | 人間関係 | 
+17 | island | n | /ˈaɪlənd/ | 島 | We stayed on a small island for a week. | 私たちは小さな島に1週間滞在しました。 | 旅行 | s は発音しません。
+18 | jacket | n | /ˈdʒækɪt/ | ジャケット、上着 | Take a jacket. It gets cold at night. | 上着を持っていって。夜は寒くなるから。 | 買い物 | 
+19 | jam | n | /dʒæm/ | ジャム | I usually put strawberry jam on my toast. | 私はたいていトーストにいちごジャムをぬります。 | 食べ物 | 
+20 | jewelry | n | /ˈdʒuːəlri/ | 宝石類、アクセサリー | She doesn't wear much jewelry, just a ring. | 彼女はアクセサリーをあまり着けず、指輪だけです。 | 買い物 | 数えられない名詞なので a jewelry や jewelries とは言いません。
+21 | join | v | /dʒɔɪn/ | 参加する、加わる | We're going to the beach. Do you want to join us? | ビーチに行くんだけど、一緒に来ない? | 趣味 | join の後ろに to や in は不要で、join us のように直接続けます。
+22 | joke | n | /dʒoʊk/ | 冗談 | My uncle always tells funny jokes at dinner. | おじは夕食のときにいつもおもしろい冗談を言います。 | 会話 | 「冗談を言う」は say ではなく tell a joke です。
+23 | journey | n | /ˈdʒɜːrni/ | 旅、長い移動 | The journey from here to the coast takes six hours. | ここから海岸までの移動は6時間かかります。 | 旅行 | trip より長い移動や道のりそのものを指すことが多いです。
+24 | kick | v | /kɪk/ | ける | He kicked the ball over the wall. | 彼はボールをけって、へいの向こうに飛ばしました。 | 趣味 | 
+25 | knee | n | /niː/ | ひざ | I hurt my knee when I was playing soccer. | サッカーをしているときにひざを痛めました。 | 健康 | 語頭の k は発音しません。
+26 | knife | n | /naɪf/ | ナイフ、包丁 | Be careful. That knife is really sharp. | 気をつけて。そのナイフはとてもよく切れるよ。 | 家 | 複数形は knives です。
+27 | knock | v | /nɑːk/ | ノックする、たたく | Please knock on the door before you come in. | 入る前にドアをノックしてください。 | 家 | 「ドアをノックする」は knock on the door と on を入れます。
+28 | lake | n | /leɪk/ | 湖 | We went swimming in the lake last summer. | 去年の夏、私たちは湖に泳ぎに行きました。 | 自然 | 
+29 | laptop | n | /ˈlæptɑːp/ | ノートパソコン | I always take my laptop when I travel for work. | 出張のときはいつもノートパソコンを持っていきます。 | 仕事 | 「ノートパソコン」は和製英語で、英語では laptop と言います。
+30 | lazy | adj | /ˈleɪzi/ | 怠け者の、だらだらした | I had a lazy Sunday and stayed in bed until noon. | 日曜日はだらだら過ごして、昼までベッドにいました。 | 感情 | 
+31 | leaf | n | /liːf/ | 葉 | The leaves on that tree turn red in the fall. | あの木の葉は秋になると赤くなります。 | 自然 | 複数形は leaves です。
+32 | lend | v | /lend/ | 貸す | Can you lend me your pen for a minute? | ちょっとペンを貸してくれませんか。 | 日常 | lend は「貸す」、borrow は「借りる」です。逆にしやすいので注意しましょう。
+33 | lie | v | /laɪ/ | うそをつく | Don't lie to me. I know what happened. | うそをつかないで。何があったか知っているんだから。 | 人間関係 | 過去形は lied です。「横になる」の lie (過去形 lay) とは活用が違います。
+34 | lift | v | /lɪft/ | 持ち上げる | This box is too heavy. I can't lift it. | この箱は重すぎて、持ち上げられません。 | 日常 | 
+35 | list | n | /lɪst/ | リスト、一覧 | I made a shopping list before I went to the store. | お店に行く前に買い物リストを作りました。 | 買い物 | 
+36 | lock | v | /lɑːk/ | かぎをかける | Did you lock the door when you left? | 出るときにドアのかぎをかけましたか。 | 家 | 
+37 | lonely | adj | /ˈloʊnli/ | さびしい、孤独な | She felt lonely when she first moved to the city. | その街に引っ越したばかりのころ、彼女はさびしく感じました。 | 感情 | alone は単に「一人で」、lonely は「さびしい」という気持ちを表します。
+38 | loud | adj | /laʊd/ | 音が大きい、うるさい | The music is too loud. Can you turn it down? | 音楽の音が大きすぎます。小さくしてくれませんか。 | 日常 | 
+39 | lovely | adj | /ˈlʌvli/ | すてきな、かわいらしい | What a lovely dress! Where did you get it? | すてきなワンピースですね。どこで買ったんですか。 | 感情 | 
+40 | item | n | /ˈaɪtəm/ | 品物、項目 | You can take only ten items into the fitting room. | 試着室に持ち込めるのは10点までです。 | 買い物 | 
+41 | jeans | n | /dʒiːnz/ | ジーンズ | I usually wear jeans and a T-shirt on weekends. | 週末はたいていジーンズとTシャツを着ています。 | 買い物 | いつも複数形で使い、数えるときは a pair of jeans と言います。
+42 | lawyer | n | /ˈlɔɪər/ | 弁護士 | My cousin is studying hard to become a lawyer. | いとこは弁護士になるために一生懸命勉強しています。 | 仕事 | 
+43 | low | adj | /loʊ/ | 低い | The prices at this store are really low. | このお店の値段は本当に安いです。 | 買い物 | 値段が「安い」は The price is low. と言い、The price is cheap. とは普通言いません。
+44 | luck | n | /lʌk/ | 運、幸運 | Good luck on your test tomorrow! I know you'll do well. | 明日のテスト、がんばってね。きっとうまくいくよ。 | 感情 | Good luck! は「がんばって」という励ましによく使います。
+45 | lucky | adj | /ˈlʌki/ | 運がいい | You're lucky to have such a nice boss. | そんなにいい上司がいて、あなたは運がいいですね。 | 感情 | 
+46 | luggage | n | /ˈlʌɡɪdʒ/ | 旅行の荷物 | How much luggage can I take on the plane? | 飛行機には荷物をどのくらい持ち込めますか。 | 旅行 | 数えられない名詞です。数えるときは a piece of luggage と言います。
+47 | mad | adj | /mæd/ | 怒っている | My mom was mad at me because I came home late. | 帰りが遅かったので、母は私に怒っていました。 | 感情 | アメリカ英語では angry のくだけた言い方としてよく使います。
+48 | magazine | n | /ˈmæɡəziːn/ | 雑誌 | I read a magazine while I waited for the doctor. | お医者さんを待っている間、雑誌を読みました。 | 趣味 | 
+49 | mail | n | /meɪl/ | 郵便、郵便物 | Did we get any mail today? I'm waiting for a letter. | 今日、何か郵便は届きましたか。手紙を待っているんです。 | 日常 | mail は紙の郵便のことです。電子メールは email と言います。
+50 | main | adj | /meɪn/ | 主な、中心の | The main problem is that we don't have enough time. | 一番の問題は、時間が足りないことです。 | 思考 | 
+51 | manager | n | /ˈmænɪdʒər/ | 店長、部長、責任者 | I'd like to speak to the manager, please. | 店長さんとお話ししたいのですが。 | 仕事 | アクセントは最初の ma に置きます。
+52 | mall | n | /mɔːl/ | ショッピングモール | We spent the whole afternoon at the mall. | 私たちは午後ずっとショッピングモールで過ごしました。 | 買い物 | 
+53 | market | n | /ˈmɑːrkɪt/ | 市場、マーケット | I buy fresh vegetables at the market every Saturday. | 毎週土曜日に市場で新鮮な野菜を買います。 | 買い物 | 
+54 | married | adj | /ˈmærid/ | 結婚している | My sister got married last year and moved to Chicago. | 姉は去年結婚して、シカゴに引っ越しました。 | 人間関係 | 「〜と結婚している」は be married to 〜 で、with は使いません。
+55 | match | n | /mætʃ/ | 試合 | We watched a tennis match on TV last night. | 昨夜、私たちはテレビでテニスの試合を見ました。 | 趣味 | 
+56 | meal | n | /miːl/ | 食事 | Breakfast is the most important meal of the day. | 朝食は一日で一番大切な食事です。 | 食べ物 | 
+57 | medicine | n | /ˈmedɪsn/ | 薬 | Take this medicine twice a day after meals. | この薬を1日2回、食後に飲んでください。 | 健康 | 「薬を飲む」は drink ではなく take medicine と言います。
+58 | meeting | n | /ˈmiːtɪŋ/ | 会議、打ち合わせ | I have a meeting with my boss at ten. | 10時に上司との打ち合わせがあります。 | 仕事 | 
+59 | member | n | /ˈmembər/ | メンバー、会員 | Are you a member of this gym? | あなたはこのジムの会員ですか。 | 趣味 | 
+60 | memory | n | /ˈmeməri/ | 記憶、思い出 | I have happy memories of my time in Canada. | カナダで過ごした日々には楽しい思い出があります。 | 思考 | 
+61 | menu | n | /ˈmenjuː/ | メニュー | Could we see the dessert menu, please? We'd like something sweet. | デザートのメニューを見せていただけますか。何か甘いものが食べたいので。 | 食べ物 | menu は料理の一覧表のことです。一つひとつの料理は dish と言います。
+62 | message | n | /ˈmesɪdʒ/ | メッセージ、伝言 | She's not here now. Can I take a message? | 彼女は今おりません。伝言を承りましょうか。 | 会話 | 
+63 | midnight | n | /ˈmɪdnaɪt/ | 夜の12時、真夜中 | I worked late and didn't get home until midnight. | 遅くまで働いて、夜の12時まで家に帰れませんでした。 | 時間 | 時刻として言うときは at midnight です。
+64 | mirror | n | /ˈmɪrər/ | 鏡 | He looked at himself in the mirror before he left. | 彼は出かける前に鏡で自分の姿を見ました。 | 家 | 
+65 | miss | v | /mɪs/ | 乗り遅れる、〜がいなくてさびしい | Hurry up, or we'll miss the train. | 急いで。そうしないと電車に乗り遅れるよ。 | 旅行 | I miss you. は「あなたに会えなくてさびしい」という意味です。
+66 | mistake | n | /mɪˈsteɪk/ | 間違い、ミス | I made a few mistakes on the math test. | 数学のテストでいくつか間違えました。 | 学校 | 「ミスをする」は do ではなく make a mistake と言います。
+67 | mix | v | /mɪks/ | 混ぜる | Mix the eggs and sugar in a large bowl. | 大きなボウルで卵と砂糖を混ぜてください。 | 食べ物 | 
+68 | modern | adj | /ˈmɑːdərn/ | 現代の、近代的な | They live in a modern apartment near the station. | 彼らは駅の近くの近代的なマンションに住んでいます。 | 社会 | 
+69 | moment | n | /ˈmoʊmənt/ | 瞬間、ちょっとの間 | Could you wait a moment? I'll be right back. | 少々お待ちいただけますか。すぐに戻ります。 | 時間 | 
+70 | museum | n | /mjuˈziːəm/ | 博物館、美術館 | The museum is closed on Mondays, so let's go on Tuesday. | その博物館は月曜日が休みなので、火曜日に行きましょう。 | 旅行 | アクセントは真ん中の ze に置きます。
+71 | musician | n | /mjuˈzɪʃn/ | 音楽家、ミュージシャン | Her father is a musician and plays in a band. | 彼女のお父さんは音楽家で、バンドで演奏しています。 | 仕事 | 
+72 | narrow | adj | /ˈnæroʊ/ | 幅がせまい | The street is too narrow for a big truck. | その通りは大きなトラックにはせますぎます。 | 場所 | narrow は幅がせまいことです。部屋が「せまい」は small と言います。
+73 | nature | n | /ˈneɪtʃər/ | 自然 | I like to spend my weekends in nature. | 週末は自然の中で過ごすのが好きです。 | 自然 | 「自然の中で」は in nature で、the は付けません。
+74 | nearly | adv | /ˈnɪrli/ | ほとんど、もう少しで | It's nearly ten o'clock. We should go home. | もうすぐ10時です。そろそろ帰ったほうがいいですね。 | 時間 | 
+75 | necessary | adj | /ˈnesəseri/ | 必要な | Is it necessary to bring my passport? | パスポートを持っていく必要はありますか。 | 思考 | 
+76 | neck | n | /nek/ | 首 | My neck hurts because I slept in a bad position. | 変な姿勢で寝たので、首が痛いです。 | 健康 | 
+77 | neighbor | n | /ˈneɪbər/ | 隣人、近所の人 | Our new neighbors are very friendly and always say hello. | 新しいお隣さんはとても感じがよく、いつもあいさつしてくれます。 | 人間関係 | 
+78 | nervous | adj | /ˈnɜːrvəs/ | 緊張している、不安な | I always get nervous before a big test. | 大事なテストの前はいつも緊張します。 | 感情 | 「緊張する」は get nervous と言います。
+79 | newspaper | n | /ˈnuːzpeɪpər/ | 新聞 | My grandfather reads the newspaper every morning. | 祖父は毎朝新聞を読みます。 | 日常 | 
+80 | noise | n | /nɔɪz/ | 物音、騒音 | What was that noise? Did you hear it? | 今の音は何? 聞こえた? | 日常 | noise は主に不快な音や雑音を指します。音一般は sound です。
+81 | noisy | adj | /ˈnɔɪzi/ | うるさい、騒がしい | This restaurant is too noisy. Let's go somewhere else. | このレストランはうるさすぎます。別のところに行きましょう。 | 場所 | 
+82 | normal | adj | /ˈnɔːrml/ | 普通の、いつもどおりの | It's normal to feel tired after a long flight. | 長いフライトの後に疲れを感じるのは普通のことです。 | 日常 | 
+83 | north | n | /nɔːrθ/ | 北 | They live in a small town in the north of the country. | 彼らは国の北部にある小さな町に住んでいます。 | 場所 | 
+84 | note | n | /noʊt/ | メモ、短い手紙 | I left a note for you on the kitchen table. | 台所のテーブルにあなたあてのメモを置いておきました。 | 日常 | 授業などで「メモを取る」は take notes と言います。
+85 | notice | v | /ˈnoʊtɪs/ | 気づく | Did you notice that she cut her hair? | 彼女が髪を切ったのに気づきましたか。 | 思考 | 
+86 | nurse | n | /nɜːrs/ | 看護師 | The nurse checked my temperature and asked some questions. | 看護師さんが私の体温を測って、いくつか質問をしました。 | 健康 | 
+87 | ocean | n | /ˈoʊʃn/ | 海、大洋 | Our hotel room had a beautiful view of the ocean. | 私たちのホテルの部屋からは海がきれいに見えました。 | 自然 | 
+88 | offer | v | /ˈɔːfər/ | 申し出る、提供する | He offered to carry my bags to the car. | 彼は私のかばんを車まで運ぼうと言ってくれました。 | 人間関係 | 
+89 | online | adv | /ˌɑːnˈlaɪn/ | インターネットで、オンラインで | I usually buy my clothes online because it's cheaper. | 安いので、私は服をたいていネットで買います。 | 買い物 | 
+90 | opinion | n | /əˈpɪnjən/ | 意見 | In my opinion, this is the best pizza in town. | 私の意見では、ここがこの町で一番おいしいピザです。 | 思考 | 「私の意見では」は in my opinion で、前置詞は in です。
+91 | machine | n | /məˈʃiːn/ | 機械 | The coffee machine in our office is broken again. | うちのオフィスのコーヒーマシンがまた壊れています。 | 仕事 | 洗濯機は washing machine、自動販売機は vending machine と言います。
+92 | motorcycle | n | /ˈmoʊtərsaɪkl/ | オートバイ、バイク | He rides his motorcycle to work when it's sunny. | 彼は晴れた日にはバイクで通勤します。 | 旅行 | 英語の bike は普通「自転車」を指すので注意しましょう。
+93 | opposite | adj | /ˈɑːpəzɪt/ | 反対の、向かい側の | The bank is on the opposite side of the street. | 銀行は通りの反対側にあります。 | 場所 | 
+94 | order | v | /ˈɔːrdər/ | 注文する | Are you ready to order, or do you need more time? | ご注文はお決まりですか。それとも、もう少しお時間が必要ですか。 | 食べ物 | 
+95 | oven | n | /ˈʌvn/ | オーブン | Put the cake in the oven for thirty minutes. | ケーキをオーブンに30分入れてください。 | 家 | 発音は「オーブン」ではなく「アヴン」に近い音です。
+96 | own | adj | /oʊn/ | 自分自身の | I want to have my own room someday. | いつか自分の部屋を持ちたいです。 | 家 | my own, her own のように必ず所有格の後ろに置きます。
+97 | pack | v | /pæk/ | 荷造りする、詰める | I need to pack my bag for the trip tonight. | 今夜、旅行の荷造りをしなければなりません。 | 旅行 | 
+98 | package | n | /ˈpækɪdʒ/ | 小包、荷物 | A package came for you this morning. | 今朝、あなたあての荷物が届きましたよ。 | 買い物 | 
+99 | pain | n | /peɪn/ | 痛み | I have a pain in my back. | 背中に痛みがあります。 | 健康 | 
+100 | paint | v | /peɪnt/ | ペンキを塗る、絵の具で描く | We painted the kitchen walls yellow last weekend. | 先週末、台所の壁を黄色に塗りました。 | 家 | paint は絵の具やペンキで塗ること、draw は鉛筆やペンで線を描くことです。
+101 | pair | n | /per/ | 一組、一対 | I bought a new pair of shoes for the party. | パーティー用に新しい靴を一足買いました。 | 買い物 | 靴、手袋、ズボン、めがねなどは a pair of 〜 で数えます。
+102 | pants | n | /pænts/ | ズボン | These pants are too long for me. | このズボンは私には長すぎます。 | 買い物 | アメリカ英語では「ズボン」の意味で、いつも複数形で使います。
+103 | passenger | n | /ˈpæsɪndʒər/ | 乗客 | All passengers must show their tickets at the gate. | 乗客は全員、搭乗口でチケットを見せなければなりません。 | 旅行 | 
+104 | passport | n | /ˈpæspɔːrt/ | パスポート | Don't forget to bring your passport to the airport. | 空港にパスポートを持っていくのを忘れないでね。 | 旅行 | 
+105 | past | prep | /pæst/ | 〜を過ぎて、〜の先に | Go past the bank and turn left at the corner. | 銀行を通り過ぎて、角を左に曲がってください。 | 場所 | 
+106 | pass | v | /pæs/ | 合格する、手渡す | I studied hard and passed the driving test. | 一生懸命勉強して、運転免許の試験に合格しました。 | 学校 | Can you pass me the salt? のように「取って渡す」の意味でもよく使います。
+107 | perfect | adj | /ˈpɜːrfɪkt/ | 完ぺきな、ぴったりの | The weather was perfect for a picnic. | ピクニックにぴったりの天気でした。 | 感情 | 
+108 | perhaps | adv | /pərˈhæps/ | もしかすると、たぶん | Perhaps we can meet again next week. | もしかしたら来週また会えるかもしれませんね。 | 会話 | maybe とほぼ同じ意味ですが、少していねいでかたい言い方です。
+109 | pet | n | /pet/ | ペット | Do you have any pets at home? | 家でペットを飼っていますか。 | 家 | 「ペットを飼っている」は have a pet と言います。
+110 | pharmacy | n | /ˈfɑːrməsi/ | 薬局 | Is there a pharmacy near here? I need some medicine. | この近くに薬局はありますか。薬が必要なんです。 | 健康 | アメリカでは drugstore とも言います。
+111 | pick up | phr |  | 拾う、迎えに行く | I'll pick you up at the station at six. | 6時に駅まで迎えに行きますね。 | 日常 | 代名詞は間に入れて pick you up、pick it up と言います。
+112 | piece | n | /piːs/ | 一切れ、1つ、一枚 | Would you like a piece of cake? | ケーキを一切れいかがですか。 | 食べ物 | a piece of paper、a piece of advice のように数えられない名詞を数えるときに使います。
+113 | pillow | n | /ˈpɪloʊ/ | まくら | This pillow is too soft for me. | このまくらは私にはやわらかすぎます。 | 家 | 
+114 | plan | v | /plæn/ | 計画する、〜するつもりだ | We're planning to visit Kyoto next spring. | 私たちは来年の春に京都を訪れる予定です。 | 旅行 | 
+115 | plant | n | /plænt/ | 植物 | I water the plants in my living room every morning. | 私は毎朝、リビングの植物に水をやります。 | 自然 | 
+116 | plate | n | /pleɪt/ | 皿 | Can you put the plates on the table, please? | お皿をテーブルに並べてくれますか。 | 家 | plate は平たい取り皿のことです。料理を盛る大皿や料理そのものは dish と言います。
+117 | platform | n | /ˈplætfɔːrm/ | 駅のホーム | The train to Boston leaves from platform three. | ボストン行きの電車は3番線から出発します。 | 旅行 | 駅の「ホーム」は home ではなく platform と言います。
+118 | pocket | n | /ˈpɑːkɪt/ | ポケット | I always keep my phone in my pocket. | 私はいつもスマホをポケットに入れています。 | 日常 | 
+119 | police | n | /pəˈliːs/ | 警察 | Someone took my bag, so I called the police. | 誰かにかばんを取られたので、警察に電話しました。 | 社会 | いつも the police の形で複数として扱い、The police are 〜 と言います。
+120 | polite | adj | /pəˈlaɪt/ | 礼儀正しい、ていねいな | The waiter was very polite and helpful. | ウェイターはとても礼儀正しく、親切でした。 | 人間関係 | 
+121 | pool | n | /puːl/ | プール | The hotel has a pool on the top floor. | そのホテルは最上階にプールがあります。 | 趣味 | 
+122 | poor | adj | /pʊr/ | 貧しい、かわいそうな | His family was poor when he was a child. | 彼が子どものころ、家は貧しかったです。 | 社会 | 
+123 | popular | adj | /ˈpɑːpjələr/ | 人気のある | This song is very popular with young people. | この歌は若い人たちにとても人気があります。 | 趣味 | 「〜に人気がある」は popular with 〜 と言います。
+124 | possible | adj | /ˈpɑːsəbl/ | 可能な、ありうる | Is it possible to change my seat? | 席を変えることはできますか。 | 思考 | 
+125 | practice | v | /ˈpræktɪs/ | 練習する | She practices the piano for an hour every day. | 彼女は毎日1時間ピアノを練習します。 | 趣味 | 
+126 | prefer | v | /prɪˈfɜːr/ | 〜のほうを好む | I prefer tea to coffee in the morning. | 朝はコーヒーより紅茶のほうが好きです。 | 感情 | 「B より A が好き」は prefer A to B で、than は使いません。
+127 | prepare | v | /prɪˈper/ | 準備する、用意する | I need to prepare for my interview tomorrow. | 明日の面接の準備をしなければなりません。 | 仕事 | 
+128 | present | n | /ˈpreznt/ | プレゼント、贈り物 | I need to buy a birthday present for my mom. | 母に誕生日プレゼントを買わなければなりません。 | 買い物 | 
+129 | prize | n | /praɪz/ | 賞、賞品 | She won first prize in the art contest. | 彼女は絵のコンテストで1等賞を取りました。 | 学校 | 
+130 | probably | adv | /ˈprɑːbəbli/ | たぶん、おそらく | I'm tired, so I'll probably stay home this weekend. | 疲れているので、今週末はたぶん家にいると思います。 | 会話 | maybe より可能性が高く、「十中八九」という感じです。
+131 | program | n | /ˈproʊɡræm/ | 番組、プログラム | My favorite TV program starts at eight o'clock tonight. | 私の好きなテレビ番組は今夜8時に始まります。 | 趣味 | 
+132 | promise | v | /ˈprɑːmɪs/ | 約束する | I promise I'll call you as soon as I arrive. | 着いたらすぐに電話すると約束します。 | 人間関係 | 友だちと会う「約束がある」は I have a promise ではなく I have plans と言います。
+133 | pull | v | /pʊl/ | 引く、引っぱる | Pull the door to open it. Don't push. | ドアは引いて開けてください。押さないで。 | 日常 | 
+134 | push | v | /pʊʃ/ | 押す | Push this button to start the machine. | 機械を動かすには、このボタンを押してください。 | 日常 | 
+135 | quarter | n | /ˈkwɔːrtər/ | 4分の1、15分 | I'll meet you at a quarter after seven. | 7時15分に会いましょう。 | 時間 | 時刻では15分を表します。アメリカでは25セント硬貨のことも quarter と言います。
+136 | quite | adv | /kwaɪt/ | かなり、なかなか | The test was quite difficult, but I think I passed. | テストはかなり難しかったですが、合格したと思います。 | 会話 | 
+137 | race | n | /reɪs/ | 競走、レース | He came in second in the race. | 彼はそのレースで2位になりました。 | 趣味 | 
+138 | reach | v | /riːtʃ/ | 着く、手が届く | We reached the hotel just before dark. | 私たちは暗くなる直前にホテルに着きました。 | 旅行 | 「〜に着く」の意味では reach の後ろに to を付けません。
+139 | pilot | n | /ˈpaɪlət/ | パイロット、操縦士 | The pilot said we would arrive twenty minutes early. | パイロットは、20分早く到着すると言いました。 | 仕事 | 
+140 | project | n | /ˈprɑːdʒekt/ | プロジェクト、研究課題 | We're working on a science project about the weather. | 私たちは天気についての理科の課題に取り組んでいます。 | 学校 | 
+141 | receipt | n | /rɪˈsiːt/ | レシート、領収書 | Keep your receipt in case you want to return it. | 返品したくなったときのために、レシートは取っておいてください。 | 買い物 | p は発音しません。
+142 | receive | v | /rɪˈsiːv/ | 受け取る | I received your email this morning. Thank you. | 今朝、あなたのメールを受け取りました。ありがとうございます。 | 仕事 | get より少しかたい言い方で、会話では get をよく使います。
+143 | recipe | n | /ˈresəpi/ | レシピ、作り方 | This is my grandmother's recipe for apple pie. | これは祖母のアップルパイのレシピです。 | 食べ物 | 発音は「レサピ」に近く、最後の e も読みます。
+144 | relax | v | /rɪˈlæks/ | くつろぐ、リラックスする | On Sundays I just relax at home and watch movies. | 日曜日は家でのんびりして映画を見るだけです。 | 趣味 | 
+145 | recycle | v | /ˌriːˈsaɪkl/ | リサイクルする | We recycle all our bottles and cans. | うちではびんと缶をすべてリサイクルしています。 | 社会 | 
+146 | rent | v | /rent/ | お金を払って借りる | We rented a car and drove along the coast. | 私たちは車を借りて、海岸沿いをドライブしました。 | 旅行 | rent はお金を払って借りること、borrow は無料で借りることです。
+147 | repair | v | /rɪˈper/ | 修理する | How much will it cost to repair my phone? | スマホを修理するのにいくらかかりますか。 | 日常 | 会話では fix のほうがよく使われます。
+148 | repeat | v | /rɪˈpiːt/ | くり返す、もう一度言う | Sorry, could you repeat that more slowly? | すみません、もう一度ゆっくり言っていただけますか。 | 会話 | 
+149 | reply | v | /rɪˈplaɪ/ | 返事をする | I sent her a message, but she didn't reply. | 彼女にメッセージを送りましたが、返事はありませんでした。 | 会話 | 「〜に返事をする」は reply to 〜 と to が必要です。
+150 | reserve | v | /rɪˈzɜːrv/ | 予約する | I'd like to reserve a table for four at seven. | 7時に4人でテーブルを予約したいのですが。 | 旅行 | 席や部屋の予約に使います。病院や美容院の予約は make an appointment と言います。
+151 | rest | v | /rest/ | 休む、休憩する | You look tired. You should sit down and rest. | 疲れているようですね。座って休んだほうがいいですよ。 | 健康 | 
+152 | return | v | /rɪˈtɜːrn/ | 戻る、返す、返品する | I need to return these books to the library. | この本を図書館に返さなければなりません。 | 日常 | 
+153 | rich | adj | /rɪtʃ/ | 金持ちの、豊かな | He became rich after he started his own company. | 彼は自分の会社を始めてからお金持ちになりました。 | 社会 | 
+154 | ring | v | /rɪŋ/ | 鳴る、鳴らす | My phone rang in the middle of the movie. | 映画の途中で私のスマホが鳴りました。 | 日常 | 活用は ring - rang - rung です。
+155 | roof | n | /ruːf/ | 屋根、屋上 | There's a bird sitting on the roof of our house. | うちの屋根に鳥が1羽とまっています。 | 家 | 
+156 | rule | n | /ruːl/ | 規則、ルール | You have to follow the rules of the game. | ゲームのルールは守らなければいけません。 | 社会 | 「ルールを守る」は follow the rules、「破る」は break the rules です。
+157 | safe | adj | /seɪf/ | 安全な | Is it safe to walk here at night? | ここを夜歩いても安全ですか。 | 社会 | 野球の「セーフ」と同じ単語で、発音は「セイフ」です。
+158 | salad | n | /ˈsæləd/ | サラダ | I'll have the chicken salad and a glass of water. | チキンサラダとお水をお願いします。 | 食べ物 | 
+159 | sale | n | /seɪl/ | セール、販売 | These shoes are on sale for half price. | この靴はセールで半額になっています。 | 買い物 | on sale は「セール中で」、for sale は「売り物で」という意味です。
+160 | salt | n | /sɔːlt/ | 塩 | This soup needs a little more salt. | このスープはもう少し塩が必要ですね。 | 食べ物 | 
+161 | sand | n | /sænd/ | 砂 | The kids are playing in the sand on the beach. | 子どもたちはビーチの砂で遊んでいます。 | 自然 | 
+162 | save | v | /seɪv/ | 貯める、節約する、救う | I'm saving money to buy a new car. | 新しい車を買うためにお金を貯めています。 | 買い物 | 
+163 | scared | adj | /skerd/ | こわがっている | My little sister is scared of big dogs. | 妹は大きな犬をこわがります。 | 感情 | 「〜がこわい」は be scared of 〜 と言います。
+164 | schedule | n | /ˈskedʒuːl/ | 予定、スケジュール、時刻表 | I have a very busy schedule this week. | 今週は予定がぎっしり詰まっています。 | 仕事 | 
+165 | score | n | /skɔːr/ | 得点、点数 | What was the final score of the game? | 試合の最終スコアはどうでしたか。 | 趣味 | 
+166 | season | n | /ˈsiːzn/ | 季節、シーズン | Fall is my favorite season because the weather is cool. | 涼しいので、秋は私の一番好きな季節です。 | 天気 | 
+167 | seat | n | /siːt/ | 座席、席 | Excuse me, is this seat taken? Can I sit here? | すみません、この席は空いていますか。ここに座ってもいいですか。 | 旅行 | Is this seat taken? は席が空いているかたずねる定番の言い方です。
+168 | secret | n | /ˈsiːkrət/ | 秘密 | Can you keep a secret? Don't tell anyone. | 秘密を守れる? 誰にも言わないでね。 | 人間関係 | 「秘密を守る」は keep a secret と言います。
+169 | serious | adj | /ˈsɪriəs/ | まじめな、深刻な、本気の | Don't worry. It's not a serious problem. | 心配しないで。深刻な問題ではありませんよ。 | 感情 | Are you serious? は「本気で言ってるの?」という意味の定番表現です。
+170 | silver | n | /ˈsɪlvər/ | 銀 | She always wears a ring made of silver. | 彼女はいつも銀の指輪をしています。 | 買い物 | 
+171 | serve | v | /sɜːrv/ | 食べ物や飲み物を出す | This restaurant serves breakfast until eleven on weekends. | このレストランは週末、11時まで朝食を出しています。 | 食べ物 | 
+172 | several | det | /ˈsevrəl/ | いくつかの、数人の | I've been to that restaurant several times. | そのレストランには何度か行ったことがあります。 | 日常 | a few より少し多く、many より少ない数を表します。
+173 | shake | v | /ʃeɪk/ | 振る、ゆれる | Shake the bottle well before you open it. | 開ける前にボトルをよく振ってください。 | 日常 | shake hands で「握手する」という意味になります。
+174 | shape | n | /ʃeɪp/ | 形 | The cake was in the shape of a heart. | そのケーキはハートの形をしていました。 | 日常 | 
+175 | share | v | /ʃer/ | 分け合う、一緒に使う | I share an apartment with two of my friends. | 私は友だち2人とアパートを一緒に借りて住んでいます。 | 人間関係 | 
+176 | shelf | n | /ʃelf/ | 棚 | Can you put these books back on the shelf? | この本を棚に戻してくれますか。 | 家 | 複数形は shelves です。
+177 | shout | v | /ʃaʊt/ | 叫ぶ、大声で言う | You don't have to shout. I can hear you. | 大声を出さなくていいですよ。聞こえていますから。 | 会話 | 
+178 | shower | n | /ˈʃaʊər/ | シャワー | I take a shower every morning before work. | 私は毎朝、仕事の前にシャワーを浴びます。 | 家 | 「シャワーを浴びる」は take a shower と言います。
+179 | shy | adj | /ʃaɪ/ | 恥ずかしがりの、内気な | He was very shy when he was a little boy. | 彼は小さいころ、とても恥ずかしがり屋でした。 | 感情 | 
+180 | sore | adj | /sɔːr/ | 痛い、ひりひりする | I have a sore throat and a headache. | のどが痛くて、頭痛もします。 | 健康 | sore throat (のどの痛み) の形でとてもよく使います。
+181 | sign | n | /saɪn/ | 標識、看板、掲示 | The sign says we can't park here. | その標識には、ここに駐車できないと書いてあります。 | 場所 | 有名人の「サイン」は autograph、書類の「署名」は signature と言います。
+182 | simple | adj | /ˈsɪmpl/ | 簡単な、シンプルな | The answer to your question is very simple. | あなたの質問の答えはとても簡単です。 | 思考 | 
+183 | size | n | /saɪz/ | サイズ、大きさ | Do you have this shirt in a bigger size? | このシャツのもっと大きいサイズはありますか。 | 買い物 | 
+184 | skill | n | /skɪl/ | 技術、技能 | Cooking is a useful skill for everyone. | 料理は誰にとっても役に立つ技術です。 | 仕事 | 
+185 | skin | n | /skɪn/ | 肌、皮ふ | The sun is very strong today, so protect your skin. | 今日は日差しがとても強いので、肌を守ってくださいね。 | 健康 | 
+186 | skirt | n | /skɜːrt/ | スカート | She wore a white shirt and a long blue skirt. | 彼女は白いシャツに青いロングスカートをはいていました。 | 買い物 | 
+187 | sleepy | adj | /ˈsliːpi/ | 眠い | I always feel sleepy after a big lunch. | 昼食をたくさん食べた後はいつも眠くなります。 | 健康 | 
+188 | slice | n | /slaɪs/ | 薄い一切れ | I had two slices of pizza for lunch. | お昼にピザを2切れ食べました。 | 食べ物 | 
+189 | rainy | adj | /ˈreɪni/ | 雨の、雨の多い | I like to read at home on rainy days. | 雨の日は家で本を読むのが好きです。 | 天気 | 
+190 | refrigerator | n | /rɪˈfrɪdʒəreɪtər/ | 冷蔵庫 | Put the milk back in the refrigerator, please. | 牛乳を冷蔵庫に戻しておいてください。 | 家 | 会話では短く fridge と言うことが多いです。
+191 | scarf | n | /skɑːrf/ | マフラー、スカーフ | She gave me a warm scarf for the winter. | 彼女は冬用の暖かいマフラーを私にくれました。 | 買い物 | 首に巻く防寒用の「マフラー」は英語では scarf と言います。
+192 | scissors | n | /ˈsɪzərz/ | はさみ | Can I use your scissors to cut this paper? | この紙を切るのに、あなたのはさみを使ってもいいですか。 | 学校 | いつも複数形で使い、数えるときは a pair of scissors と言います。
+193 | spicy | adj | /ˈspaɪsi/ | からい、香辛料のきいた | I love spicy food, but this is too hot for me. | からい食べ物は大好きですが、これは私にはからすぎます。 | 食べ物 | 「からい」は hot とも言います。
+194 | smell | v | /smel/ | 〜のにおいがする、においをかぐ | Something smells really good in the kitchen. | 台所から何かすごくいいにおいがします。 | 食べ物 | 「いいにおいがする」は smell good で、good の代わりに well は使いません。
+195 | snack | n | /snæk/ | 軽食、おやつ | I usually have a snack around three in the afternoon. | 私はたいてい午後3時ごろにおやつを食べます。 | 食べ物 | 
+196 | soap | n | /soʊp/ | せっけん | Wash your hands with soap before you eat. | 食べる前にせっけんで手を洗いなさい。 | 家 | soup (スープ) と発音が違います。soap は「ソウプ」です。
+197 | soft | adj | /sɔːft/ | やわらかい | This sweater is so soft and warm. | このセーターはとてもやわらかくて暖かいです。 | 買い物 | 
+198 | soup | n | /suːp/ | スープ | I made some hot soup because it was cold outside. | 外が寒かったので、温かいスープを作りました。 | 食べ物 | スプーンで飲むスープは drink ではなく eat soup と言うのが普通です。
+199 | spend | v | /spend/ | お金を使う、時間を過ごす | I spent too much money on clothes this month. | 今月は服にお金を使いすぎました。 | 買い物 | spend money on 〜、spend time with 〜 の形でよく使います。
+200 | spoon | n | /spuːn/ | スプーン | Could I have a clean spoon, please? | きれいなスプーンをいただけますか。 | 食べ物 | 
+201 | stairs | n | /sterz/ | 階段 | I took the stairs because the elevator was broken. | エレベーターが壊れていたので、階段を使いました。 | 家 | 普通は複数形で使います。
+202 | steal | v | /stiːl/ | 盗む | Someone stole my bike from the front of the store. | 誰かがお店の前から私の自転車を盗みました。 | 社会 | 活用は steal - stole - stolen です。
+203 | stomach | n | /ˈstʌmək/ | おなか、胃 | My stomach hurts. I think I ate too much. | おなかが痛いです。食べすぎたみたいです。 | 健康 | ch は /k/ と発音します。
+204 | storm | n | /stɔːrm/ | 嵐 | The storm last night broke a lot of trees. | 昨夜の嵐でたくさんの木が折れました。 | 天気 | 
+205 | straight | adv | /streɪt/ | まっすぐに | Go straight for two blocks and then turn right. | 2ブロックまっすぐ行って、それから右に曲がってください。 | 場所 | 
+206 | strange | adj | /streɪndʒ/ | 変な、奇妙な | I heard a strange noise in the middle of the night. | 夜中に変な物音が聞こえました。 | 感情 | 
+207 | subway | n | /ˈsʌbweɪ/ | 地下鉄 | The subway is the fastest way to get downtown. | 中心街に行くには地下鉄が一番速いです。 | 旅行 | アメリカ英語です。ロンドンの地下鉄は the Underground と呼ばれます。
+208 | suddenly | adv | /ˈsʌdənli/ | 突然、急に | Suddenly, it started to rain very hard. | 突然、雨が激しく降り始めました。 | 時間 | 
+209 | sugar | n | /ˈʃʊɡər/ | 砂糖 | Do you take sugar in your coffee? | コーヒーにお砂糖は入れますか。 | 食べ物 | 
+210 | suitcase | n | /ˈsuːtkeɪs/ | スーツケース | My suitcase is too heavy. I packed too many clothes. | スーツケースが重すぎます。服を詰めすぎました。 | 旅行 | 
+211 | sweet | adj | /swiːt/ | 甘い、優しい | This coffee is too sweet for me. | このコーヒーは私には甘すぎます。 | 食べ物 | That's so sweet of you. のように「優しい」の意味でもよく使います。
+212 | surprise | n | /sərˈpraɪz/ | 驚き、思いがけないこと | We're planning a surprise party for her birthday. | 私たちは彼女の誕生日にサプライズパーティーを計画しています。 | 感情 | 
+213 | sweater | n | /ˈswetər/ | セーター | It's cold today, so I'm wearing a thick sweater. | 今日は寒いので、厚手のセーターを着ています。 | 買い物 | 発音は「スウェター」に近く、「セーター」とは違います。
+214 | taste | v | /teɪst/ | 〜の味がする、味見する | This soup tastes great. What did you put in it? | このスープ、すごくおいしいですね。何を入れたんですか。 | 食べ物 | 
+215 | team | n | /tiːm/ | チーム | Which team do you want to win tonight? | 今夜はどっちのチームに勝ってほしいですか。 | 趣味 | 発音は「チーム」ではなく「ティーム」です。
+216 | temperature | n | /ˈtemprətʃər/ | 気温、温度、体温 | The temperature will drop below zero tonight. | 今夜は気温が0度より下がるでしょう。 | 天気 | 
+217 | terrible | adj | /ˈterəbl/ | ひどい、とても悪い | The weather was terrible, so we stayed at the hotel. | 天気がひどかったので、私たちはホテルにいました。 | 感情 | 
+218 | throw | v | /θroʊ/ | 投げる | Can you throw me that ball? It's right behind you. | そのボールをこっちに投げてくれますか。あなたのすぐ後ろにあります。 | 趣味 | throw away で「捨てる」という意味になります。
+219 | tie | n | /taɪ/ | ネクタイ | He wears a suit and tie to work every day. | 彼は毎日スーツにネクタイをして仕事に行きます。 | 仕事 | 
+220 | thick | adj | /θɪk/ | 厚い、太い | You'll need a thick coat. It's really cold outside. | 厚手のコートがいりますよ。外は本当に寒いですから。 | 天気 | 
+221 | toothbrush | n | /ˈtuːθbrʌʃ/ | 歯ブラシ | I forgot to pack my toothbrush, so I bought a new one. | 歯ブラシを入れ忘れたので、新しいのを買いました。 | 健康 | 
+222 | tourist | n | /ˈtʊrɪst/ | 観光客 | This town gets a lot of tourists in the summer. | この町には夏になると観光客がたくさん来ます。 | 旅行 | 
+223 | towel | n | /ˈtaʊəl/ | タオル | Can I have a clean towel for the shower? | シャワー用にきれいなタオルをもらえますか。 | 家 | 発音は「タオル」ではなく「タウル」に近い音です。
+224 | traffic | n | /ˈtræfɪk/ | 交通、交通量 | Sorry I'm late. The traffic was really bad. | 遅れてすみません。道がとても混んでいたんです。 | 旅行 | 数えられない名詞です。「渋滞」は a lot of traffic や heavy traffic と言います。
+225 | trip | n | /trɪp/ | 旅行 | We're going on a trip to Hawaii next month. | 私たちは来月ハワイ旅行に行きます。 | 旅行 | 「旅行に行く」は go on a trip と言います。travel は主に動詞として使います。
+226 | try on | phr |  | 試着する | Can I try on these shoes in a size eight? | この靴のサイズ8を試着してもいいですか。 | 買い物 | 代名詞は間に入れて try it on、try them on と言います。
+227 | uniform | n | /ˈjuːnɪfɔːrm/ | 制服、ユニフォーム | Students at my school have to wear a uniform. | 私の学校の生徒は制服を着なければなりません。 | 学校 | 発音が「ユ」の音で始まるので、冠詞は an ではなく a です。
+228 | useful | adj | /ˈjuːsfl/ | 役に立つ、便利な | This app is really useful when you're traveling. | このアプリは旅行中にとても役に立ちます。 | 日常 | 
+229 | vacation | n | /veɪˈkeɪʃn/ | 休暇、休み | Where are you going on vacation this summer? | 今年の夏は休暇でどこに行きますか。 | 旅行 | アメリカ英語です。イギリス英語では holiday と言います。
+230 | view | n | /vjuː/ | 景色、ながめ | We'd like a room with a view of the mountains. | 山が見える部屋をお願いしたいのですが。 | 旅行 | 
+231 | wake up | phr |  | 目を覚ます、起こす | I usually wake up at six, but I get up at six thirty. | たいてい6時に目が覚めますが、起き上がるのは6時半です。 | 日常 | wake up は目を覚ますこと、get up はベッドから起き上がることです。
+232 | wallet | n | /ˈwɑːlɪt/ | 財布 | Oh no, I think I left my wallet at home. | しまった、財布を家に置いてきたみたいです。 | 買い物 | 主にお札やカードを入れる財布のことです。
+233 | weigh | v | /weɪ/ | 重さが〜ある、重さを量る | How much does your suitcase weigh? It looks really heavy. | あなたのスーツケースの重さはどのくらいですか。とても重そうですね。 | 健康 | 名詞形は weight (重さ、体重) です。
+234 | wedding | n | /ˈwedɪŋ/ | 結婚式 | I'm going to my cousin's wedding next Saturday. | 来週の土曜日にいとこの結婚式に行きます。 | 人間関係 | 
+235 | win | v | /wɪn/ | 勝つ、賞を取る | Our team won the game three to one. | 私たちのチームは3対1で試合に勝ちました。 | 趣味 | win の後ろには試合や賞が来ます。相手に「勝つ」ときは beat を使います。
+236 | worried | adj | /ˈwɜːrid/ | 心配している | I'm worried about my math test next week. | 来週の数学のテストが心配です。 | 感情 | 「〜が心配だ」は be worried about 〜 と言います。
+237 | sunglasses | n | /ˈsʌnɡlæsɪz/ | サングラス | Don't forget your sunglasses. It's very bright outside. | サングラスを忘れないで。外はとてもまぶしいから。 | 天気 | 
+238 | tent | n | /tent/ | テント | We slept in a tent next to the lake. | 私たちは湖のそばのテントで寝ました。 | 趣味 | 
+239 | theater | n | /ˈθiːətər/ | 映画館、劇場 | There's a new movie theater near my house. | 私の家の近くに新しい映画館があります。 | 趣味 | アメリカでは映画館を movie theater と言います。
+240 | tip | n | /tɪp/ | チップ、役立つ助言 | We left a good tip because the service was great. | サービスがとてもよかったので、チップを多めに置きました。 | 旅行 | アメリカのレストランでは、料金の15〜20%ほどのチップを払うのが一般的です。
+241 | trouble | n | /ˈtrʌbl/ | 困ったこと、問題、面倒 | I had trouble finding your house in the dark. | 暗くて、あなたの家を見つけるのに苦労しました。 | 日常 | have trouble 〜ing で「〜するのに苦労する」という意味になります。
+242 | ugly | adj | /ˈʌɡli/ | みにくい、見た目が悪い | I think that building is really ugly. | あの建物は本当に見た目が悪いと思います。 | 感情 | 人に対して使うととても失礼になるので注意しましょう。
+243 | upstairs | adv | /ˌʌpˈsterz/ | 上の階に、2階で | The kids are playing upstairs in their room. | 子どもたちは2階の自分の部屋で遊んでいます。 | 家 | 副詞なので go to upstairs とは言わず、go upstairs と言います。
+244 | waiter | n | /ˈweɪtər/ | ウェイター、給仕係 | We asked the waiter to bring us some more water. | 私たちはウェイターにお水をもう少し持ってきてくれるよう頼みました。 | 仕事 | 
+245 | weak | adj | /wiːk/ | 弱い、力がない | I still feel a little weak after my cold. | かぜが治ったあとも、まだ少し体に力が入りません。 | 健康 | week (週) と同じ発音です。
+246 | windy | adj | /ˈwɪndi/ | 風の強い | It's too windy to play tennis today. | 今日は風が強すぎてテニスができません。 | 天気 | 
+247 | wish | v | /wɪʃ/ | 願う、祈る | We wish you a happy birthday and a great year. | お誕生日おめでとう。すばらしい一年になりますように。 | 感情 | 
+248 | wonderful | adj | /ˈwʌndərfl/ | すばらしい、すてきな | We had a wonderful time at your party last night. | 昨夜のあなたのパーティーはとても楽しかったです。 | 感情 | 
+249 | yet | adv | /jet/ | まだ、もう | I'm not ready yet. Can you wait five more minutes? | まだ準備ができていません。あと5分待ってくれますか。 | 時間 | 否定文では「まだ」、疑問文では「もう」の意味で、普通は文の最後に置きます。

@@ -1,0 +1,51 @@
+
+##### [0] b2-third-conditional | 仮定法過去完了 (第3条件文) と混合条件文
+GOAL 「あのとき〜していたら…だったのに」と、過去の事実と違うことを想像して後悔・安心・非難を表せるようになる
+INTRO もう変えられない過去について「もし〜だったら」と想像するのが仮定法過去完了です。日本語では「〜していたら」と言うだけですが、英語では動詞の形を一段階過去にずらして「これは事実ではない」と合図します。さらに、過去の条件と現在の結果を組み合わせる混合条件文まで使えると、後悔や言い訳、感謝をぐっと自然に表現できます。
+P0 基本形: If + had + 過去分詞, would have + 過去分詞
+過去の事実と反対のことを仮定します。実際には起きなかった (または起きてしまった) ことについて話すので、後悔、ほっとした気持ち、相手への軽い非難などがこもります。
+if 節: had + 過去分詞 (ここに would は入れません)
+主節: would have + 過去分詞
+if 節を後ろに置くときはコンマを付けません。
+  - If I had left ten minutes earlier, I wouldn't have missed the train. / あと10分早く出ていたら、電車に乗り遅れなかったのに。
+  - If you had told me about the problem, I would have helped you. / その問題のことを話してくれていたら、手伝ったのに。
+  - We would have gotten lost if she hadn't been with us. / 彼女が一緒にいなかったら、私たちは道に迷っていたでしょう。
+P1 would 以外の助動詞: could have / might have
+主節の would を入れ替えると、確信の度合いや意味を調整できます。
+could have: 「〜できたのに」(可能だった)
+might have: 「〜したかもしれない」(確信は弱い)
+would have は「きっとそうなっていた」という強い確信なので、言い切りたくないときは might have が便利です。
+  - If we had booked earlier, we could have gotten better seats. / もっと早く予約していたら、もっといい席が取れたのに。
+  - If he had applied, he might have gotten the job. / 応募していたら、彼はその仕事に就けたかもしれません。
+  - I could have helped if you had asked. / 頼んでくれていたら、手伝えたのに。
+P2 混合条件文: 過去と現在をまたぐ
+条件と結果の「時」が違うときは、二つの型を混ぜます。
+(1) 過去の条件 → 現在の結果: If + had + 過去分詞, would + 原形
+「あのとき〜していたら、今ごろ…なのに」
+(2) 現在も変わらない条件 → 過去の結果: If + 過去形, would have + 過去分詞
+「(そもそも) 〜な人間なら、あのとき…したのに」
+now や today があれば、主節は would + 原形になるのが目印です。
+  - If I had taken that job, I would be living in Boston now. / あの仕事を引き受けていたら、今ごろボストンに住んでいるでしょう。
+  - If you had gone to bed earlier, you wouldn't be so tired today. / もっと早く寝ていたら、今日そんなに疲れていないはずですよ。
+  - If I were better with numbers, I would have studied engineering. / 数字にもっと強かったら、工学を勉強していたでしょう。
+  - If she weren't so shy, she would have spoken up at the meeting. / 彼女があんなに内気でなければ、会議で発言していたでしょう。
+P3 会話と書き言葉での違い
+会話では短縮形が普通です。I'd は had と would の両方の短縮形なので、後ろの形で見分けます (If I'd known = had / I'd have come = would)。would have は would've と短くなります。
+書き言葉やあらたまった場面では、if を省いて had を前に出す倒置 (Had I known, ...) も使われます。
+なお、くだけた会話で If I would have known と言うネイティブもいますが、標準的な形ではないので、試験や文章では必ず If I had known を使いましょう。
+  - If I'd known you were sick, I'd have brought you some soup. / 具合が悪いと知っていたら、スープを持って行ったのに。
+  - Had I known about the delay, I would have taken a later flight. / 遅延のことを知っていたら、もっと遅い便に乗ったのですが。
+  - Had it not been for your support, we would not have succeeded. / あなたの支えがなかったら、私たちは成功しなかったでしょう。
+M0 NG If I would have known, I would have called you. | OK If I had known, I would have called you. | if 節には would を入れず、had + 過去分詞を使います。would have は主節だけです。
+M1 NG If I studied harder last year, I would have passed the exam. | OK If I had studied harder last year, I would have passed the exam. | 過去の事実と反対の仮定なので、if 節は過去形ではなく過去完了形にします。
+M2 NG If I had eaten breakfast, I wouldn't have been hungry now. | OK If I had eaten breakfast, I wouldn't be hungry now. | 結果が「今」のことなら、主節は would + 原形にします (混合条件文)。
+D0 mc If I ___ about the meeting, I would have come. ["know","knew","had known","would know"] a=2 | 主節が would have come なので、過去の事実と反対の仮定です。if 節は had + 過去分詞にします。
+D1 mc If she had studied more, she ___ the exam. ["would have passed","would pass","passed","had passed"] a=0 | if 節が過去完了形で、結果も過去のことなので、主節は would have + 過去分詞です。
+D2 fill If we ___ (leave) ten minutes earlier, we would have caught the flight. => ["had left","'d left"] | 実際には早く出なかった過去の話なので、if 節は had left にします。
+D3 mc If I had gone to bed earlier last night, I ___ so tired now. ["wouldn't have been","won't be","am not","wouldn't be"] a=3 | 条件は過去ですが、結果は now (現在) のことなので would + 原形を使う混合条件文です。
+D4 fill If you hadn't reminded me, I ___ (forget) her birthday. => ["would have forgotten","would've forgotten","'d have forgotten","might have forgotten","could have forgotten"] | 過去の事実と反対の結果なので would have + 過去分詞。might have や could have にすると確信が弱まります。
+D5 order 雨が降らなかったら、外で食べられたのに。 => If it hadn't rained, we could have eaten outside. | If + 過去完了, could have + 過去分詞で「〜できたのに」を表します。
+D6 mc ___ I known you were in town, I would have invited you to dinner. ["If","Had","Would","Should"] a=1 | if を省略して had を主語の前に出す倒置の形です。If I had known と同じ意味で、あらたまった言い方です。
+D7 order あの家を買っていたら、今ごろお金持ちなのに。 => If I had bought that house, I would be rich now. | 過去の条件 (had bought) と現在の結果 (would be) を組み合わせた混合条件文です。
+D8 tr もっと早く起きていたら、バスに間に合ったのに。 => ["If I had gotten up earlier, I would have caught the bus.","If I'd gotten up earlier, I would have caught the bus.","If I had gotten up earlier, I could have caught the bus.","If I had woken up earlier, I would have caught the bus.","If I had got up earlier, I would have caught the bus.","I would have caught the bus if I had gotten up earlier."] | 実際には早く起きなかった過去の話なので、If + had + 過去分詞, would have + 過去分詞を使います。
+D9 tr あのとき彼のアドバイスを聞いていたら、今ごろ困っていないのに。 => ["If I had listened to his advice then, I wouldn't be in trouble now.","If I'd listened to his advice then, I wouldn't be in trouble now.","If I had listened to his advice then, I would not be in trouble now.","If I had taken his advice then, I wouldn't be in trouble now.","If I had listened to his advice at that time, I wouldn't be in trouble now.","If I had followed his advice then, I wouldn't be in trouble now."] | 条件は過去 (had listened)、結果は現在 (wouldn't be) なので混合条件文になります。

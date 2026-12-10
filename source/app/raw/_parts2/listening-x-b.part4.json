@@ -1,0 +1,61 @@
+[
+{"id":"l-b2-weather-traffic","lv":"B2","title":"朝の天気予報と交通情報","titleEn":"The Morning Weather and Traffic Report","scene":"木曜日の朝6時半、地元ラジオ局のアナウンサーが、今日の天気と通勤時間帯の交通情報を伝えています。",
+"lines":[
+{"sp":"A","role":"Radio Announcer","en":"Good morning. It's six thirty on Thursday, and here's your weather and traffic update.","ja":"おはようございます。木曜日の6時半です。最新の天気と交通情報をお伝えします。"},
+{"sp":"A","role":"Radio Announcer","en":"If you were hoping to leave the umbrella at home today, I'm afraid I have some bad news. A band of heavy rain is moving in from the west, and it's expected to reach the city by mid-morning.","ja":"今日は傘を置いて出かけたいと思っていた方には、残念なお知らせです。強い雨の帯が西から近づいていて、午前の半ばまでには市内に達する見込みです。"},
+{"sp":"A","role":"Radio Announcer","en":"The rain will be at its heaviest between noon and three, with up to two inches possible in some areas. There's also a chance of thunderstorms, especially south of the river.","ja":"雨は正午から3時の間に最も強くなり、ところによっては最大2インチの雨量になる可能性があります。また、特に川の南側では、雷雨になるおそれもあります。"},
+{"sp":"A","role":"Radio Announcer","en":"Winds will pick up this afternoon as well, gusting to around forty miles an hour along the coast. So if you have anything loose on your balcony, now's the time to bring it inside.","ja":"午後には風も強まり、沿岸部では時速40マイル前後の突風が吹くでしょう。ベランダに固定していない物がある方は、今のうちに室内に入れておいてください。"},
+{"sp":"A","role":"Radio Announcer","en":"Temperatures will stay on the cool side, with a high of just fifty-four degrees. That's about ten degrees below average for this time of year.","ja":"気温は低めのままで、最高気温は華氏54度にとどまるでしょう。この時期の平均より10度ほど低い気温です。"},
+{"sp":"A","role":"Radio Announcer","en":"Things should start to clear up overnight, and the good news is that tomorrow is looking much brighter. Expect sunshine and a high in the mid-sixties, just in time for the weekend.","ja":"夜の間に天気は回復に向かう見込みで、うれしいことに、明日はずっと明るい空模様になりそうです。週末にちょうど間に合うように、晴れて最高気温は60度台の半ばとなるでしょう。"},
+{"sp":"A","role":"Radio Announcer","en":"Now, over to the roads, where it's already shaping up to be a slow commute.","ja":"続いて道路情報です。すでに、時間のかかる通勤になりそうな気配です。"},
+{"sp":"A","role":"Radio Announcer","en":"An overturned truck is blocking two of the three northbound lanes on Highway 9, near the airport exit. Traffic is backed up for about four miles, and crews say it'll take at least an hour to clear.","ja":"9号線の空港出口付近で、横転したトラックが北行き3車線のうち2車線をふさいでいます。約4マイルにわたって渋滞しており、作業員によると、撤去には少なくとも1時間かかるとのことです。"},
+{"sp":"A","role":"Radio Announcer","en":"If you're heading downtown from the south, your best bet is to take River Road instead.","ja":"南方面から中心街へ向かう方は、代わりにリバーロードを利用するのが一番よいでしょう。"},
+{"sp":"A","role":"Radio Announcer","en":"Meanwhile, the Green Line is running with delays of up to fifteen minutes because of a signal problem at Central Station. Buses are running on schedule, at least for now.","ja":"一方、グリーンラインは、セントラル駅での信号トラブルのため、最大15分の遅れが出ています。バスは、少なくとも今のところは時刻表どおりに運行しています。"},
+{"sp":"A","role":"Radio Announcer","en":"And a reminder that the Oak Street Bridge remains closed for repairs through the end of the month.","ja":"なお、オークストリート橋は補修工事のため、今月末まで引き続き通行止めとなっていますので、ご注意ください。"},
+{"sp":"A","role":"Radio Announcer","en":"With heavy rain on the way, please leave extra time, slow down, and keep your headlights on.","ja":"強い雨が近づいていますので、時間に余裕を持って出発し、スピードを落として、ヘッドライトをつけたままにしてください。"},
+{"sp":"A","role":"Radio Announcer","en":"We'll have another update for you at seven. Stay dry out there.","ja":"次の最新情報は7時にお伝えします。どうぞ雨にぬれないようにお過ごしください。"}
+],
+"phrases":[
+{"en":"I'm afraid I have some bad news.","ja":"残念ながら、悪いお知らせがあります。","nt":"I'm afraid は、言いにくいことをやわらげる前置きです。"},
+{"en":"pick up","ja":"(風・勢いなどが) 強まる","nt":"天気予報では、風についてよく使われます。"},
+{"en":"clear up","ja":"(天気が) 回復する、晴れてくる"},
+{"en":"be backed up","ja":"(車が) 渋滞している","nt":"Traffic is backed up for four miles. のように、距離と一緒に使います。"},
+{"en":"Your best bet is to ~","ja":"〜するのが一番確実です。","nt":"いくつかある選択肢の中で最もよいものを勧める言い方です。"},
+{"en":"shape up to be ~","ja":"〜になりそうな様子だ"}
+],
+"qs":[
+{"q":"When is the rain expected to be heaviest?","c":["Early in the morning, before the commute","From mid-morning until noon","In the early afternoon","Overnight, after the winds die down"],"a":2,"why":"The rain will be at its heaviest between noon and three と言っています。午前の半ばは、雨が市内に達する時間です。"},
+{"q":"What is the announcer's tone when mentioning leaving the umbrella at home?","c":["Lightly sympathetic, softening unwelcome news","Seriously alarmed about a dangerous storm","Irritated with listeners who ignore forecasts","Uncertain whether it will rain at all"],"a":0,"why":"I'm afraid I have some bad news という言い回しで、雨という残念な知らせを、聞き手に寄り添いながら軽い調子で伝えています。"},
+{"q":"What are drivers heading downtown from the south advised to do?","c":["Wait an hour until the truck has been cleared","Cross the Oak Street Bridge","Take the Green Line from Central Station","Use River Road rather than Highway 9"],"a":3,"why":"your best bet is to take River Road instead と勧めています。オークストリート橋は通行止めで、グリーンラインは遅れています。"},
+{"q":"Which statement about public transportation is true?","c":["Both the buses and the Green Line are delayed.","The Green Line is delayed, but buses are currently on time.","The Green Line has been shut down for repairs.","Buses are being rerouted because of the accident."],"a":1,"why":"グリーンラインは信号トラブルで最大15分の遅れ、バスは on schedule, at least for now (今のところ時刻表どおり) と伝えています。"}
+]},
+{"id":"l-b2-walking-tour","lv":"B2","title":"旧市街のウォーキングツアー","titleEn":"A Walking Tour of the Old Harbor","scene":"古い港町の広場で、ツアーガイドのトムが参加者に、町の歴史とこれから歩くコースを案内しています。",
+"lines":[
+{"sp":"A","role":"Tour Guide","en":"Good afternoon, everyone, and welcome to the Old Harbor walking tour. My name's Tom, and I'll be your guide for the next ninety minutes or so.","ja":"皆さん、こんにちは。オールドハーバー・ウォーキングツアーへようこそ。トムと申します。これから90分ほど、皆さんのガイドを務めます。"},
+{"sp":"A","role":"Tour Guide","en":"Before we set off, a couple of quick things. We'll be covering about a mile and a half, mostly on cobblestones, so watch your step. And please feel free to stop me with questions at any point.","ja":"出発の前に、手短に2点ほど。歩く距離はおよそ1.5マイルで、ほとんどが石畳ですので、足元にお気をつけください。また、質問があれば、いつでも遠慮なく声をかけてください。"},
+{"sp":"A","role":"Tour Guide","en":"Right, let's begin where the town itself began. The square we're standing in was once the fish market. Three hundred years ago, you would have smelled this place long before you saw it.","ja":"では、この町そのものが始まった場所から始めましょう。今立っているこの広場は、かつて魚市場でした。300年前なら、ここは目に入るずっと前に、においで分かったことでしょう。"},
+{"sp":"A","role":"Tour Guide","en":"The tall brick building behind me is the old customs house, built in 1790. Every ship that came into the harbor had to pay its taxes here before unloading a single barrel.","ja":"私の後ろにある高いれんが造りの建物は、1790年に建てられた旧税関です。港に入った船はすべて、たるを1つ降ろす前に、ここで税金を納めなければなりませんでした。"},
+{"sp":"A","role":"Tour Guide","en":"Not everyone was keen on paying, of course. Rumor has it that there are smugglers' tunnels running under this very square, though I should say nobody has ever actually found one.","ja":"もちろん、誰もが喜んで払ったわけではありません。うわさでは、まさにこの広場の下に密輸業者のトンネルが通っているそうです。もっとも、実際に見つけた人は誰もいない、ということは申し上げておきます。"},
+{"sp":"A","role":"Tour Guide","en":"If you look up, you'll notice that the clock on the tower has only one hand. That's not a mistake. Back then, people felt that knowing the hour was close enough.","ja":"上を見ていただくと、塔の時計には針が1本しかないことにお気づきになるでしょう。あれは間違いではありません。当時の人々は、何時台かが分かれば十分だと感じていたのです。"},
+{"sp":"A","role":"Tour Guide","en":"Now, in 1874, a fire broke out in a bakery just around the corner and destroyed nearly half of the town. That's why the buildings on your left are stone, while the older ones on your right are wood.","ja":"さて、1874年に、すぐそこの角を曲がったところにあったパン屋から火が出て、町の半分近くが焼けてしまいました。皆さんの左手の建物が石造りで、右手のより古い建物が木造なのは、そのためです。"},
+{"sp":"A","role":"Tour Guide","en":"After the fire, the town council banned new wooden buildings altogether. So the handful of wooden houses you see here are the only ones left, and they're now protected by law.","ja":"火事のあと、町議会は木造の建物を新しく建てることを全面的に禁止しました。ですから、ここに見える数軒の木造家屋が残っている唯一のもので、現在は法律で保護されています。"},
+{"sp":"A","role":"Tour Guide","en":"In a moment, we'll head down Rope Lane, which is one of the narrowest streets in the country. At its tightest point, it's barely three feet across, so we'll need to go single file.","ja":"このあとすぐ、ロープ通りを進みます。国内で最も狭い通りの1つです。一番狭いところは幅が3フィートあるかないかですので、一列になって進む必要があります。"},
+{"sp":"A","role":"Tour Guide","en":"Our last stop will be the lighthouse at the end of the pier. If you're up for it, you can climb the hundred and twelve steps to the top. The view is well worth the effort, I promise.","ja":"最後に立ち寄るのは、桟橋の先にある灯台です。その気がある方は、112段の階段を上って頂上まで行けます。景色は苦労するだけの価値が十分にありますよ、保証します。"},
+{"sp":"A","role":"Tour Guide","en":"One last thing. The tour itself is free, but if you enjoy it, tips are always appreciated. That's how we guides make a living.","ja":"最後にもう1つ。ツアーそのものは無料ですが、楽しんでいただけたら、チップはいつでもありがたくいただきます。私たちガイドは、それで生計を立てているのです。"},
+{"sp":"A","role":"Tour Guide","en":"All right, is everybody ready? Then follow me, and watch out for bicycles as we cross.","ja":"さて、皆さん準備はよろしいですか?では、私についてきてください。道を渡るときは自転車に気をつけてくださいね。"}
+],
+"phrases":[
+{"en":"set off","ja":"出発する"},
+{"en":"Watch your step.","ja":"足元に気をつけてください。"},
+{"en":"be keen on ~","ja":"〜に乗り気である、〜を好む","nt":"否定文で「あまり気が進まない」という控えめな言い方としてよく使われます。"},
+{"en":"Rumor has it that ~","ja":"うわさによると〜だそうです","nt":"真偽がはっきりしない話を紹介するときの決まった言い方です。"},
+{"en":"be up for ~","ja":"〜する気がある、〜に乗り気だ"},
+{"en":"be well worth the effort","ja":"苦労するだけの価値が十分にある"}
+],
+"qs":[
+{"q":"Why does the clock on the tower have only one hand?","c":["The other hand was lost in the fire of 1874.","The town could not afford to repair it.","People at the time did not feel they needed to know the exact minute.","It was designed to be read by sailors far out at sea."],"a":2,"why":"That's not a mistake. Back then, people felt that knowing the hour was close enough. と説明しています。"},
+{"q":"What does the guide suggest about the smugglers' tunnels?","c":["They are a popular story that has never been proven.","They will be visited later in the tour.","They were destroyed when the customs house was built.","They were discovered recently under the square."],"a":0,"why":"Rumor has it (うわさでは) と前置きし、nobody has ever actually found one と付け加えているので、証拠のない言い伝えだと示しています。"},
+{"q":"Why are the buildings on the left made of stone?","c":["Stone was cheaper than wood in the 1700s.","Wealthier merchants lived on that side of the square.","The town council wanted them to match the customs house.","They were built after a fire destroyed much of the town."],"a":3,"why":"1874年の火事で町の半分近くが焼け、That's why the buildings on your left are stone と説明しています。その後、木造の新築は禁止されました。"},
+{"q":"What is the guide's purpose in saying, \"That's how we guides make a living\"?","c":["To complain that the tour company pays him too little","To politely encourage people to tip without demanding it","To explain why the tour has to end at the lighthouse","To persuade the group to book a second, paid tour"],"a":1,"why":"ツアーは無料だがチップは歓迎だと述べた直後の一言で、強制はせずに、チップがガイドの収入源であることを伝えて協力をやんわり促しています。"}
+]}
+]

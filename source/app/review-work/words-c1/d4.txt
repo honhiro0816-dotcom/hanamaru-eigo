@@ -1,0 +1,85 @@
+0|imminent|adj|/ˈɪmɪnənt/|差し迫った、今にも起こりそうな|With dark clouds gathering overhead, a storm seemed imminent.|頭上に黒い雲が集まり、嵐が今にも来そうだった。|imminent danger / threat / collapse など、主に悪いことに使います。eminent (著名な) と混同しないよう注意。
+1|impair|v|/ɪmˈper/|(機能・能力を) 損なう、低下させる|Even a small amount of alcohol can impair your ability to drive.|少量のアルコールでも、運転能力を低下させることがある。|impair vision / hearing / judgment。visually impaired (視覚に障害のある) のような形でもよく使います。
+2|impartial|adj|/ɪmˈpɑːrʃl/|公平な、偏りのない|A judge must remain impartial no matter how emotional the case becomes.|裁判官は、事件がどれほど感情的になっても公平でなければならない。|fair よりフォーマルで、「どちらの側にも付かない」という意味合いが強い語です。impartial advice / observer。
+3|impeccable|adj|/ɪmˈpekəbl/|非の打ちどころのない、完璧な|The hotel is known for its impeccable service and attention to detail.|そのホテルは、非の打ちどころのないサービスと細部への気配りで知られている。|impeccable taste / manners / timing / service。perfect より上品な褒め言葉です。
+4|impede|v|/ɪmˈpiːd/|妨げる、遅らせる|Heavy snow impeded the rescue team's progress up the mountain.|大雪のせいで、救助隊は山をなかなか登れなかった。|impede progress / growth / development が定番。完全に止める prevent と違い、「進みを遅くする」感じです。
+5|impending|adj|/ɪmˈpendɪŋ/|間近に迫った|Employees were anxious about the impending merger with a larger rival.|従業員たちは、より大きな競合会社との間近に迫った合併に不安を抱いていた。|名詞の前でだけ使い、多くは良くないことに使います (impending doom / crisis)。imminent は be 動詞の後にも置けます。
+6|impetus|n|/ˈɪmpɪtəs/|はずみ、推進力、きっかけ|The scandal provided the impetus for long-overdue reforms.|そのスキャンダルが、長く先送りされてきた改革のきっかけとなった。|provide / give (an) impetus for [to] 〜 の形で使う、書き言葉寄りの語です。
+7|implicit|adj|/ɪmˈplɪsɪt/|暗黙の、言外の|There was an implicit criticism of the manager in her remarks.|彼女の発言には、部長に対する言外の批判が込められていた。|反意語は explicit (明示的な)。implicit trust のように「絶対の、無条件の」という意味もあります。
+8|inadvertently|adv|/ˌɪnədˈvɜːrtntli/|うっかり、不注意で|He inadvertently sent the confidential email to the entire company.|彼はうっかり、その機密メールを全社員に送ってしまった。|accidentally のフォーマル版で、ニュースや謝罪文でよく見かけます。
+9|incessant|adj|/ɪnˈsesnt/|絶え間ない、ひっきりなしの|The incessant noise from the construction site made it impossible to concentrate.|工事現場からのひっきりなしの騒音で、集中することができなかった。|うんざりする気持ちを含むことが多い語です。incessant rain / noise / complaints。
+10|inclination|n|/ˌɪnklɪˈneɪʃn/|気持ちの傾き、意向、傾向|My first inclination was to refuse, but I decided to hear him out.|最初は断りたい気持ちだったが、彼の話を最後まで聞くことにした。|
+11|incremental|adj|/ˌɪŋkrəˈmentl/|少しずつの、段階的な|Real progress usually comes from small, incremental changes rather than big leaps.|本当の進歩は、たいてい大きな飛躍ではなく、小さな変化の積み重ねから生まれる。|incremental change / improvement / steps。gradual と近いですが、「一段ずつ積み上げる」という感じです。
+12|incur|v|/ɪnˈkɜːr/|(損害・費用などを) 負う、招く|Any expenses you incur during the trip will be reimbursed.|出張中にかかった費用はすべて払い戻されます。|incur costs / debts / losses / a penalty など、望ましくないものを目的語にとる堅い語です。
+13|indigenous|adj|/ɪnˈdɪdʒənəs/|先住の、土着の、固有の|The museum celebrates the art and traditions of the region's indigenous peoples.|その博物館は、この地域の先住民族の芸術と伝統をたたえている。|動植物にも使えます (plants indigenous to Australia)。
+14|induce|v|/ɪnˈduːs/|引き起こす、誘発する、説得して〜させる|The medication can induce drowsiness, so avoid driving after taking it.|この薬は眠気を引き起こすことがあるので、服用後は運転を避けてください。|stress-induced (ストレスによる) のように -induced の形で複合語をよく作ります。
+15|indulge|v|/ɪnˈdʌldʒ/|(欲求を) 満たす、甘やかす、ふける|On vacation, I like to indulge in long breakfasts and afternoon naps.|休暇中は、ゆっくりした朝食と昼寝を存分に楽しむのが好きだ。|indulge in 〜 (〜を思う存分楽しむ)、indulge oneself / a child (甘やかす) の形で使います。
+16|infamous|adj|/ˈɪnfəməs/|悪名高い|The prison is infamous for its harsh conditions and overcrowded cells.|その刑務所は、過酷な環境と過密な監房で悪名高い。|「有名でない」ではなく「悪い意味で有名」。アクセントは語頭で、famous とは発音が大きく違います。
+17|inflict|v|/ɪnˈflɪkt/|(苦痛・損害を) 与える|The hurricane inflicted severe damage on coastal towns.|そのハリケーンは沿岸の町々に深刻な被害を与えた。|inflict A on B の形で使います。目的語は damage, pain, harm, defeat など。
+18|influx|n|/ˈɪnflʌks/|流入、殺到|The small town struggled to cope with the sudden influx of tourists.|その小さな町は、観光客の急な流入に対応しきれなかった。|an influx of + 人・お金・物 の形でほぼ決まっています。
+19|infringe|v|/ɪnˈfrɪndʒ/|(権利・法律を) 侵害する、違反する|The court ruled that the new app infringed on the company's patent.|裁判所は、その新しいアプリが同社の特許を侵害していると判断した。|infringe (on) a right / copyright / patent。名詞は infringement です。
+20|ingenuity|n|/ˌɪndʒəˈnuːəti/|創意工夫、発明の才|With a little ingenuity, they turned an old bus into a cozy café.|ちょっとした創意工夫で、彼らは古いバスを居心地のよいカフェに変えた。|形容詞は ingenious (独創的な)。ingenuous (無邪気な) とは別の語です。
+21|innate|adj|/ɪˈneɪt/|生まれつきの、先天的な|Children seem to have an innate ability to pick up languages.|子どもには、言語を身につける生まれつきの能力があるようだ。|innate ability / talent / sense が定番です。後から身につけたものは acquired と言います。
+22|insidious|adj|/ɪnˈsɪdiəs/|知らぬ間に進行する、陰険な|High blood pressure is an insidious condition that often shows no symptoms.|高血圧は、多くの場合症状が出ないまま知らぬ間に進行する病気だ。|気づかないうちに少しずつ害を広げるものに使います。insidious disease / effect / influence。
+23|instigate|v|/ˈɪnstɪɡeɪt/|(行動・調査などを) 開始させる、扇動する|The board instigated an investigation into the missing funds.|取締役会は、消えた資金についての調査を開始させた。|
+24|instill|v|/ɪnˈstɪl/|(考え・感情を) 徐々に教え込む、植えつける|Her parents instilled in her a deep respect for hard work.|両親は彼女に、勤勉に対する深い敬意を植えつけた。|instill A in B (B に A を教え込む)。目的語は confidence, discipline, values, fear など。
+25|intact|adj|/ɪnˈtækt/|無傷の、そのままの|Despite the earthquake, the ancient temple remained largely intact.|地震にもかかわらず、その古い寺院はほぼ無傷のままだった。|名詞の前には置かず、remain / stay / keep 〜 intact の形で使います。
+26|integral|adj|/ˈɪntɪɡrəl/|不可欠な、欠かせない一部である|Regular feedback is an integral part of the learning process.|定期的なフィードバックは、学習過程に欠かせない一部だ。|an integral part of 〜 / integral to 〜 の形でよく使います。
+27|interim|adj|/ˈɪntərɪm/|暫定の、当面の、中間の|She will serve as interim director until a permanent replacement is found.|正式な後任が見つかるまで、彼女が暫定の所長を務める。|interim CEO / report / measure のように名詞の前で使います。in the interim (その間に) は名詞用法です。
+28|intermittent|adj|/ˌɪntərˈmɪtnt/|断続的な|The forecast calls for intermittent showers throughout the afternoon.|予報では、午後はずっと断続的なにわか雨になるそうだ。|
+29|intimidate|v|/ɪnˈtɪmɪdeɪt/|おじけづかせる、威圧する|Don't let the long application form intimidate you; it's easier than it looks.|長い申込書にひるまないでください。見た目より簡単です。|形容詞 intimidating (気後れさせるような) / intimidated (気後れした) も会話でよく使います。
+30|intricate|adj|/ˈɪntrɪkət/|複雑な、精巧な、入り組んだ|The watch contains an intricate mechanism of tiny gears and springs.|その腕時計には、小さな歯車とばねでできた精巧な仕組みが入っている。|complicated と違い、細部まで作り込まれた見事さを含むことが多いです。intricate pattern / design / details。
+31|intrinsic|adj|/ɪnˈtrɪnzɪk/|本質的な、内在的な|She reads for the intrinsic pleasure of it, not to impress anyone.|彼女は誰かを感心させるためではなく、読書そのものの楽しさのために本を読む。|intrinsic value / motivation (内発的動機づけ) が代表的です。反意語は extrinsic。
+32|intuition|n|/ˌɪntuˈɪʃn/|直感、直観|My intuition told me that something about the deal wasn't right.|その取引はどこかおかしいと、直感が告げていた。|
+33|inundate|v|/ˈɪnʌndeɪt/|殺到する、水浸しにする|After the ad aired, the office was inundated with calls from customers.|その広告が放送された後、事務所には客からの電話が殺到した。|be inundated with + calls / requests / complaints の受け身の形が最も一般的です。
+34|invoke|v|/ɪnˈvoʊk/|(法・権利を) 発動する、引き合いに出す|The senator invoked the Constitution to defend her position.|その上院議員は、自分の立場を擁護するために憲法を引き合いに出した。|evoke (感情・記憶を呼び起こす) との混同に注意しましょう。
+35|irreversible|adj|/ˌɪrɪˈvɜːrsəbl/|元に戻せない、不可逆の|Scientists warn that some of the damage to the reef may be irreversible.|科学者たちは、サンゴ礁への被害の一部は元に戻せないかもしれないと警告している。|
+36|itinerary|n|/aɪˈtɪnəreri/|旅程、旅行計画|Our itinerary includes three days in Rome and two in Florence.|私たちの旅程には、ローマでの3日間とフィレンツェでの2日間が含まれている。|つづりと発音 (アイティナレリ) が難しい語です。schedule より「訪問先と日程の一覧」に限定されます。
+37|jargon|n|/ˈdʒɑːrɡən/|専門用語、業界用語|The contract was so full of legal jargon that I could barely follow it.|その契約書は法律の専門用語だらけで、ほとんど理解できなかった。|数えられない名詞です。「部外者には分かりにくい」という批判的な響きがあります。
+38|jeopardize|v|/ˈdʒepərdaɪz/|危険にさらす、危うくする|One careless comment could jeopardize the entire negotiation.|不用意な一言が、交渉全体を危うくしかねない。|名詞を使った put 〜 in jeopardy も同じ意味です。目的語は career, future, chances など。
+39|judicious|adj|/dʒuˈdɪʃəs/|思慮深い、賢明な|With judicious use of color, she made the small room feel spacious.|色を上手に使い分けることで、彼女は小さな部屋を広々と感じさせた。|judicious use of 〜 が定番。judicial (司法の) とは別の語です。
+40|juncture|n|/ˈdʒʌŋktʃər/|(重大な) 時点、局面|The peace talks have reached a critical juncture.|和平交渉は重大な局面を迎えている。|at this juncture (現時点では) はフォーマルな言い回しで、at this point の堅い版です。
+41|jurisdiction|n|/ˌdʒʊrɪsˈdɪkʃn/|管轄、司法権|The case falls outside the jurisdiction of the local police.|その事件は地元警察の管轄外だ。|
+42|kinship|n|/ˈkɪnʃɪp/|親族関係、親近感|Having grown up poor herself, she felt a kinship with the struggling students.|自分も貧しい環境で育ったので、彼女は苦労している学生たちに親近感を覚えた。|
+43|lament|v|/ləˈment/|嘆く、残念がる|Older residents lament the loss of the town's small family-run shops.|年配の住民たちは、町から家族経営の小さな店が消えたことを嘆いている。|書き言葉・報道でよく使われ、会話なら complain about や be sad about が普通です。
+44|landmark|n|/ˈlændmɑːrk/|目印となる建物、画期的な出来事|The court's landmark decision changed employment law across the country.|裁判所の画期的な判決は、全国の雇用法を変えた。|a landmark decision / ruling / study のように、名詞の前で「画期的な」の意味でよく使います。
+45|lapse|n|/læps/|ささいな過失、一時的な途切れ、(時間の) 経過|A momentary lapse in concentration cost the driver the race.|一瞬の集中力の途切れのせいで、そのドライバーはレースを落とした。|a lapse in concentration / judgment、a memory lapse (ど忘れ) が定番です。
+46|latent|adj|/ˈleɪtnt/|潜在的な、隠れた|The workshop helped her discover a latent talent for painting.|そのワークショップのおかげで、彼女は眠っていた絵の才能に気づいた。|「存在するがまだ表に出ていない」という意味。potential は「これからそうなりうる」可能性に重点があります。
+47|lavish|adj|/ˈlævɪʃ/|ぜいたくな、豪華な、気前のよい|They threw a lavish wedding with over five hundred guests.|彼らは500人以上の招待客を招いて豪華な結婚式を開いた。|動詞で lavish praise on 〜 (〜を惜しみなく褒める) という使い方もあります。
+48|lenient|adj|/ˈliːniənt/|寛大な、(処罰が) 甘い|Many people felt the sentence was too lenient for such a serious crime.|あれほど重大な犯罪にしては刑が軽すぎると、多くの人が感じた。|罰や規則の適用について使う語で、反意語は strict / harsh。be lenient with [toward] 〜。
+49|lethal|adj|/ˈliːθl/|致死の、命にかかわる|The snake's bite can be lethal if it is not treated within hours.|そのヘビにかまれると、数時間以内に治療しなければ命にかかわることがある。|a lethal dose / weapon / combination。deadly とほぼ同義ですが、より専門的・客観的な響きです。
+50|leverage|v|/ˈlevərɪdʒ/|活用する、てこにする|The startup leveraged its social media following to launch a new product.|そのスタートアップは、SNS のフォロワーを活用して新製品を売り出した。|ビジネス英語で多用される語。名詞では「交渉上の強み、影響力」(have leverage over 〜) の意味になります。
+51|liaison|n|/liˈeɪzɑːn/|連絡、連携、連絡係|She serves as the liaison between the engineering and marketing teams.|彼女は技術チームとマーケティングチームの連絡役を務めている。|つづりを間違えやすい語です (i が2つ)。in liaison with 〜 で「〜と連携して」。
+52|linger|v|/ˈlɪŋɡər/|なかなか去らない、残る、ぐずぐずする|The smell of fresh coffee lingered in the kitchen all morning.|いれたてのコーヒーの香りが、午前中ずっと台所に残っていた。|香り・記憶・疑い・痛みなどが「消えずに残る」ときに使います。lingering doubts (消えない疑念)。
+53|lobby|v|/ˈlɑːbi/|(議員などに) 働きかける、ロビー活動をする|Environmental groups are lobbying Congress for stricter pollution limits.|環境団体は、より厳しい汚染規制を求めて議会に働きかけている。|lobby for / against 〜、lobby + 人 + to do の形で使います。
+54|lofty|adj|/ˈlɔːfti/|高尚な、(目標が) 高い、そびえ立つ|The startup has lofty goals but very little money to achieve them.|そのスタートアップは目標こそ高いが、実現するための資金はごくわずかだ。|lofty goals / ideals / ambitions。「立派だが現実離れしている」という皮肉を込めることもあります。
+55|longevity|n|/lɔːnˈdʒevəti/|長寿、寿命の長さ|Researchers are studying the link between diet and longevity.|研究者たちは、食生活と長寿の関係を研究している。|g は「ジ」と発音します。製品やキャリアが「長持ちすること」にも使えます。
+56|loophole|n|/ˈluːphoʊl/|(法律・規則の) 抜け穴|The new bill is meant to close a loophole that lets corporations avoid taxes.|新しい法案は、企業の税逃れを可能にしている抜け穴をふさぐことを狙っている。|close a loophole (抜け穴をふさぐ)、exploit a loophole (抜け穴を利用する)、a tax loophole。
+57|lucid|adj|/ˈluːsɪd/|明快な、分かりやすい、意識がはっきりした|The professor gave a lucid explanation of a notoriously difficult theory.|教授は、難解なことで知られる理論を明快に説明した。|clear より格調の高い語で、文章・説明・思考を褒めるときに使います。
+58|lucrative|adj|/ˈluːkrətɪv/|もうかる、利益の大きい|He turned down a lucrative job offer to start his own business.|彼は自分で事業を始めるために、高収入の仕事の誘いを断った。|lucrative contract / deal / market / career が定番。profitable より「大きくもうかる」響きがあります。
+59|ludicrous|adj|/ˈluːdɪkrəs/|ばかげた、こっけいな|It's ludicrous to expect a team of three to finish this in a week.|3人のチームにこれを1週間で終わらせろなんて、ばかげている。|ridiculous とほぼ同じ意味ですが、より強く、あきれた気持ちがこもります。
+60|magnitude|n|/ˈmæɡnɪtuːd/|規模、重大さ、マグニチュード|Few people grasped the magnitude of the problem until it was too late.|手遅れになるまで、問題の大きさを理解していた人はほとんどいなかった。|the magnitude of the problem / task / crisis のように、「事の大きさ・深刻さ」を言う堅い語です。
+61|malicious|adj|/məˈlɪʃəs/|悪意のある|Never open attachments from unknown senders; they may contain malicious software.|知らない送信者からの添付ファイルは決して開かないこと。悪意のあるソフトが含まれているかもしれません。|malicious rumor / gossip / intent。malware は malicious software を縮めた語です。
+62|mandate|n|/ˈmændeɪt/|(選挙で与えられた) 権限、信任、命令|After her landslide victory, the president claimed a mandate for change.|圧勝の後、大統領は改革への信任を得たと主張した。|動詞では「義務づける」の意味 (The law mandates that 〜)。
+63|mandatory|adj|/ˈmændətɔːri/|義務的な、必須の|Attendance at the safety training is mandatory for all new hires.|安全研修への出席は、新入社員全員の義務だ。|compulsory とほぼ同義で、アメリカ英語では mandatory が好まれます。反意語は optional / voluntary。
+64|manifest|v|/ˈmænɪfest/|(感情・症状などを) 表す、現れる|Stress often manifests itself as headaches or trouble sleeping.|ストレスは、頭痛や不眠という形で現れることが多い。|manifest itself as / in 〜 の形が頻出です。形容詞では「明白な」の意味。
+65|marginal|adj|/ˈmɑːrdʒɪnl/|わずかな、周辺的な|The new design offers only a marginal improvement in fuel efficiency.|新しい設計による燃費の改善は、ほんのわずかにすぎない。|marginal improvement / difference / increase など、「あるにはあるが小さい」ときに使います。
+66|mediate|v|/ˈmiːdieɪt/|仲裁する、調停する|A neutral third party was brought in to mediate the dispute.|その争いを仲裁するために、中立の第三者が呼ばれた。|mediate between A and B / mediate a dispute。meditate (瞑想する) と1文字違いなので注意。
+67|mediocre|adj|/ˌmiːdiˈoʊkər/|平凡な、二流の、ぱっとしない|The restaurant has a great view, but the food is mediocre at best.|そのレストランは眺めはすばらしいが、料理はせいぜい平凡といったところだ。|average より否定的で、「期待外れ」という失望を含みます。
+68|methodology|n|/ˌmeθəˈdɑːlədʒi/|方法論、研究手法|Critics questioned the methodology used to collect the survey data.|批判的な人々は、調査データの収集に使われた手法に疑問を呈した。|個々の method (方法) ではなく、研究や作業全体を貫く「手法の体系」を指します。
+69|meticulous|adj|/məˈtɪkjələs/|細心の、きちょうめんな|She keeps meticulous records of every expense, down to the last cent.|彼女は、最後の1セントに至るまですべての出費を細かく記録している。|careful よりずっと強く、細部への徹底した注意を褒める語です。meticulous attention to detail / planning。
+70|milestone|n|/ˈmaɪlstoʊn/|画期的な出来事、節目|Reaching one million users was a major milestone for the company.|利用者100万人の達成は、その会社にとって大きな節目だった。|reach / mark / pass a milestone の形でよく使います。
+71|misconception|n|/ˌmɪskənˈsepʃn/|誤解、思い違い|It's a common misconception that we only use ten percent of our brains.|人間は脳の10%しか使っていないというのは、よくある誤解だ。|a common / popular misconception (that 〜) の形。個人的な misunderstanding と違い、広く信じられている誤った考えを指します。
+72|mitigate|v|/ˈmɪtɪɡeɪt/|和らげる、軽減する|Planting trees along the river could help mitigate the risk of flooding.|川沿いに木を植えれば、洪水のリスクを軽減するのに役立つかもしれない。|mitigate risk / damage / the effects of 〜 が定番。reduce より堅く、政策・ビジネス文書で多用されます。
+73|mobilize|v|/ˈmoʊbəlaɪz/|動員する、結集する|Volunteers were quickly mobilized to help clean up after the storm.|嵐の後片づけを手伝うために、ボランティアがすぐに動員された。|mobilize support / resources / voters / troops のように、人や資源を目的のために集めて動かすことです。
+74|momentum|n|/moʊˈmentəm/|勢い、はずみ、運動量|The campaign gained momentum after the candidate's strong debate performance.|候補者が討論会で健闘した後、選挙運動は勢いづいた。|gain / build / lose / maintain momentum の形で使います。
+75|monopoly|n|/məˈnɑːpəli/|独占、独占企業|For decades, one company held a monopoly on the country's phone service.|何十年もの間、1社がその国の電話事業を独占していた。|have / hold a monopoly on [of] 〜。比喩的に「〜を独り占めしている」の意味でも使えます。
+76|morale|n|/məˈræl/|士気、やる気|Morale in the office dropped sharply after the layoffs were announced.|人員削減が発表された後、職場の士気は急激に下がった。|moral (道徳の) とは別の語で、アクセントは後ろ。boost / raise morale、low morale が定番です。
+77|mundane|adj|/mʌnˈdeɪn/|ありふれた、平凡な、日常的な|He uses software to automate mundane tasks like sorting emails.|彼は、メールの仕分けのようなありふれた作業をソフトで自動化している。|「退屈で面白みがない」という含みがあります。mundane tasks / details。
+78|myriad|adj|/ˈmɪriəd/|無数の|The city offers myriad opportunities for young artists and musicians.|その街は、若い芸術家や音楽家に数えきれないほどの機会を与えてくれる。|myriad problems とも a myriad of problems とも言えます。文語的な語です。
+79|negligence|n|/ˈneɡlɪdʒəns/|怠慢、過失|The patient's family sued the hospital for negligence.|患者の家族は、過失があったとして病院を訴えた。|
+80|negligible|adj|/ˈneɡlɪdʒəbl/|無視できるほどの、ごくわずかな|The difference in price between the two models is negligible.|その2つのモデルの価格差はごくわずかだ。|negligent (怠慢な) と混同しやすいので注意。negligible effect / amount / risk。
+81|niche|n|/nɪtʃ/|すき間市場、自分に合った場所|The company found its niche selling handmade furniture to small hotels.|その会社は、小規模ホテルに手作り家具を売るというすき間市場を見つけた。|発音は /nɪtʃ/ のほか /niːʃ/ もあります。a niche market、find one's niche (自分の居場所を見つける)。
+82|nominal|adj|/ˈnɑːmɪnl/|名目上の、ごくわずかな|Members can rent equipment for a nominal fee of two dollars.|会員は、2ドルというわずかな料金で用具を借りられる。|a nominal fee / charge (形ばかりの料金)、nominal leader (名ばかりの指導者) の2つの意味を押さえましょう。
+83|nostalgia|n|/nɑːˈstældʒə/|郷愁、懐かしさ|The smell of chalk filled him with nostalgia for his school days.|チョークのにおいをかいで、彼は学生時代への懐かしさでいっぱいになった。|nostalgia for 〜。「懐かしい」は I feel nostalgic. や That brings back memories. と言います。
+84|notorious|adj|/noʊˈtɔːriəs/|悪名高い|The intersection is notorious for accidents during rush hour.|その交差点は、ラッシュ時に事故が多いことで悪名高い。|famous と違い、悪い意味で有名なときに使います。be notorious for 〜。

@@ -1,0 +1,65 @@
+[
+{"id":"l-b2-project-retrospective","lv":"B2","title":"プロジェクトの振り返り会議","titleEn":"A Project Retrospective","scene":"通販サイトの制作プロジェクトが、予定より5週間遅れて完了しました。チームリーダーとデザイナーのプリヤが、次回に向けた反省点を話し合っています。",
+"lines":[
+{"sp":"A","role":"Team Lead","en":"All right, let's get started. The point of today isn't to assign blame. It's to figure out what we'd do differently next time. Priya, do you want to kick us off?","ja":"では、始めましょう。今日の目的は、誰かに責任を負わせることではありません。次回は何を変えるべきかを見つけることです。プリヤ、口火を切ってもらえますか?"},
+{"sp":"B","role":"Designer","en":"Sure. So, starting with the positives, I think the launch itself went remarkably smoothly. We had zero downtime, which I honestly didn't expect.","ja":"はい。まず良かった点からですが、公開そのものは驚くほどスムーズにいったと思います。サービスの停止が一度もなかったのは、正直なところ予想していませんでした。"},
+{"sp":"A","role":"Team Lead","en":"Agreed. The testing team deserves a lot of credit for that. What about the things that didn't go so well?","ja":"同感です。それはテストチームの功績が大きいですね。あまりうまくいかなかった点はどうでしょう?"},
+{"sp":"B","role":"Designer","en":"Well, the elephant in the room is that we shipped five weeks late.","ja":"そうですね、誰もが分かっていて口にしにくい問題は、納品が5週間遅れたことです。"},
+{"sp":"A","role":"Team Lead","en":"Right. And why do you think that happened?","ja":"そうですね。なぜそうなったと思いますか?"},
+{"sp":"B","role":"Designer","en":"In my view, the requirements kept shifting. We redesigned the checkout page three times because the client kept changing their mind after we'd already built it.","ja":"私の見方では、要件が変わり続けたからです。こちらがすでに作り終えたあとでクライアントが何度も考えを変えたので、購入手続きのページを3回も設計し直しました。"},
+{"sp":"A","role":"Team Lead","en":"That's a fair point, although I'd argue some of that is on us. We never got them to sign off on the designs before development started.","ja":"もっともな指摘です。ただ、その一部は私たちの責任でもあると思います。開発を始める前に、デザインについて先方の正式な承認を取っていませんでしたから。"},
+{"sp":"B","role":"Designer","en":"True. I suppose we were so eager to get going that we skipped that step.","ja":"確かに。早く始めたい気持ちが強すぎて、その手順を飛ばしてしまったんでしょうね。"},
+{"sp":"A","role":"Team Lead","en":"Exactly. So one takeaway could be this: no development work until the client has formally approved the design.","ja":"そのとおりです。では、教訓の1つはこうなりますね。クライアントがデザインを正式に承認するまで、開発作業は始めない。"},
+{"sp":"B","role":"Designer","en":"I'm all for that. Could I also raise something a bit more sensitive?","ja":"大賛成です。もう少し言いにくいことも、挙げてよろしいですか?"},
+{"sp":"A","role":"Team Lead","en":"Please. That's what this meeting is for.","ja":"どうぞ。この会議はそのためのものですから。"},
+{"sp":"B","role":"Designer","en":"Communication between design and engineering broke down toward the end. I often found out about technical limitations only after I'd finished a design, which meant redoing a lot of work.","ja":"終盤に、デザインと開発の間の意思疎通がうまくいかなくなりました。デザインを仕上げたあとで初めて技術的な制約を知ることが多く、そのせいでかなりの作業をやり直すことになりました。"},
+{"sp":"A","role":"Team Lead","en":"I appreciate you bringing that up. What would have helped?","ja":"言ってくれてありがとう。どうしていれば、うまくいったと思いますか?"},
+{"sp":"B","role":"Designer","en":"Honestly, just a fifteen-minute check-in twice a week. Nothing heavy. If an engineer had glanced at my drafts early on, we'd have caught most of those issues.","ja":"正直なところ、週に2回、15分の確認の場があるだけでよかったんです。大げさなものではなく。早い段階でエンジニアが私の下書きにざっと目を通してくれていたら、そういう問題の大半は見つけられたはずです。"},
+{"sp":"A","role":"Team Lead","en":"That seems very doable. Let's try it on the next project and see how it goes. I'll write both of these up as action items.","ja":"それなら十分に実行できそうですね。次のプロジェクトで試して、様子を見ましょう。この2点は、どちらも実行項目として書き留めておきます。"}
+],
+"phrases":[
+{"en":"kick ~ off","ja":"(会議などを) 始める、〜の口火を切る"},
+{"en":"the elephant in the room","ja":"誰もが気づいているのに、触れにくい問題","nt":"部屋に象がいるのに誰もその話をしない、という比喩です。"},
+{"en":"That's on us.","ja":"それは私たちの責任です。","nt":"be on + 人 で「〜の責任だ」。おごるときの It's on me. とは場面で区別します。"},
+{"en":"sign off on ~","ja":"〜を正式に承認する"},
+{"en":"takeaway","ja":"(会議や経験から) 得られた教訓、要点"},
+{"en":"I'm all for that.","ja":"それには大賛成です。"}
+],
+"qs":[
+{"q":"According to the team lead, what is the purpose of the meeting?","c":["To decide who was responsible for the delay","To celebrate the successful launch","To explain the delay to the client","To identify what the team should change next time"],"a":3,"why":"冒頭で The point of today isn't to assign blame. It's to figure out what we'd do differently next time. と述べています。"},
+{"q":"What does Priya see as the main cause of the delay?","c":["The testing took longer than planned.","The client repeatedly changed what they wanted.","The engineers were short-staffed.","The website went down several times."],"a":1,"why":"the requirements kept shifting と言い、クライアントが何度も考えを変えたために購入手続きのページを3回作り直したと説明しています。"},
+{"q":"What does the team lead mean by \"some of that is on us\"?","c":["The team shares the responsibility for the problem.","The client should pay part of the extra cost.","The team was unfairly blamed by the client.","Some of the work still needs to be finished."],"a":0,"why":"be on us は「私たちの責任だ」という意味です。開発前に承認を取らなかったという自分たちの落ち度を認めています。"},
+{"q":"How does the team lead react when Priya raises the communication problem?","c":["By becoming defensive and changing the subject","By saying it belongs in a separate meeting","By thanking her and asking what would have helped","By blaming the engineers for not speaking up"],"a":2,"why":"I appreciate you bringing that up. What would have helped? と応じており、言いにくい指摘を歓迎して解決策を聞こうとする姿勢が分かります。"}
+]},
+{"id":"l-b2-academic-advising","lv":"B2","title":"大学の進路相談","titleEn":"Talking to an Academic Advisor","scene":"経済学を専攻する大学2年生が、専攻を変えるべきか迷って、学習アドバイザーの研究室を訪ねています。",
+"lines":[
+{"sp":"A","role":"Academic Advisor","en":"Come in, have a seat. So, your email said you're having second thoughts about your major?","ja":"どうぞ、座って。さて、メールには、専攻について迷いが出てきたと書いてあったね?"},
+{"sp":"B","role":"Student","en":"Yeah. I'm a sophomore in economics, and my grades are fine, but I'm just not that into it. The class I've enjoyed most so far was actually an environmental science elective.","ja":"はい。経済学専攻の2年生で、成績は悪くないんですが、どうもそれほど興味が持てなくて。これまでで一番楽しかった授業は、実は選択科目の環境科学でした。"},
+{"sp":"A","role":"Academic Advisor","en":"Interesting. What was it about that class that appealed to you?","ja":"面白いね。その授業の何に引かれたのかな?"},
+{"sp":"B","role":"Student","en":"I think it was the fieldwork. We collected water samples from the river and analyzed them. It felt like what we were doing actually mattered.","ja":"フィールドワークだと思います。川で水のサンプルを採取して、分析したんです。自分たちのやっていることに、実際に意味があると感じられました。"},
+{"sp":"A","role":"Academic Advisor","en":"That's worth paying attention to. So are you considering switching majors altogether?","ja":"それは大事にしたほうがいい感覚だね。では、専攻を完全に変えることを考えているのかな?"},
+{"sp":"B","role":"Student","en":"That's what I can't decide. My parents think economics is the safer choice, and I've already finished a lot of the requirements. Switching now feels like throwing all that away.","ja":"そこが決められないんです。両親は経済学のほうが安全な選択だと考えていますし、必修科目もすでにかなり履修し終えています。今変えたら、それを全部捨ててしまうような気がして。"},
+{"sp":"A","role":"Academic Advisor","en":"I wouldn't look at it that way. Those credits don't disappear. In fact, there's a middle path you might not have considered: keeping economics and adding environmental studies as a minor, or even as a double major.","ja":"私ならそうは考えないな。取った単位が消えるわけではないからね。実は、まだ考えていないかもしれない中間の道があるんだ。経済学は続けて、環境学を副専攻として、あるいは二重専攻として加えるという方法だよ。"},
+{"sp":"B","role":"Student","en":"Wouldn't a double major mean graduating late?","ja":"二重専攻にすると、卒業が遅れることになりませんか?"},
+{"sp":"A","role":"Academic Advisor","en":"Not necessarily. A few of your economics courses, like statistics, count toward both. You'd probably need one summer term, but you could still finish in four years.","ja":"必ずしもそうとは限らないよ。統計学のように、経済学の科目のいくつかは両方の単位として数えられる。夏学期を1回取る必要はあるだろうけど、それでも4年で卒業できるはずだ。"},
+{"sp":"B","role":"Student","en":"Huh. I hadn't realized there was that much overlap.","ja":"へえ。そんなに重なっているとは知りませんでした。"},
+{"sp":"A","role":"Academic Advisor","en":"And the combination is quite marketable, by the way. There's growing demand for people who understand both environmental issues and the economics behind them.","ja":"ちなみに、この組み合わせは就職でもかなり強みになるよ。環境問題と、その背後にある経済の両方を理解している人材への需要は高まっているからね。"},
+{"sp":"B","role":"Student","en":"That would definitely make the conversation with my parents easier.","ja":"それなら、両親との話は間違いなくしやすくなりますね。"},
+{"sp":"A","role":"Academic Advisor","en":"I'm sure. But I'd encourage you to decide based on what you want, not just on what's easiest to explain. Why don't you take the introductory environmental policy course next semester and see how it feels?","ja":"そうだろうね。でも、説明しやすいかどうかだけではなく、自分が何をしたいかをもとに決めてほしいな。来学期、環境政策の入門科目を取って、どう感じるか確かめてみたらどうだろう?"},
+{"sp":"B","role":"Student","en":"That sounds reasonable. I'll sign up for it and come back to you before the deadline to declare.","ja":"それがよさそうですね。その科目に登録して、専攻の届け出の締め切り前にまたご相談に来ます。"}
+],
+"phrases":[
+{"en":"have second thoughts about ~","ja":"〜について考え直す、迷いが出る"},
+{"en":"be not that into ~","ja":"〜にそれほど興味がない","nt":"be into ~ (〜にはまっている) の否定で、くだけた言い方です。"},
+{"en":"I wouldn't look at it that way.","ja":"私ならそうは考えません。","nt":"相手の見方をやんわりと否定する言い方です。"},
+{"en":"Not necessarily.","ja":"必ずしもそうとは限りません。"},
+{"en":"count toward ~","ja":"(単位などが) 〜に算入される"},
+{"en":"marketable","ja":"(技能などが) 就職市場で売りになる、需要がある"}
+],
+"qs":[
+{"q":"What did the student like most about the environmental science class?","c":["Doing hands-on work that felt meaningful","Getting a better grade than in economics","Studying together with close friends","Learning about careers in the field"],"a":0,"why":"I think it was the fieldwork と答え、It felt like what we were doing actually mattered と理由を述べています。"},
+{"q":"Why is the student reluctant to switch majors?","c":["The environmental program is not accepting new students.","The student's economics grades are too low to transfer.","The student is no longer interested in environmental science.","The student's parents prefer economics, and many requirements are already done."],"a":3,"why":"両親が経済学のほうが安全だと考えていること、必修科目をかなり終えていて捨てるのが惜しいことを挙げています。"},
+{"q":"What does the advisor say about doing a double major?","c":["It would require an extra year of study.","It is only possible for students who start as freshmen.","It can be finished in four years with one summer term.","It would mean losing most of the economics credits."],"a":2,"why":"You'd probably need one summer term, but you could still finish in four years. と説明しています。統計学などの科目が両方に算入されるためです。"},
+{"q":"What is the advisor implying by telling the student to decide \"not just on what's easiest to explain\"?","c":["The student should prepare a clearer explanation for the parents.","The student should not choose a path merely because it will satisfy the parents.","The student explains ideas poorly and needs more practice.","The double major is too complicated to explain to employers."],"a":1,"why":"直前に学生が「両親との話がしやすくなる」と言っています。親を納得させやすいかどうかだけでなく、自分の希望で決めるべきだと、やんわり忠告しています。"}
+]}
+]

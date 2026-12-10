@@ -1,0 +1,50 @@
+safeguard|v|ˈseɪfɡɑːrd|保護する、守る|The new rules are meant to safeguard the privacy of patients.|新しい規則は、患者のプライバシーを守るためのものだ。|2|法律|protect より硬く、権利・利益・将来などを守るときに使います。名詞では a safeguard against 〜 (〜への防止策)。
+saturate|v|ˈsætʃəreɪt|飽和させる、ずぶぬれにする|The market for smartphones is already saturated in most wealthy countries.|豊かな国のほとんどで、スマートフォン市場はすでに飽和している。|4|ビジネス|a saturated market (飽和市場) が定番。名詞は saturation。
+scant|adj|skænt|乏しい、わずかな|The report pays scant attention to the needs of rural communities.|その報告書は、農村地域のニーズにほとんど注意を払っていない。|4|思考|pay scant attention to 〜、scant evidence / regard のように、名詞の前で「不十分なほど少ない」ことを表します。
+scathing|adj|ˈskeɪðɪŋ|痛烈な、容赦のない|The inspectors issued a scathing report on conditions at the prison.|査察官は、刑務所の状況について痛烈な報告書を出した。|4|社会|a scathing report / review / attack のように、批判の厳しさを表します。
+scramble|v|ˈskræmbl|慌てて動く、先を争う|Airlines scrambled to rebook thousands of passengers after the storm.|嵐のあと、航空各社は何千人もの乗客の予約の取り直しに大慌てで当たった。|2|社会|scramble to do / scramble for 〜 の形。名詞でも a scramble for tickets (チケットの奪い合い) のように使います。
+scrap|v|skræp|廃止する、白紙に戻す|The city scrapped plans for a new stadium after costs doubled.|費用が倍になったことを受け、市は新スタジアムの計画を白紙に戻した。|2|社会|scrap a plan / policy / project。abandon や cancel よりくだけた語で、新聞の見出しによく出ます。
+secular|adj|ˈsekjələr|世俗的な、宗教と関係のない|The country's constitution establishes a secular state.|その国の憲法は、宗教から独立した世俗国家を定めている。|3|社会|a secular state / society / education のように、religious の反対語として使います。
+seemingly|adv|ˈsiːmɪŋli|一見したところ、見たところ|She solved the seemingly impossible problem in less than a week.|彼女は、一見不可能に思えたその問題を1週間足らずで解決した。|2|思考|seemingly endless / impossible / simple のように形容詞の前に置き、「そう見えるが実際は違うかもしれない」という含みがあります。
+sever|v|ˈsevər|切断する、(関係を)断つ|The company severed all ties with the supplier after the scandal.|そのスキャンダルのあと、同社はその納入業者との関係をすべて断った。|4|人間関係|sever ties / links / relations with 〜 が定番。severe (厳しい) とはつづりも発音も違うので注意。
+shed|v|ʃed|(不要なものを)減らす、落とす|The bank plans to shed two thousand jobs over the next year.|その銀行は、今後1年で2000人の人員を削減する計画だ。|3|ビジネス|活用は shed / shed / shed。shed jobs / weight / tears、shed light on 〜 (〜を解明する) が代表的な組み合わせです。
+shortcoming|n|ˈʃɔːrtkʌmɪŋ|欠点、短所|Despite its shortcomings, the current system is better than the alternatives.|欠点はあるものの、現在の制度はほかの選択肢よりましだ。|2|思考|普通は複数形で使います。「基準に届いていない点」という意味合いです。
+shortfall|n|ˈʃɔːrtfɔːl|不足額、不足分|The state faces a budget shortfall of nearly four billion dollars.|州は40億ドル近い予算不足に直面している。|3|経済|a budget / funding / revenue shortfall、a shortfall of 金額 / in 〜 の形で使います。
+shun|v|ʃʌn|避ける、遠ざける|Many young consumers are shunning big brands in favor of local products.|多くの若い消費者が大手ブランドを避け、地元の製品を選ぶようになっている。|4|社会|avoid より強く、意図的に関わりを断つという意味合いです。過去形は shunned。
+sideline|v|ˈsaɪdlaɪn|中心から外す、出場できなくする|The star player has been sidelined for six weeks with a knee injury.|そのスター選手は、ひざのけがで6週間戦列を離れている。|4|社会|be sidelined の受け身が多いです。名詞では on the sidelines (傍観して)、a sideline (副業)。
+sizable|adj|ˈsaɪzəbl|かなり大きな、相当な|A sizable minority of voters remain undecided.|有権者のうち、少数派ではあるがかなりの数の人が、まだ態度を決めていない。|3|社会|a sizable amount / number / minority / share のように数量を表す名詞の前でよく使います。sizeable ともつづります。
+skepticism|n|ˈskeptɪsɪzəm|懐疑的な態度、疑い|The company's ambitious sales targets were met with skepticism by analysts.|その会社の野心的な販売目標を、アナリストは懐疑的に受け止めた。|2|思考|be met with / greeted with skepticism、express skepticism about 〜。イギリス式のつづりは scepticism。
+slash|v|slæʃ|大幅に削減する|The retailer slashed prices by up to seventy percent to clear its inventory.|その小売業者は、在庫を一掃するために最大70パーセントの値下げを行った。|2|経済|slash prices / costs / jobs / budgets。cut よりずっと大幅な削減を表し、見出しで好まれます。
+sluggish|adj|ˈslʌɡɪʃ|動きの鈍い、停滞した|Sluggish demand in Europe hurt the company's profits last quarter.|ヨーロッパでの需要の鈍さが、前四半期の同社の利益に響いた。|3|経済|sluggish growth / demand / economy のほか、I feel sluggish (体がだるい) のように体調にも使います。
+slump|n|slʌmp|不振、急落、不況|The housing market is in its worst slump in fifteen years.|住宅市場は、この15年で最悪の不振に陥っている。|2|経済|a slump in sales / prices の形。スポーツ選手などの「スランプ」にも使い、動詞でも使えます (Sales slumped.)。
+sobering|adj|ˈsoʊbərɪŋ|はっとさせる、深刻に考えさせる|The report offers a sobering look at the long-term effects of the drought.|その報告書を読むと、干ばつの長期的な影響の深刻さを改めて考えさせられる。|4|感情|a sobering thought / reminder / statistic のように、浮かれた気分を冷まし、現実の深刻さに気づかせるものに使います。
+solely|adv|ˈsoʊlli|もっぱら、ただ〜だけ|Hiring decisions should be based solely on a candidate's qualifications.|採用の判断は、候補者の資質だけに基づいて行うべきだ。|2|思考|only より硬い語。be solely responsible for 〜 (〜の責任を一人で負う)、based solely on 〜 が定番です。
+sought-after|adj|ˈsɔːt æftər|引く手あまたの、人気の高い|She quickly became one of the most sought-after designers in the industry.|彼女はたちまち、業界で最も引く手あまたのデザイナーの一人になった。|3|ビジネス|sought は seek の過去分詞。much / highly sought-after の形でもよく使います。
+sovereignty|n|ˈsɑːvrənti|主権、統治権|Both countries claim sovereignty over the islands.|両国とも、その島々に対する主権を主張している。|3|政治|g は発音しません。claim / respect / violate sovereignty (over 〜) の形で使います。
+spate|n|speɪt|(悪い出来事の)続発、多発|Police are investigating a spate of burglaries in the neighborhood.|警察は、その地区で相次いでいる侵入盗事件を捜査している。|5|社会|a spate of 〜 (attacks / burglaries / accidents) の形で、短い期間に悪い出来事が続くことを表します。
+spearhead|v|ˈspɪrhed|先頭に立つ、主導する|She spearheaded the campaign to raise the state's minimum wage.|彼女は、州の最低賃金を引き上げる運動の先頭に立った。|4|社会|spearhead a campaign / effort / initiative のように、運動や取り組みを率いるときに使います。
+squander|v|ˈskwɑːndər|浪費する、無駄にする|The team squandered a two-goal lead in the final ten minutes.|そのチームは、最後の10分で2点のリードをふいにした。|4|社会|squander money / an opportunity / a lead のように、お金だけでなく機会や有利な立場を無駄にすることにも使います。
+stagnate|v|ˈstæɡneɪt|停滞する、伸び悩む|Wages have stagnated for most workers over the past decade.|この10年、ほとんどの労働者の賃金は伸び悩んでいる。|4|経済|
+stalemate|n|ˈsteɪlmeɪt|行き詰まり、こう着状態|Talks between the union and management have reached a stalemate.|労働組合と経営側の話し合いは行き詰まっている。|4|政治|もとはチェスの用語。reach / break / end a stalemate の形で使います。
+standoff|n|ˈstændɔːf|にらみ合い、こう着状態|The standoff between police and protesters lasted for six hours.|警察とデモ参加者のにらみ合いは6時間続いた。|3|政治|stalemate は交渉などが進まない状態、standoff は両者が向き合って譲らない緊迫した場面に使うことが多いです。
+staunch|adj|stɔːntʃ|忠実な、筋金入りの|He has long been a staunch supporter of free trade.|彼は長年、自由貿易を強く支持し続けている。|4|政治|a staunch supporter / ally / defender / opponent のように、立場が揺るがない人に使います。
+steadfast|adj|ˈstedfæst|揺るぎない、断固とした|She remained steadfast in her refusal to sign the agreement.|彼女は、合意書への署名を拒む姿勢を崩さなかった。|5|感情|steadfast support / commitment、remain steadfast in 〜。信念や忠誠が変わらないことを好意的に言う語です。
+stem|v|stem|〜に由来する、(流れを)食い止める|Many of the company's problems stem from a lack of investment.|その会社が抱える問題の多くは、投資不足から生じている。|2|思考|stem from 〜 (〜から生じる) と、stem the flow / tide of 〜 (〜の流れを食い止める) の2つの用法があります。
+stifle|v|ˈstaɪfl|抑えつける、息苦しくさせる|Critics say too much regulation stifles innovation.|規制が多すぎると技術革新が抑え込まれると、批判する人たちは言う。|3|社会|stifle innovation / debate / competition / a yawn のように、伸びようとするものや出ようとするものを抑え込むときに使います。
+streamline|v|ˈstriːmlaɪn|効率化する、簡素化する|The agency is trying to streamline the process of applying for a visa.|その機関は、ビザの申請手続きを簡素化しようとしている。|2|ビジネス|
+subsidiary|n|səbˈsɪdieri|子会社|The firm sold its European subsidiary to a rival last year.|その会社は昨年、ヨーロッパの子会社を競合他社に売却した。|2|ビジネス|a subsidiary of 〜 の形。親会社は a parent company。subsidy (補助金) と混同しないように。
+subsidize|v|ˈsʌbsɪdaɪz|補助金を出す、助成する|The government heavily subsidizes public transportation in major cities.|政府は大都市の公共交通機関に多額の補助金を出している。|3|経済|heavily subsidize、subsidized housing (公的補助のある住宅) のように使います。名詞は subsidy。
+substantive|adj|ˈsʌbstəntɪv|実質的な、中身のある|The two sides have yet to hold any substantive talks on the issue.|双方は、その問題について実質的な協議をまだ一度も行っていない。|4|思考|substantial は主に「量が多い」、substantive は「中身が本質的で重要だ」。substantive talks / issues / changes。
+succumb|v|səˈkʌm|屈する、負ける|The board finally succumbed to pressure from shareholders and replaced the CEO.|取締役会はついに株主の圧力に屈し、最高経営責任者を交代させた。|4|社会|succumb to pressure / temptation の形。語末の b は発音しません。succumb to one's injuries は「けががもとで亡くなる」という報道の言い方です。
+suffice|v|səˈfaɪs|十分である、足りる|A short email will suffice; there is no need for a formal letter.|短いメールで十分です。正式な手紙は必要ありません。|4|会話|be enough の硬い語。Suffice it to say (that) 〜 は「〜と言えば十分だろう」という決まり文句です。
+supersede|v|ˌsuːpərˈsiːd|取って代わる、〜に優先する|This agreement supersedes all previous contracts between the two parties.|本合意は、両当事者間の従前のすべての契約に取って代わる。|5|法律|新しい法律・契約・技術が古いものに代わるときに使います。つづりは -sede で、-cede ではありません。
+sweeping|adj|ˈswiːpɪŋ|広範囲に及ぶ、大ざっぱな|The president announced sweeping changes to the immigration system.|大統領は、移民制度の広範囲に及ぶ変更を発表した。|2|政治|sweeping changes / reforms / powers は「広範囲に及ぶ」。a sweeping statement / generalization は「大ざっぱすぎる」という批判です。
+systemic|adj|sɪˈstemɪk|制度全体に関わる、構造的な|The inquiry found systemic failures in how complaints were handled.|調査の結果、苦情の扱い方に構造的な欠陥があったことが分かった。|3|社会|systematic は「体系的な、計画的な」、systemic は「システム全体に根ざした」。systemic risk / racism / failure。
+sabotage|v|ˈsæbətɑːʒ|妨害する、破壊工作をする|He accused his rivals of trying to sabotage the negotiations.|彼は、ライバルたちが交渉を妨害しようとしていると非難した。|3|社会|日本語の「サボる」のもとになった語ですが、英語には「怠ける」の意味はなく、わざと壊す・失敗させることを言います。
+salvage|v|ˈsælvɪdʒ|救い出す、(事態を)立て直す|The two leaders met in a last attempt to salvage the peace deal.|両首脳は、和平合意を救うための最後の試みとして会談した。|4|社会|沈没船や火災から物を回収する意味から広がり、salvage a deal / one's reputation のように、失敗しかけたものを救うときに使います。
+sentiment|n|ˈsentɪmənt|(世間の)感情、意見、心理|Public sentiment has turned against the war.|世論は戦争反対に転じた。|1|社会|public / market / consumer / anti-government sentiment のように、集団が全体として抱く気持ちを指します。
+sidestep|v|ˈsaɪdstep|(問題・質問を)回避する、かわす|The minister sidestepped questions about when the report would be published.|大臣は、報告書がいつ公表されるのかという質問をかわした。|4|政治|sidestep a question / an issue のように、正面から答えずにうまく避けることを言います。
+skew|v|skjuː|ゆがめる、偏らせる|A few very high salaries skew the average for the whole company.|ごく一部の非常に高い給料が、会社全体の平均をゆがめている。|4|科学|skew the results / data のほか、The audience skews young. (観客は若い層に偏っている) という自動詞の使い方もあります。
+skyrocket|v|ˈskaɪrɑːkɪt|急上昇する、急騰する|Rents in the city have skyrocketed over the past five years.|この5年で、その都市の家賃は急騰した。|3|経済|soar に近い意味で、ややくだけた語。prices / costs / demand skyrocket の形で使います。
+spiral|v|ˈspaɪrəl|(悪い方向に)急激に進む、らせん状に動く|The protests quickly spiraled out of control.|抗議活動はあっという間に手がつけられなくなった。|3|社会|spiral out of control (収拾がつかなくなる)、spiraling costs / debt (膨らみ続ける費用 / 借金) が定番です。
+surveillance|n|sɜːrˈveɪləns|監視|The suspect had been under police surveillance for several months.|その容疑者は数か月にわたり警察の監視下に置かれていた。|2|社会|不可算名詞。under surveillance (監視されて)、a surveillance camera (監視カメラ) の形でよく使います。

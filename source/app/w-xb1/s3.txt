@@ -1,0 +1,50 @@
+qualification|n|/ˌkwɑːlɪfɪˈkeɪʃn/|資格、資質|What qualifications do you need to become a nurse?|看護師になるにはどんな資格が必要ですか。|5|仕事|
+reaction|n|/riˈækʃn/|反応|What was her reaction when you told her the news?|その知らせを伝えたとき、彼女の反応はどうだった?|2|感情|
+receptionist|n|/rɪˈsepʃənɪst/|受付係|The receptionist asked me to wait until the doctor was ready.|受付の人は、先生の準備ができるまで待つように私に言った。|5|仕事|
+recommendation|n|/ˌrekəmenˈdeɪʃn/|おすすめ、推薦|Do you have any recommendations for a good place to eat near here?|この近くでおいしい店のおすすめはありますか。|1|旅行|
+refund|n|/ˈriːfʌnd/|返金、払い戻し|The shoes didn't fit, so I took them back and got a refund.|靴が合わなかったので、返品して返金してもらった。|1|買い物|get a refund で「返金してもらう」。名詞は前、動詞 (/rɪˈfʌnd/) は後ろにアクセント。
+registration|n|/ˌredʒɪˈstreɪʃn/|登録、申し込み|Registration for the summer classes opens on the first of May.|夏期講座の申し込みは 5 月 1 日に始まる。|5|学校|
+reminder|n|/rɪˈmaɪndər/|思い出させるもの、通知|I set a reminder on my phone so I wouldn't forget the meeting.|会議を忘れないように、スマホにリマインダーを設定した。|3|日常|
+requirement|n|/rɪˈkwaɪərmənt/|必要条件、要件|Two years of experience is a requirement for this job.|この仕事には 2 年の経験が必要条件だ。|4|仕事|
+reservation|n|/ˌrezərˈveɪʃn/|予約|I'd like to make a reservation for four people at seven tonight.|今夜 7 時に 4 人で予約をしたいのですが。|1|旅行|レストランやホテル、座席の予約に使う。医者や美容院など人と会う予約は appointment。
+response|n|/rɪˈspɑːns/|返答、反応|I emailed the company twice, but I haven't gotten a response.|その会社に 2 回メールしたが、返事をもらっていない。|1|会話|answer や reply よりややフォーマル。in response to 〜 で「〜に応えて」。
+retirement|n|/rɪˈtaɪərmənt/|退職、引退|My father is looking forward to his retirement next year.|父は来年の退職を楽しみにしている。|5|仕事|
+route|n|/ruːt/|道順、ルート、路線|This is the fastest route to the airport at this time of day.|この時間帯なら、これが空港への一番速い道だ。|2|旅行|アメリカでは /raʊt/ と発音する人も多い。
+rumor|n|/ˈruːmər/|うわさ|I heard a rumor that the company is going to close this office.|会社がこのオフィスを閉めるといううわさを聞いた。|5|社会|
+satisfaction|n|/ˌsætɪsˈfækʃn/|満足、満足感|I get a lot of satisfaction from helping my students succeed.|生徒たちがうまくいくように手助けすることに、大きな満足を感じる。|5|感情|
+scenery|n|/ˈsiːnəri/|景色、風景|We drove slowly so we could enjoy the beautiful mountain scenery.|美しい山の景色を楽しめるように、ゆっくり車を走らせた。|4|自然|数えられない名詞。scenery はその土地全体の自然の景色、view は特定の場所から見える眺め。
+scholarship|n|/ˈskɑːlərʃɪp/|奨学金|She won a scholarship to study music in New York.|彼女はニューヨークで音楽を学ぶための奨学金をもらった。|5|学校|返さなくてよいお金を指す。後で返す必要のあるものは student loan と言う。
+sightseeing|n|/ˈsaɪtsiːɪŋ/|観光|We did a lot of sightseeing on our first day in Rome.|ローマでの 1 日目はたくさん観光をした。|3|旅行|go sightseeing / do some sightseeing の形で使う。go to sightseeing とは言わない。
+signature|n|/ˈsɪɡnətʃər/|署名、サイン|We need your signature at the bottom of this page.|このページの一番下にあなたの署名が必要です。|3|仕事|書類の署名は signature、有名人にもらう「サイン」は autograph。sign は「署名する」という動詞。
+souvenir|n|/ˌsuːvəˈnɪr/|記念品、土産|I bought this cup as a souvenir of my trip to Canada.|カナダ旅行の記念にこのカップを買った。|4|旅行|主に自分の旅の思い出として買う品を指す。人にあげるお土産は gift や present と言うことが多い。
+stranger|n|/ˈstreɪndʒər/|見知らぬ人、その土地に不慣れな人|A kind stranger helped me carry my suitcase up the stairs.|親切な見知らぬ人が、スーツケースを階段の上まで運ぶのを手伝ってくれた。|2|人間関係|「外国人」という意味はない。
+strength|n|/streŋkθ/|力、強さ、長所|One of her greatest strengths is her ability to listen.|彼女の最大の長所の一つは、人の話を聞く力だ。|2|性格|strengths and weaknesses (長所と短所) は面接でよく話題になる。
+subscription|n|/səbˈskrɪpʃn/|定期購読、定額サービスの契約|I canceled my subscription because I wasn't watching anything.|何も見ていなかったので、定額サービスを解約した。|4|買い物|
+suggestion|n|/səɡˈdʒestʃən/|提案|Can I make a suggestion? Let's take a short break.|一つ提案してもいいですか。少し休憩しましょう。|1|会話|make a suggestion の形で使う。advice と違って数えられる名詞なので a suggestion と言える。
+summary|n|/ˈsʌməri/|要約、まとめ|Could you give me a quick summary of what I missed?|私が聞き逃した内容を手短にまとめてもらえますか。|2|仕事|
+supervisor|n|/ˈsuːpərvaɪzər/|上司、監督者|If you have a problem, talk to your supervisor first.|問題があれば、まず上司に相談してください。|5|仕事|
+surroundings|n|/səˈraʊndɪŋz/|周囲、環境|It took the cat a few days to get used to its new surroundings.|その猫が新しい環境に慣れるのに数日かかった。|5|場所|複数形で使う語。
+symptom|n|/ˈsɪmptəm/|症状|A fever and a sore throat are common symptoms of the flu.|熱とのどの痛みはインフルエンザによくある症状だ。|3|健康|
+technique|n|/tekˈniːk/|技術、手法|The coach taught us a new technique for breathing while swimming.|コーチは泳ぐときの新しい呼吸法を教えてくれた。|4|学校|アクセントは後ろ (ニーク) にある。
+transportation|n|/ˌtrænspərˈteɪʃn/|交通機関、輸送|Public transportation in this city is cheap and easy to use.|この街の公共交通機関は安くて使いやすい。|2|旅行|public transportation で「公共交通機関」。イギリスでは transport と言う。
+treatment|n|/ˈtriːtmənt/|治療、扱い|He is receiving treatment for a knee injury.|彼はひざのけがの治療を受けている。|2|健康|
+vacancy|n|/ˈveɪkənsi/|空室、欠員|We called three hotels, but none of them had any vacancies.|ホテル 3 軒に電話したが、どこにも空室がなかった。|5|旅行|
+visa|n|/ˈviːzə/|ビザ、査証|Do I need a visa to visit your country as a tourist?|観光客としてあなたの国を訪れるのにビザは必要ですか。|3|旅行|
+wage|n|/weɪdʒ/|賃金、時給|The minimum wage in this state went up last year.|この州の最低賃金は去年上がった。|4|お金|wage は時給や日給で払われる賃金、salary は月給や年俸。
+warning|n|/ˈwɔːrnɪŋ/|警告、注意|The storm hit without warning, and the streets were flooded in minutes.|嵐は何の前触れもなく襲い、道路は数分で水浸しになった。|2|社会|
+workplace|n|/ˈwɜːrkpleɪs/|職場|Good communication is important in any workplace, large or small.|規模の大小にかかわらず、どんな職場でも良い意思疎通は大切だ。|3|仕事|
+despite|prep|/dɪˈspaɪt/|〜にもかかわらず|We enjoyed the picnic despite the cold weather.|寒い天気にもかかわらず、私たちはピクニックを楽しんだ。|1|思考|後ろには名詞や動名詞が来る。despite of とは言わない (in spite of と混同しやすい)。
+regarding|prep|/rɪˈɡɑːrdɪŋ/|〜に関して|I'm writing regarding the order I placed on your website last week.|先週そちらのウェブサイトで行った注文に関してご連絡しています。|4|仕事|about のフォーマルな言い方で、ビジネスメールによく使う。
+within|prep|/wɪˈðɪn/|〜以内に、〜の範囲内で|Your order should arrive within three business days.|ご注文の品は 3 営業日以内に届くはずです。|1|時間|in three days は「3 日後に」、within three days は「3 日以内に」。
+per|prep|/pər/|〜につき、〜ごとに|The room costs ninety dollars per night, including breakfast.|その部屋は朝食付きで 1 泊 90 ドルだ。|2|お金|
+unlike|prep|/ˌʌnˈlaɪk/|〜と違って|Unlike my brother, I've never been good at sports.|兄と違って、私はスポーツが得意だったことがない。|4|思考|
+besides|adv|/bɪˈsaɪdz/|それに、そのうえ|I don't want to go out tonight. Besides, it's raining.|今夜は出かけたくない。それに雨も降っているし。|3|会話|理由を付け足すときに使う。s のない beside (〜のそばに) とは別の語。
+whatever|pron|/wətˈevər/|〜するものは何でも|You can order whatever you want. It's my treat.|好きなものを何でも注文していいよ。私のおごりだから。|1|会話|一言で Whatever. と返すと「どうでもいい」という投げやりな響きになる。
+whenever|conj|/wenˈevər/|〜するときはいつでも|Feel free to call me whenever you have a question.|質問があるときはいつでも遠慮なく電話してください。|1|時間|
+wherever|conj|/werˈevər/|〜するところならどこでも|My dog follows me wherever I go, even into the bathroom.|うちの犬は私の行くところならどこへでも、トイレにまでついてくる。|3|場所|
+neither|det|/ˈniːðər/|どちらの〜も…ない|Neither restaurant was open, so we ended up eating at home.|どちらのレストランも開いていなかったので、結局家で食べた。|2|会話|否定文に「私も」と返すときは Me neither. と言う。neither A nor B で「A も B も〜ない」。
+accidentally|adv|/ˌæksɪˈdentəli/|うっかり、偶然に|I accidentally deleted the file I had been working on all day.|一日中作業していたファイルをうっかり消してしまった。|2|日常|
+afterward|adv|/ˈæftərwərd/|その後で、後で|We went to a movie and got some ice cream afterward.|私たちは映画を見に行き、その後アイスクリームを食べた。|3|時間|
+apparently|adv|/əˈpærəntli/|どうやら〜らしい|Apparently, the flight was canceled because of the snow.|どうやら雪のせいでその便は欠航になったらしい。|1|会話|人から聞いたり読んだりした情報を「〜らしいよ」と伝えるときによく使う。
+basically|adv|/ˈbeɪsɪkli/|基本的に、要するに|Basically, we have two choices: wait here or walk home.|要するに、選択肢は二つだ。ここで待つか、歩いて帰るか。|1|会話|
+briefly|adv|/ˈbriːfli/|手短に、少しの間|Let me briefly explain how the new system works.|新しいシステムの仕組みを手短に説明させてください。|3|会話|

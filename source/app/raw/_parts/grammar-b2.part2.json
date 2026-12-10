@@ -1,0 +1,125 @@
+[
+{
+"id":"b2-causative-perception",
+"lv":"B2",
+"title":"使役と知覚 (make / let / have / get、see / hear)",
+"goal":"「〜させる」「〜してもらう」「〜するのを見る・聞く」を、強制・許可・依頼のニュアンスに合わせて言い分けられるようになる",
+"intro":"日本語の「〜させる」は一語ですが、英語では無理にさせるのか、許すのか、頼んでやってもらうのかで動詞を使い分けます。後ろに来る動詞の形 (原形・to 不定詞・過去分詞・-ing) も動詞ごとに決まっています。美容院で髪を切る、車を修理に出すなど、日常の場面で欠かせない表現です。",
+"points":[
+{"h":"make と let: 強制と許可","body":"make + 人 + 原形: 相手の意志に関係なく「〜させる」。物事が主語になると「(自然に) 〜させる」の意味で、感情によく使います。\nlet + 人 + 原形: 相手が望むことを「させてあげる、許す」。\nどちらも to は付けません。ただし make を受け身にすると to が戻ります (I was made to wait.)。let は受け身にしにくいので be allowed to を使います。","ex":[{"en":"My coach made us run five miles in the rain.","ja":"コーチは私たちに雨の中を5マイル走らせました。"},{"en":"That song always makes me think of summer.","ja":"あの曲を聞くといつも夏を思い出します。"},{"en":"My parents let me stay up late on weekends.","ja":"両親は週末は夜更かしさせてくれます。"},{"en":"Let me know if you need anything.","ja":"何か必要なら知らせてください。"}]},
+{"h":"have と get: 頼んでやってもらう","body":"have + 人 + 原形: 立場や仕事上、相手がするのが当然なことを「してもらう、させる」。客が店員に、上司が部下に、というイメージです。\nget + 人 + to 不定詞: 説得したり頼み込んだりして「(なんとか) 〜してもらう」。努力のニュアンスがあり、会話的です。\nget だけ to が必要な点に注意しましょう。","ex":[{"en":"I'll have my assistant send you the file.","ja":"アシスタントにファイルを送らせます。"},{"en":"The teacher had us write a short essay.","ja":"先生は私たちに短いエッセーを書かせました。"},{"en":"I finally got my dad to see a doctor.","ja":"やっと父を医者に行かせることができました。"},{"en":"How did you get her to change her mind?","ja":"どうやって彼女の考えを変えさせたのですか。"}]},
+{"h":"have / get + 物 + 過去分詞: 「〜してもらう」「〜される」","body":"自分でするのではなく、誰かにやってもらうことを表します。物は「される」側なので過去分詞です。get のほうがくだけた言い方です。\nI cut my hair. は自分で切ったという意味になるので、美容院で切ったなら I got my hair cut. と言います。\n同じ形で、望まない被害「〜される」も表せます (この意味では普通 have を使います)。get + 物 + 過去分詞には「(自分で) 〜を済ませる」という意味もあります (I need to get this done.)。","ex":[{"en":"I got my hair cut yesterday.","ja":"昨日、髪を切ってもらいました。"},{"en":"We're having the kitchen remodeled next month.","ja":"来月、キッチンをリフォームしてもらう予定です。"},{"en":"She had her bag stolen on the subway.","ja":"彼女は地下鉄でかばんを盗まれました。"},{"en":"I need to get this report done by noon.","ja":"この報告書を正午までに仕上げなければなりません。"}]},
+{"h":"知覚動詞: see / hear / feel / watch / notice","body":"知覚動詞 + 目的語 + 原形: 動作の始めから終わりまで全部を見た・聞いた。\n知覚動詞 + 目的語 + -ing: 動作の途中の一場面を見た・聞いた。\n知覚動詞 + 目的語 + 過去分詞: 目的語が「される」のを見た・聞いた。\n実際の会話では原形と -ing の差は小さいことも多いですが、長く続く動作や繰り返しには -ing が自然です。受け身では原形が to 不定詞になります (He was seen to leave.)。","ex":[{"en":"I saw him get into a taxi.","ja":"彼がタクシーに乗り込むのを見ました。"},{"en":"I could hear someone singing in the next room.","ja":"隣の部屋で誰かが歌っているのが聞こえました。"},{"en":"Did you feel the building shake?","ja":"建物が揺れたのを感じましたか。"},{"en":"I heard my name called from across the lobby.","ja":"ロビーの向こうから自分の名前が呼ばれるのが聞こえました。"}]}
+],
+"mistakes":[
+{"ng":"My mother made me to clean my room.","ok":"My mother made me clean my room.","why":"make + 人の後ろは to のない原形です。to が付くのは受け身 (I was made to clean ...) のときだけです。"},
+{"ng":"I got my brother fix my computer.","ok":"I got my brother to fix my computer.","why":"get + 人の後ろは to 不定詞です。原形をとる have と混同しないようにしましょう。"},
+{"ng":"I was stolen my wallet on the train.","ok":"I had my wallet stolen on the train.","why":"盗まれたのは財布なので、人を主語にするなら have + 物 + 過去分詞にします。My wallet was stolen. も正しい文です。"},
+{"ng":"I cut my hair at a salon last week.","ok":"I got my hair cut at a salon last week.","why":"I cut my hair は自分で切ったという意味です。人に切ってもらうときは get / have + 物 + 過去分詞を使います。"}
+],
+"drills":[
+{"t":"mc","q":"My parents never let me ___ out late when I was a kid.","c":["to stay","stay","staying","stayed"],"a":1,"why":"let + 人の後ろは to のない原形です。"},
+{"t":"mc","q":"The sad ending made everyone ___.","c":["to cry","crying","cry","cried"],"a":2,"why":"make + 人 + 原形で「(自然に) 〜させる」という意味になります。"},
+{"t":"fill","q":"I finally got my roommate ___ (clean) the bathroom.","a":["to clean"],"why":"get + 人は to 不定詞をとります。説得してやってもらったというニュアンスです。"},
+{"t":"mc","q":"I need to get my passport ___ before the trip.","c":["renew","renewing","to renew","renewed"],"a":3,"why":"パスポートは「更新される」側なので、get + 物 + 過去分詞にします。"},
+{"t":"fill","q":"I'm going to have my eyes ___ (check) next week.","a":["checked"],"why":"目は「検査される」側なので、have + 物 + 過去分詞を使います。"},
+{"t":"order","ja":"先週、自転車を盗まれました。","en":"I had my bike stolen last week.","why":"被害を表す have + 物 + 過去分詞です。I was stolen ... とは言えません。"},
+{"t":"mc","q":"When I walked past the office, I heard them ___ about the budget.","c":["arguing","to argue","argued","be argued"],"a":0,"why":"通りかかったときに進行中だった動作の一場面を聞いたので、hear + 目的語 + -ing が合います。"},
+{"t":"order","ja":"できるだけ早く知らせていただけますか。","en":"Could you let me know as soon as possible?","why":"let me know は「私に知らせる」という定番の形で、let + 人 + 原形です。"},
+{"t":"tr","ja":"上司は私にその報告書を書き直させました。","a":["My boss made me rewrite the report.","My boss made me redo the report.","My boss had me rewrite the report.","My boss made me write the report again.","My manager made me rewrite the report.","My boss had me redo the report."],"why":"意志に関係なくさせるなら make + 人 + 原形です。業務上の指示というだけなら have も使えます。"},
+{"t":"tr","ja":"私は彼がその建物に入るのを見ました。","a":["I saw him enter the building.","I saw him entering the building.","I saw him go into the building.","I saw him going into the building.","I saw him walk into the building.","I saw him walking into the building."],"why":"see + 目的語 + 原形で動作の一部始終を、-ing で途中の場面を見たことを表します。to は付けません。"}
+]
+},
+{
+"id":"b2-modal-perfect",
+"lv":"B2",
+"title":"助動詞 + have + 過去分詞",
+"goal":"過去のことについて「〜すべきだった」「〜したに違いない」「〜したかもしれない」と、後悔や推量を言い分けられるようになる",
+"intro":"助動詞の後ろには過去形を置けないので、過去のことを言うときは have + 過去分詞を使います。should have なら後悔や非難、must have なら確信のある推量というように、助動詞が話し手の気持ちを、have + 過去分詞が「過去のこと」を表します。会話では have がとても弱く発音されるので、聞き取りの練習にもなる項目です。",
+"points":[
+{"h":"should have / shouldn't have: 後悔と非難","body":"should have + 過去分詞: 「〜すべきだったのに (しなかった)」\nshouldn't have + 過去分詞: 「〜すべきではなかったのに (してしまった)」\n自分に使えば後悔、相手に使えば非難やアドバイスになります。ought to have も同じ意味ですが、会話では should have が圧倒的に多いです。\nプレゼントをもらったときの You shouldn't have! は「そんな気をつかわなくてよかったのに」というお礼の決まり文句です。","ex":[{"en":"I should have brought a jacket. It's freezing.","ja":"上着を持ってくるべきでした。凍えそうです。"},{"en":"You should have called me. I was worried about you.","ja":"電話してくれればよかったのに。心配したんですよ。"},{"en":"I shouldn't have stayed up so late last night.","ja":"昨日あんなに夜更かしするんじゃなかった。"}]},
+{"h":"must have / can't have: 確信のある推量","body":"must have + 過去分詞: 証拠や状況から見て「〜したに違いない」\ncan't have / couldn't have + 過去分詞: 「〜したはずがない」\nmust have は義務の意味にはなりません (「〜しなければならなかった」は had to です)。\nなお、アメリカ英語では「きっと〜しなかったのだろう」という否定の推量に must not have も使います。","ex":[{"en":"The lights are off. They must have gone to bed.","ja":"明かりが消えています。もう寝たに違いありません。"},{"en":"You must have been exhausted after that flight.","ja":"あのフライトの後では、さぞお疲れだったでしょう。"},{"en":"He can't have finished already. He only started ten minutes ago.","ja":"もう終わったはずがありません。10分前に始めたばかりですから。"},{"en":"She must not have gotten my message.","ja":"彼女はきっと私のメッセージを受け取らなかったのでしょう。"}]},
+{"h":"may / might / could have: 「〜したかもしれない」と「〜できたのに」","body":"may have / might have / could have + 過去分詞は、確信のない過去の推量「〜したかもしれない」を表します。否定の推量は may not have / might not have です。\ncould have にはもう一つ、「〜できたのに (実際はしなかった)」という意味があります。相手に言うと軽い非難になります。\nmight have にも「〜してくれてもよかったのに」という不満の用法があります。","ex":[{"en":"I can't find my keys. I might have left them at the office.","ja":"鍵が見つかりません。会社に置いてきたのかもしれません。"},{"en":"She may not have heard the doorbell.","ja":"彼女には玄関のチャイムが聞こえなかったのかもしれません。"},{"en":"You could have told me you were going to be late.","ja":"遅れるなら言ってくれてもよかったのに。"},{"en":"We could have won if we had practiced more.","ja":"もっと練習していたら勝てたのに。"}]},
+{"h":"needn't have と didn't need to","body":"needn't have + 過去分詞: 「〜する必要はなかったのに (実際にはした)」。主にイギリス英語や書き言葉で使われます。\ndidn't need to / didn't have to + 原形: 「〜する必要がなかった」。実際にしたかどうかは文脈次第です。\nアメリカ英語の会話では needn't have はあまり使わず、didn't need to / didn't have to で両方の意味を表すのが普通です。","ex":[{"en":"You needn't have brought wine. We already have plenty.","ja":"ワインを持ってきてくださらなくてもよかったのに。もうたくさんありますから。"},{"en":"I didn't need to wait long. The doctor saw me right away.","ja":"長く待つ必要はありませんでした。先生がすぐに診てくれたので。"},{"en":"You didn't have to do the dishes, but thank you.","ja":"お皿を洗ってくれなくてもよかったのに。でもありがとう。"}]},
+{"h":"会話での発音と書き方","body":"会話では have が弱まり、should've / could've / would've / must've / might've のように短縮されます。さらにくだけると shoulda / coulda のように聞こえます。\nこの弱い 've の音が of に似ているため、ネイティブでも should of と書き間違えることがありますが、正しくは必ず have です。\n否定は shouldn't have / couldn't have で、have の後ろは必ず過去分詞 (gone, seen, done) にします。","ex":[{"en":"I should've known better.","ja":"もっと分別を持つべきでした。"},{"en":"It must've been hard for you.","ja":"あなたにとっては大変だったでしょうね。"},{"en":"You could've been hurt!","ja":"けがをしていたかもしれないんですよ!"}]}
+],
+"mistakes":[
+{"ng":"I should of called you earlier.","ok":"I should have called you earlier.","why":"should've の音が of に似ているだけで、正しいつづりは have です。"},
+{"ng":"I must have studied harder for the test.","ok":"I should have studied harder for the test.","why":"must have は「〜したに違いない」という推量です。「〜すべきだった」という後悔は should have を使います。"},
+{"ng":"You should have went to the doctor.","ok":"You should have gone to the doctor.","why":"have の後ろは過去形ではなく過去分詞です。go の過去分詞は gone です。"},
+{"ng":"She can't be at home last night. I called three times.","ok":"She can't have been at home last night. I called three times.","why":"過去についての推量は 助動詞 + have + 過去分詞で表します。"}
+],
+"drills":[
+{"t":"mc","q":"I'm so full. I ___ that second piece of cake.","c":["shouldn't eat","shouldn't have eaten","mustn't have eaten","couldn't have eaten"],"a":1,"why":"食べてしまったことへの後悔なので shouldn't have + 過去分詞です。"},
+{"t":"mc","q":"The ground is wet. It ___ last night.","c":["must rain","should have rained","can't have rained","must have rained"],"a":3,"why":"地面がぬれているという証拠から、過去について「〜したに違いない」と推量するので must have + 過去分詞です。"},
+{"t":"fill","q":"You ___ (should / tell) me you were coming! I would have picked you up.","a":["should have told","should've told"],"why":"「言ってくれればよかったのに」と、しなかったことを残念がるので should have + 過去分詞です。"},
+{"t":"mc","q":"She ___ the email. Her computer was broken all day.","c":["must have seen","should see","can't have seen","might see"],"a":2,"why":"パソコンが壊れていたという理由から「見たはずがない」と判断するので can't have + 過去分詞です。"},
+{"t":"fill","q":"I'm not sure why he's late. He ___ (might / miss) the bus.","a":["might have missed","might've missed"],"why":"確信のない過去の推量「〜したのかもしれない」は might have + 過去分詞で表します。"},
+{"t":"order","ja":"彼はスマホを家に置き忘れたに違いありません。","en":"He must have left his phone at home.","why":"must have + 過去分詞で、過去についての確信のある推量を表します。"},
+{"t":"mc","q":"We ___ so much food. Half of the guests didn't show up.","c":["needn't have ordered","mustn't have ordered","can't have ordered","needn't order"],"a":0,"why":"実際には注文したが、その必要はなかったという意味なので needn't have + 過去分詞です。"},
+{"t":"order","ja":"もっと早く本当のことを言ってくれるべきでした。","en":"You should have told me the truth earlier.","why":"should have + 過去分詞で、相手がしなかったことへの非難を表します。"},
+{"t":"tr","ja":"傘を持ってくるべきでした。","a":["I should have brought an umbrella.","I should've brought an umbrella.","I should have brought my umbrella.","I should've brought my umbrella.","I ought to have brought an umbrella.","I should have taken an umbrella."],"why":"しなかったことへの後悔は should have + 過去分詞で表します。"},
+{"t":"tr","ja":"彼女は私のメッセージを見なかったのかもしれません。","a":["She might not have seen my message.","She may not have seen my message.","Maybe she didn't see my message.","She might not have seen my text.","Perhaps she didn't see my message.","She may not have seen my text."],"why":"否定の推量は might not have / may not have + 過去分詞です。maybe を使えば普通の過去形で言えます。"}
+]
+},
+{
+"id":"b2-future-forms",
+"lv":"B2",
+"title":"未来進行形・未来完了形と、未来を表す現在形",
+"goal":"「その頃には〜しているところだ」「〜までには終えている」を言い分け、when や until の節で正しく現在形を使えるようになる",
+"intro":"will と be going to に加えて、未来のある時点の様子を描く未来進行形と、その時点までの完了を表す未来完了形を使えると、予定や見通しを正確に伝えられます。また、when や as soon as などの節の中では、未来のことでも will を使わず現在形にするというルールがあります。日本語にはない区別なので、意識して慣れていきましょう。",
+"points":[
+{"h":"未来進行形: will be + -ing","body":"使い方は主に三つあります。\n(1) 未来のある時点で進行中のこと: 「その頃は〜している最中だろう」\n(2) すでに決まっていて、自然の成り行きでそうなる予定: 意志を感じさせない、事務的で控えめな言い方です。\n(3) 相手の予定を丁寧に尋ねる: Will you be -ing? は Will you ...? (依頼に聞こえる) と違い、相手に圧力をかけずに予定だけを聞けます。","ex":[{"en":"This time next week, I'll be lying on a beach in Hawaii.","ja":"来週の今ごろは、ハワイのビーチで寝そべっているでしょう。"},{"en":"Don't call me at nine. I'll be driving.","ja":"9時には電話しないでください。運転中ですから。"},{"en":"I'll be seeing Lisa tomorrow, so I can give her the book.","ja":"明日リサに会うことになっているので、その本を渡せますよ。"},{"en":"Will you be using the car tonight?","ja":"今夜、車をお使いになりますか。"}]},
+{"h":"未来完了形: will have + 過去分詞","body":"未来のある時点までに「完了している」ことを表します。by (〜までに) や by the time (〜する頃までに) と一緒に使うのが典型です。\n「その時点で〜年間ずっと」という継続は、for と一緒に will have + 過去分詞、または will have been + -ing で表します。\n会話でも by then (その頃までには) などと一緒に普通に使います。","ex":[{"en":"I'll have finished the report by five.","ja":"5時までには報告書を仕上げています。"},{"en":"By the time we get there, the store will have closed.","ja":"私たちが着く頃には、店は閉まってしまっているでしょう。"},{"en":"Next month, we will have been married for twenty years.","ja":"来月で結婚して20年になります。"},{"en":"By June, I'll have been studying English for three years.","ja":"6月で英語を勉強して3年になります。"}]},
+{"h":"時と条件の節では、未来のことでも現在形","body":"when / as soon as / until / before / after / once / by the time / if / unless で始まる「時・条件」の節の中では、未来のことでも will を使わず現在形にします。主節のほうで未来を表します。\n「〜し終えたら」と完了を強調したいときは現在完了形を使います (once you've finished)。\nuntil は「〜するまでずっと」、by the time は「〜する頃までには」で、主節の形が変わる点にも注意しましょう。","ex":[{"en":"I'll text you as soon as I land.","ja":"着陸したらすぐにメッセージを送ります。"},{"en":"Let's wait until the rain stops.","ja":"雨がやむまで待ちましょう。"},{"en":"Once you've signed the form, we'll process your application.","ja":"用紙に署名していただいたら、申請の手続きをいたします。"},{"en":"We won't start unless everyone is here.","ja":"全員がそろわない限り始めません。"}]},
+{"h":"will が使える when / if: 名詞節との区別","body":"現在形にするのは「〜するとき」「もし〜なら」という副詞の節だけです。同じ when / if でも、「いつ〜するか」「〜するかどうか」という意味で know / wonder / tell / ask などの目的語になる名詞節では、未来のことに will を使います。\nI'll tell him when he comes. (彼が来たら伝えます: 副詞節)\nI don't know when he will come. (いつ来るか分かりません: 名詞節)","ex":[{"en":"I don't know when the package will arrive.","ja":"荷物がいつ届くのか分かりません。"},{"en":"I wonder if it will snow tomorrow.","ja":"明日は雪が降るのでしょうか。"},{"en":"Please tell me when he will be back, and call me when he gets in.","ja":"彼がいつ戻るのか教えてください。そして彼が着いたら電話をください。"}]}
+],
+"mistakes":[
+{"ng":"I'll call you when I will arrive at the station.","ok":"I'll call you when I arrive at the station.","why":"「〜するとき」を表す when の節の中では、未来のことでも現在形を使います。"},
+{"ng":"I will finish this report until Friday.","ok":"I will have finished this report by Friday.","why":"「〜までに (期限)」は until ではなく by です。until は「〜までずっと」という継続を表します。"},
+{"ng":"By next year, I will live here for ten years.","ok":"By next year, I will have lived here for ten years.","why":"未来のある時点までの継続は、未来完了形 will have + 過去分詞で表します。"}
+],
+"drills":[
+{"t":"mc","q":"I'll text you as soon as I ___ at the hotel.","c":["will arrive","arrive","arrived","am arriving"],"a":1,"why":"as soon as の節の中では、未来のことでも現在形を使います。"},
+{"t":"mc","q":"Don't call at eight. We ___ dinner then.","c":["will be having","will have had","have","had"],"a":0,"why":"未来のある時点 (8時) で進行中のことなので、未来進行形 will be + -ing です。"},
+{"t":"fill","q":"Please wait here until the manager ___ (come) back.","a":["comes"],"why":"until の節の中は未来のことでも現在形です。主語が三人称単数なので comes になります。"},
+{"t":"mc","q":"By the time you get here, the movie ___.","c":["will start","starts","is starting","will have started"],"a":3,"why":"あなたが着く時点より前に始まってしまっている、という完了を表すので未来完了形です。"},
+{"t":"order","ja":"明日の今ごろは、ビーチで寝そべっているでしょう。","en":"This time tomorrow, I'll be lying on the beach.","why":"未来のある時点で進行中のことは will be + -ing で表します。"},
+{"t":"fill","q":"By next March, I ___ (work) here for ten years.","a":["will have worked","will have been working","'ll have worked","'ll have been working"],"why":"未来の時点までの継続なので、未来完了形または未来完了進行形を使います。"},
+{"t":"mc","q":"I wonder if it ___ tomorrow.","c":["rained","has rained","will rain","rain"],"a":2,"why":"この if は「〜かどうか」という名詞節なので、未来のことには will を使います。"},
+{"t":"order","ja":"私たちは金曜日までにそのプロジェクトを終えているでしょう。","en":"We will have finished the project by Friday.","why":"by Friday (金曜日までに) の完了を表す未来完了形です。"},
+{"t":"tr","ja":"宿題が終わったら、ゲームをしていいですよ。","a":["You can play video games when you finish your homework.","You can play games when you finish your homework.","You can play video games once you've finished your homework.","You can play video games after you finish your homework.","When you finish your homework, you can play video games.","You can play video games when you've finished your homework."],"why":"when / once / after の節の中は未来のことでも現在形か現在完了形にします。will は使いません。"},
+{"t":"tr","ja":"来年の今ごろには、私は大学を卒業しているでしょう。","a":["By this time next year, I will have graduated from college.","By this time next year, I'll have graduated from college.","By this time next year, I will have graduated from university.","This time next year, I will have graduated from college.","By this time next year, I'll have graduated from university.","I will have graduated from college by this time next year."],"why":"未来のある時点までに完了していることは will have + 過去分詞で表します。"}
+]
+},
+{
+"id":"b2-emphasis",
+"lv":"B2",
+"title":"強調構文 (It is ... that / What ... is) と do による強調",
+"goal":"文の中で一番伝えたい部分に焦点を当て、訂正・対比・反論を自然に表現できるようになる",
+"intro":"日本語では「〜こそ」「〜のは…だ」のように助詞や語順で強調しますが、英語にも文の形を変えて焦点を作る方法があります。話し言葉では声の強さで強調できますが、書き言葉ではそれができないので、こうした構文がとくに役立ちます。相手の誤解を正したり、自分の主張をはっきりさせたりする場面で使えるようになりましょう。",
+"points":[
+{"h":"It is ... that ...: 「〜なのは…だ」","body":"強調したい部分を It is / was と that の間に置きます。主語・目的語・時・場所・理由など、動詞以外のさまざまな要素を強調できます。「ほかでもない〜だ」という対比や訂正の気持ちがこもります。\n強調するのが人なら that の代わりに who も使えます。場所や時を強調するときも where / when ではなく that を使うのが基本です。\nIt wasn't until ... that ... (〜になって初めて…した) は決まった形としてよく使われます。","ex":[{"en":"It was Sarah who came up with the idea, not me.","ja":"そのアイデアを思いついたのはサラで、私ではありません。"},{"en":"It's the price that worries me, not the quality.","ja":"私が心配しているのは値段であって、品質ではありません。"},{"en":"It was in college that I first became interested in politics.","ja":"私が初めて政治に興味を持ったのは大学時代でした。"},{"en":"It wasn't until I had kids that I understood my parents.","ja":"子どもを持って初めて、両親の気持ちが分かりました。"}]},
+{"h":"What ... is ...: 「私が〜なのは…だ」","body":"What で始まる節を主語にして、いちばん言いたいことを文末に置きます。聞き手に「何だろう」と思わせてから答えを出す形で、会話で非常によく使われます。\nWhat I need is + 名詞\nWhat I did was + 原形 (to は付けないのが普通)\nWhat bothers me is that + 文\n似た形に All I want is ... (私が欲しいのは〜だけだ) や The thing is, ... (実は、問題は) があります。","ex":[{"en":"What I need right now is a good night's sleep.","ja":"今の私に必要なのは、ぐっすり眠ることです。"},{"en":"What she did was call the manager directly.","ja":"彼女がしたのは、責任者に直接電話することでした。"},{"en":"What surprised me was how calm everyone was.","ja":"私が驚いたのは、みんながとても落ち着いていたことです。"},{"en":"All I'm asking for is a little patience.","ja":"私がお願いしているのは、少しの辛抱だけです。"}]},
+{"h":"do / does / did + 原形: 「本当に〜する」","body":"肯定文の一般動詞の前に do / does / did を置くと、「本当に」「確かに」という強調になります。後ろの動詞は必ず原形です。話すときは do を強く読みます。\nよく使う場面:\n相手の否定や疑いに反論する: I did lock the door.\n認めたうえで but を続ける: I do like him, but ...\n気持ちを込める: I do hope you feel better soon.\nbe 動詞や助動詞のある文には使えません (その場合は be 動詞や助動詞自体を強く読みます)。","ex":[{"en":"I did send you the email. Check your spam folder.","ja":"メールは本当に送りましたよ。迷惑メールフォルダを確認してください。"},{"en":"She does look a lot like her mother.","ja":"彼女は本当にお母さんによく似ていますね。"},{"en":"I do understand your concern, but we have no other choice.","ja":"ご心配はよく分かりますが、ほかに方法がないのです。"}]},
+{"h":"会話と書き言葉での使い分け","body":"会話では、強調したい語を強く長く発音するだけで済むことも多いです (I didn't say THAT.)。そのうえで What ... is ... や do の強調は会話でも頻繁に使われます。\n書き言葉では声が使えないため、It is ... that ... で焦点をはっきり示すことが多くなります。論文やスピーチで「重要なのは〜だ」と述べるときの定番です。\n使いすぎるとくどくなるので、本当に対比や訂正をしたい箇所だけに使いましょう。","ex":[{"en":"It is this lack of trust that has damaged the relationship.","ja":"関係を損なってきたのは、まさにこの信頼の欠如です。"},{"en":"What matters most is how you treat other people.","ja":"いちばん大切なのは、ほかの人にどう接するかです。"},{"en":"The thing is, I've already made other plans.","ja":"実は、もうほかの予定を入れてしまったんです。"}]}
+],
+"mistakes":[
+{"ng":"I did went to the bank this morning.","ok":"I did go to the bank this morning.","why":"強調の do / does / did の後ろは必ず動詞の原形にします。"},
+{"ng":"It was in Paris where we first met.","ok":"It was in Paris that we first met.","why":"強調構文では、場所を強調するときも where ではなく that を使います。"},
+{"ng":"I do am sorry about the delay.","ok":"I really am sorry about the delay.","why":"do による強調は一般動詞だけです。be 動詞の文では be 動詞を強く読むか、really などの副詞を使います。"}
+],
+"drills":[
+{"t":"mc","q":"It was my sister ___ told me the news.","c":["which","who","what","whom"],"a":1,"why":"強調構文で人を強調するときは that か who を使います。ここでは told の主語なので who です。"},
+{"t":"mc","q":"I ___ lock the door. I remember turning the key.","c":["did","do","was","had"],"a":0,"why":"過去の行為を「確かにした」と強調するので did + 原形です。"},
+{"t":"fill","q":"She ___ (do) look tired today. Is she OK?","a":["does"],"why":"主語が三人称単数で現在のことなので does + 原形 look で強調します。"},
+{"t":"mc","q":"___ I need right now is a cup of strong coffee.","c":["That","Which","What","It"],"a":2,"why":"What I need で「私に必要なもの」という主語になります。What ... is ... の強調の形です。"},
+{"t":"order","ja":"私が欲しいのは、勉強できる静かな場所です。","en":"What I want is a quiet place to study.","why":"What I want を主語にして、言いたいことを is の後ろに置く形です。"},
+{"t":"fill","q":"It wasn't until I got home ___ I realized my wallet was missing.","a":["that"],"why":"It wasn't until ... that ... で「〜して初めて…した」という強調構文になります。"},
+{"t":"mc","q":"It was ___ that we first met, not in Tokyo.","c":["Osaka","Osaka where","where Osaka","in Osaka"],"a":3,"why":"元の文は We first met in Osaka. なので、前置詞も含めた in Osaka を強調の位置に置きます。"},
+{"t":"order","ja":"そのアイデアを思いついたのはエマです。","en":"It was Emma who came up with the idea.","why":"It was + 強調したい人 + who + 残りの文、という強調構文です。"},
+{"t":"tr","ja":"私は本当に彼に電話しましたよ。(did を使って強調)","a":["I did call him.","I did phone him.","I did give him a call.","I really did call him.","I did call him, really."],"why":"「確かにした」と強調するときは did + 原形を使います。called にしないよう注意しましょう。"},
+{"t":"tr","ja":"窓を割ったのはケンです。","a":["It was Ken who broke the window.","It was Ken that broke the window.","Ken was the one who broke the window.","The one who broke the window was Ken.","It's Ken who broke the window.","Ken is the one who broke the window."],"why":"It was ... who / that ... の強調構文で「ほかの誰でもなくケンだ」と示します。the one who を使う言い方もあります。"}
+]
+}
+]

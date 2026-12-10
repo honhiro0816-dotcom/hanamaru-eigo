@@ -1,0 +1,125 @@
+125|produce|v|/prəˈduːs/|生産する、作り出す|This factory produces about five hundred cars every day.|この工場は毎日約 500 台の車を生産している。|make より改まった語で、工場や農場で大量に作るときによく使います。
+126|product|n|/ˈprɑːdʌkt/|製品、商品|The company is going to introduce three new products early next year.|その会社は来年の初めに新製品を 3 つ発売する予定だ。|
+127|professional|adj|/prəˈfeʃənl/|プロの、職業上の|If the pain continues, you should get professional advice.|痛みが続くなら、専門家の助言を受けたほうがいい。|名詞で「プロ、専門家」の意味にもなります。反対語は amateur です。
+128|profit|n|/ˈprɑːfɪt/|利益、もうけ|The store made a small profit in its first year.|その店は最初の年にわずかな利益を出した。|make a profit (利益を出す) の形で使います。反対語は loss (損失)。
+129|progress|n|/ˈprɑːɡres/|進歩、進み具合|You've made a lot of progress in English since last year.|去年から英語がずいぶん上達しましたね。|数えられない名詞なので a progress とは言いません。make progress (進歩する) の形で覚えましょう。
+130|promise|v|/ˈprɑːmɪs/|約束する|I promise to call you as soon as I get home.|家に着いたらすぐ電話すると約束するよ。|「友だちと会う約束がある」は promise ではなく I have plans with a friend. と言います。
+131|promote|v|/prəˈmoʊt/|昇進させる、促進する、宣伝する|She was promoted to manager after only two years at the company.|彼女は入社してわずか 2 年でマネージャーに昇進した。|「昇進する」は受け身で be promoted / get promoted と言います。
+132|proper|adj|/ˈprɑːpər/|適切な、きちんとした|You can't climb that mountain without the proper equipment.|適切な装備なしにあの山には登れない。|
+133|protect|v|/prəˈtekt/|守る、保護する|Wear a hat to protect your skin from the strong sun.|強い日差しから肌を守るために帽子をかぶりなさい。|protect A from B (B から A を守る) の形で使います。
+134|prove|v|/pruːv/|証明する|He wanted to prove to his parents that he could live alone.|彼は一人暮らしができることを両親に証明したかった。|名詞は proof (証拠)。発音は「プルーヴ」で、o を「オ」とは読みません。
+135|provide|v|/prəˈvaɪd/|提供する、与える|The hotel provides guests with free bikes during their stay.|そのホテルは滞在中、宿泊客に無料で自転車を貸してくれる。|provide 人 with 物、または provide 物 for 人 の形。前置詞の使い分けに注意しましょう。
+136|public|adj|/ˈpʌblɪk/|公共の、公の|Public transportation in this city is cheap and easy to use.|この街の公共交通機関は安くて使いやすい。|in public (人前で) もよく使います。public school はアメリカでは「公立学校」です。
+137|publish|v|/ˈpʌblɪʃ/|出版する、発表する|Her first novel was published when she was only twenty-two.|彼女の最初の小説は、彼女がまだ 22 歳のときに出版された。|
+138|punish|v|/ˈpʌnɪʃ/|罰する|The teacher punished the boys for cheating on the test.|先生はテストで不正をした男の子たちを罰した。|punish 人 for ～ (～のことで人を罰する)。名詞は punishment です。
+139|purpose|n|/ˈpɜːrpəs/|目的|The purpose of this meeting is to decide on a plan for next year.|この会議の目的は、来年の計画を決めることです。|on purpose は「わざと」という意味の熟語です。I didn't do it on purpose. (わざとじゃないよ)
+140|quality|n|/ˈkwɑːləti/|質、品質|These shoes cost more, but the quality is much better.|この靴は値段は高いけれど、品質はずっと良い。|high quality / low quality と言います。quantity (量) と対にして覚えましょう。
+141|quantity|n|/ˈkwɑːntəti/|量、数量|We buy rice in large quantities because it's cheaper that way.|そのほうが安いので、うちは米をまとめて大量に買っている。|in large / small quantities (大量に・少量で) の形でよく使います。
+142|quit|v|/kwɪt/|やめる|My dad quit smoking ten years ago and feels much healthier now.|父は 10 年前にたばこをやめて、今はずっと健康だと感じている。|quit doing の形で使います。過去形も quit。仕事を辞めるときにも quit my job と言えます。
+143|range|n|/reɪndʒ/|範囲、幅、品ぞろえ|The store sells a wide range of products for the home.|その店は家庭用品を幅広く取りそろえている。|a wide range of ～ (幅広い～) は意見を言うときにも便利な表現です。
+144|rate|n|/reɪt/|割合、率、料金|The crime rate in this area has gone down in recent years.|この地域の犯罪率は近年下がっている。|birth rate (出生率)、exchange rate (為替レート) のように名詞 + rate の形でよく使います。
+145|rather|adv|/ˈræðər/|むしろ、かなり|I'd rather stay home tonight than go out in this rain.|この雨の中出かけるより、今夜は家にいたい。|would rather + 動詞の原形 (むしろ～したい)。rather than ～ は「～ではなくて」という意味です。
+146|reach|v|/riːtʃ/|着く、届く、達する|We finally reached the top of the mountain just before sunset.|私たちは日没の直前に、ようやく山頂にたどり着いた。|reach to / reach at とは言いません。arrive at や get to と違い、前置詞なしで場所を続けます。
+147|react|v|/riˈækt/|反応する|How did your parents react when you told them the news?|その知らせを伝えたとき、ご両親はどんな反応をしましたか。|react to ～ (～に反応する)。名詞は reaction です。
+148|realize|v|/ˈriːəlaɪz/|気づく、理解する|I didn't realize how late it was until I looked at my phone.|スマホを見るまで、そんなに遅い時間だとは気づかなかった。|考えて「そうだったのか」と分かるのが realize、目や耳で気づくのが notice です。
+149|recent|adj|/ˈriːsnt/|最近の|In recent years, more people have started working from home.|近年、在宅勤務を始める人が増えている。|in recent years (近年) は現在完了形と一緒に使うことが多い表現です。
+150|recognize|v|/ˈrekəɡnaɪz/|見分けがつく、認める|I didn't recognize you at first with your new glasses.|新しいめがねをかけていたので、最初はあなただと分からなかった。|前に見たり聞いたりしたものを「あれだ」と分かること。初めて気づくときは notice を使います。
+151|recommend|v|/ˌrekəˈmend/|勧める、推薦する|Can you recommend a good place to eat near the station?|駅の近くでおいしいお店を教えてもらえますか。|recommend 人 to do よりも、recommend doing や recommend (that) 人 + 動詞の原形 が自然です。
+152|recover|v|/rɪˈkʌvər/|回復する、取り戻す|It took her about six weeks to recover from the operation.|彼女が手術から回復するのに 6 週間ほどかかった。|recover from ～ (～から回復する)。会話では get over ～ もよく使います。
+153|reduce|v|/rɪˈduːs/|減らす、下げる|We're trying to reduce the amount of plastic we use at home.|私たちは家で使うプラスチックの量を減らそうとしている。|reduce は「～を減らす」と目的語をとるのが基本。「～が減る」は decrease や go down を使います。
+154|refer|v|/rɪˈfɜːr/|言及する、指す、参照する|When I said "the boss," I was referring to my wife.|私が「ボス」と言ったのは、妻のことを指していたんです。|必ず refer to ～ の形で使います。過去形・ing 形は r を重ねて referred / referring とします。
+155|refuse|v|/rɪˈfjuːz/|断る、拒否する|My son refuses to eat vegetables, no matter how I cook them.|どう料理しても、息子は野菜を食べようとしない。|refuse to do (～するのを拒む)。きっぱり断る感じなので、誘いを丁寧に断るときは turn down を使います。
+156|region|n|/ˈriːdʒən/|地域、地方|This region is famous for its wine and beautiful beaches.|この地方はワインと美しいビーチで有名です。|area より広く、国の中の「～地方」というまとまりを指します。
+157|regret|v|/rɪˈɡret/|後悔する|I really regret not studying harder when I was in college.|大学時代にもっと一生懸命勉強しなかったことを本当に後悔している。|過去にしたことを後悔するときは regret doing の形にします。regret to do は「残念ながら～する」という改まった言い方です。
+158|regular|adj|/ˈreɡjələr/|定期的な、規則正しい、いつもの|Regular exercise is one of the best ways to reduce stress.|定期的な運動は、ストレスを減らす最良の方法の一つです。|アメリカ英語では飲み物などの「普通サイズ」も regular と言います。
+159|relationship|n|/rɪˈleɪʃnʃɪp/|関係、間柄|I have a good relationship with my boss, so I can be honest.|上司とは良い関係なので、正直に話すことができる。|have a good relationship with ～ の形。be in a relationship は「恋人がいる」という意味です。
+160|release|v|/rɪˈliːs/|発売する、公開する、解放する|The band is going to release a new album this spring.|そのバンドは今年の春に新しいアルバムを出す予定だ。|
+161|reliable|adj|/rɪˈlaɪəbl/|信頼できる、頼りになる|My old car isn't very reliable, so I usually take the train.|私の古い車はあまり当てにならないので、たいてい電車を使う。|人にも物にも使えます。動詞 rely (頼る) から来た語で、「いつも期待どおりに動く」という意味です。
+162|relief|n|/rɪˈliːf/|安心、ほっとすること|It was such a relief to hear that everyone was safe.|みんな無事だと聞いて、本当にほっとした。|What a relief! (ああ、よかった!) は会話の定番。「ほっとした」と言うときは I'm relieved. です。
+163|rely|v|/rɪˈlaɪ/|頼る、当てにする|You can always rely on her to finish her work on time.|彼女なら、いつも期限どおりに仕事を終わらせてくれると信頼できる。|必ず rely on ～ の形で使います。depend on とほぼ同じですが、「信頼して任せる」感じが強い語です。
+164|remain|v|/rɪˈmeɪn/|～のままである、残る|Please remain in your seats until the plane has completely stopped.|飛行機が完全に止まるまで、座席にお座りのままでお待ちください。|stay の改まった言い方で、アナウンスや文章でよく使います。
+165|remind|v|/rɪˈmaɪnd/|思い出させる|Can you remind me to call the dentist tomorrow morning?|明日の朝、歯医者に電話するのを忘れないように言ってくれる?|remind 人 to do (忘れないよう人に言う)、remind 人 of ～ (人に～を思い出させる) の 2 つの形があります。
+166|remove|v|/rɪˈmuːv/|取り除く、外す|Please remove your shoes before you enter the house.|家に入る前に靴を脱いでください。|take off や take out の改まった言い方で、掲示や説明書でよく見かけます。
+167|rent|v|/rent/|(お金を払って) 借りる、貸す|We rented a car at the airport and drove along the coast.|私たちは空港で車を借りて、海岸沿いをドライブした。|お金を払って借りるのが rent、無料で借りるのが borrow です。名詞では「家賃」の意味です。
+168|replace|v|/rɪˈpleɪs/|取り替える、取って代わる|We need to replace the battery in the kitchen clock.|台所の時計の電池を取り替えないといけない。|replace A with B (A を B に取り替える) の形で使います。
+169|reply|v|/rɪˈplaɪ/|返事をする、返信する|I'm sorry I didn't reply to your message sooner.|メッセージにもっと早く返信しなくてごめんなさい。|reply to ～ と to が必要です。answer は answer the email のように前置詞なしで使います。
+170|represent|v|/ˌreprɪˈzent/|代表する、表す|She was chosen to represent her school at the national contest.|彼女は全国大会で学校を代表する選手に選ばれた。|
+171|request|n|/rɪˈkwest/|依頼、要望|The hotel was happy to help with our request for a quiet room.|そのホテルは、静かな部屋をという私たちの要望に快く応じてくれた。|make a request (依頼する)、a request for ～ (～の依頼)。動詞としては request + 物 で for は不要です。
+172|require|v|/rɪˈkwaɪər/|必要とする、要求する|This job requires at least two years of experience in sales.|この仕事には少なくとも 2 年の営業経験が必要です。|need の改まった言い方です。be required to do (～する義務がある) の形もよく使います。
+173|research|n|/ˈriːsɜːrtʃ/|研究、調査|I did some research online before I bought my new laptop.|新しいノートパソコンを買う前に、ネットで少し調べた。|数えられない名詞です。do research (調べる、研究する) と言い、make research とは言いません。
+174|reserve|v|/rɪˈzɜːrv/|予約する、取っておく|I'd like to reserve a table for four at seven tonight.|今夜 7 時に 4 人でテーブルを予約したいのですが。|席・部屋・テーブルの予約に使います。医者や美容院の予約は make an appointment と言います。
+175|resource|n|/ˈriːsɔːrs/|資源、役立つもの|The country is rich in natural resources like oil and gas.|その国は石油やガスなどの天然資源が豊富だ。|natural resources (天然資源) のように、ふつう複数形で使います。
+176|respect|v|/rɪˈspekt/|尊敬する、尊重する|I don't agree with your decision, but I respect it.|あなたの決断には賛成できないけれど、尊重します。|人を「尊敬する」だけでなく、意見や決まりを「尊重する」という意味でもよく使います。
+177|respond|v|/rɪˈspɑːnd/|返答する、反応する|The company responded to my complaint within twenty-four hours.|その会社は 24 時間以内に私の苦情に返答した。|respond to ～ の形で使います。reply より改まった語で、行動で応じる場合にも使えます。
+178|responsibility|n|/rɪˌspɑːnsəˈbɪləti/|責任、責務|It's your responsibility to lock the door when you leave.|出るときにドアのかぎをかけるのはあなたの責任です。|take responsibility for ～ (～の責任を取る) の形も覚えましょう。
+179|responsible|adj|/rɪˈspɑːnsəbl/|責任がある、信頼できる|Who is responsible for cleaning the kitchen this week?|今週、台所の掃除を担当しているのは誰ですか。|be responsible for ～ (～を担当している、～に責任がある) の形で使います。
+180|result|n|/rɪˈzʌlt/|結果|I was really happy with the results of my final exams.|期末試験の結果にはとても満足した。|as a result (その結果) は、原因と結果を説明するときのつなぎ言葉として便利です。
+181|retire|v|/rɪˈtaɪər/|退職する、引退する|My father retired last year after forty years as a teacher.|父は 40 年間教師を務めたあと、去年退職した。|定年やある年齢で仕事をやめること。途中で会社を辞めるときは quit や leave を使います。
+182|review|n|/rɪˈvjuː/|批評、レビュー、見直し|I always read the reviews before I book a hotel online.|ネットでホテルを予約する前に、必ず口コミを読む。|アメリカ英語では動詞で「(試験前に) 復習する」の意味でも使います。
+183|reward|n|/rɪˈwɔːrd/|ほうび、報酬|As a reward for passing the test, she got a new bike.|テストに合格したごほうびに、彼女は新しい自転車をもらった。|良い行いや努力に対するほうびが reward、競争で勝ち取る賞が prize / award です。
+184|risk|n|/rɪsk/|危険、リスク|Smoking increases the risk of heart disease and cancer.|喫煙は心臓病やがんのリスクを高める。|take a risk (危険を冒す)、at risk (危険にさらされて) の形でよく使います。
+185|role|n|/roʊl/|役割、役|Parents play an important role in their children's education.|親は子どもの教育において重要な役割を果たす。|play a role in ～ (～で役割を果たす) は意見を述べるときの重要表現です。
+186|rough|adj|/rʌf/|ざらざらした、大まかな、つらい|I only have a rough idea of how much the trip will cost.|旅行にいくらかかるかは、大まかにしか分かっていない。|a rough day (大変な一日) のように「つらい」という意味でも会話でよく使います。gh は /f/ と読みます。
+187|routine|n|/ruːˈtiːn/|日課、決まった手順|A cup of coffee and a short walk are part of my morning routine.|コーヒー 1 杯と短い散歩が、私の朝の日課になっている。|daily routine (毎日の日課) が定番。後ろの -tine を強く読みます。
+188|rude|adj|/ruːd/|失礼な、無礼な|It's rude to look at your phone while someone is talking to you.|人が話しかけているときにスマホを見るのは失礼です。|反対語は polite。be rude to 人 (人に失礼な態度をとる) の形で使います。
+189|ruin|v|/ˈruːɪn/|台なしにする、だめにする|The rain completely ruined our plans for a picnic in the park.|雨のせいで、公園でピクニックをする計画がすっかり台なしになった。|
+190|safety|n|/ˈseɪfti/|安全|For your own safety, please wear a helmet at all times.|ご自身の安全のため、常にヘルメットを着用してください。|safety は事故などから「安全であること」、security は犯罪などから「守ること・警備」を指します。
+191|salary|n|/ˈsæləri/|給料|The salary isn't great, but I really enjoy the work.|給料はそれほど良くないけれど、仕事はとても楽しい。|月給・年俸のような決まった給料を指します。高い・安いは high / low で表します。
+192|satisfied|adj|/ˈsætɪsfaɪd/|満足した|Are you satisfied with the service you received today?|本日のサービスにはご満足いただけましたか。|be satisfied with ～ の形。人が満足しているときは satisfied、物事が満足のいくものであるときは satisfying です。
+193|scared|adj|/skerd/|怖がっている、おびえた|I've been scared of dogs ever since one bit me as a child.|子どものころにかまれて以来、ずっと犬が怖い。|be scared of ～ の形。afraid より口語的です。怖い物事のほうは scary と言います。
+194|schedule|n|/ˈskedʒuːl/|予定、スケジュール、時刻表|I have a really busy schedule this week, so how about next Monday?|今週は予定がぎっしりなので、来週の月曜日はどうですか。|on schedule (予定どおり)、behind schedule (予定より遅れて) も便利です。
+195|search|v|/sɜːrtʃ/|探す、検索する|I searched everywhere for my passport but couldn't find it.|パスポートをあちこち探したが、見つからなかった。|search for 物 は「物を探す」、search 場所 は「場所を調べる」。search my bag は「かばんの中を探す」です。
+196|secret|n|/ˈsiːkrət/|秘密|Can you keep a secret? I'm planning to quit my job.|秘密を守れる? 実は仕事を辞めようと思っているんだ。|keep a secret (秘密を守る)、tell 人 a secret (人に秘密を打ち明ける)。
+197|security|n|/sɪˈkjʊrəti/|警備、安全、保安|It took us almost an hour to get through security at the airport.|空港の保安検査を通過するのに 1 時間近くかかった。|空港の「保安検査」は単に security と言います。go through security で覚えましょう。
+198|seem|v|/siːm/|～のように思われる、～らしい|She seems really nice, but I don't know her very well yet.|彼女はとても感じが良さそうだけど、まだよく知らないんだ。|seem + 形容詞、seem to do、It seems that ～ の形。look は見た目、seem は全体の印象から判断するときに使います。
+199|separate|adj|/ˈseprət/|別々の、離れた|My sister and I had separate rooms when we were growing up.|姉と私は、子どものころ別々の部屋を持っていた。|形容詞は /ˈseprət/、動詞 (分ける) は /ˈsepəreɪt/ と発音が変わります。
+200|series|n|/ˈsɪriːz/|連続、シリーズ|I stayed up late watching a new series about a small-town doctor.|小さな町の医者を描いた新しいシリーズを見て夜ふかしした。|単数形も複数形も series で同じ形です。a series of ～ は「一連の～」という意味です。
+201|serious|adj|/ˈsɪriəs/|深刻な、まじめな、本気の|Luckily, nobody had any serious injuries in the accident.|幸い、その事故で大けがをした人はいなかった。|Are you serious? (本気で言ってるの?) は驚いたときの定番のひと言です。
+202|share|v|/ʃer/|共有する、分け合う|I shared an apartment with two friends when I was in college.|大学時代は友人 2 人とアパートをシェアしていた。|share A with 人 (A を人と分け合う)。意見や経験を「話して聞かせる」という意味でも使います。
+203|similar|adj|/ˈsɪmələr/|似ている、同じような|Your jacket is very similar to the one I bought last year.|あなたのジャケットは、私が去年買ったものによく似ている。|be similar to ～ の形。same (同じ) と違って「似ているが同じではない」という意味です。
+204|situation|n|/ˌsɪtʃuˈeɪʃn/|状況、立場|I'm not sure what I would do in that situation.|そういう状況で自分ならどうするか、よく分からない。|前置詞は in を使います (in this situation)。a difficult situation (難しい状況) が定番です。
+205|skill|n|/skɪl/|技能、スキル|Good communication skills are important in almost every job.|コミュニケーション能力は、ほとんどどんな仕事でも重要だ。|練習して身につける能力を指します。生まれつきの才能は talent と言います。
+206|society|n|/səˈsaɪəti/|社会|Technology has changed the way people live in modern society.|技術は現代社会における人々の暮らし方を変えた。|社会全般を指すときは the を付けず、in society / in modern society と言います。
+207|solution|n|/səˈluːʃn/|解決策、解答|There's no easy solution to the city's traffic problem.|その市の交通問題に簡単な解決策はない。|a solution to ～ と to を使います (of や for ではありません)。
+208|solve|v|/sɑːlv/|解決する、解く|We talked for an hour, but we couldn't solve the problem.|1 時間話し合ったが、問題を解決することはできなかった。|solve a problem と言います。質問 (question) には solve ではなく answer を使います。
+209|source|n|/sɔːrs/|源、出どころ、情報源|Fruit and vegetables are a good source of vitamins.|果物と野菜はビタミンの良い供給源です。|a source of energy / income / information のように a source of ～ の形で使います。
+210|specific|adj|/spəˈsɪfɪk/|具体的な、特定の|Could you be more specific about what you want me to change?|私にどこを変えてほしいのか、もう少し具体的に言ってもらえますか。|Can you be more specific? (もっと具体的に言ってくれる?) は会議や相談で役立つひと言です。
+211|speech|n|/spiːtʃ/|スピーチ、演説|My best friend gave a funny speech at our wedding.|親友が私たちの結婚式で面白いスピーチをしてくれた。|「スピーチをする」は give / make a speech と言い、do a speech とはあまり言いません。
+212|spread|v|/spred/|広がる、広げる、塗る|The news spread quickly through the whole town.|その知らせはあっという間に町中に広まった。|過去形・過去分詞も spread で形が変わりません。
+213|standard|n|/ˈstændərd/|基準、水準|The food at that restaurant is always of a high standard.|あのレストランの料理はいつも水準が高い。|standard of living (生活水準) は社会について話すときによく使う表現です。
+214|stress|n|/stres/|ストレス、強調|I've been under a lot of stress since I started my new job.|新しい仕事を始めてから、ずっと強いストレスを感じている。|be under stress (ストレスを受けている)。人が「ストレスを感じている」は stressed (out)、物事が「ストレスになる」は stressful です。
+215|struggle|v|/ˈstrʌɡl/|苦労する、もがく|I struggled with math in high school, but I never gave up.|高校では数学に苦労したが、決してあきらめなかった。|struggle with ～ (～に苦労する)、struggle to do (～しようと苦労する) の形で使います。
+216|succeed|v|/səkˈsiːd/|成功する|After three tries, she finally succeeded in passing her driving test.|3 回挑戦して、彼女はついに運転免許試験に合格した。|succeed in doing の形にします (succeed to do とは言いません)。名詞は success、形容詞は successful です。
+217|success|n|/səkˈses/|成功|The school festival was a big success thanks to everyone's hard work.|みんなのがんばりのおかげで、文化祭は大成功だった。|「成功したもの・人」の意味では数えられる名詞で、a big success と a を付けます。
+218|suffer|v|/ˈsʌfər/|苦しむ、(病気を) 患う|My mother has suffered from back pain for many years.|母は長年、腰痛に苦しんでいる。|病気や痛みには suffer from ～ の形を使います。
+219|suggest|v|/səɡˈdʒest/|提案する|My doctor suggested that I get more sleep and drink less coffee.|医者は、睡眠を増やしてコーヒーを減らすよう私に勧めた。|suggest 人 to do は誤り。suggest doing、または suggest (that) 人 + 動詞の原形 の形にします。
+220|suitable|adj|/ˈsuːtəbl/|適した、ふさわしい|This movie is not suitable for children under twelve.|この映画は 12 歳未満の子どもには適していません。|be suitable for ～ (～に適している) の形で使います。
+221|support|v|/səˈpɔːrt/|支える、支持する、応援する|My family has always supported me in everything I've tried to do.|家族は、私がやろうとしたことすべてをいつも支えてくれた。|人を精神的・金銭的に支えるほか、意見や計画に「賛成する」という意味でも使います。
+222|suppose|v|/səˈpoʊz/|～だと思う、仮定する|I suppose you're right, but I still don't like the idea.|あなたの言うとおりだとは思うけど、やっぱりその考えは好きになれない。|I suppose は I think より自信がないときに使います。be supposed to do は「～することになっている」という意味です。
+223|surface|n|/ˈsɜːrfɪs/|表面|Clean the surface of the table before you put the food down.|食べ物を置く前に、テーブルの表面をきれいにしてください。|発音は「サーフェイス」ではなく「サーフィス」に近い音です。
+224|survive|v|/sərˈvaɪv/|生き残る、切り抜ける|Only a few of the old buildings survived the fire.|古い建物のうち、その火事で焼け残ったのはほんのわずかだった。|survive the accident のように、前置詞なしで目的語を続けられます。
+225|system|n|/ˈsɪstəm/|制度、仕組み、システム|The school introduced a new system for checking homework online.|その学校は、宿題をオンラインで確認する新しい仕組みを導入した。|
+226|talent|n|/ˈtælənt/|才能|She has a real talent for making people feel comfortable.|彼女には人をくつろがせる本物の才能がある。|have a talent for ～ の形。日本語の「タレント (芸能人)」の意味はなく、それは celebrity や TV personality と言います。
+227|task|n|/tæsk/|仕事、課題、作業|My first task every morning is to check and answer my email.|毎朝最初にする仕事は、メールを確認して返信することです。|job や work と違い、やるべき「一つ一つの作業」を指す数えられる名詞です。
+228|technology|n|/tekˈnɑːlədʒi/|科学技術、テクノロジー|New technology has made it much easier to work from home.|新しい技術のおかげで、在宅勤務がずっとしやすくなった。|
+229|temporary|adj|/ˈtempəreri/|一時的な、臨時の|I found a temporary job at a cafe for the summer.|夏の間だけ、カフェで臨時の仕事を見つけた。|反対語は permanent (永久の、常勤の)。a temporary job は期間の決まった仕事です。
+230|tend|v|/tend/|～しがちである、～する傾向がある|I tend to eat too much when I'm feeling stressed.|私はストレスを感じると食べすぎてしまいがちだ。|tend to do の形で使います。always と言い切らずに、やわらかく傾向を述べるのに便利です。
+231|therefore|adv|/ˈðerfɔːr/|したがって、それゆえに|He was the only person at home. Therefore, he must have seen something.|家にいたのは彼だけだった。したがって、彼は何か見たはずだ。|so の改まった言い方で、主に書き言葉で使います。会話では so のほうが自然です。
+232|though|conj|/ðoʊ/|～だけれども|Though it was raining, we decided to go for a walk anyway.|雨が降っていたけれど、それでも私たちは散歩に出かけることにした。|although より口語的です。会話では文末に置いて「でもね」という意味でも使います (It was fun, though.)。
+233|throughout|prep|/θruːˈaʊt/|～の間ずっと、～の至るところに|The museum is open throughout the year, even on holidays.|その博物館は祝日も含めて一年中開いている。|時間にも場所にも使えます。throughout the country は「国中で」という意味です。
+234|tradition|n|/trəˈdɪʃn/|伝統、しきたり|It's a tradition in my family to eat dinner together on Sundays.|日曜日に家族そろって夕食をとるのが、うちの家の習わしだ。|国の伝統だけでなく、家族や学校の「恒例行事」にも気軽に使えます。
+235|translate|v|/ˈtrænsleɪt/|翻訳する、訳す|Can you translate this sentence into Japanese for me?|この文を日本語に訳してもらえますか。|translate A into B (A を B に訳す) の形。to ではなく into を使います。
+236|treat|v|/triːt/|扱う、治療する、おごる|She treats everyone on her team with kindness and respect.|彼女はチームの全員に優しさと敬意を持って接している。|名詞では「ごちそう、おごり」の意味。It's my treat. (私のおごりです) は覚えておくと便利です。
+237|trust|v|/trʌst/|信頼する、信用する|I trust her completely because she has never lied to me.|彼女は一度も私にうそをついたことがないので、心から信頼している。|trust は人柄そのものを信頼すること、believe は言っている内容を本当だと思うことです。
+238|typical|adj|/ˈtɪpɪkl/|典型的な、いかにも～らしい|On a typical day, I get up at six and leave home by seven.|普段の日は 6 時に起きて、7 時までに家を出ます。|発音は「タイピカル」ではなく「ティピカル」。be typical of ～ は「いかにも～らしい」という意味です。
+239|unfortunately|adv|/ʌnˈfɔːrtʃənətli/|残念ながら、あいにく|Unfortunately, the concert was canceled because the singer was sick.|残念ながら、歌手の体調不良でコンサートは中止になった。|悪い知らせを伝える前に文頭に置くと、言い方がやわらかくなります。
+240|unless|conj|/ənˈles/|～しない限り、もし～でなければ|You won't pass the test unless you study a little every day.|毎日少しずつ勉強しない限り、テストには受からないよ。|if ... not とほぼ同じ意味です。unless の後ろは未来のことでも現在形にします。
+241|unusual|adj|/ʌnˈjuːʒuəl/|珍しい、普通でない|It's unusual for him to be late. I hope nothing is wrong.|彼が遅れるなんて珍しい。何もなければいいけど。|It's unusual for 人 to do の形が便利。strange ほど「変だ」という否定的な響きはありません。
+242|upset|adj|/ˌʌpˈset/|動揺した、悲しんでいる、腹を立てた|She was really upset when she heard that her trip was canceled.|旅行が中止になったと聞いて、彼女はひどく落ち込んだ。|悲しみ・怒り・がっかりが混ざった気持ちを表します。angry ほど強い怒りではありません。
+243|valuable|adj|/ˈvæljəbl/|価値のある、貴重な、高価な|Working at a restaurant was a valuable experience for me.|レストランで働いたことは、私にとって貴重な経験だった。|値段が高い物にも、役に立つ経験や助言にも使えます。valuable advice / experience が定番です。
+244|variety|n|/vəˈraɪəti/|多様性、種類の多さ|The market sells a wide variety of fresh fruit and vegetables.|その市場は新鮮な果物や野菜を幅広く取りそろえている。|a variety of ～ (さまざまな～) の後ろには複数形の名詞を置きます。発音は「バラエティ」ではなく「ヴァライアティ」。
+245|various|adj|/ˈveriəs/|さまざまな、いろいろな|People choose to live in the city for various reasons.|人々が都会に住むことを選ぶ理由はさまざまだ。|後ろには複数形の名詞が来ます。different より少し改まった語です。
+246|warn|v|/wɔːrn/|警告する、注意する|My friends warned me not to walk alone in that area at night.|友人たちは、夜にあの地域を一人で歩かないようにと私に注意した。|warn 人 (not) to do、warn 人 about ～ の形で使います。発音は「ワーン」ではなく「ウォーン」。
+247|waste|v|/weɪst/|無駄にする、浪費する|Don't waste your money on things you'll never use.|絶対に使わない物にお金を無駄づかいしないで。|waste time / money on ～ (～に時間やお金を無駄に使う)。名詞で a waste of time (時間の無駄) とも言います。
+248|whether|conj|/ˈweðər/|～かどうか|I can't decide whether to take the job or stay where I am.|その仕事を引き受けるか今の所にとどまるか、決められない。|if (～かどうか) と似ていますが、whether to do や whether ... or not の形は whether しか使えません。
+249|worth|adj|/wɜːrθ/|～の価値がある|The museum is definitely worth visiting if you have a free afternoon.|午後に時間が空いているなら、その博物館は間違いなく行く価値がある。|be worth doing (～する価値がある) の形。worth to do とは言いません。It's worth it. (それだけの価値はある) も定番です。

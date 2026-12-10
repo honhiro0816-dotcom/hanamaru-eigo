@@ -1,0 +1,125 @@
+125|cure|n|/kjʊr/|治療法、治す方法|Scientists are still looking for a cure for the common cold.|科学者たちは今も、ふつうの風邪を治す方法を探している。|a cure for 〜 の形。動詞の cure は病気を完全に治すこと、treat は治療をすること。
+126|curious|adj|/ˈkjʊriəs/|好奇心が強い、知りたがる|I'm curious about how people lived before electricity.|電気がなかったころ人々がどう暮らしていたのか、知りたいと思う。|I'm just curious. (ちょっと気になっただけ) は質問するときの便利な一言。
+127|current|adj|/ˈkɜːrənt/|現在の、今の|How long have you been in your current job?|今の仕事に就いてどのくらいですか。|副詞は currently (現在は)。current events は「時事」。
+128|custom|n|/ˈkʌstəm/|(社会の) 習慣、風習|In Japan, it's the custom to take off your shoes at the door.|日本では、玄関で靴を脱ぐのが習慣だ。|custom は社会や地域の習わし、habit は個人の癖。複数形 customs は「税関」の意味もある。
+129|damage|n|/ˈdæmɪdʒ/|損害、被害|The fire caused serious damage to the kitchen.|その火事で台所に大きな被害が出た。|数えられない名詞で、damages とはしない。cause / do damage to 〜 の形で使う。
+130|deal|n|/diːl/|取引、お買い得|I got a great deal on this laptop during the holiday sale.|年末のセールで、このノートパソコンをとても安く買えた。|動詞の deal with 〜 は「〜に対処する」。It's a deal. は「それで決まりだ」。
+131|debate|n|/dɪˈbeɪt/|討論、議論|There's been a lot of debate about the new school uniform rules.|新しい制服の規則については多くの議論が起きている。|
+132|debt|n|/det/|借金|It took him five years to pay off his student debt.|彼は学生ローンを返し終えるのに5年かかった。|b は発音しない。be in debt で「借金がある」。
+133|decade|n|/ˈdekeɪd/|10年間|The town has changed a lot over the past decade.|その町はこの10年で大きく変わった。|
+134|decision|n|/dɪˈsɪʒn/|決定、決断|We need to make a decision about the venue by Friday.|金曜日までに会場について決めなければならない。|「決める」は make a decision。do a decision とは言わない。
+135|decrease|v|/dɪˈkriːs/|減る、減らす|The number of visitors decreased sharply during the winter.|冬の間、訪問者の数は急激に減った。|反対語は increase。名詞はアクセントが前に移り /ˈdiːkriːs/ になる。
+136|defeat|v|/dɪˈfiːt/|負かす、破る|Our school defeated the best team in the state last weekend.|先週末、私たちの学校は州で一番強いチームを破った。|beat より改まった語で、ニュースなどでよく使われる。
+137|defend|v|/dɪˈfend/|守る、弁護する|She always defends her little brother when other kids tease him.|ほかの子が弟をからかうと、彼女はいつも弟をかばう。|
+138|definitely|adv|/ˈdefɪnətli/|間違いなく、絶対に|I'll definitely come to your party on Saturday.|土曜日のパーティーには絶対に行くよ。|返事で Definitely! と言えば「もちろん!」。つづりを definately と間違えやすい。
+139|degree|n|/dɪˈɡriː/|学位、(温度・角度の) 度|She has a degree in biology from a university in Texas.|彼女はテキサスの大学で生物学の学位を取っている。|a degree in 〜 で「〜の学位」。温度は It's thirty degrees. のように言う。
+140|delay|v|/dɪˈleɪ/|遅らせる、延期する|Our flight was delayed for two hours because of fog.|霧のため、私たちの便は2時間遅れた。|乗り物の遅れは be delayed と受け身で言うのがふつう。
+141|deliver|v|/dɪˈlɪvər/|配達する、届ける|They said the package would be delivered by noon tomorrow.|荷物は明日の正午までに届くと言われた。|
+142|demand|n|/dɪˈmænd/|需要、要求|There's a growing demand for electric cars in this country.|この国では電気自動車の需要が高まっている。|demand for 〜 で「〜の需要」。動詞では「強く要求する」というきつい響きになる。
+143|deny|v|/dɪˈnaɪ/|否定する|He denied breaking the window, but nobody believed him.|彼は窓を割っていないと言ったが、誰も信じなかった。|deny doing / deny that 〜 の形。反対語は admit。
+144|department|n|/dɪˈpɑːrtmənt/|部署、学部、売り場|You'll need to talk to someone in the sales department.|営業部の誰かと話す必要があります。|
+145|depend|v|/dɪˈpend/|〜次第である、頼る|Whether we go camping depends on the weather this weekend.|キャンプに行くかどうかは今週末の天気次第だ。|前置詞は on。It depends. (場合によるね) は会話でとてもよく使う。
+146|deserve|v|/dɪˈzɜːrv/|〜に値する、〜を受けて当然だ|You've worked so hard this year, you deserve a long vacation.|今年は本当によく働いたんだから、長い休みを取って当然だよ。|You deserve it. は良い意味 (よく頑張ったね) にも悪い意味 (自業自得だ) にもなる。
+147|desire|n|/dɪˈzaɪər/|強い願い、欲求|He has a strong desire to help people in his community.|彼には地域の人たちの役に立ちたいという強い思いがある。|
+148|destroy|v|/dɪˈstrɔɪ/|破壊する、だめにする|Several houses were completely destroyed by the storm.|その嵐で数軒の家が完全に壊された。|damage は一部が傷むこと、destroy は完全に壊れること。
+149|detail|n|/ˈdiːteɪl/|細かい点、詳細|I'll send you the details of the meeting by email.|会議の詳細はメールで送ります。|in detail で「詳しく」。Can you explain it in detail? のように使う。
+150|determine|v|/dɪˈtɜːrmɪn/|決定する、突き止める|The police are trying to determine the cause of the accident.|警察は事故の原因を突き止めようとしている。|be determined to do は「〜すると固く決心している」。語尾は「マイン」ではなく「ミン」と読む。
+151|develop|v|/dɪˈveləp/|発達させる、開発する|The company is developing a new app for language learners.|その会社は語学学習者向けの新しいアプリを開発している。|アクセントは ve の位置。つづりの最後に e は付かない。
+152|development|n|/dɪˈveləpmənt/|発達、開発、進展|Reading to children is important for their language development.|子どもに本を読んであげることは、言葉の発達にとって大切だ。|
+153|direct|adj|/dəˈrekt/|直接の、率直な|Is there a direct flight from here to Seattle?|ここからシアトルへの直行便はありますか。|人について言うと「はっきり物を言う」という意味になる。
+154|disadvantage|n|/ˌdɪsədˈvæntɪdʒ/|不利な点、欠点|The main disadvantage of this apartment is the long commute.|このアパートの一番の欠点は、通勤時間が長いことだ。|advantages and disadvantages (長所と短所) は意見を述べるときの定番の組み合わせ。
+155|disagree|v|/ˌdɪsəˈɡriː/|意見が合わない、反対する|I disagree with you about that, but I see your point.|その点については君と意見が違うけれど、言いたいことは分かるよ。|disagree with 人・意見 の形。I'm disagree とは言わない。
+156|disappear|v|/ˌdɪsəˈpɪr/|消える、姿を消す|My keys seem to disappear every time I'm in a hurry.|急いでいるときに限って、鍵が見当たらなくなる気がする。|つづりは s が1つ、p が2つ。
+157|disappointed|adj|/ˌdɪsəˈpɔɪntɪd/|がっかりした、失望した|I was disappointed that the concert was canceled at the last minute.|コンサートが直前に中止になって、がっかりした。|人の気持ちは disappointed、期待はずれの物事には disappointing を使う。
+158|disaster|n|/dɪˈzæstər/|災害、大失敗|The dinner party was a disaster because I burned the main dish.|メインの料理を焦がしてしまい、夕食会は大失敗だった。|地震や洪水などの自然災害は a natural disaster と言う。
+159|discount|n|/ˈdɪskaʊnt/|割引|Students get a ten percent discount at this bookstore.|この書店では学生は10パーセントの割引を受けられる。|
+160|discover|v|/dɪˈskʌvər/|発見する、気づく|I discovered a great little bakery just around the corner.|すぐ近くに、小さくてとてもいいパン屋を見つけた。|すでに存在していたものを初めて見つけること。新しく作り出す「発明する」は invent。
+161|disease|n|/dɪˈziːz/|病気|Washing your hands often helps stop the spread of disease.|こまめに手を洗うことは、病気が広がるのを防ぐのに役立つ。|disease は病名のつく具体的な病気、illness は体調が悪い状態全般を指す。s は2つとも /z/ と読む。
+162|distance|n|/ˈdɪstəns/|距離|The hotel is within walking distance of the beach.|そのホテルはビーチまで歩いて行ける距離にある。|within walking distance (歩いて行ける距離) はまとめて覚えると便利。
+163|disturb|v|/dɪˈstɜːrb/|じゃまをする、乱す|I'm sorry to disturb you, but there's a phone call for you.|おじゃましてすみませんが、お電話が入っています。|ホテルのドアにかける札は Do Not Disturb (起こさないでください)。
+164|divide|v|/dɪˈvaɪd/|分ける、割る|The teacher divided the class into four small groups.|先生はクラスを4つの小さなグループに分けた。|divide A into B で「A を B に分ける」。
+165|donate|v|/ˈdoʊneɪt/|寄付する|We donated our old clothes to a local charity.|私たちは古着を地元の慈善団体に寄付した。|
+166|doubt|v|/daʊt/|疑う、〜ではないと思う|I doubt we'll get there on time with all this traffic.|この渋滞では、時間どおりに着けるとは思えない。|b は発音しない。doubt は「〜ではないと思う」、suspect は「〜だろうと疑う」で意味が逆になる。
+167|due|adj|/duː/|期限が来て、予定されて|The report is due on Monday, so I'll be working this weekend.|レポートの締め切りは月曜日なので、今週末は作業をするつもりだ。|due to 〜 は「〜のために」という原因を表す。締め切り日は due date。
+168|duty|n|/ˈduːti/|義務、職務|It's our duty to take care of our parents when they get old.|親が年を取ったら世話をするのは私たちの務めだ。|on duty は「勤務中」、off duty は「勤務時間外」。
+169|eager|adj|/ˈiːɡər/|熱心な、しきりに〜したがる|The kids were eager to open their presents on Christmas morning.|クリスマスの朝、子どもたちは早くプレゼントを開けたくてたまらなかった。|be eager to do の形で、楽しみで待ちきれない前向きな気持ちを表す。
+170|earn|v|/ɜːrn/|(働いて) 稼ぐ、得る|She earns extra money by teaching piano on weekends.|彼女は週末にピアノを教えて副収入を得ている。|働いて得るお金に使う。earn a living で「生計を立てる」。
+171|economy|n|/ɪˈkɑːnəmi/|経済|Tourism is an important part of the country's economy.|観光業はその国の経済の重要な部分だ。|アクセントは co の位置。形容詞 economic は「経済の」、economical は「節約になる」。
+172|edge|n|/edʒ/|端、ふち|Don't put your glass so close to the edge of the table.|グラスをテーブルの端のそんな近くに置かないで。|
+173|education|n|/ˌedʒuˈkeɪʃn/|教育|My parents believed that a good education was the most important thing.|両親は、良い教育が何より大切だと信じていた。|
+174|effect|n|/ɪˈfekt/|影響、効果|The medicine had no effect on my headache.|その薬は私の頭痛にまったく効かなかった。|名詞は effect、動詞は affect (影響する)。have an effect on 〜 の形で使う。
+175|effective|adj|/ɪˈfektɪv/|効果的な|Talking with native speakers is an effective way to learn a language.|ネイティブと話すことは、言語を学ぶ効果的な方法だ。|effective は望む結果が出ること、efficient は無駄なくできること。
+176|efficient|adj|/ɪˈfɪʃnt/|効率的な、手際がよい|The new system is much more efficient than the old one.|新しいシステムは古いものよりずっと効率的だ。|
+177|effort|n|/ˈefərt/|努力|He made a real effort to arrive on time every day.|彼は毎日時間どおりに着くよう、本気で努力した。|「努力する」は make an effort。do an effort とは言わない。
+178|elderly|adj|/ˈeldərli/|年配の、高齢の|A young man gave up his seat for an elderly woman on the bus.|バスで若い男性が年配の女性に席を譲った。|old より丁寧な言い方。-ly で終わるが副詞ではなく形容詞。
+179|election|n|/ɪˈlekʃn/|選挙|More young people voted in this election than in the last one.|今回の選挙では、前回より多くの若者が投票した。|hold an election (選挙を行う)、win / lose an election (選挙に勝つ / 負ける)。
+180|embarrassed|adj|/ɪmˈbærəst/|恥ずかしい、きまりが悪い|I was so embarrassed when I forgot my teacher's name.|先生の名前を忘れてしまって、とても恥ずかしかった。|人前での失敗で恥ずかしいときに使う。内気で恥ずかしがるのは shy。
+181|emergency|n|/ɪˈmɜːrdʒənsi/|緊急事態|In an emergency, call this number and stay where you are.|緊急の場合は、この番号に電話してその場を動かないでください。|in an emergency で「緊急時には」。病院の救急は the emergency room (ER)。
+182|emotion|n|/ɪˈmoʊʃn/|感情|He finds it difficult to talk about his emotions.|彼は自分の感情について話すのが苦手だ。|
+183|employee|n|/ɪmˈplɔɪiː/|従業員、社員|The company has over three thousand employees around the world.|その会社には世界中に3000人以上の従業員がいる。|employee は雇われる人、employer は雇う側。
+184|encourage|v|/ɪnˈkɜːrɪdʒ/|励ます、勧める|My teacher encouraged me to apply for the scholarship.|先生は私に奨学金に応募するよう勧めてくれた。|encourage 人 to do の形で使う。
+185|enemy|n|/ˈenəmi/|敵|The two countries were enemies for many years, but now they're friends.|その2つの国は長年敵同士だったが、今は友好関係にある。|
+186|enormous|adj|/ɪˈnɔːrməs/|巨大な、ものすごく大きい|They live in an enormous house with a pool and a tennis court.|彼らはプールとテニスコートのある巨大な家に住んでいる。|very big を一語で言う強い語なので、very enormous とは言わない。
+187|entertainment|n|/ˌentərˈteɪnmənt/|娯楽|There isn't much entertainment for young people in this town.|この町には若者向けの娯楽があまりない。|
+188|entire|adj|/ɪnˈtaɪər/|全体の、まるごとの|I spent the entire weekend cleaning out the garage.|週末をまるまる使ってガレージを片づけた。|whole とほぼ同じ意味で、少し強調した言い方。
+189|environment|n|/ɪnˈvaɪrənmənt/|環境、自然環境|We can all do small things to protect the environment.|環境を守るために、私たちはみな小さなことができる。|自然環境の意味では the を付ける。つづりの n (environ-ment) を落としやすい。
+190|equal|adj|/ˈiːkwəl/|等しい、平等な|Everyone should have an equal chance to get a good education.|誰もが良い教育を受ける平等な機会を持つべきだ。|発音は「イークワル」。「イコール」とは読まない。
+191|equipment|n|/ɪˈkwɪpmənt/|道具、設備、機器|You can rent all the camping equipment you need at the park.|必要なキャンプ用品はすべて公園で借りられる。|数えられない名詞。equipments とせず、数えるときは a piece of equipment と言う。
+192|escape|v|/ɪˈskeɪp/|逃げる、逃れる|Everyone managed to escape from the building before the fire spread.|火が広がる前に、全員がなんとか建物から逃げ出した。|
+193|especially|adv|/ɪˈspeʃəli/|特に、とりわけ|I love Italian food, especially pasta with fresh tomato sauce.|イタリア料理が大好きで、特に新鮮なトマトソースのパスタが好きだ。|ふつう文頭には置かない。文頭で「特に」と言いたいときは In particular を使う。
+194|essential|adj|/ɪˈsenʃl/|絶対に必要な、欠かせない|Good shoes are essential if you're planning to hike all day.|一日中ハイキングをするつもりなら、良い靴は欠かせない。|important よりずっと強く、「それがないと困る」という意味。
+195|eventually|adv|/ɪˈventʃuəli/|最終的に、やがて|We got lost a few times, but we eventually found the hotel.|何度か道に迷ったが、最終的にはホテルを見つけた。|長い時間や苦労の末に、という含みがある。
+196|evidence|n|/ˈevɪdəns/|証拠|There's no evidence that this diet actually works.|この食事法が実際に効くという証拠はない。|数えられない名詞。an evidence / evidences とは言わない。
+197|exactly|adv|/ɪɡˈzæktli/|正確に、ちょうど、まさに|That's exactly what I was going to say.|それはまさに私が言おうとしていたことだ。|返事で Exactly! と言えば「そのとおり!」。not exactly は「ちょっと違う」というやわらかい否定。
+198|examine|v|/ɪɡˈzæmɪn/|調べる、診察する|The doctor examined my knee and said nothing was broken.|医者は私のひざを診て、骨は折れていないと言った。|
+199|exchange|v|/ɪksˈtʃeɪndʒ/|交換する、両替する|Can I exchange this shirt for a larger size?|このシャツを大きいサイズに交換できますか。|exchange A for B で「A を B に交換する」。
+200|exhausted|adj|/ɪɡˈzɔːstɪd/|疲れ切った、へとへとの|I was exhausted after working twelve hours without a break.|休憩なしで12時間働いて、へとへとだった。|very tired を一語で言う強い語。強めるなら very ではなく completely / absolutely を使う。
+201|exist|v|/ɪɡˈzɪst/|存在する|Some of these jobs didn't even exist twenty years ago.|こうした仕事の中には、20年前には存在すらしなかったものもある。|自動詞なので受け身にしない。is existed は誤りで、進行形にもふつうしない。
+202|expect|v|/ɪkˈspekt/|予想する、期待する|I didn't expect to see so many people at the meeting.|会議にこんなに大勢の人がいるとは思っていなかった。|良いことにも悪いことにも使い、「当然そうなると思う」という意味。望むだけなら hope。
+203|experience|n|/ɪkˈspɪriəns/|経験、体験|Do you have any experience working with young children?|小さな子どもと関わる仕事をした経験はありますか。|積み重ねた経験は数えられない名詞、一つ一つの体験は数えられる名詞 (an amazing experience)。
+204|experiment|n|/ɪkˈsperɪmənt/|実験|We did an experiment in science class to see how plants grow.|理科の授業で、植物がどう育つかを調べる実験をした。|do / conduct an experiment で「実験をする」。
+205|expert|n|/ˈekspɜːrt/|専門家|I'm no expert, but I think the battery needs to be replaced.|専門家ではないけれど、バッテリーを交換する必要があると思う。|an expert on / in 〜 で「〜の専門家」。
+206|explore|v|/ɪkˈsplɔːr/|探検する、見て回る|We spent the afternoon exploring the old part of the city.|私たちは午後、街の古い地区を見て回って過ごした。|
+207|express|v|/ɪkˈspres/|(気持ち・考えを) 表現する|It's hard to express my feelings in a foreign language.|外国語で自分の気持ちを表現するのは難しい。|express yourself で「自分の考えや気持ちを表現する」。
+208|extremely|adv|/ɪkˈstriːmli/|非常に、きわめて|It's extremely important to back up your files regularly.|ファイルを定期的にバックアップすることは非常に重要だ。|
+209|fail|v|/feɪl/|失敗する、(試験に) 落ちる|I failed my driving test twice before I finally passed.|運転免許の試験に2回落ちて、やっと合格した。|fail to do は「〜しそこなう、〜できない」という意味になる。
+210|failure|n|/ˈfeɪljər/|失敗|Don't be afraid of failure, because that's how we learn.|失敗を恐れないで。人はそうやって学ぶのだから。|
+211|fair|adj|/fer/|公平な、正当な|It's not fair that I always have to do the dishes.|いつも私が皿洗いをしなければならないのは不公平だ。|That's not fair! (ずるい!) は日常会話の定番。反対語は unfair。
+212|familiar|adj|/fəˈmɪliər/|よく知っている、見覚えのある|Your face looks familiar. Have we met somewhere before?|お顔に見覚えがあります。以前どこかでお会いしましたか。|人が主語なら be familiar with 〜 (〜をよく知っている)、物が主語なら be familiar to 人。
+213|fault|n|/fɔːlt/|(過失の) 責任、欠点|It's my fault that we missed the train. I woke up late.|電車に乗り遅れたのは私のせいだ。寝坊してしまった。|It's my fault. (私のせいです)、It's not your fault. (君のせいじゃないよ) の形でよく使う。
+214|fear|n|/fɪr/|恐れ、恐怖|She has a fear of flying, so she always travels by train.|彼女は飛行機が怖いので、いつも電車で旅行する。|a fear of 〜 で「〜への恐怖」。
+215|feature|n|/ˈfiːtʃər/|特徴、機能|The best feature of this phone is its long battery life.|この電話の一番の特長は、バッテリーが長持ちすることだ。|
+216|fee|n|/fiː/|料金、手数料|There's a small fee to enter the museum on weekends.|週末にその博物館に入るには、少額の料金がかかる。|fee は入場料や授業料、専門的なサービスの料金。乗り物の運賃は fare、物の値段は price。
+217|figure|n|/ˈfɪɡjər/|数字、人物、姿|The sales figures for this month are better than we expected.|今月の売上の数字は予想より良い。|句動詞 figure out (理解する、解決する) は会話でとてもよく使う。
+218|financial|adj|/faɪˈnænʃl/|お金の、財政の|He's been having financial problems since he lost his job.|彼は仕事を失ってから、お金の問題を抱えている。|
+219|flexible|adj|/ˈfleksəbl/|柔軟な、融通がきく|My working hours are flexible, so I can pick up the kids from school.|勤務時間に融通がきくので、子どもを学校に迎えに行ける。|予定や考え方が変えやすいことにも、体がやわらかいことにも使う。
+220|flood|n|/flʌd/|洪水|Hundreds of people had to leave their homes because of the flood.|洪水のため、何百人もの人が家を離れなければならなかった。|oo だが発音は /ʌ/ (blood と同じ音)。「フルード」とは読まない。
+221|focus|v|/ˈfoʊkəs/|集中する、焦点を合わせる|Let's focus on the most important problem first.|まずは一番重要な問題に集中しよう。|focus on 〜 の形で使う。
+222|force|v|/fɔːrs/|無理に〜させる、強制する|Nobody forced me to take the job. It was my own choice.|誰かにその仕事を無理に引き受けさせられたわけではない。自分で選んだことだ。|force 人 to do の形。受け身の be forced to do (〜せざるをえない) もよく使う。
+223|forgive|v|/fərˈɡɪv/|(人を) 許す|I don't think I can ever forgive him for lying to me.|私にうそをついたことで、彼を許せる日は来ないと思う。|forgive 人 for 事 の形。「許可する」の意味の「許す」は allow。
+224|formal|adj|/ˈfɔːrml/|正式な、改まった|You don't need to wear formal clothes to the party.|そのパーティーに改まった服を着ていく必要はない。|反対語は informal / casual。言葉づかいが丁寧で硬いことにも使う。
+225|fortunately|adv|/ˈfɔːrtʃənətli/|幸運にも、幸い|Fortunately, nobody was hurt in the accident.|幸い、その事故でけがをした人はいなかった。|文頭に置いてコンマで区切ることが多い。反対語は unfortunately (残念ながら)。
+226|freedom|n|/ˈfriːdəm/|自由|Having a car gives you the freedom to go wherever you want.|車があれば、行きたいところへどこでも行ける自由が手に入る。|
+227|frequently|adv|/ˈfriːkwəntli/|頻繁に、たびたび|Buses run frequently between the airport and downtown.|空港と街の中心部の間は、バスが頻繁に走っている。|often より少し改まった語。ウェブサイトの FAQ は Frequently Asked Questions の略。
+228|fuel|n|/ˈfjuːəl/|燃料|We stopped at a gas station because we were running low on fuel.|燃料が少なくなってきたので、ガソリンスタンドに寄った。|
+229|function|n|/ˈfʌŋkʃn/|機能、働き|This watch has a function that tracks how well you sleep.|この腕時計には、睡眠の質を記録する機能がある。|
+230|gain|v|/ɡeɪn/|得る、増やす|I gained a lot of useful experience during my summer job.|夏のアルバイトで、役に立つ経験をたくさん積んだ。|gain experience (経験を積む)、gain weight (体重が増える) の組み合わせが定番。
+231|generation|n|/ˌdʒenəˈreɪʃn/|世代|This recipe has been in my family for three generations.|このレシピは3世代にわたってわが家に伝わっている。|
+232|generous|adj|/ˈdʒenərəs/|気前のよい、寛大な|It was very generous of you to pay for everyone's dinner.|みんなの夕食代を払ってくれるなんて、本当に気前がいいね。|
+233|global|adj|/ˈɡloʊbl/|世界的な、地球全体の|Climate change is a global problem that affects everyone.|気候変動は、すべての人に影響する世界的な問題だ。|
+234|goal|n|/ɡoʊl/|目標、ゴール|My goal is to run a full marathon before I turn forty.|私の目標は、40歳になる前にフルマラソンを走ることだ。|set a goal (目標を立てる)、reach / achieve a goal (目標を達成する)。
+235|government|n|/ˈɡʌvərnmənt/|政府|The government plans to spend more money on public schools.|政府は公立学校にもっとお金を使う計画だ。|
+236|gradually|adv|/ˈɡrædʒuəli/|だんだんと、徐々に|My English gradually improved after I moved to Canada.|カナダに引っ越してから、私の英語は少しずつ上達した。|反対語は suddenly (突然)。
+237|graduate|v|/ˈɡrædʒueɪt/|卒業する|She graduated from college last spring and now works at a bank.|彼女は去年の春に大学を卒業し、今は銀行で働いている。|graduate from 〜 と from が必要。名詞 (卒業生) は語尾の発音が変わり /ˈɡrædʒuət/ になる。
+238|grateful|adj|/ˈɡreɪtfl/|感謝している|I'm so grateful for everything you've done for my family.|私の家族にしてくださったすべてのことに、心から感謝しています。|be grateful to 人 for 事 の形。つづりは great ではなく grate で始まる。
+239|guarantee|v|/ˌɡærənˈtiː/|保証する|I can't guarantee that we'll finish on time, but we'll try.|時間どおりに終わるとは保証できませんが、努力します。|u は発音せず、アクセントは最後に置く。名詞 (保証) としても使う。
+240|guilty|adj|/ˈɡɪlti/|罪悪感がある、有罪の|I feel guilty about not calling my grandmother more often.|祖母にもっと頻繁に電話しないことを申し訳なく思っている。|feel guilty about 〜 で「〜に罪悪感を覚える」。法律上の反対語は innocent (無罪の)。
+241|habit|n|/ˈhæbɪt/|習慣、癖|I'm trying to get into the habit of going to bed early.|早く寝る習慣をつけようとしている。|a good / bad habit、break a habit (癖を直す) の形でよく使う。社会の習わしは custom。
+242|handle|v|/ˈhændl/|対処する、扱う|She handled the difficult customer very calmly.|彼女は難しい客にとても落ち着いて対応した。|車の「ハンドル」は英語では steering wheel。名詞の handle は「取っ手」の意味。
+243|harm|n|/hɑːrm/|害、損害|A little sugar won't do you any harm.|砂糖を少しとるくらいなら、何の害もない。|do harm (害を与える) の形で使う。形容詞は harmful (有害な) と harmless (無害な)。
+244|hesitate|v|/ˈhezɪteɪt/|ためらう|If you have any questions, please don't hesitate to ask.|何か質問があれば、遠慮なく聞いてください。|Don't hesitate to 〜 (遠慮なく〜してください) はメールや接客の決まり文句。
+245|hire|v|/ˈhaɪər/|雇う|The restaurant is hiring extra staff for the summer.|そのレストランは夏に向けて追加のスタッフを雇おうとしている。|アメリカ英語では人を雇うときに使う。車などを借りるときは rent と言う。
+246|honest|adj|/ˈɑːnɪst/|正直な、率直な|To be honest, I didn't really enjoy the movie.|正直に言うと、その映画はあまり楽しめなかった。|h は発音しないので an honest person と言う。To be honest (正直に言うと) は会話で頻出。
+247|however|adv|/haʊˈevər/|しかしながら、けれども|The hotel was expensive. However, the service was excellent.|そのホテルは高かった。しかし、サービスは素晴らしかった。|but と違って2つの文を直接つなげない。文を一度区切り、However, で新しい文を始める。
+248|huge|adj|/hjuːdʒ/|巨大な、ものすごい|Moving to another country was a huge change for our family.|外国に引っ越すことは、私たち家族にとってとても大きな変化だった。|大きさだけでなく、a huge success / a huge mistake のように程度にも使える。
+249|humor|n|/ˈhjuːmər/|ユーモア|He has a great sense of humor and always makes us laugh.|彼はユーモアのセンスが抜群で、いつも私たちを笑わせてくれる。|a sense of humor の形で使う。「ユーモア」ではなく「ヒューマー」に近い発音。

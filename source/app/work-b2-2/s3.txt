@@ -1,0 +1,54 @@
+prejudice|n|ˈpredʒədɪs|偏見、先入観|The program aims to reduce prejudice against people with disabilities.|その取り組みは、障害のある人に対する偏見を減らすことを目指している。|社会|prejudice against ~ (~に対する偏見) と against を使うのが普通。
+preliminary|adj|prɪˈlɪmɪneri|予備的な、暫定的な|Preliminary results suggest that the drug is safe for most patients.|暫定的な結果によると、その薬はほとんどの患者にとって安全だ。|科学|preliminary results / findings / talks など、本番や最終版の前の段階に使う。
+premise|n|ˈpremɪs|前提|The whole argument is based on the premise that prices will keep rising.|その議論全体が、物価が上がり続けるという前提に基づいている。|思考|複数形 premises は「敷地・構内」という別の意味になる (on the premises)。
+presence|n|ˈprezəns|存在、存在感、出席|The company is trying to build a stronger presence in South America.|その会社は南米での存在感を高めようとしている。|ビジネス|in the presence of ~ (~のいる前で)。反対語は absence。
+preserve|v|prɪˈzɜːrv|保存する、保護する|The city is working hard to preserve its historic buildings.|その市は、歴史的建造物の保存に力を入れている。|社会|preserve は良い状態のまま「残す」、conserve は資源などを「無駄にせず守る」。
+presumably|adv|prɪˈzuːməbli|おそらく|He didn't answer the phone, so presumably he's still in the meeting.|彼は電話に出なかったので、おそらくまだ会議中なのだろう。|思考|根拠があって「たぶんそうだろう」と推定するときに使う。probably より理屈っぽい響き。
+primary|adj|ˈpraɪmeri|主要な、第一の|Our primary concern is the safety of our passengers.|私たちが最も重視しているのは、乗客の安全だ。|思考|main の硬い言い方。primary concern / goal / source が頻出。
+principle|n|ˈprɪnsəpəl|原則、主義|I agree with the idea in principle, but the details need more work.|その案には原則として賛成だが、細部はもっと詰める必要がある。|思考|in principle (原則として)。同じ発音の principal (校長、主要な) とつづりを混同しやすい。
+prior|adj|ˈpraɪər|前の、事前の|No prior experience is required for this entry-level position.|この初級職には、事前の経験は必要ありません。|時間|prior to ~ は before の硬い言い方 (prior to the meeting)。
+priority|n|praɪˈɔːrəti|優先事項、優先|Reducing costs is our top priority for the rest of the year.|コスト削減が、今年の残りの期間における私たちの最優先事項だ。|ビジネス|a top / high priority、give priority to ~ (~を優先する)。
+proceed|v|proʊˈsiːd|進む、続行する|Once everyone has signed the form, we can proceed with the project.|全員がその用紙に署名したら、プロジェクトを進めることができる。|仕事|proceed with ~ (~を進める)、proceed to ~ (~へ進む)。precede (先行する) と混同しないこと。
+profound|adj|prəˈfaʊnd|重大な、深い|The internet has had a profound effect on the way we communicate.|インターネットは、私たちのコミュニケーションの方法に重大な影響を及ぼしてきた。|程度|a profound effect / impact / change のように、影響や変化の深さを強調する。
+prohibit|v|proʊˈhɪbɪt|禁止する|The law prohibits companies from sharing customer data without consent.|その法律は、企業が同意なしに顧客データを共有することを禁じている。|社会|prohibit 人 from doing の形。法律や規則による正式な禁止で、ban に近い。
+prominent|adj|ˈprɑːmɪnənt|著名な、目立つ|Several prominent scientists signed a letter warning about the risks.|数人の著名な科学者が、その危険性を警告する書簡に署名した。|社会|
+promote|v|prəˈmoʊt|促進する、昇進させる、宣伝する|The campaign aims to promote healthy eating among young children.|そのキャンペーンは、幼い子どもたちに健康的な食生活を広めることを目指している。|社会|「昇進する」は受け身で be promoted to manager のように言う。
+proportion|n|prəˈpɔːrʃən|割合、比率|A large proportion of the budget is spent on staff salaries.|予算の大きな割合が、職員の給与に使われている。|思考|a large / small proportion of ~ の形。日本語の「プロポーション (体型)」の意味ではあまり使わない。
+prospect|n|ˈprɑːspekt|見込み、見通し|Job prospects for new graduates have improved over the past year.|新卒者の就職の見通しは、この1年で改善した。|ビジネス|job / career prospects は「将来性」。the prospect of ~ (~という見込み・可能性)。
+provoke|v|prəˈvoʊk|引き起こす、挑発する|The decision to close the library provoked an angry response from residents.|図書館を閉鎖するという決定は、住民の怒りの反応を引き起こした。|感情|provoke a reaction / debate / anger など、強い反応を引き起こすときに使う。
+pursue|v|pərˈsuː|追求する、追い求める|She moved to New York to pursue a career in journalism.|彼女はジャーナリズムの道に進むため、ニューヨークに引っ越した。|仕事|pursue a career / goal / dream が定番。名詞は pursuit。
+qualify|v|ˈkwɑːlɪfaɪ|資格を得る、資格がある|Families with low incomes may qualify for financial assistance.|所得の低い家庭は、経済的支援を受ける資格があるかもしれない。|社会|qualify for ~ (~の資格がある)、qualify as ~ (~としての資格を得る)。
+radical|adj|ˈrædɪkəl|抜本的な、急進的な|The company needs a radical change in strategy to survive.|その会社が生き残るには、戦略の抜本的な変更が必要だ。|社会|a radical change / reform (抜本的な変化・改革)。政治では「急進的な」の意味になる。
+random|adj|ˈrændəm|無作為の、でたらめな|Participants were chosen at random from a list of registered voters.|参加者は、登録有権者の名簿から無作為に選ばれた。|科学|at random (無作為に) は必須表現。会話では「脈絡のない、変な」の意味でもよく使う。
+ratio|n|ˈreɪʃioʊ|比率|The school has a student-to-teacher ratio of about fifteen to one.|その学校の生徒と教師の比率は、およそ15対1だ。|科学|発音は「レイショウ」に近い。the ratio of A to B (AとBの比率) の形で使う。
+rational|adj|ˈræʃənəl|合理的な、理性的な|Try to stay calm and make a rational decision based on the facts.|落ち着いて、事実に基づいた合理的な判断をするようにしなさい。|思考|反対語は irrational (不合理な)。感情ではなく理屈に基づいていることを表す。
+recession|n|rɪˈseʃən|景気後退、不況|Many small businesses closed during the last recession.|前回の不況の間に、多くの中小企業が廃業した。|経済|recession は一時的な景気後退、depression はもっと深刻で長い「恐慌」。
+recruit|v|rɪˈkruːt|採用する、募集する|The hospital is struggling to recruit enough nurses.|その病院は、十分な数の看護師を採用するのに苦労している。|ビジネス|名詞では「新入社員、新兵」。a new recruit のように使う。
+refine|v|rɪˈfaɪn|改良する、磨きをかける、精製する|We spent months refining the design based on user feedback.|私たちはユーザーの意見をもとに、何か月もかけてデザインを磨き上げた。|仕事|すでにあるものに小さな改良を重ねて質を高めるイメージ。
+reform|n|rɪˈfɔːrm|改革|Voters are demanding major reforms to the health care system.|有権者は、医療制度の大幅な改革を求めている。|社会|制度や組織の改革に使う。家の「リフォーム」は renovate / remodel で、reform とは言わない。
+regardless|adv|rɪˈɡɑːrdləs|関係なく、それでも|Everyone deserves equal treatment, regardless of age or background.|年齢や経歴に関係なく、誰もが平等に扱われるべきだ。|思考|regardless of ~ (~に関係なく) の形がほとんど。irregardless は誤用とされる。
+regulate|v|ˈreɡjuleɪt|規制する、調節する|There is growing pressure on governments to regulate social media companies.|ソーシャルメディア企業を規制するよう、各国政府への圧力が高まっている。|社会|
+regulation|n|ˌreɡjuˈleɪʃən|規制、規則|New safety regulations will take effect at the beginning of next year.|新しい安全規則は、来年の初めに施行される。|社会|個々の規則の意味では複数形が多い。safety / environmental regulations が頻出。
+reinforce|v|ˌriːɪnˈfɔːrs|強化する、補強する|The latest figures reinforce the view that the economy is recovering.|最新の数字は、経済が回復しつつあるという見方を裏づけている。|思考|考え・印象・行動を「いっそう強める」意味でよく使う。reinforce a view / a stereotype など。
+reject|v|rɪˈdʒekt|拒否する、却下する|The board rejected the proposal because it was too expensive.|取締役会は、費用がかかりすぎるとしてその提案を却下した。|ビジネス|refuse は「~することを断る」(refuse to do)、reject は提案・考え・応募などを「はねつける」。
+relevant|adj|ˈreləvənt|関連のある、適切な|Please include only information that is relevant to the topic.|その話題に関連のある情報だけを入れてください。|思考|relevant to ~ の形。反対語は irrelevant (無関係な)。
+reliable|adj|rɪˈlaɪəbəl|信頼できる、当てになる|We need a more reliable source of information than social media.|私たちには、ソーシャルメディアよりも信頼できる情報源が必要だ。|思考|a reliable source (信頼できる情報源) が定番。人にも物にも使える。
+reluctant|adj|rɪˈlʌktənt|気が進まない、しぶしぶの|Many employees were reluctant to report problems to their managers.|多くの従業員は、問題を上司に報告することに気が進まなかった。|感情|be reluctant to do の形。「嫌々ながらする」こともあれば「結局しない」こともある。
+rely|v|rɪˈlaɪ|頼る、当てにする|The region relies heavily on tourism for jobs and income.|その地域は、雇用と収入を観光業に大きく頼っている。|社会|必ず rely on ~ の形で使う。rely heavily on ~ (~に大きく依存する) が頻出。
+remarkable|adj|rɪˈmɑːrkəbəl|注目に値する、驚くべき|The team has made remarkable progress in just six months.|そのチームは、わずか6か月で目覚ましい進歩を遂げた。|程度|remarkable progress / achievement / recovery など、感心する気持ちを込めて使う。
+reputation|n|ˌrepjuˈteɪʃən|評判、名声|The restaurant has a reputation for excellent service.|そのレストランは、サービスがすばらしいという評判だ。|社会|have a reputation for ~ (~で評判だ)。damage / ruin one's reputation (評判を傷つける)。
+resemble|v|rɪˈzembəl|似ている|The new phone closely resembles last year's model in size and shape.|新しいスマホは、大きさも形も去年のモデルによく似ている。|日常|他動詞なので resemble to ~ は誤り。進行形にもしない。会話では look like が普通。
+resign|v|rɪˈzaɪn|辞任する、辞職する|The minister resigned after the report revealed serious mistakes.|報告書によって重大な過ちが明らかになった後、その大臣は辞任した。|仕事|resign from ~ / resign as ~。定年で退職する retire とは違い、自分から職を辞めること。
+resist|v|rɪˈzɪst|抵抗する、我慢する|I couldn't resist buying the shoes when I saw they were on sale.|セールになっているのを見たら、その靴を買わずにはいられなかった。|感情|can't resist doing (~せずにはいられない) の形でよく使う。他動詞なので前置詞は不要。
+resolve|v|rɪˈzɑːlv|解決する、決意する|The two countries agreed to resolve the dispute through negotiation.|両国は、交渉を通じてその紛争を解決することで合意した。|社会|resolve a dispute / conflict / issue。solve は問題・なぞを「解く」、resolve は対立やもめごとを「決着させる」。
+respectively|adv|rɪˈspektɪvli|それぞれ、順に|Tom and Lisa finished first and second, respectively, in the race.|そのレースで、トムとリサはそれぞれ1位と2位でゴールした。|思考|前に並べた順番どおりに対応することを示す。ふつう文末やリストの後に置く。
+restore|v|rɪˈstɔːr|回復させる、修復する|Power was restored to most homes within a few hours of the storm.|嵐から数時間以内に、ほとんどの家で電気が復旧した。|社会|restore power / order / confidence など、元の良い状態に戻すときに使う。
+restrict|v|rɪˈstrɪkt|制限する|The new rule restricts the number of visitors to fifty per day.|新しい規則は、訪問者の数を1日50人に制限している。|社会|restrict A to B (AをBまでに制限する)。limit より強制力のある響きがある。
+retain|v|rɪˈteɪn|保持する、維持する|Companies that treat workers well find it easier to retain talented staff.|従業員を大切にする会社は、優秀な人材を引きとめやすい。|ビジネス|keep の硬い言い方。retain staff / customers / information など。
+reveal|v|rɪˈviːl|明らかにする、暴露する|The survey revealed that most people sleep less than seven hours a night.|その調査で、ほとんどの人の睡眠時間が一晩7時間未満であることが明らかになった。|社会|隠れていたこと・知られていなかったことを明らかにする。reveal that ~ / reveal a secret。
+revenue|n|ˈrevənuː|収益、歳入|Advertising accounts for most of the company's annual revenue.|広告が、その会社の年間収益の大半を占めている。|ビジネス|revenue は売上などの「入ってくるお金の総額」、profit は費用を引いた後の「利益」。
+reverse|v|rɪˈvɜːrs|逆転させる、覆す|The court reversed the decision after new evidence was presented.|新しい証拠が提出された後、裁判所はその決定を覆した。|社会|reverse a decision / trend (決定を覆す / 流れを逆転させる)。車を「バックさせる」の意味もある。
+revise|v|rɪˈvaɪz|修正する、改訂する|The company revised its sales forecast after a disappointing first quarter.|期待外れの第1四半期を受けて、その会社は売上予測を修正した。|仕事|文書・計画・数字を見直して直すこと。イギリス英語では「復習する」の意味もある。
+rigid|adj|ˈrɪdʒɪd|厳格な、融通のきかない、硬い|The schedule is too rigid to allow for any unexpected delays.|そのスケジュールは融通がきかなすぎて、予想外の遅れにまったく対応できない。|思考|規則・考え方について使うと、たいてい「柔軟性がない」という否定的な意味になる。反対語は flexible。
+rural|adj|ˈrʊrəl|田舎の、農村の|Many young people leave rural areas to look for jobs in big cities.|多くの若者が、大都市で仕事を探すために地方を離れる。|場所|rural areas (農村部) の形が多い。反対語は urban (都市の)。r と l が続くので発音に注意。
+scenario|n|səˈnerioʊ|起こりうる状況、筋書き|In the worst-case scenario, the project could be delayed by a year.|最悪の場合、そのプロジェクトは1年遅れる可能性がある。|思考|worst-case / best-case scenario (最悪 / 最良の場合) が定番。映画の脚本はふつう script や screenplay と言う。

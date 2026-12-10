@@ -1,0 +1,1036 @@
+j=0.63 jc=0.4 5g=true
+  words-a1-1.json#2 [across|A1] The bank is across the street from the station.
+  words-a2-1.json#2 [across|A2] The bank is across the street from the post office.
+j=0.75 jc=0.6 5g=true
+  words-a1-1.json#7 [afraid|A1] My little sister is afraid of big dogs.
+  words-a2-1.json#8 [afraid|A2] My little brother is afraid of big dogs.
+j=1 jc=1 5g=false
+  words-a1-1.json#7 [afraid|A1] My little sister is afraid of big dogs.
+  words-a2-2.json#163 [scared|A2] My little sister is scared of big dogs.
+j=0.45 jc=0.38 5g=true
+  words-a1-1.json#10 [again|A1] Sorry, can you say that again more slowly?
+  words-a1-2.json#200 [understand|A1] I'm sorry, I don't understand. Can you say that again?
+j=0.63 jc=0.5 5g=false
+  words-a1-1.json#10 [again|A1] Sorry, can you say that again more slowly?
+  words-a2-2.json#148 [repeat|A2] Sorry, could you repeat that more slowly?
+j=0.8 jc=1 5g=true
+  words-a1-1.json#21 [angry|A1] My mom was angry because I came home late.
+  words-a2-1.json#20 [angry|A2] My mom was angry with me because I came home late.
+j=0.8 jc=1 5g=true
+  words-a1-1.json#21 [angry|A1] My mom was angry because I came home late.
+  words-a2-2.json#47 [mad|A2] My mom was mad at me because I came home late.
+j=0.6 jc=0.6 5g=false
+  words-a1-1.json#25 [apartment|A1] We live in a small apartment near the station.
+  words-a1-2.json#190 [town|A1] I live in a small town near the sea.
+j=0.33 jc=0.6 5g=false
+  words-a1-1.json#25 [apartment|A1] We live in a small apartment near the station.
+  words-a1-2.json#227 [where|A1] Where do you live? Is it near the station?
+j=0.6 jc=0.6 5g=false
+  words-a1-1.json#25 [apartment|A1] We live in a small apartment near the station.
+  words-a2-2.json#68 [modern|A2] They live in a modern apartment near the station.
+j=0.38 jc=0.29 5g=true
+  words-a1-1.json#28 [around|A1] There are a lot of good restaurants around here.
+  words-a1-2.json#93 [people|A1] There are a lot of people at the station this morning.
+j=0 jc=0 5g=true
+  words-a1-1.json#31 [ask|A1] Can I ask you a question about the homework?
+  words-expressions.json#42 [Can I ask you a favor?|A2] Can I ask you a favor? I need help moving this table.
+j=0.67 jc=0.67 5g=false
+  words-a1-1.json#32 [aunt|A1] My aunt lives in Canada, and I visit her every summer.
+  words-a2-1.json#32 [aunt|A2] My aunt lives in Texas, and we visit her every summer.
+j=0.55 jc=0.63 5g=true
+  words-a1-1.json#35 [back|A1] What time did you get back home last night?
+  words-phrasal.json#51 [get back|A2] What time did you get back from the party last night?
+j=0.38 jc=0.5 5g=true
+  words-a1-1.json#37 [bag|A1] I can't find my phone. Is it in your bag?
+  words-a1-2.json#4 [in|A1] My keys are in my bag, but I can't find my phone.
+j=0.3 jc=0.6 5g=false
+  words-a1-1.json#42 [bathroom|A1] Can I use your bathroom before we leave?
+  words-phrasal.json#48 [take out|A2] Can you take out the trash before you leave?
+j=0.36 jc=0.13 5g=true
+  words-a1-1.json#43 [beach|A1] We went to the beach and swam all afternoon.
+  words-a1-2.json#21 [last|A1] We went to the beach last weekend, and it was really fun.
+j=0.88 jc=0.86 5g=false
+  words-a1-1.json#44 [beautiful|A1] It's a beautiful day. Let's eat lunch outside.
+  words-a1-2.json#68 [nice|A1] It's a nice day today. Let's eat lunch outside.
+j=0.78 jc=0.71 5g=true
+  words-a1-1.json#50 [begin|A1] The movie begins at seven, so let's leave now.
+  words-a1-2.json#149 [start|A1] The movie starts at seven, so let's leave at six.
+j=0.31 jc=0.3 5g=true
+  words-a1-1.json#52 [believe|A1] I can't believe it's already December. Time goes so fast.
+  words-a2-1.json#44 [believe|A2] I can't believe it's already the end of the year.
+j=0.45 jc=0.17 5g=true
+  words-a1-1.json#53 [best|A1] I think this is the best pizza in town.
+  words-a1-2.json#240 [wrong|A1] I'm sorry, I think this is the wrong bus.
+j=0.6 jc=0.5 5g=true
+  words-a1-1.json#53 [best|A1] I think this is the best pizza in town.
+  words-a2-2.json#90 [opinion|A2] In my opinion, this is the best pizza in town.
+j=0.56 jc=0.6 5g=false
+  words-a1-1.json#55 [between|A1] The post office is between the bank and the library.
+  words-a2-1.json#2 [across|A2] The bank is across the street from the post office.
+j=0.31 jc=0.13 5g=true
+  words-a1-1.json#56 [bike|A1] I ride my bike to school every day.
+  words-a1-2.json#115 [ride|A1] I ride my bike to school when the weather is good.
+j=0.33 jc=0.14 5g=true
+  words-a1-1.json#63 [body|A1] Swimming is good for your body and your mind.
+  words-b2-1.json#49 [beneficial|B2] Regular exercise is beneficial to both your body and your mind.
+j=1 jc=1 5g=true
+  words-a1-1.json#88 [carry|A1] Can you help me carry these bags to the car?
+  words-a2-1.json#76 [carry|A2] Can you help me carry these bags to the car?
+j=0.42 jc=0.38 5g=true
+  words-a1-1.json#89 [cat|A1] Our cat sleeps on my bed every night.
+  words-a1-2.json#175 [they|A1] I have two cats. They sleep on my bed every night.
+j=0.7 jc=0.57 5g=false
+  words-a1-1.json#103 [close|A1] Can you close the window? It's cold in here.
+  words-a1-2.json#80 [open|A1] It's hot in here. Can you open the window, please?
+j=0.78 jc=0.67 5g=true
+  words-a1-1.json#103 [close|A1] Can you close the window? It's cold in here.
+  words-a1-2.json#232 [window|A1] Can you close the window? It's cold in here.
+j=0.5 jc=0.67 5g=false
+  words-a1-1.json#104 [clothes|A1] I need to buy some new clothes for my trip.
+  words-a2-1.json#207 [furniture|A2] We need to buy some furniture for our new apartment.
+j=0.6 jc=0.63 5g=true
+  words-a1-1.json#106 [coat|A1] It's cold outside, so don't forget your coat.
+  words-a2-1.json#214 [glove|A2] It's freezing outside, so don't forget your hat and gloves.
+j=0.45 jc=0.5 5g=true
+  words-a1-1.json#108 [cold|A1] It's really cold today, so I'm wearing two sweaters.
+  words-a2-2.json#213 [sweater|A2] It's cold today, so I'm wearing a thick sweater.
+j=0.5 jc=0.6 5g=false
+  words-a1-1.json#109 [color|A1] What color do you want to paint your room?
+  words-a1-1.json#199 [future|A1] What do you want to do in the future?
+j=0.5 jc=0.6 5g=false
+  words-a1-1.json#109 [color|A1] What color do you want to paint your room?
+  words-a2-1.json#208 [future|A2] What do you want to do in the future?
+j=0.67 jc=0.25 5g=false
+  words-a1-1.json#117 [cousin|A1] My cousin and I are the same age.
+  words-a2-1.json#237 [height|A2] My brother and I are about the same height.
+j=1 jc=1 5g=true
+  words-a1-1.json#122 [dark|A1] It gets dark very early here in the winter.
+  words-a2-1.json#120 [dark|A2] It gets dark very early here in the winter.
+j=0.6 jc=0.4 5g=false
+  words-a1-1.json#125 [desk|A1] I left my keys on the desk in my office.
+  words-expressions.json#141 [Let me see.|A2] Let me see. I think I left my keys in the kitchen.
+j=0.63 jc=0.25 5g=false
+  words-a1-1.json#128 [difficult|A1] This math problem is too difficult for me.
+  words-a2-2.json#113 [pillow|A2] This pillow is too soft for me.
+j=0.63 jc=0.25 5g=false
+  words-a1-1.json#128 [difficult|A1] This math problem is too difficult for me.
+  words-a2-2.json#211 [sweet|A2] This coffee is too sweet for me.
+j=0.5 jc=0.6 5g=true
+  words-a1-1.json#129 [dinner|A1] What do you want to eat for dinner tonight?
+  words-a1-1.json#199 [future|A1] What do you want to do in the future?
+j=0.5 jc=0.6 5g=true
+  words-a1-1.json#129 [dinner|A1] What do you want to eat for dinner tonight?
+  words-a2-1.json#208 [future|A2] What do you want to do in the future?
+j=0.67 jc=0.5 5g=false
+  words-a1-1.json#129 [dinner|A1] What do you want to eat for dinner tonight?
+  words-phrasal.json#13 [go out|A2] Do you want to go out for dinner tonight?
+j=0.33 jc=0.17 5g=true
+  words-a1-1.json#132 [do|A1] What do you usually do on the weekend?
+  words-a1-2.json#225 [what|A1] What do you usually do on Sunday afternoons?
+j=0.6 jc=0.33 5g=true
+  words-a1-1.json#134 [dog|A1] I walk my dog in the park every morning.
+  words-a1-2.json#89 [park|A1] I walk my dog in the park every evening.
+j=0.64 jc=0.63 5g=true
+  words-a1-1.json#139 [dream|A1] I had a strange dream about my old school last night.
+  words-a2-1.json#145 [dream|A2] I had a strange dream about flying last night.
+j=0.43 jc=0.5 5g=true
+  words-a1-1.json#139 [dream|A1] I had a strange dream about my old school last night.
+  words-idioms.json#183 [have a dream|A2] I had a strange dream about flying over the ocean last night.
+j=0.31 jc=0.11 5g=true
+  words-a1-1.json#141 [drink|A1] I try to drink a lot of water every day.
+  words-a1-2.json#216 [water|A1] I drink a lot of water when I play sports.
+j=0.5 jc=0.43 5g=true
+  words-a1-1.json#143 [dry|A1] Are these clothes dry, or are they still wet?
+  words-a2-1.json#146 [dry|A2] Are the towels dry yet, or are they still wet?
+j=0.56 jc=0.43 5g=true
+  words-a1-1.json#144 [during|A1] Please don't use your phone during the movie.
+  words-a2-1.json#147 [during|A2] Please turn off your phone during the movie.
+j=0.27 jc=0.33 5g=true
+  words-a1-1.json#146 [early|A1] I have to get up early tomorrow for work.
+  words-a2-1.json#195 [flight|A2] Our flight leaves at seven, so we have to get up early.
+j=0.45 jc=0.38 5g=true
+  words-a1-1.json#147 [east|A1] The sun comes up in the east every morning.
+  words-a2-1.json#151 [east|A2] The sun comes up in the east and goes down in the west.
+j=0.38 jc=0.5 5g=true
+  words-a1-1.json#154 [end|A1] We're going on a trip at the end of this month.
+  words-a2-2.json#225 [trip|A2] We're going on a trip to Hawaii next month.
+j=0.13 jc=0.33 5g=true
+  words-a1-1.json#154 [end|A1] We're going on a trip at the end of this month.
+  words-idioms.json#254 [go on a trip|A2] We're going on a trip to Hawaii for our anniversary.
+j=0.42 jc=0.6 5g=false
+  words-a1-1.json#160 [everything|A1] Thank you for everything. I had a wonderful time.
+  words-a1-1.json#214 [great|A1] We had a great time at your party. Thank you!
+j=0.31 jc=0.17 5g=true
+  words-a1-1.json#161 [example|A1] Can you give me an example of that word in a sentence?
+  words-expressions.json#138 [I'm not sure I follow.|B2] I'm not sure I follow. Could you give me an example?
+j=0.6 jc=0.43 5g=false
+  words-a1-1.json#162 [excited|A1] The kids are excited about the trip to the zoo.
+  words-a2-1.json#171 [excited|A2] The kids are so excited about going to the zoo tomorrow.
+j=1 jc=1 5g=true
+  words-a1-1.json#163 [exercise|A1] I try to get some exercise every day after work.
+  words-a2-1.json#172 [exercise|A2] I try to get some exercise every day after work.
+j=1 jc=1 5g=true
+  words-a1-1.json#169 [famous|A1] This town is famous for its beautiful beaches.
+  words-a2-1.json#183 [famous|A2] This town is famous for its beautiful beaches.
+j=0.6 jc=0.5 5g=false
+  words-a1-1.json#169 [famous|A1] This town is famous for its beautiful beaches.
+  words-b1-2.json#156 [region|B1] This region is famous for its wine and beautiful beaches.
+j=0.33 jc=0.33 5g=true
+  words-a1-1.json#176 [find|A1] I can't find my keys. Did you see them?
+  words-a2-1.json#25 [anywhere|A2] I can't find my keys anywhere in the house.
+j=0.45 jc=0.67 5g=false
+  words-a1-1.json#190 [free|A1] Are you free on Saturday? Let's go see a movie.
+  words-a2-1.json#143 [downtown|A2] Let's go downtown and see a movie tonight.
+j=1 jc=1 5g=true
+  words-a1-1.json#199 [future|A1] What do you want to do in the future?
+  words-a2-1.json#208 [future|A2] What do you want to do in the future?
+j=0.55 jc=0.67 5g=false
+  words-a1-1.json#200 [game|A1] Do you want to watch the baseball game tonight?
+  words-phrasal.json#37 [come over|A2] Do you want to come over and watch a movie tonight?
+j=0.56 jc=0.8 5g=false
+  words-a1-1.json#207 [glass|A1] Can I have a glass of water, please?
+  words-a1-2.json#0 [ice|A1] Can I have some water with ice, please?
+j=0.75 jc=0.6 5g=true
+  words-a1-1.json#207 [glass|A1] Can I have a glass of water, please?
+  words-a1-2.json#100 [please|A1] Can I have a glass of water, please?
+j=0.6 jc=0.43 5g=true
+  words-a1-1.json#207 [glass|A1] Can I have a glass of water, please?
+  words-a1-2.json#178 [thirsty|A1] I'm really thirsty. Can I have a glass of water?
+j=0.78 jc=0.6 5g=true
+  words-a1-1.json#208 [go|A1] I go to the gym three times a week.
+  words-a1-2.json#221 [week|A1] I go to the gym three times a week.
+j=0.64 jc=0.43 5g=true
+  words-a1-1.json#208 [go|A1] I go to the gym three times a week.
+  words-a2-1.json#224 [gym|A2] I go to the gym three times a week before work.
+j=0.25 jc=0.09 5g=true
+  words-a1-1.json#208 [go|A1] I go to the gym three times a week.
+  words-b1-2.json#110 [physical|B1] My job doesn't involve much physical activity, so I go to the gym.
+j=0.55 jc=0.8 5g=true
+  words-a1-1.json#208 [go|A1] I go to the gym three times a week.
+  words-phrasal.json#45 [work out|A2] She works out at the gym three times a week.
+j=0.64 jc=0.5 5g=false
+  words-a1-1.json#214 [great|A1] We had a great time at your party. Thank you!
+  words-a2-2.json#248 [wonderful|A2] We had a wonderful time at your party last night.
+j=0.42 jc=0.4 5g=true
+  words-a1-1.json#224 [hat|A1] It's very sunny today, so don't forget your hat.
+  words-a2-1.json#214 [glove|A2] It's freezing outside, so don't forget your hat and gloves.
+j=0.1 jc=0.17 5g=true
+  words-a1-1.json#230 [hello|A1] Hello, my name is Ken. Nice to meet you.
+  words-expressions.json#0 [Nice to meet you.|A1] Hi, I'm Ken. Nice to meet you.
+j=0.78 jc=0.6 5g=true
+  words-a1-1.json#238 [homework|A1] I have a lot of homework to do tonight.
+  words-a1-2.json#176 [thing|A1] I have a lot of things to do today.
+j=0.2 jc=0.17 5g=true
+  words-a1-1.json#244 [hour|A1] It takes about an hour to get to the airport.
+  words-expressions.json#266 [Could you tell me how to get to ...?|B1] Could you tell me how to get to the airport bus stop?
+j=0.38 jc=0.33 5g=true
+  words-a1-2.json#9 [job|A1] My sister has a new job at a hospital near here.
+  words-a1-2.json#66 [news|A1] I have good news. My sister has a new baby!
+j=0.08 jc=0 5g=true
+  words-a1-2.json#22 [late|A1] I'm sorry I'm late. The bus didn't come this morning.
+  words-expressions.json#33 [I'm sorry I'm late.|A2] I'm sorry I'm late. The train stopped for twenty minutes.
+j=0.78 jc=0.71 5g=true
+  words-a1-2.json#23 [later|A1] I'm busy right now. Can I call you later?
+  words-phrasal.json#46 [call back|A2] I'm busy right now. Can I call you back later?
+j=0.43 jc=0.25 5g=true
+  words-a1-2.json#26 [leave|A1] I leave home at seven and take the train to work.
+  words-a1-2.json#191 [train|A1] I take the train to work, and it takes forty minutes.
+j=0.42 jc=0.6 5g=false
+  words-a1-2.json#34 [listen|A1] I listen to music on the train every morning.
+  words-a1-2.json#148 [stand|A1] We stand on the train for an hour every morning.
+j=0.6 jc=0.33 5g=false
+  words-a1-2.json#35 [little|A1] They live in a little house near the river.
+  words-a2-2.json#68 [modern|A2] They live in a modern apartment near the station.
+j=0.33 jc=0.14 5g=true
+  words-a1-2.json#36 [live|A1] I live in Osaka with my parents and my little brother.
+  words-a1-2.json#234 [with|A1] I live with my parents and my two brothers.
+j=0.44 jc=0.33 5g=true
+  words-a1-2.json#47 [meet|A1] Let's meet at the station at six o'clock tomorrow.
+  words-a2-2.json#111 [pick up|A2] I'll pick you up at the station at six.
+j=0.33 jc=0.14 5g=true
+  words-a1-2.json#47 [meet|A1] Let's meet at the station at six o'clock tomorrow.
+  words-expressions.json#62 [Why don't we ...?|A2] Why don't we meet at the station at ten?
+j=0.36 jc=0.38 5g=true
+  words-a1-2.json#52 [more|A1] This cake is really good. Can I have some more?
+  words-a1-2.json#194 [try|A1] This cake is really good. Do you want to try it?
+j=0.29 jc=0.22 5g=true
+  words-a1-2.json#53 [morning|A1] I get up at six every morning and go for a run.
+  words-a2-2.json#231 [wake up|A2] I usually wake up at six, but I get up at six thirty.
+j=0.41 jc=0.27 5g=true
+  words-a1-2.json#53 [morning|A1] I get up at six every morning and go for a run.
+  words-b1-2.json#238 [typical|B1] On a typical day, I get up at six and leave home by seven.
+j=0.29 jc=0.33 5g=true
+  words-a1-2.json#60 [my|A1] This is my friend Ken. We go to the same school.
+  words-a1-2.json#122 [same|A1] My sister and I go to the same school.
+j=0.64 jc=0.5 5g=true
+  words-a1-2.json#62 [near|A1] Is there a bank near here? I need some money.
+  words-a2-2.json#110 [pharmacy|A2] Is there a pharmacy near here? I need some medicine.
+j=0.6 jc=0.57 5g=true
+  words-a1-2.json#80 [open|A1] It's hot in here. Can you open the window, please?
+  words-expressions.json#40 [Can you ...?|A1] Can you open the window? It's hot in here.
+j=0.42 jc=0.38 5g=true
+  words-a1-2.json#84 [out|A1] Let's go out for dinner tonight. I don't want to cook.
+  words-phrasal.json#13 [go out|A2] Do you want to go out for dinner tonight?
+j=0.78 jc=0.75 5g=true
+  words-a1-2.json#91 [pay|A1] Can I pay by card? I don't have any cash.
+  words-a2-1.json#77 [cash|A2] I don't have any cash. Can I pay by card?
+j=0.33 jc=0.25 5g=true
+  words-a1-2.json#92 [pen|A1] Can I use your pen? I need to write my name here.
+  words-phrasal.json#67 [go ahead|A2] "Can I use your pen?" "Sure, go ahead."
+j=0.14 jc=0.13 5g=true
+  words-a1-2.json#92 [pen|A1] Can I use your pen? I need to write my name here.
+  words-expressions.json#50 [Can I ...?|A1] Can I use your pen for a minute?
+j=0.43 jc=0.14 5g=true
+  words-a1-2.json#96 [picture|A1] Can you take a picture of us in front of the tree?
+  words-idioms.json#173 [take a picture|A2] Excuse me, could you take a picture of us in front of the fountain?
+j=0.78 jc=0.67 5g=true
+  words-a1-2.json#100 [please|A1] Can I have a glass of water, please?
+  words-a1-2.json#178 [thirsty|A1] I'm really thirsty. Can I have a glass of water?
+j=0.55 jc=0.6 5g=false
+  words-a1-2.json#103 [problem|A1] I have a problem with my computer. Can you help me?
+  words-phrasal.json#74 [set up|B1] Can you help me set up my new computer?
+j=0.42 jc=0.38 5g=true
+  words-a1-2.json#109 [read|A1] I read a book for thirty minutes before I go to bed.
+  words-idioms.json#172 [take a shower|A2] I always take a quick shower before I go to bed.
+j=0.62 jc=0.71 5g=false
+  words-a1-2.json#144 [sometimes|A1] I sometimes work at home, but I usually go to the office.
+  words-b1-2.json#66 [mostly|B1] I mostly work from home, but I go to the office on Mondays.
+j=0.6 jc=0.5 5g=true
+  words-a1-2.json#146 [sorry|A1] I'm sorry. I can't come to your party on Saturday.
+  words-b1-1.json#138 [definitely|B1] I'll definitely come to your party on Saturday.
+j=0.36 jc=0.6 5g=false
+  words-a1-2.json#146 [sorry|A1] I'm sorry. I can't come to your party on Saturday.
+  words-expressions.json#171 [That's too bad.|A2] You can't come to the party? That's too bad.
+j=0.46 jc=0.38 5g=true
+  words-a1-2.json#153 [store|A1] The store closes at nine, so we need to go now.
+  words-a2-1.json#157 [empty|A2] The fridge is empty, so we need to go shopping.
+j=0.31 jc=0.25 5g=true
+  words-a1-2.json#153 [store|A1] The store closes at nine, so we need to go now.
+  words-expressions.json#91 [That's right.|A1] That's right. The store closes at nine on Sundays.
+j=0.73 jc=0.67 5g=true
+  words-a1-2.json#186 [tomorrow|A1] I have a test tomorrow, so I can't go out tonight.
+  words-a2-1.json#169 [exam|A2] I have a math exam tomorrow, so I can't go out tonight.
+j=0.42 jc=0.33 5g=true
+  words-a1-2.json#190 [town|A1] I live in a small town near the sea.
+  words-a2-2.json#83 [north|A2] They live in a small town in the north of the country.
+j=0.7 jc=0.5 5g=true
+  words-a1-2.json#190 [town|A1] I live in a small town near the sea.
+  words-phrasal.json#18 [grow up|A2] I grew up in a small town near the sea.
+j=0.25 jc=0.22 5g=true
+  words-a1-2.json#196 [two|A1] I have two tickets for the game. Do you want to come?
+  words-phrasal.json#37 [come over|A2] Do you want to come over and watch a movie tonight?
+j=0.33 jc=0.22 5g=true
+  words-a1-2.json#196 [two|A1] I have two tickets for the game. Do you want to come?
+  words-phrasal.json#155 [come along|B1] We're going for a walk. Do you want to come along?
+j=0.42 jc=0.33 5g=true
+  words-a1-2.json#203 [usually|A1] I usually get up at six, but I sleep late on Sundays.
+  words-a2-2.json#231 [wake up|A2] I usually wake up at six, but I get up at six thirty.
+j=0.31 jc=0.1 5g=true
+  words-a1-2.json#203 [usually|A1] I usually get up at six, but I sleep late on Sundays.
+  words-phrasal.json#0 [get up|A2] I usually get up at six thirty on weekdays.
+j=0.45 jc=0.33 5g=true
+  words-a1-2.json#209 [wake|A1] I wake up at six every day, but I get up at seven.
+  words-a2-2.json#231 [wake up|A2] I usually wake up at six, but I get up at six thirty.
+j=0.2 jc=0.2 5g=true
+  words-a1-2.json#212 [want|A1] I want to go to the beach this weekend.
+  words-expressions.json#70 [Do you want to ...?|A1] Do you want to go to the movies on Saturday?
+j=0.64 jc=0.43 5g=true
+  words-a1-2.json#221 [week|A1] I go to the gym three times a week.
+  words-a2-1.json#224 [gym|A2] I go to the gym three times a week before work.
+j=0.33 jc=0.2 5g=true
+  words-a1-2.json#221 [week|A1] I go to the gym three times a week.
+  words-b1-2.json#110 [physical|B1] My job doesn't involve much physical activity, so I go to the gym.
+j=0.42 jc=0.5 5g=true
+  words-a1-2.json#221 [week|A1] I go to the gym three times a week.
+  words-phrasal.json#45 [work out|A2] She works out at the gym three times a week.
+j=0.33 jc=0.6 5g=false
+  words-a1-2.json#227 [where|A1] Where do you live? Is it near the station?
+  words-a2-2.json#68 [modern|A2] They live in a modern apartment near the station.
+j=0.6 jc=0.63 5g=true
+  words-a1-2.json#230 [why|A1] Why are you so tired today? Did you sleep well last night?
+  words-expressions.json#2 [Good morning.|A1] Good morning. Did you sleep well last night?
+j=0.25 jc=0.17 5g=true
+  words-a1-2.json#249 [zoo|A1] We took the kids to the zoo on Sunday.
+  words-idioms.json#188 [break a promise|B1] He broke his promise to take the kids to the zoo.
+j=0.75 jc=0.6 5g=false
+  words-a2-1.json#8 [afraid|A2] My little brother is afraid of big dogs.
+  words-a2-2.json#163 [scared|A2] My little sister is scared of big dogs.
+j=0.08 jc=0 5g=true
+  words-a2-1.json#10 [agree|A2] I agree with you. We should leave early.
+  words-expressions.json#93 [I agree with you.|A2] I agree with you. We need more time to finish this.
+j=0.64 jc=0.4 5g=true
+  words-a2-1.json#17 [although|A2] Although it was raining, we went for a walk.
+  words-b1-1.json#17 [although|B1] Although it was raining, we decided to go for a walk.
+j=0.33 jc=0.29 5g=true
+  words-a2-1.json#18 [amazing|A2] The view from the top of the mountain was amazing.
+  words-b1-2.json#146 [reach|B1] We finally reached the top of the mountain just before sunset.
+j=0.82 jc=1 5g=true
+  words-a2-1.json#20 [angry|A2] My mom was angry with me because I came home late.
+  words-a2-2.json#47 [mad|A2] My mom was mad at me because I came home late.
+j=0.88 jc=0.8 5g=true
+  words-a2-1.json#21 [ankle|A2] I hurt my ankle when I was playing soccer yesterday.
+  words-a2-2.json#25 [knee|A2] I hurt my knee when I was playing soccer.
+j=0.7 jc=0.5 5g=false
+  words-a2-1.json#27 [appointment|A2] I have a doctor's appointment at three this afternoon.
+  words-b1-1.json#28 [appointment|B1] I have a dentist appointment at three o'clock this afternoon.
+j=0.38 jc=0.38 5g=true
+  words-a2-1.json#30 [artist|A2] The artist painted this picture when she was only twenty.
+  words-b1-2.json#137 [publish|B1] Her first novel was published when she was only twenty-two.
+j=0.46 jc=0.38 5g=true
+  words-a2-1.json#33 [awake|A2] I was awake all night because of the noise outside.
+  words-phrasal.json#1 [wake up|A2] I woke up early this morning because of the noise outside.
+j=0.78 jc=1 5g=false
+  words-a2-1.json#34 [awful|A2] The weather was awful, so we stayed in the hotel.
+  words-a2-2.json#217 [terrible|A2] The weather was terrible, so we stayed at the hotel.
+j=0.29 jc=0.2 5g=true
+  words-a2-1.json#44 [believe|A2] I can't believe it's already the end of the year.
+  words-b2-1.json#221 [forecast|B2] According to the forecast, sales should recover by the end of the year.
+j=0.67 jc=1 5g=true
+  words-a2-1.json#56 [borrow|A2] Can I borrow your pen for a minute?
+  words-a2-2.json#32 [lend|A2] Can you lend me your pen for a minute?
+j=0.63 jc=0.5 5g=true
+  words-a2-1.json#56 [borrow|A2] Can I borrow your pen for a minute?
+  words-expressions.json#50 [Can I ...?|A1] Can I use your pen for a minute?
+j=0.55 jc=0.38 5g=true
+  words-a2-1.json#66 [brush|A2] Don't forget to brush your teeth before you go to bed.
+  words-phrasal.json#35 [put away|A2] Please put away your toys before you go to bed.
+j=0.78 jc=0.83 5g=true
+  words-a2-1.json#66 [brush|A2] Don't forget to brush your teeth before you go to bed.
+  words-idioms.json#268 [brush your teeth|A2] Don't forget to brush your teeth before you go to bed.
+j=0.5 jc=0.4 5g=true
+  words-a2-1.json#69 [button|A2] Press the green button to start the machine.
+  words-a2-2.json#134 [push|A2] Push this button to start the machine.
+j=0.63 jc=0.5 5g=false
+  words-a2-1.json#71 [calm|A2] Please stay calm and tell me what happened.
+  words-phrasal.json#101 [calm down|B1] Calm down and tell me exactly what happened.
+j=0.56 jc=0.6 5g=false
+  words-a2-1.json#73 [cancel|A2] They canceled the game because of the heavy rain.
+  words-b1-1.json#72 [cancel|B1] The game was canceled because of the heavy snow.
+j=0.88 jc=0.8 5g=true
+  words-a2-1.json#73 [cancel|A2] They canceled the game because of the heavy rain.
+  words-phrasal.json#86 [call off|B1] They called off the game because of the heavy rain.
+j=0.5 jc=0.43 5g=true
+  words-a2-1.json#82 [celebrate|A2] We went to a nice restaurant to celebrate my mom's birthday.
+  words-b1-1.json#76 [celebrate|B1] We went out for dinner to celebrate my mom's birthday.
+j=1 jc=1 5g=true
+  words-a2-1.json#83 [century|A2] This church was built in the fifteenth century.
+  words-b1-1.json#77 [century|B1] This church was built in the fifteenth century.
+j=0.42 jc=0.38 5g=true
+  words-a2-1.json#95 [collect|A2] My son collects stamps from all over the world.
+  words-b1-1.json#43 [attract|B1] The festival attracts thousands of visitors from all over the world.
+j=0.67 jc=0.63 5g=true
+  words-a2-1.json#98 [compare|A2] I always compare prices online before I buy something.
+  words-b1-1.json#97 [compare|B1] I always compare prices online before I buy anything expensive.
+j=0.4 jc=0.33 5g=true
+  words-a2-1.json#99 [competition|A2] She won first prize in a singing competition.
+  words-a2-2.json#129 [prize|A2] She won first prize in the art contest.
+j=0.67 jc=0.57 5g=true
+  words-a2-1.json#136 [dirty|A2] Take off your dirty shoes before you come inside.
+  words-phrasal.json#7 [take off|A2] Please take off your shoes before you come inside.
+j=0.33 jc=0 5g=true
+  words-a2-1.json#137 [disappointed|A2] I was disappointed that the museum was closed that day.
+  words-b1-1.json#157 [disappointed|B1] I was disappointed that the concert was canceled at the last minute.
+j=1 jc=1 5g=true
+  words-a2-1.json#138 [discount|A2] Students get a ten percent discount at this bookstore.
+  words-b1-1.json#159 [discount|B1] Students get a ten percent discount at this bookstore.
+j=1 jc=1 5g=true
+  words-a2-1.json#141 [distance|A2] The hotel is within walking distance of the beach.
+  words-b1-1.json#162 [distance|B1] The hotel is within walking distance of the beach.
+j=0.29 jc=0.25 5g=true
+  words-a2-1.json#142 [downstairs|A2] I heard a strange noise, so I went downstairs to check.
+  words-a2-2.json#206 [strange|A2] I heard a strange noise in the middle of the night.
+j=0.64 jc=0.75 5g=true
+  words-a2-1.json#145 [dream|A2] I had a strange dream about flying last night.
+  words-idioms.json#183 [have a dream|A2] I had a strange dream about flying over the ocean last night.
+j=0.56 jc=0.43 5g=true
+  words-a2-1.json#147 [during|A2] Please turn off your phone during the movie.
+  words-phrasal.json#3 [turn off|A2] Please turn off your phone before the movie starts.
+j=0.25 jc=0.1 5g=true
+  words-a2-1.json#148 [each|A2] Each student gets a new textbook at the start of the year.
+  words-idioms.json#8 [break the ice|B1] She told a funny story to break the ice at the start of the meeting.
+j=1 jc=1 5g=true
+  words-a2-1.json#149 [earn|A2] She earns extra money by teaching piano on weekends.
+  words-b1-1.json#170 [earn|B1] She earns extra money by teaching piano on weekends.
+j=0.42 jc=0.33 5g=true
+  words-a2-1.json#156 [emergency|A2] In an emergency, call this number right away.
+  words-b1-1.json#181 [emergency|B1] In an emergency, call this number and stay where you are.
+j=0.25 jc=0.2 5g=true
+  words-a2-1.json#174 [expect|A2] I didn't expect to see you here! What a nice surprise.
+  words-b1-1.json#202 [expect|B1] I didn't expect to see so many people at the meeting.
+j=0.45 jc=0.43 5g=true
+  words-a2-1.json#178 [extra|A2] Bring an extra sweater because it gets cold at night.
+  words-a2-2.json#18 [jacket|A2] Take a jacket. It gets cold at night.
+j=0.55 jc=0.57 5g=true
+  words-a2-1.json#178 [extra|A2] Bring an extra sweater because it gets cold at night.
+  words-expressions.json#66 [You might want to ...|B2] You might want to bring a jacket. It gets cold at night.
+j=0.54 jc=0.5 5g=true
+  words-a2-1.json#181 [fail|A2] I failed my driving test twice, but I passed the third time.
+  words-b1-1.json#209 [fail|B1] I failed my driving test twice before I finally passed.
+j=0.45 jc=0.5 5g=true
+  words-a2-1.json#181 [fail|A2] I failed my driving test twice, but I passed the third time.
+  words-expressions.json#174 [I know how you feel.|B1] I know how you feel. I failed my driving test twice.
+j=0.6 jc=0.5 5g=false
+  words-a2-1.json#183 [famous|A2] This town is famous for its beautiful beaches.
+  words-b1-2.json#156 [region|B1] This region is famous for its wine and beautiful beaches.
+j=0.9 jc=1 5g=true
+  words-a2-1.json#188 [fever|A2] She has a fever, so she's staying home from school today.
+  words-idioms.json#203 [have a fever|A2] She has a fever, so she's staying home from school today.
+j=0.4 jc=0.29 5g=true
+  words-a2-1.json#201 [forget|A2] Don't forget to lock the door when you leave.
+  words-a2-2.json#36 [lock|A2] Did you lock the door when you left?
+j=0.7 jc=0.67 5g=true
+  words-a2-1.json#201 [forget|A2] Don't forget to lock the door when you leave.
+  words-b1-2.json#178 [responsibility|B1] It's your responsibility to lock the door when you leave.
+j=0.75 jc=0.8 5g=true
+  words-a2-1.json#202 [fork|A2] Excuse me, could I have a clean fork, please?
+  words-a2-2.json#200 [spoon|A2] Could I have a clean spoon, please?
+j=0.36 jc=0.25 5g=true
+  words-a2-1.json#210 [garbage|A2] Can you take out the garbage before you go to work?
+  words-phrasal.json#48 [take out|A2] Can you take out the trash before you leave?
+j=0.64 jc=0.33 5g=true
+  words-a2-1.json#212 [gift|A2] I need to buy a gift for my friend's wedding.
+  words-a2-2.json#128 [present|A2] I need to buy a birthday present for my mom.
+j=0.64 jc=0.33 5g=true
+  words-a2-1.json#212 [gift|A2] I need to buy a gift for my friend's wedding.
+  words-expressions.json#152 [That reminds me, ...|B1] That reminds me, I need to buy a gift for my sister.
+j=0.27 jc=0.1 5g=true
+  words-a2-1.json#215 [goal|A2] My goal is to run five kilometers without stopping.
+  words-b1-1.json#234 [goal|B1] My goal is to run a full marathon before I turn forty.
+j=0.22 jc=0.08 5g=true
+  words-a2-1.json#224 [gym|A2] I go to the gym three times a week before work.
+  words-b1-2.json#110 [physical|B1] My job doesn't involve much physical activity, so I go to the gym.
+j=0.36 jc=0.38 5g=true
+  words-a2-1.json#224 [gym|A2] I go to the gym three times a week before work.
+  words-phrasal.json#45 [work out|A2] She works out at the gym three times a week.
+j=0.8 jc=1 5g=true
+  words-a2-1.json#226 [haircut|A2] I need a haircut before my job interview next week.
+  words-idioms.json#270 [get a haircut|B1] I need to get a haircut before my job interview next week.
+j=0.38 jc=0.3 5g=true
+  words-a2-1.json#232 [headache|A2] I have a terrible headache, so I'm going to lie down.
+  words-phrasal.json#50 [lie down|A2] I don't feel well, so I'm going to lie down.
+j=0.8 jc=0.86 5g=true
+  words-a2-1.json#232 [headache|A2] I have a terrible headache, so I'm going to lie down.
+  words-idioms.json#204 [have a headache|A2] I have a terrible headache, so I'm going to lie down.
+j=0.31 jc=0.33 5g=true
+  words-a2-1.json#236 [heavy|A2] This box is too heavy for me to carry alone.
+  words-a2-2.json#34 [lift|A2] This box is too heavy. I can't lift it.
+j=0.62 jc=0.43 5g=true
+  words-a2-1.json#247 [huge|A2] They live in a huge house with a pool and a big yard.
+  words-b1-1.json#186 [enormous|B1] They live in an enormous house with a pool and a tennis court.
+j=0.4 jc=0.38 5g=true
+  words-a2-1.json#248 [hurry|A2] Hurry up, or we'll miss the beginning of the movie!
+  words-a2-2.json#65 [miss|A2] Hurry up, or we'll miss the train.
+j=0.88 jc=0.83 5g=true
+  words-a2-1.json#248 [hurry|A2] Hurry up, or we'll miss the beginning of the movie!
+  words-phrasal.json#29 [hurry up|A2] Hurry up, or we'll miss the beginning of the movie.
+j=0.33 jc=0.25 5g=true
+  words-a2-2.json#13 [interview|A2] I have a job interview tomorrow morning.
+  words-b1-2.json#23 [interview|B1] I have a job interview on Friday, and I'm already nervous.
+j=0.5 jc=0.5 5g=true
+  words-a2-2.json#13 [interview|A2] I have a job interview tomorrow morning.
+  words-idioms.json#94 [keep your fingers crossed|B1] I have a job interview tomorrow, so keep your fingers crossed for me.
+j=0.42 jc=0.14 5g=true
+  words-a2-2.json#14 [introduce|A2] Let me introduce you to my sister.
+  words-b1-2.json#24 [introduce|B1] Let me introduce you to my coworker, who just joined our team.
+j=0.67 jc=0.5 5g=true
+  words-a2-2.json#18 [jacket|A2] Take a jacket. It gets cold at night.
+  words-expressions.json#66 [You might want to ...|B2] You might want to bring a jacket. It gets cold at night.
+j=0.5 jc=0.67 5g=false
+  words-a2-2.json#21 [join|A2] We're going to the beach. Do you want to join us?
+  words-phrasal.json#155 [come along|B1] We're going for a walk. Do you want to come along?
+j=0.56 jc=0.5 5g=true
+  words-a2-2.json#32 [lend|A2] Can you lend me your pen for a minute?
+  words-expressions.json#50 [Can I ...?|A1] Can I use your pen for a minute?
+j=0.36 jc=0.29 5g=true
+  words-a2-2.json#36 [lock|A2] Did you lock the door when you left?
+  words-b1-2.json#178 [responsibility|B1] It's your responsibility to lock the door when you leave.
+j=0.4 jc=0.29 5g=true
+  words-a2-2.json#44 [luck|A2] Good luck on your test tomorrow! I know you'll do well.
+  words-expressions.json#160 [Good luck!|A1] Good luck on your test tomorrow!
+j=0.08 jc=0.11 5g=true
+  words-a2-2.json#62 [message|A2] She's not here now. Can I take a message?
+  words-expressions.json#205 [Can I take a message?|B1] She's out of the office today. Can I take a message?
+j=0.3 jc=0.25 5g=true
+  words-a2-2.json#65 [miss|A2] Hurry up, or we'll miss the train.
+  words-phrasal.json#29 [hurry up|A2] Hurry up, or we'll miss the beginning of the movie.
+j=1 jc=1 5g=true
+  words-a2-2.json#67 [mix|A2] Mix the eggs and sugar in a large bowl.
+  words-b1-1.json#91 [combine|B1] Combine the eggs and sugar in a large bowl.
+j=0.5 jc=0.29 5g=true
+  words-a2-2.json#70 [museum|A2] The museum is closed on Mondays, so let's go on Tuesday.
+  words-expressions.json#115 [As far as I know, ...|B1] As far as I know, the museum is closed on Mondays.
+j=0.33 jc=0.38 5g=true
+  words-a2-2.json#78 [nervous|A2] I always get nervous before a big test.
+  words-b1-2.json#76 [nervous|B1] I always get nervous before I have to speak in public.
+j=0.89 jc=0.86 5g=true
+  words-a2-2.json#82 [normal|A2] It's normal to feel tired after a long flight.
+  words-b1-2.json#78 [normal|B1] It's normal to feel tired after such a long flight.
+j=0.7 jc=0.6 5g=true
+  words-a2-2.json#85 [notice|A2] Did you notice that she cut her hair?
+  words-b1-2.json#79 [notice|B1] Did you notice that she cut her hair over the weekend?
+j=0.4 jc=0.2 5g=true
+  words-a2-2.json#90 [opinion|A2] In my opinion, this is the best pizza in town.
+  words-expressions.json#111 [In my opinion, ...|A2] In my opinion, this is the best park in the city.
+j=0.71 jc=0.5 5g=true
+  words-a2-2.json#111 [pick up|A2] I'll pick you up at the station at six.
+  words-phrasal.json#14 [pick up|A2] I'll pick you up at the station at five.
+j=0.71 jc=0.33 5g=false
+  words-a2-2.json#113 [pillow|A2] This pillow is too soft for me.
+  words-a2-2.json#211 [sweet|A2] This coffee is too sweet for me.
+j=0.88 jc=0.75 5g=true
+  words-a2-2.json#126 [prefer|A2] I prefer tea to coffee in the morning.
+  words-b1-2.json#118 [prefer|B1] I prefer tea to coffee, especially in the morning.
+j=0.64 jc=0.33 5g=true
+  words-a2-2.json#128 [present|A2] I need to buy a birthday present for my mom.
+  words-expressions.json#152 [That reminds me, ...|B1] That reminds me, I need to buy a gift for my sister.
+j=0.5 jc=0.43 5g=true
+  words-a2-2.json#132 [promise|A2] I promise I'll call you as soon as I arrive.
+  words-b1-2.json#130 [promise|B1] I promise to call you as soon as I get home.
+j=0.82 jc=0.83 5g=true
+  words-a2-2.json#146 [rent|A2] We rented a car and drove along the coast.
+  words-b1-2.json#167 [rent|B1] We rented a car at the airport and drove along the coast.
+j=0.9 jc=0.83 5g=true
+  words-a2-2.json#150 [reserve|A2] I'd like to reserve a table for four at seven.
+  words-b1-2.json#174 [reserve|B1] I'd like to reserve a table for four at seven tonight.
+j=0.31 jc=0.14 5g=true
+  words-a2-2.json#154 [ring|A2] My phone rang in the middle of the movie.
+  words-a2-2.json#206 [strange|A2] I heard a strange noise in the middle of the night.
+j=0.33 jc=0.13 5g=true
+  words-a2-2.json#154 [ring|A2] My phone rang in the middle of the movie.
+  words-phrasal.json#152 [blow up|B1] The old factory blew up in the middle of the night.
+j=0.31 jc=0.29 5g=true
+  words-a2-2.json#156 [rule|A2] You have to follow the rules of the game.
+  words-b1-1.json#102 [complex|B1] The rules of the game are too complex for young children.
+j=0.42 jc=0.33 5g=true
+  words-a2-2.json#162 [save|A2] I'm saving money to buy a new car.
+  words-b1-1.json#13 [afford|B1] We can't afford to buy a new car right now.
+j=0.3 jc=0.17 5g=true
+  words-a2-2.json#167 [seat|A2] Excuse me, is this seat taken? Can I sit here?
+  words-expressions.json#31 [Excuse me.|A1] Excuse me. Is this seat taken?
+j=0.31 jc=0.22 5g=true
+  words-a2-2.json#168 [secret|A2] Can you keep a secret? Don't tell anyone.
+  words-b1-2.json#196 [secret|B1] Can you keep a secret? I'm planning to quit my job.
+j=0.5 jc=0.6 5g=false
+  words-a2-2.json#175 [share|A2] I share an apartment with two of my friends.
+  words-b1-2.json#202 [share|B1] I shared an apartment with two friends when I was in college.
+j=0.27 jc=0 5g=true
+  words-a2-2.json#180 [sore|A2] I have a sore throat and a headache.
+  words-idioms.json#205 [sore throat|B1] I woke up with a sore throat and a runny nose.
+j=0.31 jc=0.43 5g=true
+  words-a2-2.json#205 [straight|A2] Go straight for two blocks and then turn right.
+  words-expressions.json#261 [Go straight.|A1] Go straight for two blocks. The bank is on your right.
+j=0.42 jc=0.29 5g=true
+  words-a2-2.json#206 [strange|A2] I heard a strange noise in the middle of the night.
+  words-phrasal.json#152 [blow up|B1] The old factory blew up in the middle of the night.
+j=0.36 jc=0.5 5g=true
+  words-a2-2.json#225 [trip|A2] We're going on a trip to Hawaii next month.
+  words-idioms.json#254 [go on a trip|A2] We're going on a trip to Hawaii for our anniversary.
+j=0.78 jc=0.67 5g=true
+  words-a2-2.json#226 [try on|A2] Can I try on these shoes in a size eight?
+  words-phrasal.json#27 [try on|A2] Can I try on these shoes in a bigger size?
+j=0.3 jc=0.2 5g=true
+  words-a2-2.json#230 [view|A2] We'd like a room with a view of the mountains.
+  words-expressions.json#259 [Is there any way I could get an upgrade?|B2] Is there any way I could get an upgrade to a room with a view?
+j=0.25 jc=0.18 5g=true
+  words-a2-2.json#231 [wake up|A2] I usually wake up at six, but I get up at six thirty.
+  words-b1-2.json#238 [typical|B1] On a typical day, I get up at six and leave home by seven.
+j=0.56 jc=0.5 5g=true
+  words-a2-2.json#231 [wake up|A2] I usually wake up at six, but I get up at six thirty.
+  words-phrasal.json#0 [get up|A2] I usually get up at six thirty on weekdays.
+j=0.33 jc=0.29 5g=true
+  words-a2-2.json#232 [wallet|A2] Oh no, I think I left my wallet at home.
+  words-expressions.json#141 [Let me see.|A2] Let me see. I think I left my keys in the kitchen.
+j=1 jc=1 5g=true
+  words-b1-1.json#8 [adapt|B1] It took me a few months to adapt to life in a new country.
+  words-b2-1.json#16 [adapt|B2] It took me a few months to adapt to life in a new country.
+j=0.91 jc=0.8 5g=true
+  words-b1-1.json#17 [although|B1] Although it was raining, we decided to go for a walk.
+  words-b1-2.json#232 [though|B1] Though it was raining, we decided to go for a walk anyway.
+j=0.4 jc=0.5 5g=true
+  words-b1-1.json#26 [appearance|B1] You shouldn't judge people by their appearance.
+  words-b1-2.json#32 [judge|B1] You shouldn't judge people by the clothes they wear.
+j=0.9 jc=0.86 5g=true
+  words-b1-1.json#41 [attention|B1] Please pay attention to the safety instructions before we take off.
+  words-idioms.json#189 [pay attention|B1] Please pay attention to the safety instructions before we take off.
+j=0.24 jc=0.09 5g=true
+  words-b1-1.json#45 [audience|B1] The audience stood up and clapped at the end of the show.
+  words-c1-1.json#52 [ample|C1] You will have ample time to ask questions at the end of the session.
+j=0.06 jc=0 5g=true
+  words-b1-1.json#45 [audience|B1] The audience stood up and clapped at the end of the show.
+  words-idioms.json#54 [at the end of the day|B2] At the end of the day, it's your life, and you have to decide.
+j=0.07 jc=0.13 5g=true
+  words-b1-1.json#63 [bother|B1] Sorry to bother you, but could you help me with this form?
+  words-expressions.json#36 [Sorry to bother you.|B1] Sorry to bother you, but do you have a minute?
+j=0.33 jc=0.14 5g=true
+  words-b1-1.json#63 [bother|B1] Sorry to bother you, but could you help me with this form?
+  words-expressions.json#41 [Could you ..., please?|A2] Could you help me with this heavy bag, please?
+j=0.78 jc=0.67 5g=false
+  words-b1-1.json#64 [brain|B1] Getting enough sleep is really important for your brain.
+  words-b1-2.json#59 [mental|B1] Getting enough sleep is important for your mental health.
+j=0.5 jc=0.38 5g=true
+  words-b1-1.json#72 [cancel|B1] The game was canceled because of the heavy snow.
+  words-b2-2.json#201 [suspend|B2] Train service was suspended for several hours because of the heavy snow.
+j=0.5 jc=0.33 5g=true
+  words-b1-1.json#72 [cancel|B1] The game was canceled because of the heavy snow.
+  words-idioms.json#162 [heavy rain|A2] The game was canceled because of heavy rain this afternoon.
+j=0.25 jc=0.2 5g=true
+  words-b1-1.json#73 [capable|B1] She's capable of running the whole project by herself.
+  words-b2-1.json#63 [capable|B2] I'm sure she is capable of running the whole department on her own.
+j=0.7 jc=0.67 5g=true
+  words-b1-1.json#114 [contract|B1] Read the contract carefully before you sign it.
+  words-c2.json#277 [behoove|C2] It would behoove you to read the contract carefully before you sign it.
+j=0.83 jc=0.71 5g=true
+  words-b1-1.json#118 [convince|B1] I finally convinced my dad to see a doctor about his back.
+  words-b1-2.json#109 [persuade|B1] I finally persuaded my dad to see a doctor about his cough.
+j=0.57 jc=0.45 5g=true
+  words-b1-1.json#122 [crime|B1] Crime in this neighborhood has gone down over the past few years.
+  words-b2-1.json#219 [flourish|B2] Small cafes have flourished in this neighborhood over the past few years.
+j=0.64 jc=0.57 5g=true
+  words-b1-1.json#134 [decision|B1] We need to make a decision about the venue by Friday.
+  words-idioms.json#160 [make a decision|B1] We need to make a decision about the apartment by Friday.
+j=0.55 jc=0.29 5g=true
+  words-b1-1.json#150 [determine|B1] The police are trying to determine the cause of the accident.
+  words-b2-1.json#151 [determine|B2] Investigators are still trying to determine the cause of the fire.
+j=0.42 jc=0.25 5g=true
+  words-b1-1.json#150 [determine|B1] The police are trying to determine the cause of the accident.
+  words-b2-2.json#181 [speculate|B2] It's too early to speculate about the cause of the accident.
+j=0.58 jc=0.67 5g=true
+  words-b1-1.json#157 [disappointed|B1] I was disappointed that the concert was canceled at the last minute.
+  words-idioms.json#260 [bitterly disappointed|C1] Fans were bitterly disappointed when the concert was canceled at the last minute.
+j=0.8 jc=0.71 5g=true
+  words-b1-1.json#161 [disease|B1] Washing your hands often helps stop the spread of disease.
+  words-b1-2.json#121 [prevent|B1] Washing your hands often helps prevent the spread of colds.
+j=0.38 jc=0.25 5g=true
+  words-b1-1.json#184 [encourage|B1] My teacher encouraged me to apply for the scholarship.
+  words-idioms.json#53 [a long shot|B2] It's a long shot, but I'm going to apply for the scholarship anyway.
+j=0.25 jc=0.1 5g=true
+  words-b1-1.json#208 [extremely|B1] It's extremely important to back up your files regularly.
+  words-phrasal.json#151 [back up|B1] Don't forget to back up your files every week.
+j=0.56 jc=0.57 5g=true
+  words-b1-1.json#209 [fail|B1] I failed my driving test twice before I finally passed.
+  words-expressions.json#174 [I know how you feel.|B1] I know how you feel. I failed my driving test twice.
+j=0.73 jc=0.75 5g=true
+  words-b1-1.json#244 [hesitate|B1] If you have any questions, please don't hesitate to ask.
+  words-b2-1.json#245 [hesitate|B2] If you have any questions, please don't hesitate to contact us.
+j=0.55 jc=0.44 5g=true
+  words-b1-1.json#244 [hesitate|B1] If you have any questions, please don't hesitate to ask.
+  words-phrasal.json#238 [reach out|B2] Feel free to reach out if you have any questions.
+j=0.36 jc=0.33 5g=true
+  words-b1-1.json#244 [hesitate|B1] If you have any questions, please don't hesitate to ask.
+  words-expressions.json#228 [Please don't hesitate to contact me.|C1] Should you have any further questions, please don't hesitate to contact me.
+j=0.6 jc=0.8 5g=true
+  words-b1-1.json#246 [honest|B1] To be honest, I didn't really enjoy the movie.
+  words-idioms.json#185 [tell the truth|A2] To tell the truth, I didn't really enjoy the movie that much.
+j=0.31 jc=0.2 5g=true
+  words-b1-2.json#3 [image|B1] The company is trying to improve its image with young customers.
+  words-b2-2.json#116 [presence|B2] The company is trying to build a stronger presence in South America.
+j=0.62 jc=0.44 5g=true
+  words-b1-2.json#6 [impact|B1] Social media has had a huge impact on the way we communicate.
+  words-b2-2.json#124 [profound|B2] The internet has had a profound effect on the way we communicate.
+j=0.2 jc=0.1 5g=true
+  words-b1-2.json#8 [impression|B1] It's important to make a good impression at a job interview.
+  words-idioms.json#279 [make a good impression|B2] Dress neatly if you want to make a good impression at the interview.
+j=0.27 jc=0.29 5g=true
+  words-b1-2.json#18 [injury|B1] He missed the rest of the season because of a knee injury.
+  words-c1-2.json#125 [preclude|C1] His injury precludes him from playing for the rest of the season.
+j=0.27 jc=0.22 5g=true
+  words-b1-2.json#23 [interview|B1] I have a job interview on Friday, and I'm already nervous.
+  words-idioms.json#94 [keep your fingers crossed|B1] I have a job interview tomorrow, so keep your fingers crossed for me.
+j=0.6 jc=0.5 5g=true
+  words-b1-2.json#26 [investigate|B1] The police are still investigating the cause of the fire.
+  words-b2-1.json#151 [determine|B2] Investigators are still trying to determine the cause of the fire.
+j=0.6 jc=0.5 5g=true
+  words-b1-2.json#26 [investigate|B1] The police are still investigating the cause of the fire.
+  words-c1-1.json#30 [ascertain|C1] Investigators are still trying to ascertain the cause of the fire.
+j=0.4 jc=0.29 5g=true
+  words-b1-2.json#26 [investigate|B1] The police are still investigating the cause of the fire.
+  words-phrasal.json#244 [zero in on|C1] The investigators quickly zeroed in on the cause of the fire.
+j=0.43 jc=0.33 5g=true
+  words-b1-2.json#28 [issue|B1] Climate change is one of the most important issues of our time.
+  words-b2-1.json#70 [characteristic|B2] Patience is one of the most important characteristics of a good teacher.
+j=0.33 jc=0.2 5g=true
+  words-b1-2.json#28 [issue|B1] Climate change is one of the most important issues of our time.
+  words-b2-1.json#81 [commodity|B2] Oil is one of the most heavily traded commodities in the world.
+j=0.31 jc=0.18 5g=true
+  words-b1-2.json#28 [issue|B1] Climate change is one of the most important issues of our time.
+  words-b2-1.json#164 [diverse|B2] New York is one of the most culturally diverse cities in the world.
+j=0.33 jc=0.22 5g=true
+  words-b1-2.json#28 [issue|B1] Climate change is one of the most important issues of our time.
+  words-b2-2.json#20 [influential|B2] She is one of the most influential voices in the tech industry.
+j=0.64 jc=0.43 5g=false
+  words-b1-2.json#36 [lack|B1] The project failed because of a lack of money and time.
+  words-b2-1.json#107 [considerable|B2] The project required a considerable amount of time and money.
+j=0.21 jc=0.1 5g=true
+  words-b1-2.json#38 [lawyer|B1] You should talk to a lawyer before you sign the contract.
+  words-idioms.json#228 [sign a contract|B2] Read everything carefully before you sign the contract next week.
+j=0 jc=0 5g=true
+  words-b1-2.json#64 [mind|B1] Do you mind if I open the window for a few minutes?
+  words-expressions.json#54 [Do you mind if I ...?|B1] Do you mind if I sit here?
+j=0.5 jc=0.67 5g=false
+  words-b1-2.json#76 [nervous|B1] I always get nervous before I have to speak in public.
+  words-idioms.json#98 [have butterflies in your stomach|B2] I always have butterflies in my stomach before I speak in public.
+j=0.45 jc=0.38 5g=true
+  words-b1-2.json#112 [pollution|B1] Air pollution is a serious problem in many big cities.
+  words-idioms.json#211 [a serious problem|B1] Air pollution is a serious problem in many large cities.
+j=0.64 jc=0.56 5g=true
+  words-b1-2.json#127 [professional|B1] If the pain continues, you should get professional advice.
+  words-b2-2.json#171 [seek|B2] If the pain continues, you should seek medical advice right away.
+j=0.36 jc=0.22 5g=true
+  words-b1-2.json#157 [regret|B1] I really regret not studying harder when I was in college.
+  words-b1-2.json#202 [share|B1] I shared an apartment with two friends when I was in college.
+j=0.36 jc=0.4 5g=true
+  words-b1-2.json#206 [society|B1] Technology has changed the way people live in modern society.
+  words-c1-2.json#137 [proliferation|C1] The proliferation of smartphones has changed the way people get their news.
+j=0.32 jc=0.31 5g=true
+  words-b1-2.json#248 [whether|B1] I can't decide whether to take the job or stay where I am.
+  words-c2.json#207 [quandary|C2] I'm in a quandary about whether to take the job or stay near my family.
+j=0.18 jc=0.15 5g=true
+  words-b1-2.json#248 [whether|B1] I can't decide whether to take the job or stay where I am.
+  words-idioms.json#2 [on the fence|B2] I'm still on the fence about whether to take the job in Denver.
+j=0.4 jc=0.33 5g=true
+  words-b2-1.json#10 [accountable|B2] Politicians should be held accountable for the promises they make to voters.
+  words-c1-1.json#10 [accountable|C1] Managers should be held accountable for the decisions their teams make.
+j=0.5 jc=0.4 5g=true
+  words-b2-1.json#24 [allocate|B2] The city allocated two million dollars to repair damaged roads.
+  words-c1-1.json#20 [allocate|C1] The council allocated two million dollars to repairing local roads.
+j=0.41 jc=0.56 5g=true
+  words-b2-1.json#27 [ambiguous|B2] The wording of the contract was so ambiguous that both sides interpreted it differently.
+  words-c1-1.json#4 [ambiguous|C1] The wording of the contract is ambiguous, so both sides claim they are right.
+j=0.91 jc=0.88 5g=true
+  words-b2-1.json#44 [awareness|B2] The campaign aims to raise awareness of mental health issues among teenagers.
+  words-idioms.json#167 [raise awareness|B2] The campaign aims to raise awareness of mental health issues among teenagers.
+j=0.33 jc=0.2 5g=true
+  words-b2-1.json#70 [characteristic|B2] Patience is one of the most important characteristics of a good teacher.
+  words-b2-1.json#81 [commodity|B2] Oil is one of the most heavily traded commodities in the world.
+j=0.31 jc=0.18 5g=true
+  words-b2-1.json#70 [characteristic|B2] Patience is one of the most important characteristics of a good teacher.
+  words-b2-1.json#164 [diverse|B2] New York is one of the most culturally diverse cities in the world.
+j=0.33 jc=0.22 5g=true
+  words-b2-1.json#70 [characteristic|B2] Patience is one of the most important characteristics of a good teacher.
+  words-b2-2.json#20 [influential|B2] She is one of the most influential voices in the tech industry.
+j=0.6 jc=0.5 5g=false
+  words-b2-1.json#73 [clarify|B2] Could you clarify what you meant by "a flexible schedule"?
+  words-c2.json#82 [elucidate|C2] Could you elucidate what you mean by "a flexible deadline"?
+j=0.5 jc=0.3 5g=true
+  words-b2-1.json#81 [commodity|B2] Oil is one of the most heavily traded commodities in the world.
+  words-b2-1.json#164 [diverse|B2] New York is one of the most culturally diverse cities in the world.
+j=0.43 jc=0.22 5g=true
+  words-b2-1.json#81 [commodity|B2] Oil is one of the most heavily traded commodities in the world.
+  words-b2-2.json#20 [influential|B2] She is one of the most influential voices in the tech industry.
+j=1 jc=1 5g=true
+  words-b2-1.json#82 [compatible|B2] Make sure the charger is compatible with your phone before you buy it.
+  words-c1-1.json#85 [compatible|C1] Make sure the charger is compatible with your phone before you buy it.
+j=0.46 jc=0.33 5g=true
+  words-b2-1.json#89 [comprehensive|B2] The guide offers a comprehensive overview of the city's history and culture.
+  words-c1-1.json#91 [comprehensive|C1] The guide offers a comprehensive overview of the country's tax system.
+j=0.62 jc=0.5 5g=true
+  words-b2-1.json#91 [compromise|B2] After hours of discussion, the two sides finally reached a compromise.
+  words-b2-2.json#35 [intense|B2] After weeks of intense negotiations, the two sides finally reached a deal.
+j=0.5 jc=0.44 5g=true
+  words-b2-1.json#91 [compromise|B2] After hours of discussion, the two sides finally reached a compromise.
+  words-idioms.json#227 [reach an agreement|B2] After weeks of talks, the two sides finally reached an agreement.
+j=0.4 jc=0.33 5g=true
+  words-b2-1.json#123 [convince|B2] It took me weeks to convince my parents that I was serious.
+  words-phrasal.json#235 [track down|B2] It took me weeks to track down a copy of that book.
+j=0.38 jc=0.3 5g=true
+  words-b2-1.json#124 [cooperate|B2] The two countries agreed to cooperate on research into clean energy.
+  words-b2-2.json#155 [resolve|B2] The two countries agreed to resolve the dispute through negotiation.
+j=0.91 jc=1 5g=true
+  words-b2-1.json#133 [cultivate|B2] Good managers cultivate a sense of trust among their team members.
+  words-c1-1.json#214 [foster|C1] Good managers foster a sense of trust among the members of their team.
+j=0.8 jc=0.71 5g=true
+  words-b2-1.json#145 [depict|B2] The movie depicts life in a small fishing village in the 1950s.
+  words-c1-1.json#133 [depict|C1] The film depicts life in a small fishing village in the 1950s.
+j=1 jc=1 5g=true
+  words-b2-1.json#150 [deteriorate|B2] His health deteriorated rapidly after he stopped taking the medication.
+  words-c1-1.json#138 [deteriorate|C1] His health deteriorated rapidly after he stopped taking the medication.
+j=1 jc=1 5g=true
+  words-b2-1.json#151 [determine|B2] Investigators are still trying to determine the cause of the fire.
+  words-c1-1.json#30 [ascertain|C1] Investigators are still trying to ascertain the cause of the fire.
+j=0.45 jc=0.43 5g=true
+  words-b2-1.json#151 [determine|B2] Investigators are still trying to determine the cause of the fire.
+  words-phrasal.json#244 [zero in on|C1] The investigators quickly zeroed in on the cause of the fire.
+j=0.82 jc=0.86 5g=true
+  words-b2-1.json#154 [diminish|B2] Public interest in the scandal diminished after a few weeks.
+  words-c1-2.json#242 [wane|C1] Public interest in the scandal began to wane after a few weeks.
+j=0.4 jc=0.36 5g=true
+  words-b2-1.json#155 [disclose|B2] The company refused to disclose how much it had paid for the building.
+  words-c1-1.json#145 [disclose|C1] The company refused to disclose how many users had been affected.
+j=0.43 jc=0.4 5g=true
+  words-b2-1.json#158 [dispute|B2] The two neighbors have been in a dispute over the fence for years.
+  words-b2-2.json#207 [tension|B2] Tensions between the two neighbors have been rising for months.
+j=0.82 jc=0.78 5g=true
+  words-b2-1.json#159 [disrupt|B2] Heavy snow disrupted train services across the northern part of the country.
+  words-c1-1.json#152 [disrupt|C1] Heavy snow disrupted train services across the northern half of the country.
+j=0.4 jc=0.2 5g=true
+  words-b2-1.json#164 [diverse|B2] New York is one of the most culturally diverse cities in the world.
+  words-b2-2.json#20 [influential|B2] She is one of the most influential voices in the tech industry.
+j=0.36 jc=0.11 5g=true
+  words-b2-1.json#170 [drawback|B2] The only drawback of the apartment is that it's far from the station.
+  words-c1-1.json#159 [drawback|C1] The main drawback of the apartment is its distance from the subway.
+j=0.36 jc=0.33 5g=true
+  words-b2-1.json#186 [ensure|B2] Please ensure that all windows are locked before you leave the office.
+  words-phrasal.json#140 [shut down|B1] Always shut down your computer before you leave the office.
+j=0.54 jc=0.44 5g=true
+  words-b2-1.json#212 [facilitate|B2] The new app is designed to facilitate communication between doctors and patients.
+  words-c1-1.json#202 [facilitate|C1] The new software is designed to facilitate communication between departments.
+j=0.57 jc=0.4 5g=true
+  words-b2-1.json#214 [fatal|B2] The disease can be fatal if it is not treated quickly.
+  words-c1-2.json#49 [lethal|C1] The snake's bite can be lethal if it is not treated within hours.
+j=0.25 jc=0.17 5g=true
+  words-b2-1.json#221 [forecast|B2] According to the forecast, sales should recover by the end of the year.
+  words-b2-2.json#191 [submit|B2] All applications must be submitted online by the end of the month.
+j=0.31 jc=0.17 5g=true
+  words-b2-1.json#221 [forecast|B2] According to the forecast, sales should recover by the end of the year.
+  words-c1-1.json#205 [feasible|C1] It simply isn't feasible to finish the project by the end of the month.
+j=0.33 jc=0.22 5g=true
+  words-b2-1.json#221 [forecast|B2] According to the forecast, sales should recover by the end of the year.
+  words-expressions.json#48 [I'd appreciate it if you could ...|C1] I'd appreciate it if you could reply by the end of the week.
+j=1 jc=1 5g=true
+  words-b2-1.json#229 [furthermore|B2] The plan is too expensive. Furthermore, it would take years to complete.
+  words-b2-2.json#70 [moreover|B2] The plan is too expensive. Moreover, it would take years to complete.
+j=0.5 jc=0.2 5g=true
+  words-b2-1.json#235 [grasp|B2] It took me a while to grasp what the professor was trying to say.
+  words-c1-1.json#226 [grasp|C1] It took me a while to grasp how serious the situation really was.
+j=0.5 jc=0.44 5g=true
+  words-b2-1.json#245 [hesitate|B2] If you have any questions, please don't hesitate to contact us.
+  words-phrasal.json#238 [reach out|B2] Feel free to reach out if you have any questions.
+j=0.33 jc=0.33 5g=true
+  words-b2-1.json#245 [hesitate|B2] If you have any questions, please don't hesitate to contact us.
+  words-expressions.json#228 [Please don't hesitate to contact me.|C1] Should you have any further questions, please don't hesitate to contact me.
+j=0.33 jc=0.29 5g=true
+  words-b2-2.json#12 [incorporate|B2] We incorporated your feedback into the final version of the design.
+  words-phrasal.json#270 [water down|C1] The final version of the bill was heavily watered down.
+j=0.58 jc=0.56 5g=true
+  words-b2-2.json#35 [intense|B2] After weeks of intense negotiations, the two sides finally reached a deal.
+  words-idioms.json#227 [reach an agreement|B2] After weeks of talks, the two sides finally reached an agreement.
+j=0.78 jc=0.86 5g=true
+  words-b2-2.json#109 [pose|B2] Rising sea levels pose a serious threat to coastal cities.
+  words-idioms.json#259 [pose a threat|C1] Rising sea levels pose a serious threat to coastal cities.
+j=0.75 jc=0.5 5g=true
+  words-b2-2.json#119 [primary|B2] Our primary concern is the safety of our passengers.
+  words-c1-2.json#109 [paramount|C1] The safety of our passengers is of paramount importance.
+j=0.25 jc=0.13 5g=true
+  words-b2-2.json#122 [priority|B2] Reducing costs is our top priority for the rest of the year.
+  words-c1-2.json#125 [preclude|C1] His injury precludes him from playing for the rest of the season.
+j=0.29 jc=0.2 5g=true
+  words-b2-2.json#130 [provoke|B2] The decision to close the library provoked an angry response from residents.
+  words-c1-2.json#152 [rationale|C1] The manager explained the rationale behind the decision to close the branch.
+j=0.5 jc=0.33 5g=true
+  words-b2-2.json#190 [struggle|B2] Many families are struggling to keep up with rising rents.
+  words-idioms.json#82 [make ends meet|B2] With rent going up, many families are struggling to make ends meet.
+j=0.31 jc=0.27 5g=true
+  words-b2-2.json#191 [submit|B2] All applications must be submitted online by the end of the month.
+  words-c1-1.json#205 [feasible|C1] It simply isn't feasible to finish the project by the end of the month.
+j=0.33 jc=0.22 5g=true
+  words-b2-2.json#191 [submit|B2] All applications must be submitted online by the end of the month.
+  words-expressions.json#48 [I'd appreciate it if you could ...|C1] I'd appreciate it if you could reply by the end of the week.
+j=0.6 jc=0.5 5g=true
+  words-b2-2.json#204 [tackle|B2] The new mayor promised to tackle the city's housing problem.
+  words-c2.json#256 [moribund|C2] The new mayor promised to revive the city's moribund downtown.
+j=0.78 jc=0.71 5g=false
+  words-b2-2.json#211 [tolerate|B2] The school will not tolerate bullying of any kind.
+  words-c1-1.json#97 [condone|C1] The school does not condone bullying of any kind.
+j=0.6 jc=0.43 5g=true
+  words-b2-2.json#230 [vary|B2] Prices vary widely depending on the season and the location.
+  words-c1-1.json#209 [fluctuate|C1] Vegetable prices fluctuate depending on the season and the weather.
+j=0.45 jc=0.43 5g=true
+  words-c1-1.json#30 [ascertain|C1] Investigators are still trying to ascertain the cause of the fire.
+  words-phrasal.json#244 [zero in on|C1] The investigators quickly zeroed in on the cause of the fire.
+j=0.18 jc=0.1 5g=true
+  words-c1-1.json#52 [ample|C1] You will have ample time to ask questions at the end of the session.
+  words-idioms.json#54 [at the end of the day|B2] At the end of the day, it's your life, and you have to decide.
+j=0.6 jc=0.57 5g=false
+  words-c1-1.json#76 [catalyst|C1] The scandal acted as a catalyst for long-overdue reforms.
+  words-c1-2.json#6 [impetus|C1] The scandal provided the impetus for long-overdue reforms.
+j=0.31 jc=0.22 5g=true
+  words-c1-1.json#205 [feasible|C1] It simply isn't feasible to finish the project by the end of the month.
+  words-expressions.json#48 [I'd appreciate it if you could ...|C1] I'd appreciate it if you could reply by the end of the week.
+j=0.43 jc=0.33 5g=true
+  words-c1-2.json#58 [lucrative|C1] He turned down a lucrative job offer to start his own business.
+  words-phrasal.json#239 [drop out|B2] He dropped out of college to start his own business.
+j=0.25 jc=0.2 5g=true
+  words-c1-2.json#140 [propensity|C1] He has a propensity to exaggerate, so take his stories with a grain of salt.
+  words-idioms.json#47 [take something with a grain of salt|B2] He tends to exaggerate, so take what he says with a grain of salt.
+j=0.55 jc=0.71 5g=false
+  words-c1-2.json#157 [redundant|C1] Cut any redundant words to make your writing clearer.
+  words-c2.json#223 [superfluous|C2] Cut any superfluous words, and your writing will be clearer.
+j=0 jc=0 5g=true
+  words-c2.json#123 [impetuous|C2] In an impetuous moment, he quit his job and bought a one-way ticket to Peru.
+  words-expressions.json#253 [A one-way ticket to ..., please.|A2] A one-way ticket to Boston, please.
+j=0.38 jc=0.3 5g=true
+  words-c2.json#191 [highfalutin|C2] Skip the highfalutin language and just tell me what the contract says.
+  words-idioms.json#14 [beat around the bush|B2] Stop beating around the bush and just tell me what happened.
+j=0.44 jc=0.45 5g=true
+  words-c2.json#207 [quandary|C2] I'm in a quandary about whether to take the job or stay near my family.
+  words-idioms.json#2 [on the fence|B2] I'm still on the fence about whether to take the job in Denver.
+j=0.6 jc=0.57 5g=true
+  words-phrasal.json#2 [turn on|A2] Can you turn on the light? It's getting dark in here.
+  words-idioms.json#272 [turn on the light|A2] Could you turn on the light? It's getting dark in here.
+j=0.33 jc=0.33 5g=true
+  words-phrasal.json#13 [go out|A2] Do you want to go out for dinner tonight?
+  words-idioms.json#253 [go shopping|A2] Do you want to go shopping at the mall this Saturday?
+j=0 jc=0 5g=true
+  words-phrasal.json#13 [go out|A2] Do you want to go out for dinner tonight?
+  words-expressions.json#70 [Do you want to ...?|A1] Do you want to go to the movies on Saturday?
+j=0.44 jc=0.33 5g=true
+  words-phrasal.json#32 [turn down|A2] Could you turn down the music a little, please?
+  words-expressions.json#44 [Would you mind ...ing?|B1] Would you mind turning down the music a little?
+j=0.5 jc=0.43 5g=true
+  words-phrasal.json#35 [put away|A2] Please put away your toys before you go to bed.
+  words-idioms.json#268 [brush your teeth|A2] Don't forget to brush your teeth before you go to bed.
+j=0.38 jc=0.25 5g=true
+  words-phrasal.json#37 [come over|A2] Do you want to come over and watch a movie tonight?
+  words-phrasal.json#155 [come along|B1] We're going for a walk. Do you want to come along?
+j=0.45 jc=0.33 5g=true
+  words-phrasal.json#50 [lie down|A2] I don't feel well, so I'm going to lie down.
+  words-idioms.json#204 [have a headache|A2] I have a terrible headache, so I'm going to lie down.
+j=0.33 jc=0.4 5g=true
+  words-phrasal.json#67 [go ahead|A2] "Can I use your pen?" "Sure, go ahead."
+  words-expressions.json#50 [Can I ...?|A1] Can I use your pen for a minute?
+j=0.25 jc=0.11 5g=true
+  words-phrasal.json#82 [break down|B1] Our car broke down on the way to the airport.
+  words-idioms.json#252 [get lost|A2] We got lost on the way to the lake and had to ask for directions.
+j=0.63 jc=0.5 5g=false
+  words-phrasal.json#156 [go for|B1] I think I'll go for the chicken salad today.
+  words-expressions.json#140 [Well, ...|A1] Well, I think I'll have the chicken.
+j=0.33 jc=0.6 5g=false
+  words-phrasal.json#218 [push back|B2] Can we push back the meeting to Thursday afternoon?
+  words-expressions.json#49 [Would it be possible to ...?|B2] Would it be possible to move our meeting to Thursday afternoon?
+j=0.56 jc=0.6 5g=false
+  words-phrasal.json#231 [sum up|B2] To sum up, we need more time and more people.
+  words-expressions.json#93 [I agree with you.|A2] I agree with you. We need more time to finish this.
+j=0.08 jc=0.1 5g=true
+  words-idioms.json#66 [on the same page|B2] Before we start, I want to make sure we're all on the same page.
+  words-expressions.json#215 [Are we all on the same page?|B2] Before we continue, are we all on the same page about the budget?
+j=0 jc=0 5g=true
+  words-idioms.json#85 [off the top of my head|B2] I don't know the exact number off the top of my head, but I can check.
+  words-expressions.json#149 [Off the top of my head, ...|C1] Off the top of my head, I'd say we have about thirty members.
+j=0.17 jc=0.14 5g=true
+  words-idioms.json#86 [on the tip of my tongue|B2] His name is on the tip of my tongue, but I just can't remember it.
+  words-expressions.json#147 [It's on the tip of my tongue.|B2] I know that actor's name. It's on the tip of my tongue.
+j=0.33 jc=0.38 5g=true
+  words-idioms.json#105 [pick someone's brain|C1] Do you have a minute? I'd love to pick your brain about marketing.
+  words-expressions.json#36 [Sorry to bother you.|B1] Sorry to bother you, but do you have a minute?
+j=0.31 jc=0.22 5g=true
+  words-idioms.json#119 [get your foot in the door|C1] An internship is a good way to get your foot in the door at big companies.
+  words-idioms.json#246 [gain experience|B2] Volunteering is a good way to gain experience before you apply for jobs.
+j=0.5 jc=0.5 5g=true
+  words-idioms.json#126 [take a rain check|B2] I'm swamped tonight. Can I take a rain check on dinner?
+  words-expressions.json#88 [Can I take a rain check?|C1] I'm exhausted tonight. Can I take a rain check on dinner?
+j=0.7 jc=0.75 5g=true
+  words-idioms.json#173 [take a picture|A2] Excuse me, could you take a picture of us in front of the fountain?
+  words-expressions.json#254 [Could you take our picture?|A2] Excuse me, could you take our picture in front of the fountain?
+j=0.17 jc=0.17 5g=true
+  words-idioms.json#253 [go shopping|A2] Do you want to go shopping at the mall this Saturday?
+  words-expressions.json#70 [Do you want to ...?|A1] Do you want to go to the movies on Saturday?
+j=0.1 jc=0.14 5g=true
+  words-expressions.json#13 [What do you do?|A2] So, what do you do? I work at a bank.
+  words-expressions.json#274 [What do you do for fun?|B1] So, what do you do for fun when you're not working?
+j=0.63 jc=0.25 5g=false
+  words-expressions.json#39 [Please accept my sincere apologies.|C1] Please accept my sincere apologies for the error in your invoice.
+  words-expressions.json#226 [Please find attached ...|B2] Please find attached the invoice for your order in March.
+j=0.33 jc=0.25 5g=true
+  words-expressions.json#250 [Where is the restroom?|A1] Excuse me, where is the restroom?
+  words-expressions.json#260 [Where is ...?|A1] Excuse me, where is the nearest subway station?
+pairs 345 records 3640

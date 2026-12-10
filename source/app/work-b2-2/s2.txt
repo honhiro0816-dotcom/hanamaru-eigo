@@ -1,0 +1,57 @@
+mainstream|adj|ˈmeɪnstriːm|主流の|Electric cars were once a niche product, but now they are mainstream.|電気自動車はかつては一部の人向けの製品だったが、今では主流になっている。|社会|mainstream media (主要メディア) が頻出。名詞で the mainstream とも言う。
+manipulate|v|məˈnɪpjuleɪt|巧みに操る、操作する|He was accused of manipulating the numbers to make the results look better.|彼は、結果をよく見せるために数字を操作したとして非難された。|社会|人や情報を「不正に・ずるく操る」という否定的な意味で使うことが多い。
+manufacture|v|ˌmænjuˈfæktʃər|製造する|The company manufactures car parts for several major automakers.|その会社は、複数の大手自動車メーカー向けに自動車部品を製造している。|ビジネス|工場で大量に作る場合に使う。make より専門的。名詞 manufacturer は「製造業者」。
+margin|n|ˈmɑːrdʒɪn|差、利益率、余白|The bill passed by a narrow margin of just three votes.|その法案は、わずか3票という僅差で可決された。|ビジネス|by a narrow / wide margin (僅差で / 大差で)、profit margin (利益率) が頻出。
+mature|adj|məˈtʃʊr|成熟した、大人びた|She is very mature for her age and handles criticism well.|彼女は年齢の割にとても大人びていて、批判もうまく受け止める。|人間関係|反対語は immature (未熟な)。mature for one's age で「年の割に大人びた」。
+mechanism|n|ˈmekənɪzəm|仕組み、メカニズム|Scientists still don't fully understand the mechanism behind the disease.|科学者たちは、その病気の背後にある仕組みをまだ完全には理解していない。|科学|アクセントは最初の me。日本語の「メカニズム」と位置が違う。
+merely|adv|ˈmɪrli|単に、ただ~にすぎない|I wasn't criticizing you; I was merely pointing out a possible risk.|あなたを批判していたのではなく、起こりうるリスクを指摘していただけです。|会話|only / just の硬い言い方。「たいしたことではない」と小さく見せるニュアンスがある。
+merge|v|mɜːrdʒ|合併する、合流する|The two airlines merged last year to form the country's largest carrier.|その2つの航空会社は昨年合併し、国内最大の航空会社になった。|ビジネス|merge with ~ (~と合併する)。名詞 merger を使った M&A は mergers and acquisitions の略。
+minimize|v|ˈmɪnɪmaɪz|最小限に抑える|We tested the software carefully to minimize the risk of errors.|エラーのリスクを最小限に抑えるため、私たちはそのソフトを入念にテストした。|ビジネス|minimize the risk / damage / impact が定番。反対語は maximize。
+misleading|adj|ˌmɪsˈliːdɪŋ|誤解を招く|The ad was criticized for making misleading claims about the product.|その広告は、製品について誤解を招く主張をしているとして批判された。|社会|はっきりした嘘 (false) ではなくても、間違った印象を与えるものに使える。
+moderate|adj|ˈmɑːdərət|適度な、穏健な|Even moderate exercise, like a daily walk, can improve your mood.|毎日の散歩のような適度な運動でも、気分は良くなる。|程度|
+modest|adj|ˈmɑːdɪst|控えめな、ささやかな|The company reported a modest increase in profits this quarter.|その会社は今四半期、わずかな増益を報告した。|程度|人については「謙虚な」、数量については「それほど大きくない」の意味になる。
+modify|v|ˈmɑːdɪfaɪ|修正する、部分的に変更する|We had to modify the original plan to stay within the budget.|予算内に収めるため、私たちは当初の計画を修正しなければならなかった。|仕事|change と違い、全体は残したまま一部を調整するイメージ。
+monitor|v|ˈmɑːnɪtər|監視する、継続的に観察する|Doctors will monitor his condition closely over the next few days.|医師たちは今後数日間、彼の容体を注意深く見守る予定だ。|健康|monitor ~ closely (注意深く監視する) の組み合わせが多い。
+moreover|adv|mɔːrˈoʊvər|そのうえ、さらに|The plan is too expensive. Moreover, it would take years to complete.|その計画は費用がかかりすぎる。そのうえ、完成までに何年もかかる。|思考|硬い書き言葉。会話では also, besides, on top of that などのほうが自然。
+motive|n|ˈmoʊtɪv|動機|Police have not yet found a clear motive for the crime.|警察は、その犯罪のはっきりした動機をまだ突き止めていない。|社会|motive は行動 (特に犯罪や疑わしい行為) の隠れた理由。やる気の意味の「モチベーション」は motivation。
+mutual|adj|ˈmjuːtʃuəl|相互の、共通の|A good partnership is built on mutual trust and respect.|良い協力関係は、相互の信頼と尊敬の上に築かれる。|人間関係|mutual trust / respect / understanding のほか、a mutual friend (共通の友人) も頻出。
+neglect|v|nɪˈɡlekt|怠る、放置する|He was so focused on work that he neglected his own health.|彼は仕事に集中するあまり、自分の健康をおろそかにした。|日常|ignore は意図的に「無視する」、neglect はすべき世話や義務を「怠る」。
+negotiate|v|nɪˈɡoʊʃieɪt|交渉する|The union is negotiating with management for better working conditions.|労働組合は、労働条件の改善を求めて経営側と交渉している。|ビジネス|negotiate with 人 for / over 物事。negotiate a deal (取引をまとめる) のように他動詞でも使う。
+neutral|adj|ˈnuːtrəl|中立の|As a journalist, she tries to remain neutral on political issues.|ジャーナリストとして、彼女は政治問題で中立を保つよう努めている。|社会|remain / stay neutral (中立を保つ) の形でよく使う。
+nevertheless|adv|ˌnevərðəˈles|それにもかかわらず|The experiment failed. Nevertheless, the team learned a great deal from it.|実験は失敗した。それでも、チームはそこから多くのことを学んだ。|思考|but / however より硬い。接続詞ではないので、文と文をコンマだけでつなぐことはできない。
+nonetheless|adv|ˌnʌnðəˈles|それでもなお|The hike was long and tiring, but it was nonetheless a wonderful experience.|そのハイキングは長くて疲れたが、それでもすばらしい体験だった。|思考|nevertheless とほぼ同じ意味・同じ使い方。
+norm|n|nɔːrm|標準、規範|Working remotely has become the norm for many office employees.|多くの会社員にとって、リモートワークは当たり前のことになった。|社会|become the norm (当たり前になる)、social norms (社会規範) がよく使われる。日本語の「ノルマ」(quota) とは別物。
+notable|adj|ˈnoʊtəbəl|注目すべき、著名な|Most stores were closed, with the notable exception of the pharmacy.|薬局という目立った例外を除いて、ほとんどの店が閉まっていた。|思考|with the notable exception of ~ (~という目立った例外を除いて) は決まった言い方。
+notion|n|ˈnoʊʃən|考え、概念|Many people reject the notion that money alone can bring happiness.|お金だけで幸せになれるという考えを、多くの人は受け入れない。|思考|the notion that ~ の形が多い。idea より硬く、やや漠然とした考えや思い込みを指すこともある。
+numerous|adj|ˈnuːmərəs|数多くの|She has won numerous awards for her work in public health.|彼女は公衆衛生の分野での功績により、数多くの賞を受けている。|程度|many の硬い言い方。数えられる名詞の複数形と一緒に使う。
+objective|n|əbˈdʒektɪv|目標、目的|Our main objective this year is to expand into the Asian market.|今年の私たちの主な目標は、アジア市場に進出することだ。|ビジネス|goal より具体的で測定できる目標を指すことが多い。形容詞では「客観的な」(反対は subjective)。
+obligation|n|ˌɑːblɪˈɡeɪʃən|義務、責任|Employers have a legal obligation to provide a safe workplace.|雇用主には、安全な職場を提供する法的義務がある。|社会|have an obligation to do。be under no obligation to do (~する義務はない) も覚えたい。
+obstacle|n|ˈɑːbstəkəl|障害、妨げ|Lack of funding remains the biggest obstacle to finishing the project.|資金不足が、プロジェクトを完成させるうえで今も最大の障害になっている。|思考|an obstacle to ~ と前置詞 to を使う。overcome an obstacle (障害を乗り越える) が定番。
+obtain|v|əbˈteɪn|手に入れる、取得する|You must obtain permission from the owner before taking photos here.|ここで写真を撮る前に、所有者の許可を得なければならない。|仕事|get の硬い言い方。obtain permission / information / a visa など、手続きや努力を経て得るものに使う。
+occupy|v|ˈɑːkjupaɪ|占める、占領する|The law firm occupies the top three floors of the building.|その法律事務所は、ビルの最上部の3フロアを占めている。|場所|トイレや席の表示 occupied は「使用中」。be occupied with ~ で「~で忙しい」。
+occur|v|əˈkɜːr|起こる、心に浮かぶ|Most of these accidents occur when drivers are tired or distracted.|こうした事故の大半は、運転手が疲れているか注意散漫なときに起こる。|社会|happen より硬い。It occurred to me that ~ (~だとふと思いついた) も重要。過去形は occurred と r を重ねる。
+offset|v|ˌɔːfˈset|相殺する、埋め合わせる|Higher sales in Asia helped offset weaker demand in Europe.|アジアでの売上増が、ヨーロッパでの需要低迷を埋め合わせる助けになった。|ビジネス|過去形・過去分詞も offset のまま。offset losses / costs の形が多い。
+ongoing|adj|ˈɑːnɡoʊɪŋ|進行中の、継続している|The police refused to comment because of the ongoing investigation.|捜査が進行中であることを理由に、警察はコメントを拒否した。|時間|an ongoing investigation / debate / problem など、まだ終わっていない事柄に使う。
+oppose|v|əˈpoʊz|反対する|Local residents strongly oppose the plan to build a new highway.|地元住民は、新しい高速道路を建設する計画に強く反対している。|社会|他動詞なので oppose to ~ は誤り。be opposed to ~ なら to が必要。
+optimistic|adj|ˌɑːptɪˈmɪstɪk|楽観的な|Economists are cautiously optimistic about growth in the coming year.|経済学者たちは、来年の成長について慎重ながらも楽観的だ。|感情|optimistic about ~ の形。cautiously optimistic (慎重ながら楽観的) はニュースの定番表現。反対語は pessimistic。
+outcome|n|ˈaʊtkʌm|結果、成り行き|No one can predict the outcome of the election at this point.|現時点では、誰も選挙の結果を予測できない。|思考|result とほぼ同じだが、交渉・選挙・治療など、どうなるか分からなかった物事の最終的な結果に使う。
+outline|v|ˈaʊtlaɪn|概要を述べる|In her speech, the president outlined her plans for the next four years.|演説の中で、大統領は今後4年間の計画の概要を述べた。|仕事|
+overall|adj|ˌoʊvərˈɔːl|全体的な、総合的な|There were a few problems, but my overall impression was very positive.|いくつか問題はあったが、全体的な印象はとても良かった。|思考|文頭に置いて副詞として Overall, ... (全体として) と言うことも多い。
+overcome|v|ˌoʊvərˈkʌm|克服する、乗り越える|She overcame her fear of public speaking by practicing every week.|彼女は毎週練習することで、人前で話す恐怖を克服した。|感情|overcome a fear / difficulty / obstacle が定番。活用は overcome - overcame - overcome。
+overlook|v|ˌoʊvərˈlʊk|見落とす、大目に見る|It's easy to overlook small details when you're in a hurry.|急いでいるときは、細かい点を見落としやすい。|思考|「見落とす」「大目に見る」のほか、a room overlooking the sea (海を見渡せる部屋) の意味もある。
+overwhelming|adj|ˌoʊvərˈwelmɪŋ|圧倒的な|An overwhelming majority of voters supported the proposal.|有権者の圧倒的多数がその提案を支持した。|程度|an overwhelming majority (圧倒的多数) が定番。気持ちが「いっぱいいっぱい」のときにも使う。
+parallel|n|ˈperəlel|類似点、匹敵するもの|The article draws a parallel between the two economic crises.|その記事は、2つの経済危機の間の類似点を指摘している。|思考|draw a parallel between A and B (AとBの類似点を指摘する) が定番。形容詞で「平行の」の意味もある。
+participate|v|pɑːrˈtɪsɪpeɪt|参加する|More than fifty countries participated in the climate conference.|50を超える国がその気候会議に参加した。|社会|participate in ~ と in が必要。take part in の硬い言い方。
+perceive|v|pərˈsiːv|とらえる、知覚する|Remote workers are sometimes perceived as less committed to their jobs.|リモートで働く人は、仕事への熱意が低いと見なされることがある。|思考|be perceived as ~ (~と見なされる) の受け身が非常に多い。
+perception|n|pərˈsepʃən|認識、とらえ方|The scandal changed the public's perception of the company overnight.|そのスキャンダルは、会社に対する世間の見方を一夜にして変えた。|思考|public perception (世間の見方) が頻出。事実そのものではなく「どう見えているか」を指す。
+persist|v|pərˈsɪst|持続する、粘り強く続ける|If the symptoms persist for more than a week, see a doctor.|症状が1週間以上続く場合は、医師の診察を受けてください。|健康|よくない状態が「続く」、または persist in ~ で「~をしつこく続ける」。
+perspective|n|pərˈspektɪv|視点、観点|Living abroad gave me a new perspective on my own culture.|海外で暮らしたことで、自分の国の文化を新しい視点で見られるようになった。|思考|from a ~ perspective (~の観点から)、put ~ in perspective (~を広い視野でとらえる) が重要。
+persuade|v|pərˈsweɪd|説得する、納得させる|I finally persuaded my boss to give us two more weeks.|私はついに上司を説得して、あと2週間もらった。|人間関係|persuade 人 to do は「説得に成功した」ことまで含む。成功したか不明なら try to persuade を使う。
+phase|n|feɪz|段階、局面|The first phase of the construction will be completed by June.|工事の第1段階は6月までに完了する予定だ。|時間|phase out ~ (~を段階的に廃止する) という句動詞もニュースで頻出。
+phenomenon|n|fəˈnɑːmɪnɑːn|現象|Working past retirement age is a relatively recent phenomenon.|定年を過ぎても働くことは、比較的最近の現象だ。|科学|複数形は phenomena。phenomenons とはふつう言わない。
+plausible|adj|ˈplɔːzəbəl|もっともらしい、ありそうな|Her explanation sounded plausible, so nobody asked any more questions.|彼女の説明はもっともらしく聞こえたので、誰もそれ以上質問しなかった。|思考|「筋が通っていて信じられる」という意味で、本当かどうかは別問題。
+portray|v|pɔːrˈtreɪ|描く、表現する|The movie portrays the scientist as a lonely but brilliant man.|その映画は、その科学者を孤独だが才気あふれる男として描いている。|文化|portray A as B (AをBとして描く) の形が基本。
+pose|v|poʊz|(問題・危険を) 引き起こす、提起する|Rising sea levels pose a serious threat to coastal cities.|海面の上昇は、沿岸の都市に深刻な脅威をもたらしている。|社会|pose a threat / risk / problem / question が定番。写真の「ポーズをとる」だけではない。
+potential|adj|pəˈtenʃəl|潜在的な、可能性のある|We should discuss the potential risks before we sign the contract.|契約書に署名する前に、起こりうるリスクについて話し合うべきだ。|思考|potential customers (見込み客) のように名詞の前で使う。名詞では have the potential to do。
+precise|adj|prɪˈsaɪs|正確な、精密な|Can you give me a more precise estimate of the total cost?|総費用のもっと正確な見積もりをもらえますか。|思考|correct は「正しい」、precise は「細部まできっちり正確な」。to be precise (正確に言うと) も便利。
+predict|v|prɪˈdɪkt|予測する|Experts predict that the population will start to decline within ten years.|専門家は、人口が10年以内に減少し始めると予測している。|思考|

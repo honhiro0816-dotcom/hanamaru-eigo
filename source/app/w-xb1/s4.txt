@@ -1,0 +1,50 @@
+assist|v|/əˈsɪst/|手伝う、補助する|A guide will assist you with your bags when you arrive.|到着したら、ガイドが荷物を運ぶお手伝いをします。|4|仕事|help よりフォーマル。assist 人 with 〜 の形で使う。
+bet|v|/bet/|賭ける、きっと〜だと思う|I bet you're tired after such a long flight.|あんなに長いフライトの後だから、きっと疲れているでしょう。|1|会話|I bet (that) 〜 は「きっと〜だね」という会話表現。過去形・過去分詞も bet。
+bleed|v|/bliːd/|出血する|My finger was bleeding, so I put a bandage on it.|指から血が出ていたので、ばんそうこうを貼った。|5|健康|
+chat|v|/tʃæt/|おしゃべりする、雑談する|We chatted about our kids while we waited for the bus.|バスを待つ間、私たちは子どものことをおしゃべりした。|1|会話|
+commute|v|/kəˈmjuːt/|通勤する、通学する|She commutes to work by train, and it takes about an hour.|彼女は電車で通勤していて、1 時間ほどかかる。|2|仕事|名詞で「通勤 (時間)」の意味もある (a long commute)。
+congratulate|v|/kənˈɡrætʃəleɪt/|祝う、お祝いを言う|All her coworkers congratulated her on getting the new job.|同僚たちはみんな、彼女が新しい仕事に就いたことを祝った。|4|人間関係|congratulate 人 on 〜 の形で使う。celebrate は出来事を祝い、congratulate は人にお祝いを言う。
+consist|v|/kənˈsɪst/|成り立つ、構成される|The team consists of five engineers and two designers.|そのチームは 5 人の技術者と 2 人のデザイナーで構成されている。|5|思考|consist of 〜 の形で使う。is consisting のような進行形や、受け身にはしない。
+contact|v|/ˈkɑːntækt/|連絡する|Please contact us by email if you have any questions.|ご質問があればメールでご連絡ください。|1|仕事|他動詞なので、contact to us ではなく contact us と言う。
+crash|v|/kræʃ/|衝突する、(コンピューターが) 突然止まる|My computer crashed right before I saved the document.|文書を保存する直前にパソコンが突然止まった。|2|技術|
+criticize|v|/ˈkrɪtɪsaɪz/|批判する、非難する|He never criticizes his staff in front of other people.|彼は決してほかの人の前で部下を批判しない。|3|人間関係|
+decorate|v|/ˈdekəreɪt/|飾る、飾りつける|We decorated the room with balloons for her birthday party.|彼女の誕生日パーティーのために、部屋を風船で飾った。|4|日常|
+delete|v|/dɪˈliːt/|削除する、消す|I deleted some old photos to make more space on my phone.|スマホの空き容量を増やすために古い写真をいくつか消した。|1|技術|
+differ|v|/ˈdɪfər/|異なる、違う|Prices differ from store to store, so it's worth comparing.|値段は店によって違うので、比べてみる価値がある。|5|思考|会話では be different (from 〜) のほうがよく使われる。アクセントは前。
+dig|v|/dɪɡ/|掘る|The dog dug a big hole in the middle of the yard.|その犬は庭の真ん中に大きな穴を掘った。|5|日常|不規則動詞で、dig - dug - dug と変化する。
+disappoint|v|/ˌdɪsəˈpɔɪnt/|失望させる、がっかりさせる|I'm sorry to disappoint you, but the tickets are sold out.|がっかりさせて申し訳ないのですが、チケットは売り切れです。|2|感情|
+discourage|v|/dɪsˈkɜːrɪdʒ/|やる気をなくさせる、思いとどまらせる|My parents tried to discourage me from quitting my job.|両親は私が仕事を辞めるのを思いとどまらせようとした。|5|感情|discourage 人 from doing の形で使う。encourage 人 to do とは形が違う。
+discuss|v|/dɪˈskʌs/|話し合う、議論する|We need to discuss the budget before we make a decision.|決める前に予算について話し合う必要がある。|1|会話|他動詞なので、discuss about 〜 ではなく discuss 〜 と言う。
+dislike|v|/dɪsˈlaɪk/|嫌う、好まない|I dislike driving at night, especially in the rain.|夜の運転は好きではない。特に雨の日は。|4|感情|やや硬い語で、会話では don't like のほうがよく使われる。
+distract|v|/dɪˈstrækt/|気を散らす|The noise from the street kept distracting me while I was studying.|勉強している間、通りの騒音でずっと気が散った。|3|思考|
+download|v|/ˈdaʊnloʊd/|ダウンロードする|You can download the app for free and try it for a week.|そのアプリは無料でダウンロードして、1 週間試すことができる。|1|技術|
+edit|v|/ˈedɪt/|編集する|It took me three hours to edit the video for my class.|授業用の動画を編集するのに 3 時間かかった。|3|技術|
+embarrass|v|/ɪmˈbærəs/|恥ずかしい思いをさせる|Please don't embarrass me in front of my friends.|友達の前で私に恥をかかせないで。|2|感情|
+employ|v|/ɪmˈplɔɪ/|雇う|The factory employs about three hundred people from the local area.|その工場は地元の人を約 300 人雇っている。|4|仕事|hire は「新しく雇い入れる」行為を指し、employ は「雇っている」状態にも使う。
+entertain|v|/ˌentərˈteɪn/|楽しませる、もてなす|He entertained the children with magic tricks during the party.|彼はパーティーの間、手品で子どもたちを楽しませた。|5|日常|
+expire|v|/ɪkˈspaɪər/|期限が切れる|My passport expires in March, so I need to renew it soon.|パスポートの期限が 3 月に切れるので、近いうちに更新しなければならない。|3|旅行|
+float|v|/floʊt/|浮く、漂う|We lay on our backs and floated in the warm water.|私たちは仰向けになって温かい水に浮かんだ。|5|自然|
+fold|v|/foʊld/|折る、たたむ|Can you help me fold the laundry before dinner?|夕食の前に洗濯物をたたむのを手伝ってくれる?|3|日常|
+forbid|v|/fərˈbɪd/|禁じる|The school forbids students from using phones during class.|その学校は生徒が授業中に電話を使うことを禁じている。|5|社会|forbid - forbade - forbidden と変化する。be forbidden (禁じられている) の形でよく使う。
+freeze|v|/friːz/|凍る、冷凍する|It was so cold last night that the lake froze.|昨夜はとても寒くて湖が凍った。|2|自然|freeze - froze - frozen と変化する。I'm freezing! は「凍えそうに寒い!」。
+frighten|v|/ˈfraɪtn/|怖がらせる|The loud noise frightened the baby, and she started to cry.|大きな音が赤ちゃんを怖がらせ、赤ちゃんは泣き出した。|5|感情|scare より少し硬い語。
+gather|v|/ˈɡæðər/|集まる、集める|My family gathers at my grandmother's house every New Year.|毎年お正月には家族が祖母の家に集まる。|2|日常|
+grab|v|/ɡræb/|つかむ、さっと取る|Let's grab a coffee before the meeting starts.|会議が始まる前にコーヒーを一杯飲もう。|1|日常|grab a coffee / grab lunch のように「さっと飲む・食べる」の意味で会話によく出る。
+greet|v|/ɡriːt/|挨拶する、出迎える|The hotel staff greeted us with a warm smile.|ホテルのスタッフは温かい笑顔で私たちを迎えてくれた。|4|人間関係|
+heal|v|/hiːl/|治る、治す|The cut on my hand healed in about a week.|手の切り傷は 1 週間ほどで治った。|4|健康|heal は傷やけがが治ること、cure は病気を治すこと。
+inform|v|/ɪnˈfɔːrm/|知らせる、通知する|Please inform us of any changes to your travel plans.|旅行の予定に変更があればお知らせください。|4|仕事|tell よりフォーマル。inform 人 of/about 〜 の形で使う。
+injure|v|/ˈɪndʒər/|けがをさせる、痛める|He injured his knee while playing soccer last weekend.|彼は先週末サッカーをしていてひざを痛めた。|3|健康|
+insist|v|/ɪnˈsɪst/|言い張る、強く求める|She insisted on paying for dinner, even though it was my birthday.|私の誕生日だったのに、彼女は夕食代を払うと言って聞かなかった。|3|会話|insist on doing または insist that 〜 の形で使う。
+inspire|v|/ɪnˈspaɪər/|やる気にさせる、刺激を与える|Her story inspired me to start my own business.|彼女の話に刺激を受けて、私は自分で事業を始めた。|3|感情|
+install|v|/ɪnˈstɔːl/|インストールする、設置する|It only takes a few minutes to install the new software.|その新しいソフトをインストールするのは数分しかかからない。|2|技術|
+interrupt|v|/ˌɪntəˈrʌpt/|話をさえぎる、邪魔する|Sorry to interrupt, but there's a phone call for you.|お話し中すみませんが、お電話が入っています。|2|会話|Sorry to interrupt, but 〜 は話に割り込むときの定番表現。
+invest|v|/ɪnˈvest/|投資する|They invested all their savings in a small restaurant.|彼らは貯金をすべて小さなレストランに投資した。|4|お金|
+lean|v|/liːn/|もたれる、傾く、身を乗り出す|He leaned against the wall and waited for his friend.|彼は壁にもたれて友人を待った。|5|日常|
+locate|v|/ˈloʊkeɪt/|場所を突き止める、(be located で) 位置する|The hotel is located in the center of the old town.|そのホテルは旧市街の中心にある。|3|場所|be located in/on/at 〜 で「〜にある」。
+memorize|v|/ˈmeməraɪz/|暗記する|I had to memorize a long speech for the school play.|学校の劇のために長いせりふを暗記しなければならなかった。|3|学校|remember は「覚えている・思い出す」、memorize は「努力して暗記する」。
+misunderstand|v|/ˌmɪsʌndərˈstænd/|誤解する|I think you misunderstood me. I didn't say I was leaving.|私の言ったことを誤解していると思います。辞めるとは言っていません。|3|会話|
+motivate|v|/ˈmoʊtɪveɪt/|やる気にさせる|A good coach knows how to motivate every player on the team.|良いコーチはチームの選手全員をやる気にさせる方法を知っている。|3|感情|
+observe|v|/əbˈzɜːrv/|観察する、気づく|The students observed the birds and wrote down what they saw.|生徒たちは鳥を観察し、見たことを書きとめた。|5|科学|
+offend|v|/əˈfend/|気分を害する、怒らせる|I'm sorry if I offended you. I didn't mean to.|気を悪くさせたならごめんなさい。そんなつもりはなかったんです。|4|人間関係|
+pause|v|/pɔːz/|一時停止する、間を置く|Can you pause the movie for a minute? I need to get a drink.|ちょっと映画を止めてくれる? 飲み物を取ってきたいから。|2|日常|
+possess|v|/pəˈzes/|所有する、持っている|She possesses all the skills we are looking for in a manager.|彼女は私たちが管理職に求めている技能をすべて持っている。|5|仕事|have や own より硬い語。

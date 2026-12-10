@@ -1,0 +1,50 @@
+document|n|/ˈdɑːkjumənt/|書類、文書|Please sign both documents and send them back to me by Monday.|両方の書類に署名して、月曜日までに私に送り返してください。|1|仕事|
+employer|n|/ɪmˈplɔɪər/|雇用主、雇い主|My employer pays for part of my health insurance.|私の雇用主は健康保険料の一部を負担してくれる。|2|仕事|employer は雇う側、employee は雇われる側。
+expectation|n|/ˌekspekˈteɪʃn/|期待、予想|The trip didn't quite meet our expectations, but we still had fun.|その旅行は期待どおりとまではいかなかったが、それでも楽しかった。|3|思考|meet expectations (期待に応える)、exceed expectations (期待を上回る)。
+expense|n|/ɪkˈspens/|費用、経費|The company will cover your travel expenses, including hotels and meals.|ホテル代や食事代を含め、出張の費用は会社が負担する。|3|お金|travel expenses (旅費)、living expenses (生活費) のように複数形でよく使う。
+explanation|n|/ˌekspləˈneɪʃn/|説明|The teacher gave us a clear explanation of the new grammar rule.|先生は新しい文法の規則を分かりやすく説明してくれた。|1|会話|give an explanation of/for 〜 の形で使う。
+expression|n|/ɪkˈspreʃn/|表現、表情|I could tell from the expression on her face that something was wrong.|彼女の表情から、何かがおかしいと分かった。|2|会話|
+extension|n|/ɪkˈstenʃn/|延長、内線|I asked my professor for an extension on the paper because I was sick.|病気だったので、教授にレポートの期限の延長をお願いした。|5|学校|
+facility|n|/fəˈsɪləti/|施設、設備|The hotel has great facilities, including a pool and a gym.|そのホテルにはプールやジムなど、すばらしい設備がある。|4|場所|「設備」の意味では複数形 facilities で使うのが普通。
+fare|n|/fer/|運賃|The bus fare to the airport has gone up to three dollars.|空港までのバスの運賃は 3 ドルに値上がりした。|3|旅行|fare は乗り物の運賃、fee はサービスや入会などの料金、price は品物の値段。
+feedback|n|/ˈfiːdbæk/|意見、感想、評価|My boss gave me some useful feedback on my report.|上司は私の報告書について役に立つ意見をくれた。|1|仕事|数えられない名詞なので、a feedback や feedbacks ではなく some feedback と言う。
+gap|n|/ɡæp/|すき間、差、隔たり|There is a big gap between what he says and what he does.|彼の言うことと行動の間には大きな隔たりがある。|4|思考|
+gesture|n|/ˈdʒestʃər/|身ぶり、気持ちを示す行為|He made a gesture with his hand to tell me to wait.|彼は手ぶりで私に待つように伝えた。|4|会話|
+gossip|n|/ˈɡɑːsɪp/|うわさ話、陰口|I try not to listen to office gossip, but sometimes it's hard.|職場のうわさ話は聞かないようにしているが、難しいときもある。|5|人間関係|
+graduation|n|/ˌɡrædʒuˈeɪʃn/|卒業、卒業式|After graduation, she moved to Seattle to work for a tech company.|卒業後、彼女は IT 企業で働くためにシアトルへ引っ越した。|4|学校|
+guidance|n|/ˈɡaɪdns/|指導、助言|I'm grateful to my teacher for her guidance during a difficult year.|大変だった 1 年の間、指導してくれた先生に感謝している。|5|学校|
+headline|n|/ˈhedlaɪn/|見出し|I only had time to read the headlines this morning.|今朝は見出しを読む時間しかなかった。|5|社会|
+household|n|/ˈhaʊshoʊld/|世帯、家庭|Most households in this country have at least one car.|この国ではほとんどの世帯が少なくとも 1 台は車を持っている。|5|社会|household chores で「家事」。
+imagination|n|/ɪˌmædʒɪˈneɪʃn/|想像力、想像|Children with a good imagination can turn a cardboard box into a castle.|想像力の豊かな子どもは、段ボール箱をお城に変えてしまう。|3|思考|
+improvement|n|/ɪmˈpruːvmənt/|改善、上達|There has been a big improvement in his English since last year.|去年から彼の英語は大きく上達した。|2|学校|
+insurance|n|/ɪnˈʃʊrəns/|保険|You should buy travel insurance before you go abroad.|海外へ行く前に旅行保険に入っておいたほうがいい。|1|お金|health insurance (健康保険)、car insurance (自動車保険)、travel insurance (旅行保険)。
+intention|n|/ɪnˈtenʃn/|意図、つもり|I have no intention of quitting my job right now.|今すぐ仕事を辞めるつもりはまったくない。|4|思考|have no intention of doing で「〜するつもりはまったくない」。
+introduction|n|/ˌɪntrəˈdʌkʃn/|紹介、入門、序文|The first class is just an introduction to the course.|最初の授業はその講座の導入にすぎない。|4|学校|
+jet lag|n|/ˈdʒet læɡ/|時差ぼけ|I had terrible jet lag for three days after flying back from London.|ロンドンから飛行機で戻った後、3 日間ひどい時差ぼけだった。|4|旅行|have jet lag のほか、形容詞で I'm jet-lagged. とも言う。
+landlord|n|/ˈlændlɔːrd/|家主、大家|I called my landlord because the heater stopped working.|暖房が動かなくなったので大家さんに電話した。|3|住まい|
+laundry|n|/ˈlɔːndri/|洗濯、洗濯物|I usually do the laundry on Sunday mornings.|私はたいてい日曜日の午前中に洗濯をする。|1|日常|「洗濯をする」は do the laundry。数えられない名詞。
+layover|n|/ˈleɪoʊvər/|乗り継ぎ待ち|We have a three-hour layover in Dallas before our flight to Mexico City.|メキシコシティ行きの便の前に、ダラスで 3 時間の乗り継ぎ待ちがある。|5|旅行|
+leisure|n|/ˈliːʒər/|余暇、自由な時間|I don't have much leisure time these days because of work.|最近は仕事のせいで自由な時間があまりない。|5|日常|日本語の「レジャー」と違い、遊びそのものではなく「仕事のない自由な時間」を指す。leisure time の形が多い。
+license|n|/ˈlaɪsns/|免許、免許証|I got my driver's license when I was eighteen.|私は 18 歳のときに運転免許を取った。|2|社会|運転免許はアメリカでは driver's license と言う。
+location|n|/loʊˈkeɪʃn/|場所、位置|The hotel is in a great location, just two minutes from the beach.|そのホテルは海辺からたった 2 分という最高の場所にある。|1|場所|
+loan|n|/loʊn/|ローン、貸付金|They took out a loan to buy their first house.|彼らは初めての家を買うためにローンを組んだ。|3|お金|take out a loan (ローンを組む)、pay off a loan (ローンを完済する)。
+misunderstanding|n|/ˌmɪsʌndərˈstændɪŋ/|誤解、行き違い|I think there's been a misunderstanding. I ordered the chicken, not the fish.|何か行き違いがあったようです。私が注文したのは魚ではなくチキンです。|2|会話|
+motivation|n|/ˌmoʊtɪˈveɪʃn/|やる気、動機|I lost my motivation to study after I failed the test.|試験に落ちてから、勉強するやる気をなくしてしまった。|2|感情|
+occupation|n|/ˌɑːkjuˈpeɪʃn/|職業|Please write your name, address, and occupation on this form.|この用紙にお名前、ご住所、ご職業を書いてください。|5|仕事|書類などで使う硬い語。会話で職業を尋ねるときは What do you do? が自然。
+overtime|n|/ˈoʊvərtaɪm/|残業、残業代|I've been working a lot of overtime this month.|今月はたくさん残業をしている。|3|仕事|
+pace|n|/peɪs/|速さ、ペース|You can study at your own pace with this online course.|このオンライン講座なら自分のペースで勉強できる。|4|時間|「マイペースで」は英語では at my own pace と言う。
+paperwork|n|/ˈpeɪpərwɜːrk/|書類仕事、必要書類|There's so much paperwork to fill out when you rent an apartment.|アパートを借りるときは、記入する書類がとても多い。|3|仕事|
+participant|n|/pɑːrˈtɪsɪpənt/|参加者|Each participant will receive a free T-shirt after the race.|参加者は全員、レースの後に無料の T シャツをもらえる。|5|社会|
+passion|n|/ˈpæʃn/|情熱、大好きなこと|She has a real passion for cooking and wants to open a restaurant.|彼女は料理に本当に情熱を持っていて、レストランを開きたいと思っている。|3|感情|
+patience|n|/ˈpeɪʃns/|忍耐、我慢強さ|You need a lot of patience to teach young children.|幼い子どもを教えるにはたくさんの忍耐が必要だ。|2|性格|lose patience with 〜 で「〜に我慢できなくなる」。
+payment|n|/ˈpeɪmənt/|支払い、支払金|We accept payment by cash or credit card.|お支払いは現金かクレジットカードで受け付けています。|1|お金|
+penalty|n|/ˈpenəlti/|罰、罰金|There is a penalty of fifty dollars if you return the car late.|車の返却が遅れると 50 ドルの罰金がかかる。|5|社会|
+policy|n|/ˈpɑːləsi/|方針、規定、政策|It's company policy to answer every email within one day.|すべてのメールに 1 日以内に返信するのが会社の方針だ。|2|仕事|company policy (会社の方針)、return policy (返品規定) のように使う。
+preference|n|/ˈprefrəns/|好み、希望|We can eat Italian or Thai tonight. Do you have a preference?|今夜はイタリアンでもタイ料理でもいいよ。どちらか希望はある?|3|会話|
+preparation|n|/ˌprepəˈreɪʃn/|準備|The preparations for the wedding took almost a year.|結婚式の準備にはほぼ 1 年かかった。|4|日常|
+presentation|n|/ˌpriːzenˈteɪʃn/|発表、プレゼン|I have to give a presentation to the sales team tomorrow morning.|明日の朝、営業チームにプレゼンをしなければならない。|1|仕事|give a presentation が最も普通の言い方。
+privacy|n|/ˈpraɪvəsi/|プライバシー、一人でいられること|I share a room with my brother, so I don't get much privacy.|兄と同じ部屋なので、一人になれる時間があまりない。|2|社会|
+procedure|n|/prəˈsiːdʒər/|手順、手続き|What's the procedure for applying for a student visa?|学生ビザを申請する手続きはどうなっていますか。|5|社会|process は物事が進む全体の流れ、procedure は決められた正式な手順。
+promotion|n|/prəˈmoʊʃn/|昇進、販売促進|She got a promotion and now manages a team of twelve people.|彼女は昇進して、今は 12 人のチームを率いている。|2|仕事|
+proof|n|/pruːf/|証拠、証明|You'll need proof of address to open a bank account.|銀行口座を開くには住所を証明するものが必要だ。|4|社会|proof of 〜 で「〜を証明するもの」。この意味では数えられない名詞。
+proposal|n|/prəˈpoʊzl/|提案、企画案、結婚の申し込み|The city accepted our proposal to build a new park.|市は新しい公園を造るという私たちの提案を受け入れた。|4|仕事|

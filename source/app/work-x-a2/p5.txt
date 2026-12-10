@@ -1,0 +1,50 @@
+fare|n|/fer/|運賃|How much is the bus fare to the airport?|空港までのバスの運賃はいくらですか?|3|旅行|乗り物の料金に使います。入場料や手数料は fee です。
+faucet|n|/ˈfɔːsɪt/|蛇口|Don't forget to turn off the faucet.|蛇口を閉めるのを忘れないで。|5|住まい|アメリカ英語の言い方で、イギリス英語では tap と言います。
+flashlight|n|/ˈflæʃlaɪt/|懐中電灯|Bring a flashlight. It gets very dark at the campsite.|懐中電灯を持ってきて。キャンプ場はとても暗くなりますから。|5|日常|
+freezer|n|/ˈfriːzər/|冷凍庫|There's some ice cream in the freezer.|冷凍庫にアイスクリームがあります。|4|住まい|
+fridge|n|/frɪdʒ/|冷蔵庫|Put the milk back in the fridge, please.|牛乳を冷蔵庫に戻してください。|1|住まい|refrigerator を短くした形で、会話ではこちらが普通です。
+garlic|n|/ˈɡɑːrlɪk/|にんにく|I love the smell of garlic when I'm cooking.|料理をしているときのにんにくの香りが大好きです。|5|食べ物|
+hallway|n|/ˈhɔːlweɪ/|廊下|The bathroom is at the end of the hallway.|トイレは廊下の突き当たりにあります。|4|住まい|
+helmet|n|/ˈhelmɪt/|ヘルメット|You should always wear a helmet when you ride a bike.|自転車に乗るときは必ずヘルメットをかぶったほうがいいですよ。|4|スポーツ|
+highway|n|/ˈhaɪweɪ/|幹線道路、高速道路|There was a lot of traffic on the highway this morning.|今朝は幹線道路がとても混んでいました。|2|旅行|
+honey|n|/ˈhʌni/|はちみつ|I like to put a little honey in my tea.|私は紅茶にはちみつを少し入れるのが好きです。|3|食べ物|家族や恋人への呼びかけ (「ねえ、あなた」) としても使います。
+intersection|n|/ˈɪntərsekʃn/|交差点|Turn right at the next intersection.|次の交差点を右に曲がってください。|4|場所|
+jar|n|/dʒɑːr/|びん|Can you open this jar of jam for me?|このジャムのびんを開けてくれますか?|4|食べ物|口が広く、ふたの付いたびんのこと。飲み物の細長いびんは bottle です。
+kettle|n|/ˈketl/|やかん|I'll put the kettle on and make some tea.|やかんでお湯を沸かして、お茶をいれますね。|5|住まい|
+laundry|n|/ˈlɔːndri/|洗濯、洗濯物|I usually do the laundry on Sunday mornings.|私はたいてい日曜の朝に洗濯をします。|1|家事|「洗濯をする」は do the laundry と言います。
+lid|n|/lɪd/|ふた|Put the lid on the pan and cook for ten minutes.|なべにふたをして 10 分間火にかけます。|5|食べ物|
+locker|n|/ˈlɑːkər/|ロッカー|You can leave your bags in a locker at the station.|駅のロッカーに荷物を預けられます。|4|場所|
+microwave|n|/ˈmaɪkrəweɪv/|電子レンジ|Just heat it up in the microwave for two minutes.|電子レンジで 2 分温めるだけです。|2|住まい|「レンジ」だけでは電子レンジの意味になりません。動詞で「レンジで温める」の意味にもなります。
+napkin|n|/ˈnæpkɪn/|ナプキン|Could we have some more napkins, please?|ナプキンをもう少しいただけますか?|3|食べ物|
+nephew|n|/ˈnefjuː/|おい|My nephew is starting school this fall.|おいはこの秋、学校に上がります。|5|人間関係|兄弟姉妹の息子のこと。娘は niece です。
+niece|n|/niːs/|めい|I bought a birthday present for my niece.|めいに誕生日プレゼントを買いました。|5|人間関係|
+notebook|n|/ˈnoʊtbʊk/|ノート|Write the new words in your notebook.|新しい単語をノートに書いてください。|1|学校|英語の note は「メモ」のこと。日本語の「ノート」は notebook と言います。
+pan|n|/pæn/|フライパン、なべ|Heat a little oil in a pan and add the eggs.|フライパンに油を少し熱して、卵を入れます。|2|食べ物|
+password|n|/ˈpæswɜːrd/|パスワード|I forgot my password again, so I can't log in.|またパスワードを忘れて、ログインできません。|1|IT|
+pill|n|/pɪl/|錠剤、薬|Take one pill after each meal.|毎食後に 1 錠飲んでください。|3|健康|薬を「飲む」は drink ではなく take を使います。
+prescription|n|/prɪˈskrɪpʃn/|処方せん|The doctor gave me a prescription for some medicine.|医者が薬の処方せんを出してくれました。|4|健康|
+printer|n|/ˈprɪntər/|プリンター|The printer is out of paper again.|プリンターがまた紙切れです。|3|仕事|
+quiz|n|/kwɪz/|小テスト、クイズ|We have a short quiz in English class every Friday.|毎週金曜日、英語の授業で短い小テストがあります。|2|学校|アメリカの学校では、成績に入る小さなテストのことを quiz と呼びます。
+refund|n|/ˈriːfʌnd/|払い戻し、返金|Can I get a refund if I return these shoes?|この靴を返品したら、返金してもらえますか?|2|買い物|
+reservation|n|/ˌrezərˈveɪʃn/|予約|I'd like to make a reservation for two at seven.|7 時に 2 名で予約をしたいのですが。|1|旅行|レストランやホテルの予約に使います。医者や美容院の予約は appointment です。
+roommate|n|/ˈruːmmeɪt/|ルームメート、同居人|My roommate and I share the cooking and cleaning.|ルームメートと私は料理と掃除を分担しています。|2|人間関係|
+screen|n|/skriːn/|画面|The screen on my phone is broken.|スマホの画面が割れています。|1|IT|
+semester|n|/sɪˈmestər/|学期|I'm taking five classes this semester.|今学期は授業を 5 つ取っています。|3|学校|1 年を 2 つに分けた学期のことです。
+shampoo|n|/ʃæmˈpuː/|シャンプー|We're almost out of shampoo. Can you buy some?|シャンプーがもうすぐなくなります。買ってきてくれますか?|3|買い物|後ろの poo を強く読みます。
+sidewalk|n|/ˈsaɪdwɔːk/|歩道|Please ride your bike on the road, not on the sidewalk.|自転車は歩道ではなく車道で乗ってください。|3|場所|アメリカ英語の言い方で、イギリス英語では pavement と言います。
+sink|n|/sɪŋk/|流し、洗面台|Just leave the dirty dishes in the sink.|汚れた食器は流しに置いておいてください。|2|住まい|台所の流しにも、洗面所の洗面台にも使います。
+sock|n|/sɑːk/|靴下|I can't find a clean pair of socks.|きれいな靴下が一足も見つかりません。|1|買い物|2 つで一組なので、ふつう socks と複数形で使います。
+sofa|n|/ˈsoʊfə/|ソファ|He fell asleep on the sofa in front of the TV.|彼はテレビの前のソファで眠ってしまいました。|3|住まい|アメリカでは couch という言い方もよく使います。
+souvenir|n|/ˌsuːvəˈnɪr/|記念品、土産|I bought a few souvenirs for my family in Hawaii.|ハワイで家族にお土産をいくつか買いました。|4|旅行|
+staff|n|/stæf/|職員、スタッフ|The staff at this hotel are very friendly.|このホテルのスタッフはとても親切です。|2|仕事|働く人たち全体を指します。1 人のときは a staff member と言います。
+stamp|n|/stæmp/|切手、スタンプ|I need a stamp to send this postcard.|このはがきを送るのに切手が必要です。|5|日常|
+stove|n|/stoʊv/|こんろ、レンジ|Did you turn off the stove before we left?|出かける前にこんろの火を消しましたか?|3|住まい|アメリカ英語では料理用のこんろのこと。部屋を暖める電気やガスの「ストーブ」はふつう heater と言います。
+sunscreen|n|/ˈsʌnskriːn/|日焼け止め|Don't forget to put on sunscreen at the beach.|ビーチでは日焼け止めを塗るのを忘れないで。|4|健康|
+tape|n|/teɪp/|テープ|Do you have any tape? I need to close this box.|テープはありますか? この箱を閉じたいんです。|5|日常|
+taxi|n|/ˈtæksi/|タクシー|Let's take a taxi. It's too far to walk.|タクシーに乗りましょう。歩くには遠すぎます。|1|旅行|「タクシーに乗る」は take a taxi と言います。cab も同じ意味です。
+textbook|n|/ˈtekstbʊk/|教科書|Please open your textbooks to page twenty.|教科書の 20 ページを開いてください。|2|学校|
+toilet|n|/ˈtɔɪlət/|便器、トイレ|The toilet in our hotel room doesn't work.|ホテルの部屋のトイレが使えません。|2|住まい|アメリカでは主に便器そのものを指します。場所を聞くときは bathroom や restroom を使います。
+toothpaste|n|/ˈtuːθpeɪst/|歯みがき粉|I forgot to pack my toothbrush and toothpaste.|歯ブラシと歯みがき粉を荷物に入れ忘れました。|4|日常|
+trash|n|/træʃ/|ごみ|Can you take out the trash tonight?|今夜、ごみを出してくれますか?|1|家事|アメリカ英語の言い方で、ごみ箱は trash can と言います。
+yard|n|/jɑːrd/|庭|The kids are playing in the yard with the dog.|子どもたちは犬と庭で遊んでいます。|2|住まい|
+zipper|n|/ˈzɪpər/|ファスナー、チャック|The zipper on my jacket is broken.|上着のファスナーが壊れています。|5|買い物|

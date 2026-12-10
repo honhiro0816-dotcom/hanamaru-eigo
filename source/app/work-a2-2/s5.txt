@@ -1,0 +1,56 @@
+smell|v|/smel/|〜のにおいがする、においをかぐ|Something smells really good in the kitchen.|台所から何かすごくいいにおいがします。|食べ物|「いいにおいがする」は smell good で、good の代わりに well は使いません。
+snack|n|/snæk/|軽食、おやつ|I usually have a snack around three in the afternoon.|私はたいてい午後3時ごろにおやつを食べます。|食べ物
+soap|n|/soʊp/|せっけん|Wash your hands with soap before you eat.|食べる前にせっけんで手を洗いなさい。|家|soup (スープ) と発音が違います。soap は「ソウプ」です。
+soft|adj|/sɔːft/|やわらかい|This sweater is so soft and warm.|このセーターはとてもやわらかくて暖かいです。|買い物
+soup|n|/suːp/|スープ|I made some hot soup because it was cold outside.|外が寒かったので、温かいスープを作りました。|食べ物|スプーンで飲むスープは drink ではなく eat soup と言うのが普通です。
+spend|v|/spend/|お金を使う、時間を過ごす|I spent too much money on clothes this month.|今月は服にお金を使いすぎました。|買い物|spend money on 〜、spend time with 〜 の形でよく使います。
+spoon|n|/spuːn/|スプーン|Could I have a clean spoon, please?|きれいなスプーンをいただけますか。|食べ物
+stairs|n|/sterz/|階段|I took the stairs because the elevator was broken.|エレベーターが壊れていたので、階段を使いました。|家|普通は複数形で使います。
+steal|v|/stiːl/|盗む|Someone stole my bike from the front of the store.|誰かがお店の前から私の自転車を盗みました。|社会|活用は steal - stole - stolen です。
+stomach|n|/ˈstʌmək/|おなか、胃|My stomach hurts. I think I ate too much.|おなかが痛いです。食べすぎたみたいです。|健康|ch は /k/ と発音します。
+storm|n|/stɔːrm/|嵐|The storm last night broke a lot of trees.|昨夜の嵐でたくさんの木が折れました。|天気
+straight|adv|/streɪt/|まっすぐに|Go straight for two blocks and then turn right.|2ブロックまっすぐ行って、それから右に曲がってください。|場所
+strange|adj|/streɪndʒ/|変な、奇妙な|I heard a strange noise in the middle of the night.|夜中に変な物音が聞こえました。|感情
+subway|n|/ˈsʌbweɪ/|地下鉄|The subway is the fastest way to get downtown.|中心街に行くには地下鉄が一番速いです。|旅行|アメリカ英語です。ロンドンの地下鉄は the Underground と呼ばれます。
+suddenly|adv|/ˈsʌdənli/|突然、急に|Suddenly, it started to rain very hard.|突然、雨が激しく降り始めました。|時間
+sugar|n|/ˈʃʊɡər/|砂糖|Do you take sugar in your coffee?|コーヒーにお砂糖は入れますか。|食べ物
+suitcase|n|/ˈsuːtkeɪs/|スーツケース|My suitcase is too heavy. I packed too many clothes.|スーツケースが重すぎます。服を詰めすぎました。|旅行
+sweet|adj|/swiːt/|甘い、優しい|This coffee is too sweet for me.|このコーヒーは私には甘すぎます。|食べ物|That's so sweet of you. のように「優しい」の意味でもよく使います。
+surprise|n|/sərˈpraɪz/|驚き、思いがけないこと|We're planning a surprise party for her birthday.|私たちは彼女の誕生日にサプライズパーティーを計画しています。|感情
+sweater|n|/ˈswetər/|セーター|It's cold today, so I'm wearing a thick sweater.|今日は寒いので、厚手のセーターを着ています。|買い物|発音は「スウェター」に近く、「セーター」とは違います。
+taste|v|/teɪst/|〜の味がする、味見する|This soup tastes great. What did you put in it?|このスープ、すごくおいしいですね。何を入れたんですか。|食べ物
+team|n|/tiːm/|チーム|Which team do you want to win tonight?|今夜はどっちのチームに勝ってほしいですか。|趣味|発音は「チーム」ではなく「ティーム」です。
+temperature|n|/ˈtemprətʃər/|気温、温度、体温|The temperature will drop below zero tonight.|今夜は気温が0度より下がるでしょう。|天気
+terrible|adj|/ˈterəbl/|ひどい、とても悪い|The weather was terrible, so we stayed at the hotel.|天気がひどかったので、私たちはホテルにいました。|感情
+throw|v|/θroʊ/|投げる|Can you throw me that ball? It's right behind you.|そのボールをこっちに投げてくれますか。あなたのすぐ後ろにあります。|趣味|throw away で「捨てる」という意味になります。
+tie|n|/taɪ/|ネクタイ|He wears a suit and tie to work every day.|彼は毎日スーツにネクタイをして仕事に行きます。|仕事
+thick|adj|/θɪk/|厚い、太い|You'll need a thick coat. It's really cold outside.|厚手のコートがいりますよ。外は本当に寒いですから。|天気
+toothbrush|n|/ˈtuːθbrʌʃ/|歯ブラシ|I forgot to pack my toothbrush, so I bought a new one.|歯ブラシを入れ忘れたので、新しいのを買いました。|健康
+tourist|n|/ˈtʊrɪst/|観光客|This town gets a lot of tourists in the summer.|この町には夏になると観光客がたくさん来ます。|旅行
+towel|n|/ˈtaʊəl/|タオル|Can I have a clean towel for the shower?|シャワー用にきれいなタオルをもらえますか。|家|発音は「タオル」ではなく「タウル」に近い音です。
+traffic|n|/ˈtræfɪk/|交通、交通量|Sorry I'm late. The traffic was really bad.|遅れてすみません。道がとても混んでいたんです。|旅行|数えられない名詞です。「渋滞」は a lot of traffic や heavy traffic と言います。
+trip|n|/trɪp/|旅行|We're going on a trip to Hawaii next month.|私たちは来月ハワイ旅行に行きます。|旅行|「旅行に行く」は go on a trip と言います。travel は主に動詞として使います。
+try on|phr||試着する|Can I try on these shoes in a size eight?|この靴のサイズ8を試着してもいいですか。|買い物|代名詞は間に入れて try it on、try them on と言います。
+uniform|n|/ˈjuːnɪfɔːrm/|制服、ユニフォーム|Students at my school have to wear a uniform.|私の学校の生徒は制服を着なければなりません。|学校|発音が「ユ」の音で始まるので、冠詞は an ではなく a です。
+useful|adj|/ˈjuːsfl/|役に立つ、便利な|This app is really useful when you're traveling.|このアプリは旅行中にとても役に立ちます。|日常
+vacation|n|/veɪˈkeɪʃn/|休暇、休み|Where are you going on vacation this summer?|今年の夏は休暇でどこに行きますか。|旅行|アメリカ英語です。イギリス英語では holiday と言います。
+view|n|/vjuː/|景色、ながめ|We'd like a room with a view of the mountains.|山が見える部屋をお願いしたいのですが。|旅行
+wake up|phr||目を覚ます、起こす|I usually wake up at six, but I get up at six thirty.|たいてい6時に目が覚めますが、起き上がるのは6時半です。|日常|wake up は目を覚ますこと、get up はベッドから起き上がることです。
+wallet|n|/ˈwɑːlɪt/|財布|Oh no, I think I left my wallet at home.|しまった、財布を家に置いてきたみたいです。|買い物|主にお札やカードを入れる財布のことです。
+weigh|v|/weɪ/|重さが〜ある、重さを量る|How much does your suitcase weigh? It looks really heavy.|あなたのスーツケースの重さはどのくらいですか。とても重そうですね。|健康|名詞形は weight (重さ、体重) です。
+wedding|n|/ˈwedɪŋ/|結婚式|I'm going to my cousin's wedding next Saturday.|来週の土曜日にいとこの結婚式に行きます。|人間関係
+win|v|/wɪn/|勝つ、賞を取る|Our team won the game three to one.|私たちのチームは3対1で試合に勝ちました。|趣味|win の後ろには試合や賞が来ます。相手に「勝つ」ときは beat を使います。
+worried|adj|/ˈwɜːrid/|心配している|I'm worried about my math test next week.|来週の数学のテストが心配です。|感情|「〜が心配だ」は be worried about 〜 と言います。
+sunglasses|n|/ˈsʌnɡlæsɪz/|サングラス|Don't forget your sunglasses. It's very bright outside.|サングラスを忘れないで。外はとてもまぶしいから。|天気
+tent|n|/tent/|テント|We slept in a tent next to the lake.|私たちは湖のそばのテントで寝ました。|趣味
+theater|n|/ˈθiːətər/|映画館、劇場|There's a new movie theater near my house.|私の家の近くに新しい映画館があります。|趣味|アメリカでは映画館を movie theater と言います。
+tip|n|/tɪp/|チップ、役立つ助言|We left a good tip because the service was great.|サービスがとてもよかったので、チップを多めに置きました。|旅行|アメリカのレストランでは、料金の15〜20%ほどのチップを払うのが一般的です。
+trouble|n|/ˈtrʌbl/|困ったこと、問題、面倒|I had trouble finding your house in the dark.|暗くて、あなたの家を見つけるのに苦労しました。|日常|have trouble 〜ing で「〜するのに苦労する」という意味になります。
+ugly|adj|/ˈʌɡli/|みにくい、見た目が悪い|I think that building is really ugly.|あの建物は本当に見た目が悪いと思います。|感情|人に対して使うととても失礼になるので注意しましょう。
+upstairs|adv|/ˌʌpˈsterz/|上の階に、2階で|The kids are playing upstairs in their room.|子どもたちは2階の自分の部屋で遊んでいます。|家|副詞なので go to upstairs とは言わず、go upstairs と言います。
+waiter|n|/ˈweɪtər/|ウェイター、給仕係|We asked the waiter to bring us some more water.|私たちはウェイターにお水をもう少し持ってきてくれるよう頼みました。|仕事
+weak|adj|/wiːk/|弱い、力がない|I still feel a little weak after my cold.|かぜが治ったあとも、まだ少し体に力が入りません。|健康|week (週) と同じ発音です。
+windy|adj|/ˈwɪndi/|風の強い|It's too windy to play tennis today.|今日は風が強すぎてテニスができません。|天気
+wish|v|/wɪʃ/|願う、祈る|We wish you a happy birthday and a great year.|お誕生日おめでとう。すばらしい一年になりますように。|感情
+wonderful|adj|/ˈwʌndərfl/|すばらしい、すてきな|We had a wonderful time at your party last night.|昨夜のあなたのパーティーはとても楽しかったです。|感情
+yet|adv|/jet/|まだ、もう|I'm not ready yet. Can you wait five more minutes?|まだ準備ができていません。あと5分待ってくれますか。|時間|否定文では「まだ」、疑問文では「もう」の意味で、普通は文の最後に置きます。

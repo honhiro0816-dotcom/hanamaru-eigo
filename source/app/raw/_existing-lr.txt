@@ -1,0 +1,87 @@
+# listening
+l-a1-intro | A1 | 新しいクラスメートに自己紹介する | Meeting a New Classmate
+l-a1-cafe | A1 | カフェで注文する | Ordering at a Café
+l-a1-directions | A1 | 駅までの道を聞く | Asking for Directions
+l-a1-shopping | A1 | 服屋でTシャツを買う | Shopping for a T-Shirt
+l-a1-family-hobbies | A1 | 家族と趣味について話す | Talking About Family and Hobbies
+l-a1-time-plans | A1 | 時間と今夜の予定 | Time and Plans for Tonight
+l-a1-hotel | A1 | ホテルにチェックインする | Checking In at a Hotel
+l-a1-weather-weekend | A1 | 天気と週末の話 | Weather and the Weekend
+l-a2-restaurant | A2 | レストランで予約を伝えて注文する | A Reservation and an Order at a Restaurant
+l-a2-pharmacy | A2 | 薬局で症状を伝える | At the Pharmacy
+l-a2-immigration | A2 | 空港の入国審査 | Going Through Immigration
+l-a2-phone-plans | A2 | 電話で会う日を決める | Making Plans on the Phone
+l-a2-invite-decline | A2 | 友達を誘う・断る | Inviting a Friend and Saying No Politely
+l-a2-office-request | A2 | 職場で同僚に手伝いを頼む | Asking a Coworker for Help
+l-a2-lost-item | A2 | 電車にかばんを忘れた | Reporting a Lost Bag
+l-a2-weekend-story | A2 | 週末の出来事を話す | Talking About the Weekend
+l-b1-job-interview | B1 | 就職面接を受ける | A Job Interview
+l-b1-lunch-chat | B1 | 同僚とランチで雑談 | Small Talk over Lunch
+l-b1-apartment-viewing | B1 | アパートの内見 | Viewing an Apartment
+l-b1-trip-planning | B1 | 旅行の計画を相談する | Planning a Trip Together
+l-b1-restaurant-complaint | B1 | レストランで苦情を伝える | Complaining at a Restaurant
+l-b1-movie-review | B1 | 映画の感想を話す | Talking About a Movie
+l-b1-advice | B1 | 悩みを相談して助言をもらう | Asking a Friend for Advice
+l-b1-customer-support | B1 | カスタマーサポートに電話する | Calling Customer Support
+l-b2-meeting-disagreement | B2 | 会議で意見が対立する | A Disagreement in a Meeting
+l-b2-presentation-qa | B2 | プレゼン後の質疑応答 | Q&A After a Presentation
+l-b2-remote-work-debate | B2 | リモートワークをめぐる友人同士の議論 | Friends Debate Remote Work
+l-b2-negotiation | B2 | 価格と条件を交渉する | Negotiating a Deal
+l-b2-podcast-interview | B2 | ポッドキャスト風インタビュー | A Podcast Interview with a Bakery Owner
+l-b2-radio-news | B2 | ラジオのローカルニュース | A Local Radio News Bulletin
+l-b2-voicemail-announcement | B2 | 留守番電話と館内アナウンス | A Voicemail and a Museum Announcement
+l-b2-retirement-speech | B2 | 退職する同僚を送るスピーチ | A Farewell Speech for a Retiring Colleague
+l-c1-board-strategy | C1 | 経営会議:海外進出か、足場固めか | Strategy Meeting: Expand Abroad or Hold Back?
+l-c1-seminar-nudge | C1 | ゼミ討論:「ナッジ」は自由を尊重しているか | Seminar Debate: Do Nudges Respect Our Freedom?
+l-c1-old-friends | C1 | 旧友とばったり:くだけた早口の近況報告 | Running Into an Old Friend
+l-c1-tough-negotiation | C1 | 値上げ交渉:譲れない一線を探る | A Tough Price Negotiation
+l-c1-lecture-memory | C1 | 心理学の講義:記憶は「録画」ではない | Psychology Lecture: Memory Is Not a Recording
+l-c1-news-rent-cap | C1 | ニュース解説:家賃上限条例は何を変えるのか | News Analysis: What Will the Rent Cap Really Change?
+l-c1-talk-boredom | C1 | スピーチ:退屈のすすめ | A Talk: In Praise of Being Bored
+l-c2-sarcastic-coworker | C2 | 皮肉屋の同僚とオープンオフィス | The Sarcastic Coworker and the Open-Plan Office
+l-c2-panel-expertise | C2 | パネルディスカッション:専門家はもう信用されないのか | Panel Discussion: Is Expertise Dead?
+l-c2-friends-banter | C2 | 友人同士の軽口:マラソンを始めた男 | Friendly Banter: The Friend Who Started Running
+l-c2-satire-productivity | C2 | 風刺コラム:生産的な人間になりました | A Satirical Column: I Have Become a Productive Person
+l-c2-unfinished-staircase | C2 | スピーチ:三段足りない階段 | A Speech: The Staircase That Stopped Three Steps Short
+# reading
+r-a1-my-name-is-leo | A1 | 自己紹介 | My Name Is Leo
+r-a1-birthday-pancakes | A1 | 日記 | Birthday Pancakes
+r-a1-where-are-you | A1 | メッセージ | Where Are You?
+r-a1-sunny-bakery | A1 | 案内 | Welcome to Sunny Bakery!
+r-a1-my-day-starts-at-night | A1 | 1日の生活 | My Day Starts at Night
+r-a1-my-grandma-is-cool | A1 | 家族紹介 | My Grandma Is Cool
+r-a1-where-is-my-sandwich | A1 | 物語 | Where Is My Sandwich?
+r-a1-postcard-from-alaska | A1 | はがき | A Postcard from Alaska
+r-a2-secret-party | A2 | メール | Secret Party on Friday!
+r-a2-day-without-my-phone | A2 | ブログ | A Day Without My Phone
+r-a2-noise-upstairs | A2 | 物語 | The Noise Upstairs
+r-a2-five-minute-mug-cake | A2 | レシピ | Five-Minute Chocolate Mug Cake
+r-a2-only-one-thing-on-the-menu | A2 | レビュー | Only One Thing on the Menu
+r-a2-library-of-things | A2 | お知らせ | A New Kind of Library
+r-a2-sea-otters | A2 | 記事 | Why Sea Otters Hold Hands
+r-a2-lucky-new-year-food | A2 | 記事 | Lucky Food for the New Year
+r-b1-sleep-memory | B1 | 記事 | Why Sleep Is Your Best Study Tool
+r-b1-start-small | B1 | エッセイ | Start Small
+r-b1-lost-in-lisbon | B1 | 旅行記 | The Day My Phone Died in Lisbon
+r-b1-meeting-change-email | B1 | メール | Change to Thursday's Client Meeting
+r-b1-wrong-umbrella | B1 | 物語 | The Wrong Umbrella
+r-b1-praise-of-boredom | B1 | 意見文 | Let Children Be Bored
+r-b1-animal-shelter | B1 | 体験談 | What I Learned at the Animal Shelter
+r-b2-too-many-choices | B2 | 記事 | When More Is Less: The Burden of Choice
+r-b2-right-to-repair | B2 | 解説 | If You Bought It, Can You Fix It?
+r-b2-urban-heat | B2 | 記事 | Why Cities Run Hot
+r-b2-subscription-economy | B2 | 評論 | Renting Our Lives by the Month
+r-b2-meeting-memo | B2 | ビジネス文書 | Memo: A Proposal to Reduce Internal Meetings
+r-b2-quiet-rooms-review | B2 | レビュー | Review: A Map of Quiet Rooms
+r-b2-last-train | B2 | 物語 | The 11:42 to Ashford
+r-c1-language-loss | C1 | 評論 | What Dies When a Language Dies
+r-c1-body-clock | C1 | 解説 | The Clock You Cannot See
+r-c1-public-bench | C1 | 論説 | In Defense of the Bench
+r-c1-zombie-projects | C1 | 記事 | Why Smart Companies Keep Feeding Doomed Projects
+r-c1-nudge-limits | C1 | 論文 | The Gentle Push and Its Limits: An Introduction
+r-c1-recipe-cards | C1 | エッセイ | Butter the Size of an Egg
+r-c2-optimized-morning | C2 | コラム | My Perfectly Optimized Morning
+r-c2-the-inventory | C2 | 物語 | The Inventory
+r-c2-plank-and-ship | C2 | エッセイ | The Plank and the Ship
+r-c2-winter-ledger-review | C2 | レビュー | Snow, Debts, and Six Hundred Pages
+r-c2-against-advice | C2 | スピーチ | A Few Words Against Advice

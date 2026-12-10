@@ -1,0 +1,50 @@
+chew|v|/tʃuː/|かむ|Chew your food well before you swallow it.|飲み込む前に食べ物をよくかみなさい。|5|食べ物|口の中で何度もかむこと。歯で一回がぶりとかむのは bite です。
+click|v|/klɪk/|クリックする|Click the blue button to open the next page.|青いボタンをクリックして次のページを開いてください。|2|IT|click on the link のように on を付ける形もよく使います。
+copy|v|/ˈkɑːpi/|写す、コピーする|Can you copy these pages for me before the meeting?|会議の前にこのページをコピーしてもらえますか?|2|仕事|
+delete|v|/dɪˈliːt/|削除する、消す|I deleted the email by mistake this morning.|今朝、間違えてそのメールを削除してしまいました。|2|IT|
+download|v|/ˈdaʊnloʊd/|ダウンロードする|You can download the app for free on your phone.|そのアプリはスマホに無料でダウンロードできます。|2|IT|
+greet|v|/ɡriːt/|あいさつする、出迎える|The hotel staff greeted us with a big smile.|ホテルのスタッフは満面の笑みで私たちを迎えてくれました。|4|会話|greet の後ろにはすぐ人を置きます。greet to him ではなく greet him です。
+iron|v|/ˈaɪərn/|アイロンをかける|I need to iron my shirt before the job interview.|面接の前にシャツにアイロンをかけなくてはいけません。|5|家事|発音は「アイアン」に近く、r の前の o は読みません。
+memorize|v|/ˈmeməraɪz/|暗記する、覚える|We have to memorize twenty new words for the test.|テストのために新しい単語を 20 個覚えなければなりません。|3|学校|努力して覚え込むこと。「覚えている」状態は remember です。
+pour|v|/pɔːr/|注ぐ、つぐ|Could you pour me a glass of water, please?|水を 1 杯ついでもらえますか?|3|食べ物|
+print|v|/prɪnt/|印刷する|I forgot to print my ticket before I left home.|家を出る前にチケットを印刷するのを忘れました。|2|仕事|print out も同じ意味でよく使います。
+pronounce|v|/prəˈnaʊns/|発音する|How do you pronounce this word in English?|この単語は英語でどう発音しますか?|3|学校|名詞は pronunciation で、つづりから o が 1 つ消えます。
+scan|v|/skæn/|スキャンする、読み取る|Please scan the code with your phone to see the menu.|スマホでコードを読み取ってメニューをご覧ください。|4|IT|
+spell|v|/spel/|つづる|Could you spell your last name for me, please?|名字のつづりを教えていただけますか?|1|学校|How do you spell it? は「どうつづりますか」の定番表現です。
+swallow|v|/ˈswɑːloʊ/|飲み込む|My throat hurts when I swallow.|飲み込むとのどが痛みます。|4|健康|
+sweep|v|/swiːp/|掃く|He sweeps the floor of the shop every morning.|彼は毎朝、店の床を掃きます。|5|家事|過去形・過去分詞は swept です。
+text|v|/tekst/|メッセージを送る|Text me when you get to the station.|駅に着いたらメッセージを送ってね。|1|会話|スマホで短い文を送ること。text me のように後ろにすぐ人を置きます。
+type|v|/taɪp/|入力する、打ち込む|Type your name and email address in the box.|枠の中に名前とメールアドレスを入力してください。|2|IT|
+upload|v|/ˌʌpˈloʊd/|アップロードする|She uploaded her vacation photos last night.|彼女は昨夜、休暇の写真をアップロードしました。|4|IT|
+vacuum|v|/ˈvækjuːm/|掃除機をかける|I vacuum the living room twice a week.|私は週に 2 回、リビングに掃除機をかけます。|4|家事|名詞で「掃除機」の意味でも使います。
+wipe|v|/waɪp/|ふく、ぬぐう|Please wipe the table after you finish eating.|食べ終わったらテーブルをふいてください。|3|家事|
+wrap|v|/ræp/|包む|Could you wrap this for me? It's a gift.|これを包んでもらえますか? プレゼントなんです。|3|買い物|語頭の w は発音しません。
+yawn|v|/jɔːn/|あくびをする|I was so tired that I yawned all through the movie.|とても疲れていて、映画の間ずっとあくびをしていました。|5|日常|
+sneeze|v|/sniːz/|くしゃみをする|Cover your mouth when you sneeze.|くしゃみをするときは口を覆いなさい。|5|健康|
+chat|v|/tʃæt/|おしゃべりする|We chatted for an hour over coffee.|私たちはコーヒーを飲みながら 1 時間おしゃべりしました。|2|会話|chat with a friend のように with を使います。
+chop|v|/tʃɑːp/|刻む、切る|First, chop the onions and carrots into small pieces.|まず、玉ねぎとにんじんを小さく刻みます。|5|食べ物|
+cry|v|/kraɪ/|泣く|The baby started to cry when the door closed.|ドアが閉まると、赤ちゃんは泣き始めました。|1|感情|
+dig|v|/dɪɡ/|掘る|The dog is digging a hole in the yard again.|犬がまた庭に穴を掘っています。|5|自然|過去形・過去分詞は dug です。
+dive|v|/daɪv/|飛び込む、潜る|The kids love to dive into the pool.|子どもたちはプールに飛び込むのが大好きです。|5|スポーツ|
+drop|v|/drɑːp/|落とす、落ちる|Be careful not to drop your phone.|スマホを落とさないように気をつけて。|1|日常|持っている物をうっかり落とすのが drop、物や人がひとりでに落ちるのは fall です。
+fold|v|/foʊld/|折る、たたむ|Can you help me fold the laundry?|洗濯物をたたむのを手伝ってくれますか?|3|家事|
+grab|v|/ɡræb/|つかむ、さっと取る|Let's grab some lunch before the meeting.|会議の前にさっと昼食を取りましょう。|1|日常|会話では grab a coffee のように「さっと食べる・飲む・買う」の意味でよく使います。
+hold|v|/hoʊld/|持つ、握る|Can you hold my bag for a minute?|ちょっと私のかばんを持っていてくれますか?|1|日常|手に持っている状態を表します。過去形・過去分詞は held です。
+hug|v|/hʌɡ/|抱きしめる|She hugged her mother at the airport.|彼女は空港で母親を抱きしめました。|2|人間関係|
+kiss|v|/kɪs/|キスする|He kissed his daughter good night.|彼は娘におやすみのキスをしました。|4|人間関係|
+land|v|/lænd/|着陸する|Our plane will land in Chicago at about six.|私たちの飛行機は 6 時ごろシカゴに着陸します。|3|旅行|反対の「離陸する」は take off です。
+melt|v|/melt/|溶ける、溶かす|Eat your ice cream quickly, or it will melt.|アイスクリームを早く食べないと溶けますよ。|5|食べ物|
+nod|v|/nɑːd/|うなずく|She nodded when I asked if she was okay.|大丈夫かと聞くと、彼女はうなずきました。|5|会話|
+peel|v|/piːl/|皮をむく|Could you peel the potatoes for dinner?|夕食用にじゃがいもの皮をむいてもらえますか?|5|食べ物|
+pick|v|/pɪk/|選ぶ、摘む|You can pick any seat you like.|好きな席をどれでも選んでいいですよ。|1|日常|choose よりくだけた言い方で、会話でよく使います。
+plug|v|/plʌɡ/|プラグを差し込む|Where can I plug in my laptop?|ノートパソコンはどこにつなげますか?|3|IT|plug in の形で使うことが多く、抜くときは unplug と言います。
+press|v|/pres/|押す|Press this button to start the machine.|このボタンを押して機械を動かしてください。|2|日常|ボタンなどを指で押すこと。ドアや人を押すのは push です。
+rinse|v|/rɪns/|すすぐ、ゆすぐ|Rinse the vegetables in cold water before you cook them.|料理する前に野菜を冷たい水ですすいでください。|5|家事|
+rush|v|/rʌʃ/|急ぐ、急いで行く|There is no need to rush. We have plenty of time.|急ぐ必要はありません。時間は十分あります。|3|時間|
+shave|v|/ʃeɪv/|そる、ひげをそる|My dad shaves every morning before work.|父は毎朝、仕事の前にひげをそります。|5|日常|
+skip|v|/skɪp/|抜かす、飛ばす|I was late, so I skipped breakfast.|遅刻したので、朝食を抜きました。|2|日常|skip a class なら「授業をサボる」という意味になります。
+spill|v|/spɪl/|こぼす|Oops, I spilled coffee on my shirt.|おっと、シャツにコーヒーをこぼしてしまいました。|3|日常|
+stare|v|/ster/|じっと見る|Why is that man staring at us?|あの男の人はどうして私たちをじっと見ているのでしょう?|4|日常|stare at の形で使います。人をじろじろ見るのは失礼になることがあります。
+stir|v|/stɜːr/|かき混ぜる|Add the milk and stir the soup slowly.|牛乳を入れて、スープをゆっくりかき混ぜます。|5|食べ物|
+stretch|v|/stretʃ/|伸ばす、ストレッチする|You should stretch before you go running.|走りに行く前にストレッチをしたほうがいいですよ。|4|健康|
+switch|v|/swɪtʃ/|切り替える、交換する|Can we switch seats? I can't see the screen.|席を替わってもらえますか? 画面が見えないんです。|2|日常|switch seats のように、交換するものは複数形にします。

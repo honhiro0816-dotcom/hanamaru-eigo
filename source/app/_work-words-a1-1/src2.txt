@@ -1,0 +1,50 @@
+begin|v|/bɪˈɡɪn/|始まる、始める|The movie begins at seven, so let's leave now.|映画は7時に始まるから、もう出よう。|時間|過去形は began。会話では start のほうがよく使われます。
+behind|prep|/bɪˈhaɪnd/|〜の後ろに|There is a big parking lot behind the supermarket.|スーパーの裏に大きな駐車場があります。|場所|
+believe|v|/bɪˈliːv/|信じる|I can't believe it's already December. Time goes so fast.|もう12月だなんて信じられない。時間がたつのは本当に早いね。|思考|
+best|adj|/best/|いちばんよい、最高の|I think this is the best pizza in town.|ここのピザは町でいちばんおいしいと思います。|日常|good の最上級で、ふつう the を付けて使います。
+better|adj|/ˈbetər/|よりよい|I had a cold, but I feel much better today.|風邪をひいていましたが、今日はずっと具合がいいです。|日常|good と well の比較級。more good とは言いません。
+between|prep|/bɪˈtwiːn/|〜の間に|The post office is between the bank and the library.|郵便局は銀行と図書館の間にあります。|場所|between A and B の形でよく使います。
+bike|n|/baɪk/|自転車|I ride my bike to school every day.|私は毎日自転車で学校に通っています。|交通|bicycle のくだけた言い方で、会話ではこちらがふつうです。
+big|adj|/bɪɡ/|大きい|They live in a big house with a beautiful garden.|彼らはきれいな庭のある大きな家に住んでいます。|日常|
+bird|n|/bɜːrd/|鳥|I can hear birds singing outside my window every morning.|毎朝、窓の外で鳥が鳴いているのが聞こえます。|動物|
+birthday|n|/ˈbɜːrθdeɪ/|誕生日|My birthday is in May. When is yours?|私の誕生日は5月です。あなたはいつ?|日常|
+black|adj|/blæk/|黒い|She always wears a black coat in the winter.|彼女は冬になるといつも黒いコートを着ています。|色|
+blue|adj|/bluː/|青い|The sky is so blue and clear today.|今日は空がとても青く澄んでいます。|色|
+boat|n|/boʊt/|ボート、船|We took a boat across the lake last summer.|去年の夏、私たちはボートで湖を渡りました。|交通|
+body|n|/ˈbɑːdi/|体|Swimming is good for your body and your mind.|水泳は体にも心にもいいですよ。|身体|
+book|n|/bʊk/|本|I'm reading a really good book about Japanese food right now.|今、和食についてのとても面白い本を読んでいます。|学校|
+boring|adj|/ˈbɔːrɪŋ/|退屈な、つまらない|The movie was really boring, so we left early.|映画が本当につまらなかったので、私たちは早めに出ました。|感情|「私は退屈だ」は I'm bored. です。I'm boring. だと「私はつまらない人間だ」になります。
+both|det|/boʊθ/|両方の、両方とも|Both my parents work at the same hospital.|両親は二人とも同じ病院で働いています。|日常|
+bottle|n|/ˈbɑːtl/|びん、ボトル|I always carry a bottle of water in my bag.|私はいつもかばんに水のボトルを入れています。|日常|
+box|n|/bɑːks/|箱|What's in that big box on the table?|テーブルの上のあの大きな箱には何が入っているの?|日常|
+boy|n|/bɔɪ/|男の子|The boy in the red shirt is my son.|赤いシャツを着た男の子が私の息子です。|人物|
+bread|n|/bred/|パン|Can you buy some bread on your way home?|帰りにパンを買ってきてくれる?|食べ物|数えられない名詞なので a bread とは言わず、some bread や a slice of bread と言います。
+break|v|/breɪk/|壊す、割る|Who broke the window in the kitchen last night?|昨夜、台所の窓を割ったのは誰?|日常|過去形は broke です。
+breakfast|n|/ˈbrekfəst/|朝食|What do you usually have for breakfast on weekends?|週末の朝食にはたいてい何を食べますか。|食べ物|have breakfast のように、a や the を付けずに使います。
+bring|v|/brɪŋ/|持ってくる、連れてくる|Can you bring your guitar to the party tonight?|今夜のパーティーにギターを持ってきてくれる?|日常|話し手や聞き手のいる所へ「持ってくる」。別の場所へ「持っていく」は take です。
+brother|n|/ˈbrʌðər/|兄、弟|I have two brothers, and they both live in Tokyo.|私には兄弟が2人いて、2人とも東京に住んでいます。|家族|英語ではふつう兄と弟を区別しません。区別したいときは older / younger brother と言います。
+brown|adj|/braʊn/|茶色い|She has long brown hair and green eyes.|彼女は長い茶色の髪と緑色の目をしています。|色|
+build|v|/bɪld/|建てる、作る|They are building a new school near my house.|私の家の近くに新しい学校を建てています。|場所|
+bus|n|/bʌs/|バス|I take the bus to work when it rains.|雨が降るとバスで仕事に行きます。|交通|
+busy|adj|/ˈbɪzi/|忙しい|I'm really busy this week, but I'm free on Saturday.|今週はとても忙しいのですが、土曜日は空いています。|日常|
+but|conj|/bʌt/|しかし、でも|I like coffee, but I don't drink it at night.|コーヒーは好きですが、夜は飲みません。|会話|
+butter|n|/ˈbʌtər/|バター|Do you want butter or jam on your toast?|トーストにはバターとジャム、どっちがいい?|食べ物|
+buy|v|/baɪ/|買う|I want to buy a new jacket for the winter.|冬用に新しいジャケットを買いたいです。|買い物|過去形は bought (/bɔːt/) です。
+cafe|n|/kæˈfeɪ/|カフェ、喫茶店|Let's meet at the cafe next to the bookstore.|本屋の隣のカフェで会いましょう。|場所|café ともつづり、後ろの「フェ」を強く読みます。
+cake|n|/keɪk/|ケーキ|My mom made a chocolate cake for my birthday.|母が私の誕生日にチョコレートケーキを作ってくれました。|食べ物|
+call|v|/kɔːl/|電話する、呼ぶ|Can you call me after work tonight?|今夜、仕事が終わったら電話してくれる?|会話|「〜に電話する」は call 人。call to 人 とは言いません。
+camera|n|/ˈkæmrə/|カメラ|I took these pictures with my new camera.|これらの写真は新しいカメラで撮りました。|趣味|
+car|n|/kɑːr/|車|We went to the lake by car last weekend.|先週末、私たちは車で湖に行きました。|交通|「車で」は by car で、a や the を付けません。
+card|n|/kɑːrd/|カード|I sent my grandmother a birthday card last week.|先週、祖母に誕生日カードを送りました。|日常|
+carry|v|/ˈkæri/|運ぶ、持ち歩く|Can you help me carry these bags to the car?|この袋を車まで運ぶのを手伝ってくれる?|日常|
+cat|n|/kæt/|猫|Our cat sleeps on my bed every night.|うちの猫は毎晩私のベッドで寝ます。|動物|
+chair|n|/tʃer/|いす|We need two more chairs for the party tonight.|今夜のパーティーにいすがあと2つ必要です。|住まい|
+change|v|/tʃeɪndʒ/|変える、変わる|I need to go home and change my clothes first.|まず家に帰って服を着替えなくては。|日常|
+cheap|adj|/tʃiːp/|安い|This restaurant is cheap, and the food is great.|このレストランは安くて、料理もとてもおいしいです。|買い物|「安っぽい」という悪い意味にもなります。price を主語にするときは cheap ではなく low を使います。
+cheese|n|/tʃiːz/|チーズ|I love cheese, so I put it on everything.|チーズが大好きなので、何にでもかけてしまいます。|食べ物|
+chicken|n|/ˈtʃɪkɪn/|鶏肉、にわとり|We're having chicken and rice for dinner tonight.|今夜の夕食は鶏肉とご飯です。|食べ物|肉の意味では数えられない名詞なので、a を付けません。
+child|n|/tʃaɪld/|子ども|I lived in Osaka when I was a child.|私は子どものころ大阪に住んでいました。|家族|複数形は children です。会話では kid もよく使います。
+chocolate|n|/ˈtʃɔːklət/|チョコレート|I eat a little chocolate every day after lunch.|私は毎日、昼食のあとにチョコレートを少し食べます。|食べ物|
+choose|v|/tʃuːz/|選ぶ|It's your birthday, so you can choose the restaurant.|あなたの誕生日だから、レストランはあなたが選んでいいよ。|日常|過去形は chose。名詞の choice (選択) と混同しないように注意しましょう。
+city|n|/ˈsɪti/|都市、市|New York is a big city with a lot of people.|ニューヨークは人がたくさんいる大都市です。|場所|
+class|n|/klæs/|授業、クラス|I have an English class every Tuesday night.|毎週火曜の夜に英語の授業があります。|学校|

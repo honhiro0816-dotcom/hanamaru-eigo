@@ -1,0 +1,61 @@
+make a decision | 決定する、決断を下す | We need to make a decision about the apartment by Friday. | 金曜日までに、そのアパートについて決断しなければなりません。 | B1 | 思考 | × do a decision とは言いません。動詞は make を使います。
+take medicine | 薬を飲む | Remember to take your medicine after breakfast every day. | 毎日、朝食のあとに薬を飲むのを忘れないでください。 | A2 | 健康 | × drink medicine とは言いません。液体の薬でも take を使います。
+heavy rain | 大雨、激しい雨 | The game was canceled because of heavy rain this afternoon. | 今日の午後は大雨のため、試合が中止になりました。 | A2 | 自然 | × strong rain / × big rain とは言いません。雨や雪の激しさは heavy で表します。
+strong coffee | 濃いコーヒー | I need a cup of strong coffee to wake up in the morning. | 朝、目を覚ますには濃いコーヒーが1杯必要です。 | A2 | 食べ物 | × thick coffee とは言いません。薄いコーヒーは weak coffee です。
+do the dishes | 皿洗いをする | I'll cook dinner tonight if you do the dishes afterward. | あとで皿洗いをしてくれるなら、今夜は私が夕食を作ります。 | A2 | 日常 | × make the dishes とは言いません。wash the dishes とも言えます。
+catch a cold | 風邪をひく | Wear a jacket, or you'll catch a cold out there. | 上着を着てください。そうしないと外で風邪をひきますよ。 | A2 | 健康 | × take a cold とは言いません。風邪をひいている状態は have a cold です。
+meet a deadline | 締め切りに間に合わせる | We worked all weekend to meet the deadline for the report. | 報告書の締め切りに間に合わせるために、週末ずっと働きました。 | B2 | 仕事 | × keep a deadline / × catch a deadline とは言いません。間に合わないときは miss a deadline です。
+raise awareness | 意識を高める、関心を広める | The campaign aims to raise awareness of mental health issues among teenagers. | そのキャンペーンは、10代の若者の間で心の健康問題への意識を高めることを目指しています。 | B2 | 社会 | × rise awareness は誤りです。rise は自動詞なので、目的語をとる raise を使います。
+highly unlikely | まずありえない、可能性が極めて低い | It's highly unlikely that the flight will leave on time in this snow. | この雪では、飛行機が定刻に出発する可能性は極めて低いです。 | B2 | 思考 | × strongly unlikely とは言いません。highly は likely / unlikely と相性のよい副詞です。
+deeply concerned | 深く憂慮して | Parents are deeply concerned about the rise in online bullying. | 親たちは、ネットいじめの増加を深く憂慮しています。 | C1 | 感情 | × heavily concerned / × strongly concerned とは言いません。ややフォーマルな表現です。
+make a mistake | 間違いをする | I made a mistake on the form and had to fill it out again. | 用紙の記入を間違えて、もう一度書き直さなければなりませんでした。 | A2 | 日常 | × do a mistake とは言いません。日本語の「ミスする」につられて × miss としないよう注意しましょう。
+do homework | 宿題をする | I usually do my homework right after I get home from school. | 私はたいてい、学校から帰ってすぐに宿題をします。 | A2 | 学校 | × make homework とは言いません。homework は数えられない名詞なので × homeworks も誤りです。
+take a shower | シャワーを浴びる | I always take a quick shower before I go to bed. | 私はいつも寝る前にさっとシャワーを浴びます。 | A2 | 日常 | × do a shower / × bathe a shower とは言いません。お風呂に入るは take a bath です。
+take a picture | 写真を撮る | Excuse me, could you take a picture of us in front of the fountain? | すみません、噴水の前で私たちの写真を撮っていただけますか。 | A2 | 旅行 | × make a picture / × pick a picture とは言いません。take a photo も同じ意味です。
+have breakfast | 朝食を食べる | I didn't have breakfast this morning, so I'm starving now. | 今朝は朝食を食べなかったので、今おなかがぺこぺこです。 | A2 | 食べ物 | × have a breakfast のように a は付けません。lunch や dinner も同じです。
+make a reservation | (席や部屋を)予約する | I made a reservation for four at seven o'clock on Saturday. | 土曜日の7時に4人で予約しました。 | B1 | 旅行 | × do a reservation とは言いません。レストランやホテルの予約に使い、病院や美容院の予約は appointment です。
+make an appointment | (人と会う)予約を取る | I need to make an appointment with the dentist for next week. | 来週、歯医者の予約を取らなければなりません。 | B1 | 健康 | × make a reservation with the dentist とは言いません。医者や美容師など人に会う予約は appointment です。
+take a break | 休憩する | We've been studying for two hours. Let's take a break. | もう2時間も勉強しています。休憩しましょう。 | A2 | 日常 | × do a break / × do a rest とは言いません。
+take notes | メモを取る、ノートを取る | I always take notes during meetings so I don't forget anything. | 何も忘れないように、会議中はいつもメモを取ります。 | B1 | 学校 | × take a memo / × write memo は不自然です。英語の memo は主に社内の連絡文書を指します。
+make friends | 友達を作る | It was hard to make friends when I first moved to a new city. | 新しい街に引っ越したばかりのころは、友達を作るのが大変でした。 | A2 | 人間関係 | 相手が1人でも make friends with 人 と複数形にします (× make friend with)。
+do the laundry | 洗濯をする | I do the laundry twice a week, usually on Wednesdays and Sundays. | 私は週に2回、たいてい水曜日と日曜日に洗濯をします。 | A2 | 日常 | × make the laundry とは言いません。the を省いて do laundry とも言います。
+make the bed | ベッドを整える | My mom taught me to make the bed every morning. | 母は私に、毎朝ベッドを整えるよう教えました。 | A2 | 日常 | ベッドを「作る」のではなく、起きたあとに寝具を整えることです。× do the bed とは言いません。
+take a nap | 昼寝をする | The baby usually takes a nap for about an hour after lunch. | 赤ちゃんはたいてい、昼食のあと1時間ほど昼寝をします。 | A2 | 日常 | × do a nap / × sleep a nap とは言いません。
+have a dream | 夢を見る | I had a strange dream about flying over the ocean last night. | 昨夜、海の上を飛ぶ不思議な夢を見ました。 | A2 | 日常 | × see a dream / × watch a dream とは言いません。「見る」につられないよう注意しましょう。
+tell a lie | うそをつく | He told a lie about where he was, and his parents found out. | 彼はどこにいたかについてうそをつき、両親にばれてしまいました。 | A2 | 人間関係 | × say a lie / × speak a lie とは言いません。動詞 1 語で lie とも言えます。
+tell the truth | 本当のことを言う | To tell the truth, I didn't really enjoy the movie that much. | 実を言うと、その映画はそれほど楽しめませんでした。 | A2 | 会話 | × say the truth とは言いません。To tell the truth, は「実を言うと」という前置きになります。
+keep a diary | 日記をつける | I've kept a diary in English every day since January. | 私は1月から毎日、英語で日記をつけています。 | B1 | 日常 | 習慣として「日記をつける」は × write a diary ではなく keep a diary です。アメリカでは keep a journal もよく使います。
+keep a promise | 約束を守る | You can trust her. She always keeps her promises. | 彼女は信頼できます。いつも約束を守りますから。 | B1 | 人間関係 | × protect a promise とは言いません。「守る」につられないよう注意しましょう。
+break a promise | 約束を破る | He broke his promise to take the kids to the zoo. | 彼は子どもたちを動物園に連れて行くという約束を破りました。 | B1 | 人間関係 | × tear a promise とは言いません。なお、人と会う「約束がある」は I have plans. と言います。
+pay attention | 注意を払う | Please pay attention to the safety instructions before we take off. | 離陸の前に、安全に関する説明をよくお聞きください。 | B1 | 学校 | × do attention とは言いません。「〜に」は pay attention to 〜 です (× for)。
+make an effort | 努力する | She made an effort to speak slowly so everyone could understand. | 彼女は、みんなが理解できるようにゆっくり話すよう努めました。 | B1 | 思考 | × do an effort とは言いません。
+make progress | 進歩する、進展する | You're making great progress with your English. Keep it up! | 英語がとても上達していますね。その調子で頑張ってください。 | B1 | 学校 | × do progress とは言いません。progress は数えられない名詞なので a も付けません。
+make money | お金を稼ぐ | He makes good money as a software engineer in Seattle. | 彼はシアトルでソフトウェアエンジニアとして、かなり稼いでいます。 | B1 | 仕事 | 「稼ぐ」は × get money ではなく make money が自然です。earn money は少しかたい言い方です。
+save money | お金を貯める、節約する | We're trying to save money for a down payment on a house. | 私たちは家の頭金のためにお金を貯めようとしています。 | A2 | 日常 | × store money / × keep money とは言いません。「貯める」と「節約する」の両方の意味で使えます。
+spend time | 時間を過ごす、時間を使う | I want to spend more time with my family this year. | 今年はもっと家族と一緒に時間を過ごしたいです。 | A2 | 時間 | × use time with 〜 とは言いません。あとに動詞が続くときは spend time doing の形です (× to do)。
+waste time | 時間を無駄にする | Stop wasting time on your phone and finish your homework. | スマホで時間を無駄にするのはやめて、宿題を終わらせなさい。 | B1 | 時間 | × lose time とは言いません。waste time on 〜 / waste time doing の形で使います。
+kill time | 時間をつぶす | We killed time at a bookstore until the restaurant opened. | レストランが開くまで、本屋で時間をつぶしました。 | B1 | 時間 | × crush time / × break time とは言いません。「つぶす」は kill で表します。
+take a test | 試験を受ける | I'm taking my driving test next Tuesday, and I'm really nervous. | 来週の火曜日に運転免許の試験を受けるので、とても緊張しています。 | A2 | 学校 | × receive a test / × get a test とは言いません。「受ける」は take です。
+pass a test | 試験に合格する | She studied every night and passed the test on her first try. | 彼女は毎晩勉強して、1回目でその試験に合格しました。 | A2 | 学校 | × success the test / × pass in the test とは言いません。pass のあとに直接、試験を続けます。
+fail a test | 試験に落ちる | I failed the math test because I didn't study enough. | 十分に勉強しなかったので、数学のテストに落ちました。 | B1 | 学校 | × fall the test / × drop the test とは言いません。「落ちる」につられないよう注意しましょう。
+get a job | 就職する、仕事を得る | My sister got a job at a bank right after college. | 姉は大学を出てすぐに銀行に就職しました。 | A2 | 仕事 | 「会社に入る」を × enter a company とは言いません。get a job at 〜 が自然です。
+lose weight | やせる、体重を減らす | I've lost some weight since I started walking to work. | 歩いて通勤するようになってから、少しやせました。 | B1 | 健康 | × lose my weight のように所有格は付けません。× reduce my weight も不自然です。
+gain weight | 太る、体重が増える | I always gain a little weight over the winter holidays. | 冬の休暇の間は、いつも少し太ってしまいます。 | B1 | 健康 | × get weight / × increase weight とは言いません。put on weight とも言います。
+have a fever | 熱がある | She has a fever, so she's staying home from school today. | 彼女は熱があるので、今日は学校を休んで家にいます。 | A2 | 健康 | × have heat / × I am fever とは言いません。a を忘れないようにしましょう。
+have a headache | 頭が痛い | I have a terrible headache, so I'm going to lie down. | ひどい頭痛がするので、横になります。 | A2 | 健康 | × My head is painful. は不自然です。a を付けて have a headache と言います。
+sore throat | のどの痛み | I woke up with a sore throat and a runny nose. | 朝起きたら、のどが痛くて鼻水が出ていました。 | B1 | 健康 | × throat ache / × painful throat とは言いません。have a sore throat の形で使います。
+runny nose | 鼻水が出ること | My son has a runny nose, but he doesn't have a fever. | 息子は鼻水が出ていますが、熱はありません。 | B1 | 健康 | × nose water とは言いません。鼻づまりは a stuffy nose です。
+heavy traffic | ひどい交通量、渋滞 | Sorry I'm late. There was heavy traffic on the highway. | 遅れてすみません。高速道路がひどく混んでいました。 | B1 | 日常 | × many traffic / × crowded traffic とは言いません。traffic は数えられない名詞です。
+strong wind | 強風 | Strong winds knocked down several trees in our neighborhood last night. | 昨夜、強風で近所の木が何本も倒れました。 | A2 | 自然 | × heavy wind とは普通言いません。雨や雪は heavy、風は strong と覚えましょう。
+heavy snow | 大雪 | Schools were closed for two days because of heavy snow. | 大雪のため、学校は2日間休みになりました。 | A2 | 自然 | × strong snow / × big snow とは言いません。
+a big mistake | 大きな間違い | Quitting without another job lined up was a big mistake. | 次の仕事が決まらないうちに辞めたのは、大きな間違いでした。 | A2 | 思考 | × a large mistake とは言いません。深刻さを強調するなら a serious mistake です。
+a serious problem | 深刻な問題 | Air pollution is a serious problem in many large cities. | 大気汚染は多くの大都市で深刻な問題になっています。 | B1 | 社会 | × a heavy problem とは言いません。日本語の「重い問題」をそのまま訳さないようにしましょう。
+high prices | 高い物価、高い値段 | Many people are worried about high prices at the grocery store. | 多くの人が、食料品店での値段の高さを心配しています。 | B1 | 社会 | × expensive prices / × cheap prices とは言いません。price は high / low で表します。
+a large population | 多い人口 | India has a very large population and a fast-growing economy. | インドは人口が非常に多く、経済も急速に成長しています。 | B1 | 社会 | × many population とは言いません。population は large / small で表します。
+a high salary | 高い給料 | He left teaching for a job with a higher salary. | 彼は教職を辞めて、もっと給料の高い仕事に就きました。 | B1 | 仕事 | × an expensive salary / × a cheap salary とは言いません。salary は high / low で表します。
+thick fog | 濃い霧 | We couldn't see the bridge because of the thick fog. | 濃い霧のせいで、橋が見えませんでした。 | B1 | 自然 | × strong fog / × deep fog とは言いません。dense fog とも言います。
+make a phone call | 電話をかける | Excuse me, I need to step outside and make a quick phone call. | すみません、外に出てちょっと電話をかけてきます。 | A2 | 日常 | × do a phone call / × call a phone とは言いません。
+answer the phone | 電話に出る | I was in the shower, so I couldn't answer the phone. | シャワーを浴びていたので、電話に出られませんでした。 | A2 | 日常 | × go out to the phone / × receive the phone とは言いません。pick up the phone とも言います。
+take a taxi | タクシーで行く、タクシーに乗る | It was raining hard, so we took a taxi to the hotel. | 雨が激しく降っていたので、ホテルまでタクシーで行きました。 | A2 | 旅行 | 交通手段として利用するときは take を使います。× ride a taxi は不自然です。
+miss the train | 電車に乗り遅れる | I overslept and missed the train by just two minutes. | 寝坊して、たった2分の差で電車に乗り遅れました。 | A2 | 旅行 | × lose the train とは言いません。間に合ったときは catch the train です。
+ride a bike | 自転車に乗る | I learned to ride a bike when I was five years old. | 私は5歳のときに自転車に乗れるようになりました。 | A2 | 日常 | × drive a bike とは言いません。またがって乗るものは ride、車は drive です。

@@ -1,0 +1,250 @@
+0|abandon|v|/əˈbændən/|見捨てる、断念する|The company abandoned the project after costs doubled in just one year.|わずか1年で費用が倍になり、会社はその計画を断念した。|abandon a plan / abandon hope のように「途中であきらめて手放す」ときに使い、give up より硬い語です。
+1|abolish|v|/əˈbɑːlɪʃ/|廃止する|Many people believe the outdated law should be abolished immediately.|その時代遅れの法律はすぐに廃止すべきだと多くの人が考えている。|法律・制度・慣習を正式になくすときに使います。物を捨てる意味では使いません。
+2|absorb|v|/əbˈzɔːrb/|吸収する、夢中にさせる|Plants absorb carbon dioxide from the air and release oxygen.|植物は空気中の二酸化炭素を吸収し、酸素を放出する。|be absorbed in a book のように「〜に夢中になっている」という意味でもよく使います。
+3|abstract|adj|/ˈæbstrækt/|抽象的な|Freedom is an abstract idea, so it means different things to different people.|自由は抽象的な概念なので、人によって意味が異なる。|反対語は concrete (具体的な) です。
+4|abuse|n|/əˈbjuːs/|乱用、虐待|The report warned that abuse of power was common among senior officials.|その報告書は、高官の間で権力の乱用が横行していると警告した。|名詞は /əˈbjuːs/、動詞は /əˈbjuːz/ と語尾の発音が変わります。drug abuse (薬物乱用)、child abuse (児童虐待) が代表的です。
+5|academic|adj|/ˌækəˈdemɪk/|学問の、学業の|Her academic performance improved a lot once she changed her study habits.|勉強の習慣を変えると、彼女の学業成績は大きく伸びた。|academic year (学年度)、academic background (学歴) のように使います。
+6|accelerate|v|/əkˈseləreɪt/|加速する、促進する|The new policy is expected to accelerate economic growth in rural areas.|新しい政策は地方の経済成長を加速させると期待されている。|
+7|accommodate|v|/əˈkɑːmədeɪt/|収容する、対応する|The hotel can accommodate up to 300 guests during the conference.|そのホテルは会議の期間中、最大300人の宿泊客を収容できる。|つづりは c も m も2つずつです。accommodate someone's needs で「要望に応じる」の意味になります。
+8|accompany|v|/əˈkʌmpəni/|同行する、伴う|Children under twelve must be accompanied by an adult at all times.|12歳未満のお子様は、常に大人の付き添いが必要です。|他動詞なので accompany with him とは言わず、accompany him と直接目的語をとります。
+9|accomplish|v|/əˈkɑːmplɪʃ/|成し遂げる、達成する|We accomplished more in one week than we had expected to in a month.|私たちは、1か月かかると思っていた以上のことを1週間で成し遂げた。|accomplish a task / a mission のように、課題や任務をやり遂げるときによく使います。
+10|accountable|adj|/əˈkaʊntəbl/|責任がある、説明責任を負う|Politicians should be held accountable for the promises they make to voters.|政治家は有権者にした約束について責任を問われるべきだ。|hold A accountable for B (BについてAの責任を問う) の形が定番です。
+11|accumulate|v|/əˈkjuːmjəleɪt/|蓄積する、ためる|He accumulated a huge amount of debt while he was in college.|彼は大学時代に莫大な借金をため込んだ。|時間をかけて少しずつ増えていくイメージです。accumulate wealth / evidence / experience などと使います。
+12|accurate|adj|/ˈækjərət/|正確な|The weather forecast was surprisingly accurate for the whole week.|その天気予報は1週間ずっと驚くほど正確だった。|accurate は「情報や数値が事実と合っている」、precise は「細部まで厳密である」という違いがあります。
+13|accuse|v|/əˈkjuːz/|非難する、告発する|Her coworker accused her of taking credit for his idea.|同僚は、自分のアイデアを彼女が横取りしたと非難した。|accuse A of B の形をとります。blame は blame A for B と前置詞が違うので注意しましょう。
+14|acknowledge|v|/əkˈnɑːlɪdʒ/|認める、受け取ったことを知らせる|The CEO acknowledged that the company had made serious mistakes.|CEOは会社が重大な過ちを犯したことを認めた。|admit より中立的で硬い語です。メールでは acknowledge receipt of 〜 (〜の受領を確認する) と使います。
+15|acquire|v|/əˈkwaɪər/|習得する、取得する、買収する|Children acquire their first language naturally, without any formal lessons.|子どもは正式な授業を受けなくても、自然に母語を習得する。|知識や技能を「身につける」ほか、ビジネスでは企業を「買収する」の意味でよく使います。
+16|adapt|v|/əˈdæpt/|適応する、作り変える|It took me a few months to adapt to life in a new country.|新しい国での生活に慣れるのに数か月かかった。|adapt to 〜 で「〜に適応する」です。adopt (採用する) とつづりが似ているので注意しましょう。
+17|adequate|adj|/ˈædɪkwət/|十分な、適切な|Without adequate sleep, it is hard to concentrate on anything for long.|十分な睡眠がなければ、何かに長く集中するのは難しい。|「必要を満たすだけの量や質がある」という意味で、「とても良い」というほめ言葉ではありません。
+18|adjust|v|/əˈdʒʌst/|調整する、慣れる|You can adjust the height of the chair by pulling this lever.|このレバーを引くと、いすの高さを調整できます。|adjust to 〜 で「〜に慣れる」の意味にもなります。
+19|administration|n|/ədˌmɪnɪˈstreɪʃn/|管理、運営、政権|The new administration promised to cut taxes for small businesses.|新政権は中小企業向けの減税を約束した。|アメリカ英語では the administration で「(大統領の) 政権」を指すことがよくあります。
+20|adopt|v|/əˈdɑːpt/|採用する、養子にする|More and more schools are adopting online tools to support classroom learning.|授業での学習を支えるために、オンラインツールを採用する学校が増えている。|adopt a policy / an approach のように方針や方法を「取り入れる」ときによく使います。
+21|advocate|v|/ˈædvəkeɪt/|主張する、提唱する|The group advocates stricter rules to protect local wildlife.|その団体は、地域の野生生物を守るためのより厳しい規則を提唱している。|名詞 (提唱者) は /ˈædvəkət/ と発音が変わります。advocate for 〜 の形も使います。
+22|affordable|adj|/əˈfɔːrdəbl/|手ごろな価格の|Finding affordable housing in the city has become almost impossible for young people.|その都市で手ごろな価格の住宅を見つけるのは、若者にはほとんど不可能になっている。|cheap には「安っぽい」という響きがありますが、affordable は「無理なく買える」という前向きな語です。
+23|aggressive|adj|/əˈɡresɪv/|攻撃的な、積極的な|The company launched an aggressive marketing campaign to win back customers.|その会社は顧客を取り戻すために積極的なマーケティング活動を始めた。|人の態度には「攻撃的」と否定的に、ビジネス戦略には「強気で積極的」と肯定的にも使います。
+24|allocate|v|/ˈæləkeɪt/|割り当てる、配分する|The city allocated two million dollars to repair damaged roads.|市は傷んだ道路の修復に200万ドルを割り当てた。|allocate resources / funds / time のように、予算・資源・時間を配分するときに使います。
+25|alter|v|/ˈɔːltər/|変える、変更する|The discovery completely altered our understanding of how the disease spreads.|その発見は、病気の広がり方についての私たちの理解を一変させた。|change より硬く、「一部を変える・性質を変える」という含みがあります。
+26|alternative|n|/ɔːlˈtɜːrnətɪv/|代わりの手段、選択肢|If the train is canceled, we need to find an alternative quickly.|電車が運休になったら、すぐに代わりの手段を見つけなければならない。|an alternative to 〜 (〜の代わりになるもの) の形でよく使います。形容詞としても同じ形です。
+27|ambiguous|adj|/æmˈbɪɡjuəs/|あいまいな、複数の意味にとれる|The wording of the contract was so ambiguous that both sides interpreted it differently.|契約書の文言があまりにあいまいで、双方が違う解釈をした。|vague は「ぼんやりして不明確」、ambiguous は「2通り以上に解釈できる」という違いがあります。
+28|ambitious|adj|/æmˈbɪʃəs/|野心的な、意欲的な|The government set an ambitious goal of cutting emissions in half by 2035.|政府は2035年までに排出量を半減させるという野心的な目標を掲げた。|
+29|analyze|v|/ˈænəlaɪz/|分析する|Researchers analyzed data from over ten thousand patients across five countries.|研究者たちは5か国の1万人を超える患者のデータを分析した。|イギリス英語では analyse とつづります。名詞は analysis (複数形 analyses) です。
+30|anticipate|v|/ænˈtɪsɪpeɪt/|予想する、見越す|We did not anticipate so many people showing up on the first day.|初日にこれほど多くの人が来るとは予想していなかった。|単に予想するだけでなく、「見越して備える」という含みがあります。anticipate doing の形をとり、to不定詞は続けません。
+31|anxiety|n|/æŋˈzaɪəti/|不安、心配|Many students feel a lot of anxiety before important exams.|多くの学生は大事な試験の前に強い不安を感じる。|形容詞 anxious /ˈæŋkʃəs/ とは発音が大きく違うので注意しましょう。
+32|apparent|adj|/əˈpærənt/|明らかな、見かけ上の|It soon became apparent that nobody had read the instructions carefully.|誰も説明書をきちんと読んでいなかったことがすぐに明らかになった。|名詞の前では「見かけ上の」(for no apparent reason = はっきりした理由もなく) の意味でも使います。
+33|appeal|v|/əˈpiːl/|訴える、心を引きつける|The simple design appeals to customers who dislike complicated gadgets.|そのシンプルなデザインは、複雑な機器が苦手な客の心をつかんでいる。|appeal to 〜 で「〜の心に訴える・〜に魅力的に映る」です。日本語の「アピールする」(自己PR) とは使い方が違います。
+34|appropriate|adj|/əˈproʊpriət/|適切な、ふさわしい|Jeans are not appropriate for a formal job interview at a bank.|銀行の正式な採用面接にジーンズはふさわしくない。|appropriate for 〜 (〜にふさわしい) の形が基本です。反対語は inappropriate です。
+35|approximately|adv|/əˈprɑːksɪmətli/|およそ、約|The flight from Tokyo to Los Angeles takes approximately ten hours.|東京からロサンゼルスまでのフライトはおよそ10時間かかる。|about より硬い語で、報告書やアナウンスでよく使われます。
+36|arbitrary|adj|/ˈɑːrbətreri/|恣意的な、根拠のない|The deadline seemed completely arbitrary, since nobody could explain why it mattered.|なぜ重要なのか誰も説明できなかったので、その締め切りはまったく恣意的に思えた。|
+37|aspect|n|/ˈæspekt/|側面、点|The most difficult aspect of the job is dealing with angry customers.|その仕事で最も難しい面は、怒った客への対応だ。|an aspect of 〜 (〜の一面)、in every aspect (あらゆる面で) の形でよく使います。
+38|assess|v|/əˈses/|評価する、査定する|Engineers are still assessing the damage caused by last night's earthquake.|技術者たちは昨夜の地震による被害をまだ調査・評価している。|assess は状況や能力を「判断するために調べる」、evaluate は「価値や効果を判定する」という含みがあります。
+39|asset|n|/ˈæset/|資産、強み|Her ability to speak three languages is a huge asset to the team.|3か国語を話せる彼女の能力は、チームにとって大きな強みだ。|お金の「資産」だけでなく、「貴重な人材・長所」の意味でもよく使います。
+40|assume|v|/əˈsuːm/|思い込む、仮定する、引き受ける|I assumed you knew about the meeting, so I didn't remind you.|会議のことは知っていると思い込んでいたので、念押ししなかった。|確かな証拠なしに「当然そうだと考える」ことです。assume responsibility (責任を引き受ける) の用法もあります。
+41|assumption|n|/əˈsʌmpʃn/|思い込み、前提、仮定|The whole plan was based on the assumption that prices would keep rising.|その計画全体が、価格は上がり続けるという前提に基づいていた。|make an assumption (決めてかかる)、on the assumption that 〜 (〜という前提で) が定番です。
+42|attribute|v|/əˈtrɪbjuːt/|〜のおかげだと考える、〜に原因があるとする|She attributes her success to hard work and a little bit of luck.|彼女は自分の成功を、努力と少しの運のおかげだと考えている。|attribute A to B (AをBのせい・おかげとする) の形で使います。名詞 (特性) は /ˈætrɪbjuːt/ と前にアクセントが来ます。
+43|authority|n|/əˈθɔːrəti/|権限、権威、当局|Local authorities ordered residents to leave the area before the storm arrived.|地元当局は、嵐が来る前にその地域から避難するよう住民に命じた。|複数形 the authorities で「当局」を表します。an authority on 〜 は「〜の権威 (専門家)」です。
+44|awareness|n|/əˈwernəs/|意識、認識|The campaign aims to raise awareness of mental health issues among teenagers.|そのキャンペーンは、10代の若者の間で心の健康問題への意識を高めることを目指している。|raise awareness of / about 〜 (〜への意識を高める) が最もよく使う組み合わせです。
+45|bankrupt|adj|/ˈbæŋkrʌpt/|破産した、倒産した|The airline went bankrupt after losing money for five straight years.|その航空会社は5年連続で赤字を出した末に倒産した。|go bankrupt (破産する) の形で使うのが普通です。名詞は bankruptcy です。
+46|barely|adv|/ˈberli/|かろうじて、ほとんど〜ない|The music was so loud that I could barely hear what she was saying.|音楽がうるさすぎて、彼女の言っていることがほとんど聞き取れなかった。|それ自体に否定の意味を含むので、not と一緒には使いません (can't barely は誤り)。
+47|bargain|n|/ˈbɑːrɡən/|お買い得品、取引|At that price, the jacket was a real bargain, so I bought two.|その値段ならジャケットは本当にお買い得だったので、2着買った。|日本語の「バーゲン (セール)」は英語では sale です。bargain は「安く買えた品」そのものを指します。
+48|barrier|n|/ˈbæriər/|障壁、妨げ|The language barrier made it hard for him to make friends at first.|言葉の壁のせいで、彼は最初なかなか友達ができなかった。|a barrier to 〜 (〜の妨げ)、trade barriers (貿易障壁) のように使います。
+49|beneficial|adj|/ˌbenɪˈfɪʃl/|有益な、ためになる|Regular exercise is beneficial to both your body and your mind.|定期的な運動は体にも心にも有益だ。|beneficial to / for 〜 の形で使います。mutually beneficial (互いに利益のある) もよく使う表現です。
+50|betray|v|/bɪˈtreɪ/|裏切る|He felt betrayed when his best friend shared his secret with everyone.|親友が自分の秘密をみんなに話したとき、彼は裏切られたと感じた。|
+51|bias|n|/ˈbaɪəs/|偏見、偏り|Good journalists try to report the facts without showing any political bias.|優れた記者は、政治的な偏りを見せずに事実を伝えようとする。|bias against 〜 (〜への偏見)、bias toward 〜 (〜びいき) と前置詞で向きが変わります。形容詞は biased です。
+52|bizarre|adj|/bɪˈzɑːr/|奇妙な、異様な|I had a bizarre dream in which my cat was giving a speech.|うちの猫が演説をしているという奇妙な夢を見た。|strange や weird よりさらに度合いが強く、「信じられないほど変だ」というニュアンスです。
+53|blend|v|/blend/|混ぜ合わせる、溶け込む|The new building blends in well with the older houses around it.|その新しい建物は周りの古い家並みによく溶け込んでいる。|blend in (with 〜) で「(周囲に) 溶け込む」という意味になります。
+54|bold|adj|/boʊld/|大胆な、勇敢な|Quitting a stable job to start her own business was a bold move.|安定した仕事を辞めて起業するのは大胆な決断だった。|a bold move / decision (大胆な一手・決断) が定番です。文字の「太字」の意味もあります。
+55|bond|n|/bɑːnd/|きずな、債券|The trip created a strong bond between the two brothers.|その旅行は兄弟2人の間に強いきずなを生んだ。|金融では「債券」(government bonds = 国債) の意味で頻出します。
+56|boost|v|/buːst/|高める、押し上げる|A good night's sleep can boost your mood and your ability to focus.|一晩ぐっすり眠ると、気分も集中力も高まる。|boost sales / confidence / the economy などと使います。ニュースの見出しで特によく見る語です。
+57|boundary|n|/ˈbaʊndri/|境界、限度|It is important to set clear boundaries between work and your private life.|仕事と私生活の間にはっきりした線引きをすることが大切だ。|set boundaries は「(人間関係で) ここまでという線を引く」という意味でよく使われます。
+58|breakthrough|n|/ˈbreɪkθruː/|大発見、飛躍的な進歩|Scientists announced a major breakthrough in the treatment of the disease.|科学者たちは、その病気の治療における大きな進展を発表した。|make / achieve a breakthrough in 〜 の形で使います。
+59|bulk|n|/bʌlk/|大部分、大量|The bulk of our budget goes to rent and employee salaries.|私たちの予算の大部分は家賃と従業員の給料に消える。|the bulk of 〜 で「〜の大半」、buy in bulk で「まとめ買いする」です。
+60|burden|n|/ˈbɜːrdn/|重荷、負担|He didn't want to be a burden on his children when he got older.|彼は年をとったとき、子どもたちの重荷になりたくなかった。|a burden on 〜 (〜にとっての負担)、tax burden (税負担) のように使います。
+61|campaign|n|/kæmˈpeɪn/|運動、選挙戦、キャンペーン|She ran a successful campaign to save the old library from closing.|彼女は古い図書館を閉鎖から救う運動を成功させた。|日本語の「キャンペーン」(割引企画) より広く、目的を達成するための組織的な活動全般を指します。
+62|candidate|n|/ˈkændɪdeɪt/|候補者、志願者|We interviewed six candidates, but only one had the right experience.|6人の候補者を面接したが、ふさわしい経験があったのは1人だけだった。|a candidate for 〜 (〜の候補者) の形で、選挙にも就職にも使います。
+63|capable|adj|/ˈkeɪpəbl/|能力がある、有能な|I'm sure she is capable of running the whole department on her own.|彼女ならきっと1人で部署全体を取り仕切れると思う。|be capable of doing の形をとります。be able to do と違い、to不定詞は続けません。
+64|capacity|n|/kəˈpæsəti/|収容力、能力、生産能力|The stadium was filled to capacity for the final game of the season.|シーズン最終戦で、スタジアムは満員になった。|filled to capacity (満員で)、at full capacity (フル稼働で) が定番の言い方です。
+65|capture|v|/ˈkæptʃər/|捕らえる、とらえる|The photographer perfectly captured the excitement of the crowd.|その写真家は観衆の興奮を見事にとらえた。|capture someone's attention / imagination (注意・想像力をとらえる) のように比喩的にもよく使います。
+66|casual|adj|/ˈkæʒuəl/|気軽な、何気ない、普段着の|It was just a casual conversation, but it led to a great job offer.|ただの気軽な雑談だったのに、それが素晴らしい仕事の誘いにつながった。|服装だけでなく、a casual remark (何気ない一言) のように態度や関係にも使います。
+67|cautious|adj|/ˈkɔːʃəs/|用心深い、慎重な|Investors remain cautious because nobody knows how the election will turn out.|選挙の結果がどうなるか誰にも分からないため、投資家は慎重な姿勢を崩していない。|be cautious about 〜 (〜に慎重である) の形で使います。careful より「危険を避ける」という意識が強い語です。
+68|cease|v|/siːs/|やめる、終わる|The factory ceased production last year after nearly a century in business.|その工場は100年近い操業の末、昨年生産を終了した。|stop の硬い言い方です。語尾は /z/ ではなく /s/ と発音します。
+69|challenging|adj|/ˈtʃælɪndʒɪŋ/|難しいがやりがいのある|Teaching a class of thirty teenagers is challenging but also very rewarding.|30人の10代の生徒を教えるのは大変だが、とてもやりがいがある。|difficult と違い、「力が試されて面白い」という前向きな響きがあります。
+70|characteristic|n|/ˌkærəktəˈrɪstɪk/|特徴、特性|Patience is one of the most important characteristics of a good teacher.|忍耐力は良い教師の最も大切な特性の1つだ。|character は「性格・人格」全体、characteristic は「個々の特徴」を指します。
+71|circumstance|n|/ˈsɜːrkəmstæns/|状況、事情|Under normal circumstances, the repairs would take about two weeks.|通常の状況であれば、修理には2週間ほどかかる。|ふつう複数形で使います。under the circumstances (こういう状況なので)、under no circumstances (どんなことがあっても〜ない) が頻出です。
+72|cite|v|/saɪt/|引用する、理由として挙げる|The manager cited rising costs as the main reason for the price increase.|店長は値上げの主な理由としてコストの上昇を挙げた。|site (場所)、sight (視力) と同じ発音です。論文では cite a source (出典を示す) と使います。
+73|clarify|v|/ˈklærəfaɪ/|明確にする、はっきりさせる|Could you clarify what you meant by "a flexible schedule"?|「柔軟なスケジュール」とはどういう意味か、はっきりさせていただけますか。|会議やメールで相手の発言の意図を確認するときに便利な語です。
+74|coherent|adj|/koʊˈhɪrənt/|筋の通った、一貫した|He was so nervous that he couldn't give a coherent answer.|彼は緊張のあまり、筋の通った答えができなかった。|話や文章が「論理的につながっていて分かりやすい」ことを表します。
+75|coincide|v|/ˌkoʊɪnˈsaɪd/|同時に起こる、一致する|My business trip happened to coincide with a festival in the city.|私の出張はたまたまその街の祭りと重なった。|coincide with 〜 の形で使います。
+76|coincidence|n|/koʊˈɪnsɪdəns/|偶然の一致|What a coincidence! I was just about to call you.|なんて偶然でしょう。ちょうど電話しようと思っていたところです。|by coincidence (偶然に)、It's no coincidence that 〜 (〜は偶然ではない) も覚えておきましょう。
+77|collaborate|v|/kəˈlæbəreɪt/|協力する、共同で行う|The two universities collaborated on a study of ocean pollution.|その2つの大学は海洋汚染の研究で協力した。|collaborate with 人 on 事柄 の形をとります。
+78|collapse|v|/kəˈlæps/|崩壊する、倒れる|The old bridge collapsed during the storm, but luckily no one was hurt.|古い橋は嵐の間に崩れ落ちたが、幸いけが人はいなかった。|建物のほか、人が倒れる、会社・制度・交渉が破綻する場合にも使います。
+79|commit|v|/kəˈmɪt/|犯す、約束する、専念する|The company has committed to using only renewable energy by 2030.|その会社は2030年までに再生可能エネルギーのみを使うと約束している。|commit a crime (罪を犯す) と commit to doing (〜すると固く約束する) の2つの使い方が重要です。to の後は動名詞です。
+80|commitment|n|/kəˈmɪtmənt/|約束、献身、責任|Raising a puppy is a big commitment, so think carefully before getting one.|子犬を育てるのは大きな責任を伴うので、飼う前によく考えてください。|make a commitment to 〜 (〜を約束する) の形でよく使います。
+81|commodity|n|/kəˈmɑːdəti/|商品、生活必需品|Oil is one of the most heavily traded commodities in the world.|石油は世界で最も盛んに取引されている商品の1つだ。|原油・小麦・金など、市場で取引される原材料や農産物を指すことが多い語です。
+82|compatible|adj|/kəmˈpætəbl/|互換性がある、相性がいい|Make sure the charger is compatible with your phone before you buy it.|買う前に、その充電器が自分のスマホに対応しているか確認してください。|be compatible with 〜 の形で使います。機器だけでなく、人同士の相性にも使えます。
+83|compensate|v|/ˈkɑːmpenseɪt/|補償する、埋め合わせる|The airline compensated passengers for the six-hour delay.|航空会社は6時間の遅延について乗客に補償した。|compensate 人 for 損害 (人に損害を補償する)、compensate for 〜 (〜を埋め合わせる) の形で使います。
+84|competent|adj|/ˈkɑːmpɪtənt/|有能な、十分な能力がある|She is a highly competent lawyer who rarely loses a case.|彼女はめったに負けない、非常に有能な弁護士だ。|単独だと「必要な水準を満たしている」程度の意味なので、強くほめるときは highly を添えます。
+85|complement|v|/ˈkɑːmplɪment/|引き立てる、補い合う|The sauce complements the fish perfectly without overpowering its flavor.|そのソースは魚の風味を消すことなく、見事に引き立てている。|compliment (ほめ言葉) と発音は同じですが、つづりと意味が違います。
+86|complexity|n|/kəmˈpleksəti/|複雑さ|Few people understand the complexity of the tax system.|税制の複雑さを理解している人はほとんどいない。|
+87|comply|v|/kəmˈplaɪ/|従う、順守する|All restaurants must comply with the new food safety rules by June.|すべての飲食店は6月までに新しい食品安全規則に従わなければならない。|comply with 〜 の形で、規則・法律・要請に従うときに使います。名詞は compliance です。
+88|component|n|/kəmˈpoʊnənt/|構成要素、部品|Trust is a key component of any successful team.|信頼は、成功するチームに欠かせない要素だ。|機械の「部品」にも、抽象的な「構成要素」にも使えます。
+89|comprehensive|adj|/ˌkɑːmprɪˈhensɪv/|包括的な、総合的な|The guide offers a comprehensive overview of the city's history and culture.|そのガイドブックは街の歴史と文化を幅広く網羅して紹介している。|「必要なことをすべて含んでいる」という意味です。comprehensible (理解できる) と混同しないようにしましょう。
+90|comprise|v|/kəmˈpraɪz/|〜から成る、構成する|The committee comprises ten members from five different departments.|委員会は5つの部署から集まった10人のメンバーで構成されている。|「全体 comprises 部分」の語順で、前置詞は不要です。consist of と同じ意味ですが、こちらには of を付けません。
+91|compromise|n|/ˈkɑːmprəmaɪz/|妥協、歩み寄り|After hours of discussion, the two sides finally reached a compromise.|何時間もの話し合いの末、双方はついに妥協点に達した。|reach a compromise (妥協に達する) が定番です。動詞としては「妥協する」のほか「(安全・品質を) 損なう」の意味もあります。
+92|conceal|v|/kənˈsiːl/|隠す|He tried to conceal his disappointment, but his face gave it away.|彼は落胆を隠そうとしたが、顔に出てしまっていた。|hide より硬い語で、事実・感情・証拠などを意図的に隠すときに使います。
+93|concede|v|/kənˈsiːd/|しぶしぶ認める、譲歩する|She finally conceded that her opponent had made a fair point.|彼女はついに、相手の言い分にも一理あると認めた。|認めたくないことを「しぶしぶ認める」ニュアンスです。concede defeat で「敗北を認める」です。
+94|concept|n|/ˈkɑːnsept/|概念、考え方|The concept of time is hard to explain to very young children.|時間という概念を幼い子どもに説明するのは難しい。|the concept of 〜 (〜という概念) の形で使います。
+95|conclude|v|/kənˈkluːd/|結論づける、締めくくる|The study concluded that there was no link between the two events.|その研究は、2つの出来事の間に関連はないと結論づけた。|conclude that 〜 (〜と結論づける) のほか、conclude a speech with 〜 (〜で話を締めくくる) とも使います。
+96|concrete|adj|/ˈkɑːnkriːt/|具体的な|We need concrete evidence before we can accuse anyone of cheating.|誰かを不正で責めるには、まず具体的な証拠が必要だ。|concrete evidence / examples / plans のように使います。反対語は abstract です。
+97|condemn|v|/kənˈdem/|強く非難する|World leaders condemned the attack and called for an immediate investigation.|世界の指導者たちはその攻撃を強く非難し、即時の調査を求めた。|語尾の n は発音しません。道徳的に許されないことを公に非難するときに使う強い語です。
+98|conduct|v|/kənˈdʌkt/|実施する、行う|The company conducted a survey to find out what customers really wanted.|その会社は、客が本当に求めているものを知るために調査を実施した。|conduct a survey / research / an interview が定番です。名詞 (行い) は /ˈkɑːndʌkt/ と前にアクセントが来ます。
+99|confess|v|/kənˈfes/|白状する、告白する|I have to confess that I've never actually read the book.|白状すると、その本を実は一度も読んだことがないんです。|I must confess (that) 〜 は「正直に言うと」という前置きとして会話でよく使います。恋愛の「告白」には使いません。
+100|confine|v|/kənˈfaɪn/|限定する、閉じ込める|Please confine your questions to the topic of today's presentation.|ご質問は本日の発表のテーマに限ってください。|confine A to B (AをBの範囲に限る)、be confined to bed (寝たきりである) のように使います。
+101|conflict|n|/ˈkɑːnflɪkt/|対立、紛争、衝突|There is often a conflict between what we want and what we need.|欲しいものと必要なものの間には、しばしば食い違いがある。|動詞は /kənˈflɪkt/ と後ろにアクセントが来ます。a conflict of interest (利益相反) も重要表現です。
+102|confront|v|/kənˈfrʌnt/|立ち向かう、問いただす|She decided to confront her roommate about the unpaid bills.|彼女は未払いの請求書について、ルームメイトを問いただすことにした。|confront 人 about 事柄 で「(言いにくいことを) 面と向かって問いただす」という意味になります。
+103|consensus|n|/kənˈsensəs/|合意、総意|The team could not reach a consensus on which design to choose.|どのデザインを選ぶかについて、チームは合意に達することができなかった。|reach a consensus (合意に達する) が定番です。全体のおおよその意見の一致を指します。
+104|consent|n|/kənˈsent/|同意、承諾|Students need written consent from a parent to join the school trip.|生徒が修学旅行に参加するには、保護者の書面による同意が必要だ。|give consent (同意する)、without consent (同意なしに) の形でよく使います。数えられない名詞です。
+105|consequence|n|/ˈkɑːnsɪkwens/|結果、影響|Skipping breakfast every day can have serious consequences for your health.|毎日朝食を抜くと、健康に深刻な影響が出ることがある。|result より「良くない結果」を指すことが多い語です。face the consequences (報いを受ける) も頻出です。
+106|conservative|adj|/kənˈsɜːrvətɪv/|保守的な、控えめな|My grandparents are quite conservative and dislike sudden changes.|祖父母はかなり保守的で、急な変化を嫌う。|a conservative estimate (控えめな見積もり) のように、数字が「少なめ」という意味でも使います。
+107|considerable|adj|/kənˈsɪdərəbl/|かなりの、相当な|The project required a considerable amount of time and money.|その計画には相当な時間とお金が必要だった。|「量や程度が大きい」という意味です。considerate (思いやりのある) と混同しやすいので注意しましょう。
+108|consistent|adj|/kənˈsɪstənt/|一貫した、安定した|Her results have been consistent all year, which is why she was promoted.|彼女は1年を通して安定した成果を出しており、それが昇進の理由だ。|be consistent with 〜 で「〜と一致している・矛盾しない」の意味になります。
+109|constitute|v|/ˈkɑːnstətuːt/|構成する、〜に相当する|Women constitute more than half of the company's workforce.|その会社の従業員の半数以上を女性が占めている。|「部分 constitutes 全体」の語順です。comprise (全体が部分から成る) とは主語と目的語が逆になります。
+110|constraint|n|/kənˈstreɪnt/|制約、制限|Because of budget constraints, we had to cancel the second phase of the project.|予算の制約のため、計画の第2段階は中止せざるを得なかった。|budget / time constraints (予算・時間の制約) の組み合わせでよく使います。
+111|consult|v|/kənˈsʌlt/|相談する、参照する|You should consult a doctor if the pain lasts more than a week.|痛みが1週間以上続く場合は、医師に相談してください。|専門家に相談するときは consult a doctor / a lawyer と直接目的語をとります。consult with 〜 は「〜と協議する」です。
+112|consume|v|/kənˈsuːm/|消費する、摂取する|Americans consume far more sugar than doctors recommend.|アメリカ人は医師が勧める量をはるかに超える砂糖を摂取している。|食べ物・飲み物のほか、エネルギーや時間にも使います。time-consuming は「時間のかかる」です。
+113|contemporary|adj|/kənˈtempəreri/|現代の、同時代の|The museum has a large collection of contemporary art from Asia.|その美術館にはアジアの現代美術の大きなコレクションがある。|contemporary art / music のように「今の時代の」という意味で使うのが一般的です。
+114|context|n|/ˈkɑːntekst/|文脈、背景|His comment sounds rude, but it was taken completely out of context.|彼の発言は失礼に聞こえるが、文脈をまったく無視して切り取られたものだ。|out of context (文脈を無視して)、in the context of 〜 (〜という状況の中で) が頻出です。
+115|contradict|v|/ˌkɑːntrəˈdɪkt/|矛盾する、反論する|The witness's story contradicts what the security camera recorded.|目撃者の話は、防犯カメラに記録されていた内容と矛盾している。|他動詞なので前置詞は不要です。contradict yourself で「自分の言ったことと矛盾する」になります。
+116|contrary|adj|/ˈkɑːntreri/|反対の、逆の|Contrary to popular belief, goldfish actually have fairly good memories.|一般に信じられているのとは逆に、金魚は実はかなり記憶力がいい。|contrary to 〜 (〜に反して)、on the contrary (それどころか逆に) の形で使うことがほとんどです。
+117|contribute|v|/kənˈtrɪbjuːt/|貢献する、一因となる|Lack of sleep can contribute to weight gain and poor concentration.|睡眠不足は体重の増加や集中力の低下の一因になりうる。|contribute to 〜 は良いことへの「貢献」だけでなく、悪い結果の「原因の1つになる」場合にも使います。
+118|controversial|adj|/ˌkɑːntrəˈvɜːrʃl/|物議をかもす、賛否の分かれる|The mayor's decision to close the park was highly controversial.|公園を閉鎖するという市長の決定は、大きな物議をかもした。|highly controversial (非常に賛否が分かれる)、a controversial issue / topic の形でよく使います。
+119|controversy|n|/ˈkɑːntrəvɜːrsi/|論争、物議|The new textbook caused a lot of controversy among parents and teachers.|その新しい教科書は保護者と教師の間で大きな論争を引き起こした。|cause / spark controversy (論争を引き起こす) の組み合わせが定番です。
+120|convention|n|/kənˈvenʃn/|慣習、大会、協定|Shaking hands when you meet someone is a common social convention.|人に会ったときに握手をするのは、一般的な社会の慣習だ。|「しきたり」のほか、大規模な「大会・会議」(a convention center) の意味でもよく使います。
+121|convert|v|/kənˈvɜːrt/|変換する、改造する|They converted the old warehouse into a beautiful art gallery.|彼らは古い倉庫を美しい画廊に改装した。|convert A into / to B (AをBに変える) の形で、建物・通貨・単位・ファイル形式などに使います。
+122|convey|v|/kənˈveɪ/|伝える|It is hard to convey how beautiful the place is in just a few words.|その場所がどれほど美しいかを、わずかな言葉で伝えるのは難しい。|convey a message / a feeling のように、考えや気持ちを相手に伝えるときに使います。
+123|convince|v|/kənˈvɪns/|納得させる、説得する|It took me weeks to convince my parents that I was serious.|自分が本気だと両親に納得してもらうのに何週間もかかった。|convince は「信じさせる・納得させる」、persuade は「説得して行動させる」が中心ですが、会話では convince 人 to do も普通に使います。
+124|cooperate|v|/koʊˈɑːpəreɪt/|協力する|The two countries agreed to cooperate on research into clean energy.|両国はクリーンエネルギーの研究で協力することに合意した。|cooperate with 人 (人と協力する) の形で使います。「求めに応じて協力する」という含みもあります。
+125|cope|v|/koʊp/|うまく対処する、乗り切る|She is still learning how to cope with the stress of her new job.|彼女は新しい仕事のストレスへの対処法を、まだ模索しているところだ。|cope with 〜 の形で、困難やストレスを「何とかやり過ごす」ときに使います。
+126|core|n|/kɔːr/|中心、核心|Customer service is at the core of everything our company does.|顧客サービスは、わが社のあらゆる活動の中心にある。|core values (中核となる価値観) のように、形容詞的にもよく使います。
+127|correspond|v|/ˌkɔːrəˈspɑːnd/|一致する、対応する|The numbers on the map correspond to the hotels listed below.|地図上の番号は、下に挙げたホテルに対応している。|correspond to 〜 は「〜に相当する・対応する」、correspond with 〜 は「〜と一致する・文通する」です。
+128|credible|adj|/ˈkredəbl/|信用できる、信頼に足る|The police have no credible evidence linking him to the crime.|警察は彼とその犯罪を結びつける信頼できる証拠を持っていない。|credible は「信じるに足る」、incredible は「信じられないほどすごい」で、単純な反対語ではありません。
+129|crisis|n|/ˈkraɪsɪs/|危機|The country is facing its worst economic crisis in decades.|その国は過去数十年で最悪の経済危機に直面している。|複数形は crises /ˈkraɪsiːz/ です。face a crisis (危機に直面する) が定番です。
+130|criterion|n|/kraɪˈtɪriən/|基準|Price is not the only criterion we use when choosing a supplier.|仕入れ先を選ぶとき、価格だけを基準にしているわけではない。|複数形は criteria /kraɪˈtɪriə/ で、実際には複数形で使うことのほうが多い語です。
+131|critical|adj|/ˈkrɪtɪkl/|批判的な、きわめて重要な、危機的な|The next few days will be critical for the patient's recovery.|これからの数日が、患者の回復にとって決定的に重要になる。|be critical of 〜 は「〜に批判的だ」、be critical to / for 〜 は「〜に不可欠だ」と意味が変わります。
+132|crucial|adj|/ˈkruːʃl/|きわめて重要な、決定的な|Timing is crucial when you are launching a new product.|新製品を発売するときは、タイミングがきわめて重要だ。|important よりずっと強い語なので、very crucial とは言わず absolutely crucial と強めます。
+133|cultivate|v|/ˈkʌltɪveɪt/|耕す、育む|Good managers cultivate a sense of trust among their team members.|優れた管理職は、チームのメンバーの間に信頼感を育む。|土地を「耕す」だけでなく、cultivate a relationship / a skill のように関係や能力を「育てる」意味でよく使います。
+134|curb|v|/kɜːrb/|抑制する、歯止めをかける|The government introduced new measures to curb rising food prices.|政府は食品価格の高騰に歯止めをかけるため、新たな対策を導入した。|ニュースで頻出する語です。名詞では「(歩道の) 縁石」の意味があります。
+135|debate|n|/dɪˈbeɪt/|討論、議論|There is an ongoing debate about how much screen time is healthy for kids.|子どもにとってどのくらいの画面視聴時間が健全かについて、議論が続いている。|a heated debate (白熱した議論)、a debate about / over 〜 の形で使います。
+136|decline|v|/dɪˈklaɪn/|減少する、丁寧に断る|Sales have declined steadily since the company raised its prices.|その会社が値上げして以来、売上は着実に減少している。|「断る」の意味では refuse より丁寧で、decline an invitation / an offer のように使います。
+137|dedicate|v|/ˈdedɪkeɪt/|ささげる、専念する|She dedicated her entire career to helping children learn to read.|彼女は、子どもたちが字を読めるようになる手助けに職業人生のすべてをささげた。|dedicate A to B の形で、to の後は名詞か動名詞です。be dedicated to 〜 は「〜に熱心に取り組んでいる」です。
+138|deficit|n|/ˈdefɪsɪt/|赤字、不足|The city is trying to reduce its budget deficit by cutting unnecessary spending.|市は無駄な支出を削って財政赤字を減らそうとしている。|a budget / trade deficit (財政・貿易赤字) が代表的です。反対語は surplus (黒字) です。
+139|define|v|/dɪˈfaɪn/|定義する、明確にする|How would you define success in your own words?|あなた自身の言葉で、成功をどう定義しますか。|define A as B (AをBと定義する) の形でよく使います。
+140|definite|adj|/ˈdefɪnət/|明確な、確実な|We haven't set a definite date for the wedding yet.|結婚式のはっきりした日取りはまだ決めていない。|語尾のつづりは -ite です (definate は誤り)。副詞 definitely は「絶対に」という意味で会話に頻出します。
+141|deliberate|adj|/dɪˈlɪbərət/|意図的な、故意の|It wasn't an accident; it was a deliberate attempt to mislead customers.|あれは偶然ではなく、客を誤解させようとする意図的な試みだった。|副詞 deliberately は on purpose の硬い言い方です。動詞 (熟慮する) は /dɪˈlɪbəreɪt/ と発音が変わります。
+142|demonstrate|v|/ˈdemənstreɪt/|実証する、実演する|The experiment clearly demonstrates how quickly the virus can spread.|その実験は、ウイルスがいかに速く広がるかをはっきりと示している。|show より硬く、「証拠や実例で明らかに示す」という含みがあります。「デモをする」の意味もあります。
+143|dense|adj|/dens/|密集した、濃い|The plane could not land because of dense fog over the airport.|空港上空の濃い霧のため、飛行機は着陸できなかった。|dense fog / forest / population のように使います。副詞を使った densely populated (人口密度の高い) も頻出です。
+144|deny|v|/dɪˈnaɪ/|否定する、拒む|The actor denied spreading rumors about his former colleague.|その俳優は、かつての同僚についてのうわさを流したことを否定した。|deny doing (〜したことを否定する) と動名詞をとります。deny to do とは言いません。
+145|depict|v|/dɪˈpɪkt/|描く、描写する|The movie depicts life in a small fishing village in the 1950s.|その映画は1950年代の小さな漁村の暮らしを描いている。|絵・映画・小説などが「〜を描き出す」というときに使います。
+146|deprive|v|/dɪˈpraɪv/|奪う|The war deprived millions of children of the chance to go to school.|その戦争は何百万人もの子どもたちから学校へ通う機会を奪った。|deprive 人 of 物 の語順で使います。sleep-deprived (睡眠不足の) という形容詞もよく使います。
+147|derive|v|/dɪˈraɪv/|得る、由来する|Many English words are derived from Latin or Greek.|多くの英単語はラテン語やギリシャ語に由来している。|be derived from 〜 (〜に由来する)、derive pleasure from 〜 (〜から喜びを得る) の形で使います。
+148|desperate|adj|/ˈdespərət/|必死の、切羽詰まった|After three months without work, he was desperate for any kind of job.|3か月も仕事がなく、彼はどんな仕事でもいいから欲しいと必死だった。|be desperate for 名詞 / to do で「〜がのどから手が出るほど欲しい・どうしても〜したい」です。
+149|detect|v|/dɪˈtekt/|検出する、気づく|The new test can detect the disease at a much earlier stage.|その新しい検査は、はるかに早い段階で病気を発見できる。|目に見えにくいものを「見つけ出す」ときに使います。I detected some anger in his voice. のように感情にも使えます。
+150|deteriorate|v|/dɪˈtɪriəreɪt/|悪化する|His health deteriorated rapidly after he stopped taking the medication.|薬を飲むのをやめてから、彼の健康状態は急速に悪化した。|get worse の硬い言い方で、健康・関係・状況・天候などに使います。
+151|determine|v|/dɪˈtɜːrmɪn/|決定する、突き止める|Investigators are still trying to determine the cause of the fire.|調査員たちは火災の原因をまだ突き止めようとしている。|「調べて明らかにする」と「左右する・決定づける」の両方の意味で使います。be determined to do は「〜すると固く決意している」です。
+152|devote|v|/dɪˈvoʊt/|ささげる、充てる|He devotes most of his free time to coaching the local soccer team.|彼は自由な時間のほとんどを、地元のサッカーチームの指導に充てている。|devote A to B の形で、to の後は名詞か動名詞です (devote time to help は誤りで、to helping が正しい形)。
+153|dilemma|n|/dɪˈlemə/|板ばさみ、ジレンマ|She faced a dilemma: accept the promotion or stay close to her family.|昇進を受けるか家族のそばにいるかという板ばさみに、彼女は直面した。|どちらを選んでもつらい2つの選択肢の間で迷う状況です。face a dilemma が定番です。
+154|diminish|v|/dɪˈmɪnɪʃ/|減少する、弱まる|Public interest in the scandal diminished after a few weeks.|そのスキャンダルへの世間の関心は、数週間後には薄れていった。|decrease が主に数量に使われるのに対し、diminish は重要性・影響力・関心などが弱まる場合にもよく使います。
+155|disclose|v|/dɪsˈkloʊz/|公表する、開示する|The company refused to disclose how much it had paid for the building.|その会社は、建物にいくら支払ったのかを公表することを拒んだ。|それまで秘密だった情報を明らかにするときに使う硬い語です。名詞は disclosure です。
+156|discrimination|n|/dɪˌskrɪmɪˈneɪʃn/|差別|The law protects workers from discrimination based on age or gender.|その法律は、年齢や性別に基づく差別から労働者を守っている。|discrimination against 〜 (〜に対する差別) と against を使います。
+157|dismiss|v|/dɪsˈmɪs/|退ける、解雇する|The manager dismissed my suggestion without even listening to the details.|部長は詳しい話を聞きもせずに私の提案を退けた。|dismiss an idea (考えを取り合わない) と dismiss an employee (従業員を解雇する) の両方が重要です。
+158|dispute|n|/dɪˈspjuːt/|紛争、論争|The two neighbors have been in a dispute over the fence for years.|その隣人同士は、塀をめぐって何年も争っている。|a dispute over / about 〜 の形で使います。労使や国同士など、利害がからむ争いによく使います。
+159|disrupt|v|/dɪsˈrʌpt/|混乱させる、中断させる|Heavy snow disrupted train services across the northern part of the country.|大雪のせいで、国の北部全域で列車の運行が乱れた。|交通・会議・生活などの正常な流れを乱すことです。ビジネスでは「既存の業界を一変させる」という意味でも使います。
+160|distinct|adj|/dɪˈstɪŋkt/|はっきり異なる、明瞭な|The two dialects are quite distinct, even though the regions are close together.|その2つの方言は、地域が近いにもかかわらずかなり異なっている。|distinct from 〜 (〜とは別個の) の形で使います。distinctive は「独特の、特徴的な」という別の語です。
+161|distinguish|v|/dɪˈstɪŋɡwɪʃ/|区別する、見分ける|Young children often cannot distinguish between advertising and regular TV programs.|幼い子どもは、広告と普通のテレビ番組を区別できないことが多い。|distinguish between A and B、または distinguish A from B の形をとります。
+162|distort|v|/dɪˈstɔːrt/|ゆがめる、歪曲する|The article distorted the facts to make the story sound more dramatic.|その記事は話をより劇的に見せるために事実をゆがめた。|形や音だけでなく、distort the truth / facts のように事実や情報をねじ曲げる場合によく使います。
+163|distribute|v|/dɪˈstrɪbjuːt/|配布する、分配する|Volunteers distributed food and blankets to families affected by the flood.|ボランティアが洪水の被害を受けた家族に食料と毛布を配った。|distribute A to / among B の形で使います。アクセントは第2音節です。
+164|diverse|adj|/daɪˈvɜːrs/|多様な|New York is one of the most culturally diverse cities in the world.|ニューヨークは世界で最も文化的に多様な都市の1つだ。|名詞は diversity (多様性) です。/dɪˈvɜːrs/ という発音もあります。
+165|domestic|adj|/dəˈmestɪk/|国内の、家庭の|Domestic flights are usually cheaper than international ones.|国内線は通常、国際線より安い。|「国内の」(domestic market) と「家庭内の」(domestic chores = 家事) の2つの意味があります。
+166|dominant|adj|/ˈdɑːmɪnənt/|支配的な、最も有力な|English remains the dominant language of international business.|英語は今も国際ビジネスで最も有力な言語であり続けている。|
+167|dominate|v|/ˈdɑːmɪneɪt/|支配する、優位を占める|A few large companies dominate the market for smartphones.|少数の大企業がスマートフォン市場を支配している。|dominate the market / the conversation / the news のように、「大部分を占める」という意味で幅広く使います。
+168|draft|n|/dræft/|下書き、草案|I'll send you the first draft of the report by Friday afternoon.|報告書の最初の下書きは金曜の午後までに送ります。|the first / final draft (初稿・最終稿) のように使います。イギリス英語では意味により draught とつづることがあります。
+169|drastic|adj|/ˈdræstɪk/|思い切った、急激な|The company had to take drastic measures to avoid going out of business.|その会社は倒産を避けるために思い切った手段をとらざるを得なかった。|take drastic measures / action (抜本的な対策をとる) が定番の組み合わせです。
+170|drawback|n|/ˈdrɔːbæk/|欠点、難点|The only drawback of the apartment is that it's far from the station.|そのアパートの唯一の難点は、駅から遠いことだ。|全体としては良いものの中にある「マイナス面」を指します。disadvantage とほぼ同じ意味です。
+171|durable|adj|/ˈdʊrəbl/|耐久性のある、長持ちする|These boots are expensive, but they are extremely durable and comfortable.|このブーツは高いが、非常に丈夫で履き心地もいい。|
+172|dynamic|adj|/daɪˈnæmɪk/|活発な、絶えず変化する|She is a dynamic leader who brings energy to every meeting.|彼女はどの会議にも活気をもたらす、エネルギッシュなリーダーだ。|人には「精力的な」、市場や状況には「変化し続ける」という意味で使います。
+173|elaborate|adj|/ɪˈlæbərət/|手の込んだ、精巧な|They planned an elaborate surprise party for their mother's sixtieth birthday.|彼らは母親の60歳の誕生日に、手の込んだサプライズパーティーを計画した。|動詞 (詳しく述べる) は /ɪˈlæbəreɪt/ と発音が変わり、Could you elaborate on that? のように使います。
+174|eligible|adj|/ˈelɪdʒəbl/|資格がある、対象となる|Anyone over sixty-five is eligible for a discount on public transportation.|65歳を超える人は誰でも公共交通機関の割引の対象になる。|be eligible for 名詞 / to do の形で使います。
+175|eliminate|v|/ɪˈlɪmɪneɪt/|取り除く、排除する|The new software eliminates the need to enter the same data twice.|新しいソフトのおかげで、同じデータを2度入力する必要がなくなる。|remove より「完全になくす」という含みが強い語です。大会で「敗退させる」の意味もあります。
+176|embrace|v|/ɪmˈbreɪs/|受け入れる、抱きしめる|Older employees were slow to embrace the new technology at first.|年配の社員たちは、最初のうちは新しい技術をなかなか受け入れなかった。|embrace change / new ideas のように、「積極的に受け入れる」という比喩的な意味でよく使います。
+177|emerge|v|/ɪˈmɜːrdʒ/|現れる、明らかになる|New details about the accident emerged during the investigation.|調査の過程で、その事故についての新たな詳細が明らかになった。|emerge from 〜 (〜から現れる) の形で使います。emerging markets は「新興市場」です。
+178|emphasis|n|/ˈemfəsɪs/|強調、重点|Our school places a strong emphasis on speaking and listening skills.|私たちの学校は、話す力と聞く力に強く重点を置いている。|place / put emphasis on 〜 (〜に重点を置く) が定番です。複数形は emphases です。
+179|emphasize|v|/ˈemfəsaɪz/|強調する|The doctor emphasized the importance of getting enough rest.|医師は十分な休養をとることの大切さを強調した。|他動詞なので emphasize on 〜 とは言いません。on を使うのは名詞の emphasis on 〜 のときです。
+180|enable|v|/ɪˈneɪbl/|可能にする|The scholarship enabled her to study abroad for a full year.|その奨学金のおかげで、彼女は丸1年間留学することができた。|enable 人 to do の形で使います。無生物を主語にして「〜のおかげで…できる」と訳すと自然です。
+181|encounter|v|/ɪnˈkaʊntər/|遭遇する、直面する|We encountered several unexpected problems during the first week of testing.|テストの最初の週に、私たちは予想外の問題にいくつか直面した。|encounter problems / difficulties のように、思いがけない困難にぶつかるときによく使います。
+182|endure|v|/ɪnˈdʊr/|耐える、持ちこたえる|The villagers endured months of freezing weather without electricity.|村人たちは、電気のないまま何か月も続く凍えるような寒さに耐えた。|長く続くつらい状況を「耐え抜く」という意味で、stand や bear より硬い語です。
+183|enforce|v|/ɪnˈfɔːrs/|施行する、守らせる|The rule exists, but nobody actually enforces it.|その規則は存在するが、実際に守らせている人は誰もいない。|enforce a law / a rule (法律・規則を守らせる) の形で使います。law enforcement は「警察などの法執行機関」です。
+184|engage|v|/ɪnˈɡeɪdʒ/|従事する、引きつける|Good teachers know how to engage students who are easily bored.|優れた教師は、すぐ退屈してしまう生徒を引きつける方法を知っている。|engage in 〜 で「〜に従事する・参加する」、engage 人 で「人の関心を引きつける」です。
+185|enhance|v|/ɪnˈhæns/|高める、向上させる|Adding a little salt can actually enhance the flavor of chocolate.|塩を少し加えると、チョコレートの風味がむしろ引き立つ。|すでに良いものの質や価値を「さらに高める」ときに使います。悪いものを直す場合は improve が自然です。
+186|ensure|v|/ɪnˈʃʊr/|確実にする、保証する|Please ensure that all windows are locked before you leave the office.|オフィスを出る前に、すべての窓に鍵がかかっていることを必ず確認してください。|ensure that 〜 の形で make sure の硬い言い方として使います。insure (保険をかける) と区別しましょう。
+187|enterprise|n|/ˈentərpraɪz/|企業、事業|Small and medium-sized enterprises employ most of the country's workers.|その国の労働者の大半は中小企業で働いている。|small and medium-sized enterprises (中小企業) は SMEs と略されます。
+188|enthusiastic|adj|/ɪnˌθuːziˈæstɪk/|熱心な、乗り気な|The students were surprisingly enthusiastic about the idea of a science fair.|生徒たちは科学フェアの案に意外なほど乗り気だった。|be enthusiastic about 〜 の形で使います。名詞は enthusiasm です。
+189|entitle|v|/ɪnˈtaɪtl/|権利を与える|Full-time employees are entitled to twenty days of paid vacation a year.|正社員には年間20日の有給休暇を取る権利がある。|ふつう be entitled to 名詞 / to do と受け身で使い、「〜の権利・資格がある」という意味になります。
+190|equivalent|adj|/ɪˈkwɪvələnt/|同等の、相当する|One mile is roughly equivalent to 1.6 kilometers.|1マイルはおよそ1.6キロメートルに相当する。|be equivalent to 〜 の形で使います。名詞として the equivalent of 〜 (〜に相当するもの) もよく使います。
+191|establish|v|/ɪˈstæblɪʃ/|設立する、確立する|The university was established in 1890 by a group of local merchants.|その大学は1890年に地元の商人たちによって設立された。|組織を「設立する」ほか、establish a relationship / a reputation のように関係や評判を「築く」ときにも使います。
+192|estimate|v|/ˈestɪmeɪt/|見積もる、推定する|Experts estimate that repairs will cost at least three million dollars.|専門家は、修復に少なくとも300万ドルかかると見積もっている。|名詞 (見積もり) は /ˈestɪmət/ と語尾の発音が変わります。
+193|ethical|adj|/ˈeθɪkl/|倫理的な、道徳上の|Using customer data without permission raises serious ethical questions.|許可なく顧客データを使うことは、深刻な倫理上の問題を提起する。|ethical issues / questions / standards の組み合わせでよく使います。
+194|evaluate|v|/ɪˈvæljueɪt/|評価する|Teachers evaluate students on their effort as well as their test scores.|教師はテストの点数だけでなく、努力の面でも生徒を評価する。|よく検討したうえで価値・質・効果を判断することです。名詞は evaluation です。
+195|evident|adj|/ˈevɪdənt/|明らかな|It was evident from her smile that the interview had gone well.|彼女の笑顔から、面接がうまくいったことは明らかだった。|It is evident that 〜 / evident from 〜 の形で使います。obvious より硬い語です。
+196|evolve|v|/ɪˈvɑːlv/|進化する、発展する|The company evolved from a tiny bookstore into a global retailer.|その会社は小さな書店から世界的な小売企業へと発展した。|evolve from A into B の形で、生物だけでなく組織・考え・技術が徐々に発展する場合にも使います。
+197|exaggerate|v|/ɪɡˈzædʒəreɪt/|誇張する、大げさに言う|I'm not exaggerating when I say it was the best meal of my life.|人生で最高の食事だったと言っても、大げさではありません。|つづりは g が2つです。I'm not exaggerating. (誇張じゃないよ) は会話でよく使います。
+198|exceed|v|/ɪkˈsiːd/|超える、上回る|The results exceeded our expectations in almost every category.|結果はほぼすべての項目で私たちの期待を上回った。|exceed expectations (期待を上回る)、exceed the speed limit (制限速度を超える) が代表的です。
+199|exclude|v|/ɪkˈskluːd/|除外する、締め出す|The price excludes tax and delivery, so the total will be higher.|その価格には税と送料が含まれていないので、合計はもっと高くなる。|include の反対語です。exclude A from B (AをBから除外する) の形でも使います。
+200|executive|n|/ɪɡˈzekjətɪv/|重役、経営幹部|Senior executives met yesterday to discuss the company's future direction.|上級幹部たちは昨日、会社の今後の方向性を話し合うために集まった。|CEO は chief executive officer (最高経営責任者) の略です。アクセントは第2音節にあります。
+201|exhibit|v|/ɪɡˈzɪbɪt/|展示する、示す|The gallery will exhibit works by young local artists throughout the summer.|その画廊は夏の間ずっと、地元の若手芸術家の作品を展示する。|h は発音しません。exhibit symptoms (症状を示す) のように「兆候を見せる」の意味でも使います。
+202|expand|v|/ɪkˈspænd/|拡大する、広げる|The restaurant chain plans to expand into three new countries next year.|そのレストランチェーンは来年、新たに3か国へ進出する計画だ。|expand into 〜 (〜へ進出する)、expand on 〜 (〜を詳しく述べる) の形も覚えておきましょう。
+203|expertise|n|/ˌekspɜːrˈtiːz/|専門知識、専門技術|We hired her for her expertise in international tax law.|私たちは国際税法の専門知識を見込んで彼女を採用した。|expertise in 〜 の形で使う数えられない名詞です。アクセントは最後の音節にあります。
+204|explicit|adj|/ɪkˈsplɪsɪt/|明確な、はっきり述べられた|The teacher gave explicit instructions, so nobody was confused about the assignment.|先生がはっきりした指示を出したので、課題について誰も迷わなかった。|反対語は implicit (暗黙の) です。「(性・暴力の描写が) 露骨な」の意味もあります。
+205|exploit|v|/ɪkˈsplɔɪt/|搾取する、活用する|Some factories exploit workers by paying far less than the legal minimum.|法定の最低額をはるかに下回る賃金しか払わず、労働者を搾取する工場もある。|人に使うと「搾取する」と否定的ですが、exploit an opportunity / resources のように「十分に活用する」の意味でも使います。
+206|expose|v|/ɪkˈspoʊz/|さらす、暴露する|Children who are exposed to two languages early often learn both easily.|幼いうちから2つの言語に触れている子どもは、両方を楽に身につけることが多い。|be exposed to 〜 (〜にさらされる・触れる) の形が頻出です。不正を「暴く」の意味もあります。
+207|extend|v|/ɪkˈstend/|延長する、広げる|The library decided to extend its opening hours during exam season.|図書館は試験期間中、開館時間を延長することにした。|extend a deadline / a visa (締め切り・ビザを延長する) のように期間を延ばすときによく使います。
+208|extensive|adj|/ɪkˈstensɪv/|広範囲の、大規模な|The storm caused extensive damage to homes along the coast.|その嵐は沿岸の家々に広範囲の被害をもたらした。|extensive damage / research / experience のように使います。intensive (集中的な) と混同しないようにしましょう。
+209|extent|n|/ɪkˈstent/|程度、範囲|To some extent, I agree with you, but I still have a few concerns.|ある程度はあなたに賛成ですが、まだいくつか懸念があります。|to some extent (ある程度)、to a large extent (大部分は) は議論で意見を和らげるのに便利です。
+210|external|adj|/ɪkˈstɜːrnl/|外部の、外側の|The company hired an external consultant to review its hiring process.|その会社は採用手続きを見直すために外部のコンサルタントを雇った。|反対語は internal (内部の) です。
+211|extract|v|/ɪkˈstrækt/|抽出する、取り出す|The oil is extracted from the seeds using a traditional method.|その油は伝統的な方法で種から抽出される。|extract A from B の形で使います。名詞 (抽出物・抜粋) は /ˈekstrækt/ と前にアクセントが来ます。
+212|facilitate|v|/fəˈsɪlɪteɪt/|容易にする、促進する|The new app is designed to facilitate communication between doctors and patients.|その新しいアプリは、医師と患者のやりとりを円滑にするために作られている。|主語は人ではなく仕組みや道具であることが多く、「物事をスムーズに進める」という意味です。
+213|factor|n|/ˈfæktər/|要因、要素|Price was the deciding factor when we chose our new apartment.|新しいアパートを選ぶとき、決め手になったのは値段だった。|a key / major / deciding factor in 〜 (〜の重要な・決定的な要因) の形でよく使います。
+214|fatal|adj|/ˈfeɪtl/|致命的な、命にかかわる|The disease can be fatal if it is not treated quickly.|その病気は、すぐに治療しなければ命にかかわることがある。|a fatal accident (死亡事故) のほか、a fatal mistake (取り返しのつかない失敗) のように比喩的にも使います。
+215|feasible|adj|/ˈfiːzəbl/|実現可能な|Building a new airport is simply not feasible with the current budget.|現在の予算では、新空港の建設はとうてい実現不可能だ。|possible より「現実的に実行できるか」に焦点があります。a feasibility study は「実現可能性調査」です。
+216|fierce|adj|/fɪrs/|激しい、どう猛な|Small shops face fierce competition from large online retailers.|小さな店は、大手オンライン小売業者との激しい競争にさらされている。|fierce competition / debate / opposition (激しい競争・議論・反対) の組み合わせでよく使います。
+217|flaw|n|/flɔː/|欠陥、欠点|There is a serious flaw in your argument that you haven't addressed.|あなたの主張には、まだ触れられていない重大な欠陥がある。|a flaw in 〜 (〜の欠陥) の形で、計画・論理・製品・性格に使います。形容詞は flawed、flawless (完璧な) です。
+218|flexible|adj|/ˈfleksəbl/|柔軟な、融通のきく|My new job offers flexible working hours, which is great for parents.|新しい仕事は勤務時間に融通がきくので、子育て中の人にはとてもありがたい。|flexible hours / schedule のほか、I'm flexible. (私は都合を合わせられます) と人にも使えます。
+219|flourish|v|/ˈflɜːrɪʃ/|繁栄する、よく育つ|Small cafes have flourished in this neighborhood over the past few years.|ここ数年、この地域では小さなカフェが繁盛している。|植物が「よく茂る」ことから、事業・文化・才能が「花開く」という意味でも使います。
+220|fluctuate|v|/ˈflʌktʃueɪt/|変動する、上下する|Gas prices fluctuate so much that it is hard to plan a budget.|ガソリン価格の変動が激しすぎて、予算を立てにくい。|価格・気温・為替などが不規則に上がったり下がったりすることを表します。
+221|forecast|n|/ˈfɔːrkæst/|予報、予測|According to the forecast, sales should recover by the end of the year.|予測によれば、売上は年末までに回復するはずだ。|the weather forecast (天気予報) のほか、経済や売上の予測にも使います。動詞の過去形は forecast と forecasted のどちらも使われます。
+222|formulate|v|/ˈfɔːrmjəleɪt/|策定する、練り上げる|The committee needs more time to formulate a detailed plan.|委員会が詳細な計画を策定するには、もっと時間が必要だ。|formulate a plan / a policy / a strategy のように、細部までよく考えて作り上げるときに使います。
+223|foster|v|/ˈfɔːstər/|育む、促進する|The program aims to foster creativity and teamwork among young students.|そのプログラムは、幼い生徒たちの創造性と協調性を育むことを目指している。|良い関係・雰囲気・能力を「育てる」という意味で使います。foster parents は「里親」です。
+224|fragile|adj|/ˈfrædʒl/|壊れやすい、もろい|Be careful with that box, because the glasses inside are very fragile.|中のグラスはとても割れやすいので、その箱は気をつけて扱ってください。|a fragile economy / peace (不安定な経済・平和) のように、比喩的にも使います。
+225|framework|n|/ˈfreɪmwɜːrk/|枠組み、骨組み|The agreement provides a framework for future trade between the two nations.|その合意は、両国間の今後の貿易の枠組みとなる。|a legal framework (法的枠組み)、within the framework of 〜 (〜の枠内で) のように使います。
+226|fulfill|v|/fʊlˈfɪl/|果たす、実現する、満たす|He finally fulfilled his dream of opening a restaurant in his hometown.|彼は故郷でレストランを開くという夢をついに実現した。|fulfill a dream / a promise / a requirement の形で使います。イギリス英語では fulfil とつづります。
+227|fund|v|/fʌnd/|資金を提供する|The research was funded entirely by donations from local businesses.|その研究はすべて地元企業からの寄付で資金がまかなわれた。|名詞では「基金・資金」です。government-funded (政府が出資する) のような複合語もよく見かけます。
+228|fundamental|adj|/ˌfʌndəˈmentl/|基本的な、根本的な|There is a fundamental difference between knowing something and understanding it.|何かを知っていることと理解していることの間には、根本的な違いがある。|basic より硬く、「土台となるほど重要な」という意味です。a fundamental right は「基本的権利」です。
+229|furthermore|adv|/ˌfɜːrðərˈmɔːr/|さらに、そのうえ|The plan is too expensive. Furthermore, it would take years to complete.|その計画は費用がかかりすぎる。そのうえ、完成までに何年もかかるだろう。|書き言葉で論点を追加するときに使う硬い語です。会話では also や besides のほうが自然です。
+230|generate|v|/ˈdʒenəreɪt/|生み出す、発生させる|The new factory is expected to generate hundreds of jobs in the area.|新しい工場は、その地域に数百人分の雇用を生み出すと期待されている。|generate electricity / income / interest (電力・収入・関心を生む) のように幅広く使います。
+231|genuine|adj|/ˈdʒenjuɪn/|本物の、心からの|She showed genuine interest in my work and asked a lot of questions.|彼女は私の仕事に心からの関心を示し、たくさん質問をしてくれた。|物が「本物である」ことにも、感情や人柄が「偽りのない」ことにも使います。
+232|govern|v|/ˈɡʌvərn/|統治する、支配する|Strict rules govern how companies can use their customers' personal information.|企業が顧客の個人情報をどう使えるかは、厳しい規則によって定められている。|国を「治める」だけでなく、規則や法則が物事を「規定する」という意味でも使います。
+233|gradual|adj|/ˈɡrædʒuəl/|徐々の、ゆるやかな|There has been a gradual improvement in air quality over the past decade.|過去10年で大気の質は徐々に改善してきた。|反対語は sudden (突然の) です。副詞 gradually もよく使います。
+234|grant|v|/ɡrænt/|認める、与える|The court granted her permission to appeal the decision.|裁判所は彼女に、その判決に対して上訴する許可を与えた。|正式に許可や権利を与えるときに使います。take 〜 for granted (〜を当然と思う) は必須の表現です。
+235|grasp|v|/ɡræsp/|理解する、しっかりつかむ|It took me a while to grasp what the professor was trying to say.|教授が何を言おうとしているのか把握するのに、しばらく時間がかかった。|手で「つかむ」のほか、難しい内容を「完全に理解する」という意味でよく使います。
+236|grief|n|/ɡriːf/|深い悲しみ|It took her years to recover from the grief of losing her husband.|夫を亡くした悲しみから立ち直るのに、彼女は何年もかかった。|特に大切な人を亡くしたときの深い悲しみを指します。動詞は grieve です。
+237|guarantee|v|/ˌɡærənˈtiː/|保証する|We can't guarantee that the package will arrive before the holidays.|荷物が休暇前に届くという保証はできません。|アクセントは最後の音節です。名詞も同じ形で、a money-back guarantee は「返金保証」です。
+238|guideline|n|/ˈɡaɪdlaɪn/|指針、ガイドライン|The government issued new guidelines on how much sugar children should eat.|政府は、子どもが摂取すべき砂糖の量について新しい指針を出した。|ふつう複数形で使います。follow the guidelines (指針に従う) が定番です。
+239|halt|v|/hɔːlt/|停止させる、止まる|Construction was halted after workers discovered ancient ruins under the site.|作業員が現場の地下で古代の遺跡を発見したため、工事は中断された。|stop の硬い言い方でニュースに頻出します。名詞では come to a halt (停止する) の形で使います。
+240|hardship|n|/ˈhɑːrdʃɪp/|苦難、困窮|Many families suffered great financial hardship after the factory closed.|工場が閉鎖された後、多くの家庭が深刻な経済的苦境に陥った。|financial / economic hardship (経済的困窮) の組み合わせが代表的です。
+241|harsh|adj|/hɑːrʃ/|厳しい、過酷な|I think you were a little too harsh on him; he's only a beginner.|彼には少し厳しすぎたと思うよ。まだ初心者なんだから。|harsh criticism / punishment / winter のように、言葉・処罰・気候の厳しさに幅広く使います。
+242|hazard|n|/ˈhæzərd/|危険、危険要因|Boxes left in the hallway are a serious fire hazard.|廊下に置きっぱなしの箱は、火災時に重大な危険となる。|danger が危険一般を指すのに対し、hazard は「危険の原因となる具体的なもの」を指します。a health hazard も頻出です。
+243|hence|adv|/hens/|それゆえに、したがって|The roads were covered in ice; hence the long delays this morning.|道路が氷に覆われていた。今朝の大幅な遅れはそのためだ。|書き言葉で使う硬い語です。後ろに文ではなく名詞句だけを続ける使い方もよく見られます。
+244|heritage|n|/ˈherɪtɪdʒ/|遺産、伝統|The festival celebrates the cultural heritage of the region's first settlers.|その祭りは、この地域の最初の入植者たちの文化遺産をたたえるものだ。|cultural heritage (文化遺産)、a World Heritage Site (世界遺産) のように使います。個人が相続する財産は inheritance です。
+245|hesitate|v|/ˈhezɪteɪt/|ためらう|If you have any questions, please don't hesitate to contact us.|ご不明な点がございましたら、どうぞ遠慮なくご連絡ください。|Don't hesitate to 〜 (遠慮なく〜してください) はビジネスメールの決まり文句です。
+246|highlight|v|/ˈhaɪlaɪt/|強調する、目立たせる|The report highlights the need for more affordable childcare in big cities.|その報告書は、大都市でより手ごろな料金の保育サービスが必要であることを強調している。|名詞では「最も良かった部分、見どころ」(the highlight of the trip) の意味になります。
+247|hostile|adj|/ˈhɑːstl/|敵意のある、敵対的な|The crowd became hostile when the speaker refused to answer their questions.|演説者が質問に答えるのを拒むと、聴衆は敵意をむき出しにした。|be hostile to / toward 〜 の形で使います。ビジネスでは a hostile takeover (敵対的買収) が有名です。
+248|humble|adj|/ˈhʌmbl/|謙虚な、質素な|Despite all his success, he has remained humble and easy to talk to.|あれほど成功しても、彼は謙虚で話しやすい人のままだ。|modest も「謙虚な」ですが、humble はさらに「自分を低く見る」含みがあります。humble beginnings は「貧しい生い立ち」です。
+249|hypothesis|n|/haɪˈpɑːθəsɪs/|仮説|The team designed an experiment to test their hypothesis about sleep and memory.|研究チームは、睡眠と記憶に関する仮説を検証するための実験を考案した。|複数形は hypotheses /haɪˈpɑːθəsiːz/ です。test a hypothesis (仮説を検証する) が定番です。

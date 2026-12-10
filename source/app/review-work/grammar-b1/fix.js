@@ -1,0 +1,22 @@
+const fs=require("fs"),p=__dirname+"/../../raw/grammar-b1.json";
+const r=JSON.parse(fs.readFileSync(p,"utf8"));const n0=r.length,ids=r.map(x=>x.id).join();
+const L=id=>r.find(x=>x.id===id);
+let d=L("b1-present-perfect-continuous").drills[0];
+if(!d.q.startsWith("I ___ for the bus"))throw 1;
+d.q="I ___ for the bus for twenty minutes, and it still isn't here.";
+d.why="20分前から今まで待ち続けていて、バスはまだ来ていないので、現在完了進行形を使います。過去形 waited だと、待つのはもう終わったことになります。";
+d=L("b1-relative-pronouns").drills[4];
+if(d.t!=="order"||!d.en.includes("really"))throw 2;
+d.ja="あなたが貸してくれた本はとてもおもしろかったです。";d.en="The book you lent me was very interesting.";
+d=L("b1-passive-advanced").drills[7];
+if(d.t!=="order"||!d.en.includes("yet"))throw 3;
+d.ja="その窓は一度も掃除されたことがありません。";d.en="The windows have never been cleaned.";
+d.why="完了形の受動態は have been + 過去分詞 で、never は have と been の間に置きます。";
+d=L("b1-indirect-questions").drills[9];
+if(d.t!=="tr")throw 4;
+d.a.push("I don't know whether she's coming to the party.");
+fs.writeFileSync(p,'[\n'+r.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n');
+const v=JSON.parse(fs.readFileSync(p,"utf8"));
+if(v.length!==n0||v.map(x=>x.id).join()!==ids)throw 5;
+for(const x of v){if(x.drills.length!==10)throw 6;for(const q of x.drills)if(q.t==="mc"&&!(q.c.length===4&&q.a>=0&&q.a<4))throw 7;}
+console.log("ok",v.length);

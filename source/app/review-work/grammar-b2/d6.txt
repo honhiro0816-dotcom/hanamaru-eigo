@@ -1,0 +1,49 @@
+
+##### [6] b2-future-forms | 未来進行形・未来完了形と、未来を表す現在形
+GOAL 「その頃には〜しているところだ」「〜までには終えている」を言い分け、when や until の節で正しく現在形を使えるようになる
+INTRO will と be going to に加えて、未来のある時点の様子を描く未来進行形と、その時点までの完了を表す未来完了形を使えると、予定や見通しを正確に伝えられます。また、when や as soon as などの節の中では、未来のことでも will を使わず現在形にするというルールがあります。日本語にはない区別なので、意識して慣れていきましょう。
+P0 未来進行形: will be + -ing
+使い方は主に三つあります。
+(1) 未来のある時点で進行中のこと: 「その頃は〜している最中だろう」
+(2) すでに決まっていて、自然の成り行きでそうなる予定: 意志を感じさせない、事務的で控えめな言い方です。
+(3) 相手の予定を丁寧に尋ねる: Will you be -ing? は Will you ...? (依頼に聞こえる) と違い、相手に圧力をかけずに予定だけを聞けます。
+  - This time next week, I'll be lying on a beach in Hawaii. / 来週の今ごろは、ハワイのビーチで寝そべっているでしょう。
+  - Don't call me at nine. I'll be driving. / 9時には電話しないでください。運転中ですから。
+  - I'll be seeing Lisa tomorrow, so I can give her the book. / 明日リサに会うことになっているので、その本を渡せますよ。
+  - Will you be using the car tonight? / 今夜、車をお使いになりますか。
+P1 未来完了形: will have + 過去分詞
+未来のある時点までに「完了している」ことを表します。by (〜までに) や by the time (〜する頃までに) と一緒に使うのが典型です。
+「その時点で〜年間ずっと」という継続は、for と一緒に will have + 過去分詞、または will have been + -ing で表します。
+会話でも by then (その頃までには) などと一緒に普通に使います。
+  - I'll have finished the report by five. / 5時までには報告書を仕上げています。
+  - By the time we get there, the store will have closed. / 私たちが着く頃には、店は閉まってしまっているでしょう。
+  - Next month, we will have been married for twenty years. / 来月で結婚して20年になります。
+  - By June, I'll have been studying English for three years. / 6月で英語を勉強して3年になります。
+P2 時と条件の節では、未来のことでも現在形
+when / as soon as / until / before / after / once / by the time / if / unless で始まる「時・条件」の節の中では、未来のことでも will を使わず現在形にします。主節のほうで未来を表します。
+「〜し終えたら」と完了を強調したいときは現在完了形を使います (once you've finished)。
+until は「〜するまでずっと」、by the time は「〜する頃までには」で、主節の形が変わる点にも注意しましょう。
+  - I'll text you as soon as I land. / 着陸したらすぐにメッセージを送ります。
+  - Let's wait until the rain stops. / 雨がやむまで待ちましょう。
+  - Once you've signed the form, we'll process your application. / 用紙に署名していただいたら、申請の手続きをいたします。
+  - We won't start unless everyone is here. / 全員がそろわない限り始めません。
+P3 will が使える when / if: 名詞節との区別
+現在形にするのは「〜するとき」「もし〜なら」という副詞の節だけです。同じ when / if でも、「いつ〜するか」「〜するかどうか」という意味で know / wonder / tell / ask などの目的語になる名詞節では、未来のことに will を使います。
+I'll tell him when he comes. (彼が来たら伝えます: 副詞節)
+I don't know when he will come. (いつ来るか分かりません: 名詞節)
+  - I don't know when the package will arrive. / 荷物がいつ届くのか分かりません。
+  - I wonder if it will snow tomorrow. / 明日は雪が降るのでしょうか。
+  - Please tell me when he will be back, and call me when he gets in. / 彼がいつ戻るのか教えてください。そして彼が着いたら電話をください。
+M0 NG I'll call you when I will arrive at the station. | OK I'll call you when I arrive at the station. | 「〜するとき」を表す when の節の中では、未来のことでも現在形を使います。
+M1 NG I will finish this report until Friday. | OK I will have finished this report by Friday. | 「〜までに (期限)」は until ではなく by です。until は「〜までずっと」という継続を表します。
+M2 NG By next year, I will live here for ten years. | OK By next year, I will have lived here for ten years. | 未来のある時点までの継続は、未来完了形 will have + 過去分詞で表します。
+D0 mc I'll text you as soon as I ___ at the hotel. ["will arrive","arrive","arrived","am arriving"] a=1 | as soon as の節の中では、未来のことでも現在形を使います。
+D1 mc Don't call at eight. We ___ dinner then. ["will be having","will have had","have","had"] a=0 | 未来のある時点 (8時) で進行中のことなので、未来進行形 will be + -ing です。
+D2 fill Please wait here until the manager ___ (come) back. => ["comes"] | until の節の中は未来のことでも現在形です。主語が三人称単数なので comes になります。
+D3 mc By the time you get here, the movie ___. ["will start","starts","is starting","will have started"] a=3 | あなたが着く時点より前に始まってしまっている、という完了を表すので未来完了形です。
+D4 order 明日の今ごろは、ビーチで寝そべっているでしょう。 => This time tomorrow, I'll be lying on the beach. | 未来のある時点で進行中のことは will be + -ing で表します。
+D5 fill By next March, I ___ (work) here for ten years. => ["will have worked","will have been working","'ll have worked","'ll have been working"] | 未来の時点までの継続なので、未来完了形または未来完了進行形を使います。
+D6 mc I wonder if it ___ tomorrow. ["rained","has rained","will rain","rain"] a=2 | この if は「〜かどうか」という名詞節なので、未来のことには will を使います。
+D7 order 私たちは金曜日までにそのプロジェクトを終えているでしょう。 => We will have finished the project by Friday. | by Friday (金曜日までに) の完了を表す未来完了形です。
+D8 tr 宿題が終わったら、ゲームをしていいですよ。 => ["You can play video games when you finish your homework.","You can play games when you finish your homework.","You can play video games once you've finished your homework.","You can play video games after you finish your homework.","When you finish your homework, you can play video games.","You can play video games when you've finished your homework."] | when / once / after の節の中は未来のことでも現在形か現在完了形にします。will は使いません。
+D9 tr 来年の今ごろには、私は大学を卒業しているでしょう。 => ["By this time next year, I will have graduated from college.","By this time next year, I'll have graduated from college.","By this time next year, I will have graduated from university.","This time next year, I will have graduated from college.","By this time next year, I'll have graduated from university.","I will have graduated from college by this time next year."] | 未来のある時点までに完了していることは will have + 過去分詞で表します。

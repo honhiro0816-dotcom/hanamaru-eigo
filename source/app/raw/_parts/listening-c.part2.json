@@ -1,0 +1,70 @@
+[
+{"id":"l-c1-old-friends","lv":"C1","title":"旧友とばったり:くだけた早口の近況報告","titleEn":"Running Into an Old Friend","scene":"大学時代の友人 2 人が、数年ぶりにバーで偶然再会します。省略やスラング、句動詞だらけの、気心の知れた者同士の早口の会話です。",
+"lines":[
+{"sp":"A","role":"Jess","en":"No way. Kev? I thought you'd dropped off the face of the earth!","ja":"うそでしょ。ケヴ? てっきり消息不明になったのかと思ってた!"},
+{"sp":"B","role":"Kev","en":"Ha, pretty much did. Been buried in work since, what, March? Barely come up for air.","ja":"はは、ほぼそんな感じ。3 月からだっけ、ずっと仕事に埋もれててさ。息つく暇もほとんどなかった。"},
+{"sp":"A","role":"Jess","en":"Tell me about it. So what's the deal, you still at that startup? Last I heard they were about to go under.","ja":"分かるよ、それ。で、どうなってるの、まだあのスタートアップにいるの? 最後に聞いたときは、つぶれそうだって話だったけど。"},
+{"sp":"B","role":"Kev","en":"Went under, past tense. Whole thing folded in the fall. Honestly, kind of a relief, I was fried.","ja":"つぶれた、過去形でね。秋に会社ごとたたんだよ。正直、ちょっとほっとした。もう燃え尽きてたから。"},
+{"sp":"A","role":"Jess","en":"Yikes. Sorry, man. So you just, what, bounced?","ja":"うわ。それは大変だったね。で、そのまま、何、さっさと出てったわけ?"},
+{"sp":"B","role":"Kev","en":"Took a couple months off, crashed at my brother's place, did a whole lot of nothing. Then a buddy hooked me up with a contract gig, and it sort of snowballed from there.","ja":"2、3 か月休んで、兄貴の家に転がり込んで、ひたすら何もしなかった。そのあと友達が業務委託の仕事を紹介してくれて、そこから雪だるま式に広がった感じ。"},
+{"sp":"A","role":"Jess","en":"Look at you, landing on your feet. Meanwhile I'm still stuck in the same cubicle, same boss, same sad desk salad.","ja":"やるじゃん、ちゃんと立ち直って。こっちは相変わらず同じ仕切り席、同じ上司、同じわびしいデスクでのサラダだよ。"},
+{"sp":"B","role":"Kev","en":"Oh, come on. Didn't you get bumped up to team lead or something?","ja":"何言ってんの。チームリーダーか何かに昇進したんじゃなかった?"},
+{"sp":"A","role":"Jess","en":"I did, which mostly means I get to sit in on twice as many meetings. Not gonna lie, I've been itching to bail for a while.","ja":"したよ。つまり会議に出る回数が倍になったってだけ。ぶっちゃけ、しばらく前から辞めたくてうずうずしてる。"},
+{"sp":"B","role":"Kev","en":"So what's holding you back?","ja":"じゃあ、何が引っかかってるの?"},
+{"sp":"A","role":"Jess","en":"The usual. Rent. Plus I keep chickening out every time I get close to actually handing in my notice.","ja":"いつものやつ。家賃。それに、いざ退職届を出すところまで行くと、毎回おじけづいちゃうんだよね。"},
+{"sp":"B","role":"Kev","en":"Been there. For what it's worth, jumping ship was way less scary once I'd done it. Well, been pushed, in my case.","ja":"分かる、経験済み。参考になるか分からないけど、いざ飛び出してみたら全然怖くなかったよ。まあ、俺の場合は突き落とされたんだけど。"},
+{"sp":"A","role":"Jess","en":"Easy for you to say, you're a wizard with code. I'd have to start from scratch.","ja":"そりゃあなたは言えるよ、コードの天才なんだから。私はゼロからやり直しだもん。"},
+{"sp":"B","role":"Kev","en":"Give me a break, you ran that whole launch single-handedly. Anyway, we're hiring. Want me to put in a word?","ja":"よく言うよ。あのローンチを丸ごと一人で仕切ったくせに。それはそうと、うち今、人を募集してるんだ。口をきいてあげようか?"},
+{"sp":"A","role":"Jess","en":"Wait, seriously? Don't mess with me.","ja":"え、本気? からかわないでよ。"},
+{"sp":"B","role":"Kev","en":"Dead serious. Shoot me your résumé tonight and I'll pass it along. Worst case, you get a free lunch out of it.","ja":"大まじめ。今夜、履歴書を送ってくれたら回しておくよ。最悪でも、ただでランチにありつけるだけだし。"},
+{"sp":"A","role":"Jess","en":"Okay, you're on. And hey, next round's on me.","ja":"よし、乗った。あ、それと次の一杯は私のおごりね。"}
+],
+"phrases":[
+{"en":"Tell me about it.","ja":"分かる、ほんとそれ。","nt":"「詳しく話して」という意味ではなく、「言われなくても身にしみて分かっている」という強い共感を表します。"},
+{"en":"go under","ja":"倒産する、つぶれる","nt":"船が沈むイメージの句動詞。fold も同じく「(会社が) たたむ」というくだけた言い方です。"},
+{"en":"land on your feet","ja":"(苦境のあと) うまく立ち直る","nt":"猫が落ちても足から着地するイメージ。困難のあとに結局うまくいった人に使います。"},
+{"en":"chicken out","ja":"おじけづいてやめる","nt":"chicken は「臆病者」。やると決めていたことを土壇場で怖くなってやめる、というくだけた句動詞です。"},
+{"en":"For what it's worth, ...","ja":"参考になるか分からないけど、","nt":"自分の意見や経験を、押しつけがましくなく控えめに差し出すときの前置きです。"},
+{"en":"put in a word (for someone)","ja":"(人のために) 口添えする","nt":"put in a good word for ... の省略形。採用や紹介の場面でよく使います。"}
+],
+"qs":[
+{"q":"What does Kev imply when he says \"Well, been pushed, in my case\"?","c":["A friend encouraged him to quit his job","He did not choose to leave; the company's collapse forced him out","He was promoted against his will","His brother made him move out"],"a":1,"why":"直前の jumping ship (自分から船を飛び出す=辞める) を受けて、「自分の場合は押された」と言い直しています。会社が倒産したので自分の意思で辞めたわけではない、という自虐まじりの訂正です。"},
+{"q":"How does Jess feel about her promotion?","c":["Proud, because it proves she is better than Kev","Grateful, because it solved her money problems","Nervous, because she has to manage her old boss","Unimpressed, because it brought more meetings rather than real satisfaction"],"a":3,"why":"昇進について「会議が倍になっただけ」と言い、さらに I've been itching to bail (辞めたくてうずうずしている) と続けています。肩書きは上がっても満足していないことが分かります。"},
+{"q":"Why does Kev say \"Give me a break\"?","c":["He rejects Jess's claim that she has no real skills","He is asking Jess to stop talking so he can rest","He is tired of talking about work","He wants Jess to pay for the drinks"],"a":0,"why":"Give me a break. はここでは「よく言うよ、冗談はやめて」という意味です。ゼロからやり直しだと卑下する Jess に対し、ローンチを一人で仕切った実績を挙げて、その自己評価を打ち消しています。"},
+{"q":"What does \"Okay, you're on\" tell us about Jess at the end?","c":["She thinks Kev is still joking","She wants Kev to go on stage","She accepts Kev's offer and will send her résumé","She has decided to stay at her current job"],"a":2,"why":"You're on. は相手の申し出や挑戦を「乗った」と受ける決まり文句です。おじけづいてばかりだった Jess が、Kev の口添えの申し出を受け入れたことを示しています。"}
+]},
+{"id":"l-c1-tough-negotiation","lv":"C1","title":"値上げ交渉:譲れない一線を探る","titleEn":"A Tough Price Negotiation","scene":"部品メーカーの営業担当が、長年の取引先に 12% の値上げを通告しました。購買部長との対面交渉で、双方が落としどころを探ります。",
+"lines":[
+{"sp":"A","role":"Supplier","en":"Thanks for making the time. I know the new pricing came as a bit of a shock, so I wanted to walk you through it in person.","ja":"お時間をいただきありがとうございます。新しい価格には少々驚かれたと思いますので、直接ご説明したいと思いまして。"},
+{"sp":"B","role":"Buyer","en":"I appreciate that. I'll be honest, though. Twelve percent isn't a shock, it's a nonstarter.","ja":"それはありがたいです。ただ、正直に申し上げます。12% は驚きというより、そもそも話になりません。"},
+{"sp":"A","role":"Supplier","en":"I hear you. But our raw material costs are up nearly twenty percent, and we've absorbed most of that ourselves for two years.","ja":"お気持ちは分かります。ですが、原材料費は 20% 近く上がっていまして、この 2 年間、その大半を当社でかぶってきたんです。"},
+{"sp":"B","role":"Buyer","en":"And we've given you steady volume for six. I'd have hoped that counted for something when you sat down to draft this.","ja":"こちらも 6 年間、安定した量を発注してきました。この案を作る際に、そのことを少しは考慮していただけたものと思いたかったのですが。"},
+{"sp":"A","role":"Supplier","en":"It does, which is why you're seeing twelve and not the eighteen we're quoting new customers.","ja":"考慮しております。だからこそ、新規のお客様に提示している 18% ではなく、12% をお出ししているんです。"},
+{"sp":"B","role":"Buyer","en":"With respect, what you charge other people isn't my problem. I have a budget that was signed off in January, and there's no line in it for this.","ja":"失礼ながら、他社にいくら請求されているかは私の関知するところではありません。1 月に承認された予算がありまして、そこにこの分の枠はないんです。"},
+{"sp":"A","role":"Supplier","en":"Understood. Is there a figure that wouldn't send you back to your finance team?","ja":"承知しました。財務部門に諮り直さずに済む数字というのはありますか。"},
+{"sp":"B","role":"Buyer","en":"Three, maybe four percent. Anything north of that and I'm obliged to put the contract out to bid. I'd rather not, but my hands are tied.","ja":"3%、せいぜい 4% です。それを超えると、契約を入札にかけざるを得ません。そうしたくはありませんが、私にはどうにもできないんです。"},
+{"sp":"A","role":"Supplier","en":"Four doesn't even cover our freight increases. I'd be signing a deal that loses money on every shipment.","ja":"4% では運賃の上昇分すら賄えません。出荷するたびに赤字になる契約に署名することになってしまいます。"},
+{"sp":"B","role":"Buyer","en":"Then we seem to be at an impasse. Unless there's something other than the unit price we can move.","ja":"では、行き詰まりのようですね。単価以外に動かせるものがあるなら別ですが。"},
+{"sp":"A","role":"Supplier","en":"Possibly. What if we talked about the length of the contract? If you committed to three years instead of one, I could take a much stronger case back to my side.","ja":"あるかもしれません。契約期間についてお話しするのはいかがでしょう。1 年ではなく 3 年でお約束いただければ、社内をずっと説得しやすくなります。"},
+{"sp":"B","role":"Buyer","en":"Three years is a big ask when I don't know where prices are headed. What would it buy me?","ja":"価格の先行きが見えない中での 3 年は、かなり大きなお願いですね。それで私は何を得られるんですか。"},
+{"sp":"A","role":"Supplier","en":"Off the top of my head, something around seven percent, fixed for the full term. No further increases, whatever happens to materials.","ja":"今ぱっと思いつく範囲ですが、7% 前後で、契約期間中は据え置きです。原材料がどうなろうと、追加の値上げはありません。"},
+{"sp":"B","role":"Buyer","en":"Seven with a price lock is at least a conversation. I'd also want the thirty-day payment terms stretched to sixty.","ja":"価格固定つきの 7% なら、少なくとも話し合う余地はあります。それと、30 日の支払期限を 60 日に延ばしていただきたいですね。"},
+{"sp":"A","role":"Supplier","en":"Sixty's going to be a hard sell internally. I might be able to get you forty-five.","ja":"60 日は社内を通すのが難しいでしょう。45 日なら何とかできるかもしれません。"},
+{"sp":"B","role":"Buyer","en":"Put seven percent, three years, and forty-five days in writing, and I'll take it upstairs. No promises, but I won't be arguing against it.","ja":"7%、3 年、45 日を書面にしてください。そうすれば上に上げます。お約束はできませんが、私から反対はしません。"},
+{"sp":"A","role":"Supplier","en":"That's all I can ask. You'll have a draft by Thursday.","ja":"それで十分です。木曜日までに草案をお送りします。"}
+],
+"phrases":[
+{"en":"a nonstarter","ja":"まったく見込みのない案、話にならないもの","nt":"スタートすら切れない馬が由来。交渉で「検討の余地がない」と強く、しかし感情的にならずに伝えられます。"},
+{"en":"With respect, ...","ja":"失礼ながら、","nt":"これから反論や厳しいことを言う合図。丁寧な形をとりつつ、内容はかなり率直なことが多い表現です。"},
+{"en":"My hands are tied.","ja":"私にはどうにもできません。","nt":"規則や上の決定に縛られて裁量がない、と伝える表現。交渉では圧力をかける手段としても使われます。"},
+{"en":"a big ask","ja":"大きな (無理めの) お願い","nt":"ask を名詞として使う口語表現。相手の要求の重さをやんわり指摘します。"},
+{"en":"off the top of my head","ja":"ぱっと思いつくところでは","nt":"正確に確認していない概算だと断る前置き。あとで数字を修正する余地を残せます。"},
+{"en":"a hard sell","ja":"納得させるのが難しいこと","nt":"ここでは「強引な売り込み」ではなく、「社内を説得しにくい提案」という意味です。"}
+],
+"qs":[
+{"q":"What is the buyer really doing when she says \"my hands are tied\" and mentions putting the contract out to bid?","c":["Announcing that she has already chosen another supplier","Apologizing for her company's poor finances","Asking the supplier to help her write the budget","Applying pressure while presenting the threat as something outside her control"],"a":3,"why":"入札にかけるという話は、取引を失うかもしれないという圧力になります。それを I'd rather not, but my hands are tied と、自分の意思ではなく決まりのせいだと示すことで、関係を壊さずに強い立場を取っています。"},
+{"q":"Why does the supplier mention the eighteen percent quoted to new customers?","c":["To suggest the buyer should pay eighteen percent as well","To frame twelve percent as a favor that already reflects the long relationship","To prove that raw material costs have fallen","To explain why the contract must go out to bid"],"a":1,"why":"買い手に「長年の取引は考慮されないのか」と言われ、「だからこそ 18% ではなく 12% なのです」と答えています。12% をすでに優遇された数字として位置づける狙いです。"},
+{"q":"What breaks the deadlock in the negotiation?","c":["Shifting the discussion from unit price alone to contract length and payment terms","The buyer agreeing to the original twelve percent","The supplier threatening to stop deliveries","Both sides deciding to bring in a lawyer"],"a":0,"why":"買い手が「単価以外に動かせるものがあれば」と水を向け、売り手が契約期間を提案したことで、7%・3 年・価格固定・支払期限という複数の条件を組み合わせた取引が可能になりました。"},
+{"q":"What does the buyer's final line suggest about the likely outcome?","c":["She is certain the deal will be rejected by her bosses","She has the authority to sign the deal herself on the spot","She is cautiously in favor, though final approval lies with others","She intends to argue against the deal internally"],"a":2,"why":"No promises と確約は避けていますが、I won't be arguing against it (反対はしない) と述べています。控えめな言い方ながら、実質的には前向きで、最終判断は上層部にあるということです。"}
+]}
+]

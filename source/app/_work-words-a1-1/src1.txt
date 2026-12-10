@@ -1,0 +1,50 @@
+about|prep|/əˈbaʊt/|〜について、約〜|I want to tell you about my trip to Hawaii.|ハワイ旅行のことを話したいな。|日常|about ten people のように数字の前では「約〜」の意味になります。
+above|prep|/əˈbʌv/|〜の上に、〜より上|There is a small clock above the door in my room.|私の部屋のドアの上に小さな時計があります。|場所|on と違い、接していない「上のほう」を表します。
+across|prep|/əˈkrɔːs/|〜を横切って、〜の向こう側に|The bank is across the street from the station.|銀行は駅から通りを渡った向かい側にあります。|場所|
+activity|n|/ækˈtɪvəti/|活動|My favorite weekend activity is cooking with my kids.|週末にするいちばん好きなことは、子どもたちとの料理です。|日常|
+actor|n|/ˈæktər/|俳優|My brother wants to be an actor in the future.|兄は将来、俳優になりたがっています。|仕事|
+address|n|/ˈædres/|住所|Can you write your name and address here, please?|ここにお名前とご住所を書いていただけますか。|日常|
+adult|n|/əˈdʌlt/|大人|This movie is fun for both kids and adults.|この映画は子どもも大人も楽しめます。|人物|
+afraid|adj|/əˈfreɪd/|怖がって、心配して|My little sister is afraid of big dogs.|妹は大きな犬を怖がります。|感情|be afraid of 〜 で「〜が怖い」。名詞の前には置けません。
+after|prep|/ˈæftər/|〜のあとに|Let's get some coffee after class today.|今日、授業のあとでコーヒーを飲みに行こうよ。|時間|
+afternoon|n|/ˌæftərˈnuːn/|午後|I usually go for a walk in the afternoon.|私はたいてい午後に散歩に行きます。|時間|「午後に」は in the afternoon。特定の日なら on Sunday afternoon と言います。
+again|adv|/əˈɡen/|もう一度、また|Sorry, can you say that again more slowly?|すみません、もう一度もっとゆっくり言ってもらえますか。|会話|
+age|n|/eɪdʒ/|年齢|My son started playing soccer at the age of six.|息子は6歳のときにサッカーを始めました。|人物|
+ago|adv|/əˈɡoʊ/|〜前に|We moved to this town three years ago.|私たちは3年前にこの町に引っ越してきました。|時間|必ず過去形と一緒に使い、two days ago のように時間の後ろに置きます。
+agree|v|/əˈɡriː/|賛成する、同意する|I agree with you. That restaurant is really good.|あなたに賛成です。あのレストランは本当においしいですよね。|会話|「私は賛成です」は I agree. で、I am agree. とは言いません。
+air|n|/er/|空気|Let's open the window and get some fresh air.|窓を開けて新鮮な空気を入れましょう。|自然|
+airport|n|/ˈerpɔːrt/|空港|My dad drove me to the airport this morning.|今朝、父が空港まで車で送ってくれました。|旅行|
+all|det|/ɔːl/|すべての、全部|All my friends like this song, but I don't.|友達はみんなこの歌が好きですが、私は好きではありません。|日常|all my friends の語順に注意。my all friends とは言いません。
+also|adv|/ˈɔːlsoʊ/|〜もまた|She speaks English, and she also speaks a little Japanese.|彼女は英語を話しますし、日本語も少し話します。|会話|ふつう一般動詞の前、be動詞のあとに置きます。
+always|adv|/ˈɔːlweɪz/|いつも|My mom always gets up before six in the morning.|母はいつも朝6時前に起きます。|時間|
+amazing|adj|/əˈmeɪzɪŋ/|すばらしい、驚くほどの|The food at that new restaurant was amazing.|あの新しいレストランの料理は最高でした。|感情|
+and|conj|/ænd/|そして、〜と|My sister and I went shopping on Saturday afternoon.|土曜日の午後、姉と私は買い物に行きました。|会話|3つ以上並べるときは A, B, and C のように最後の語の前にだけ置きます。
+angry|adj|/ˈæŋɡri/|怒った|My mom was angry because I came home late.|帰りが遅かったので、母は怒っていました。|感情|「(人) に怒っている」は angry with 人 または angry at 人 と言います。
+animal|n|/ˈænɪml/|動物|What is your favorite animal at the zoo?|動物園でいちばん好きな動物は何ですか。|動物|
+another|det|/əˈnʌðər/|もう一つの、別の|Can I have another cup of coffee, please?|コーヒーをもう1杯いただけますか。|日常|後ろには単数名詞が来ます (another cup)。
+answer|n|/ˈænsər/|答え|I don't know the answer to this question.|この質問の答えが分かりません。|学校|「〜の答え」は the answer to 〜 で、of ではありません。
+apartment|n|/əˈpɑːrtmənt/|アパート、マンション|We live in a small apartment near the station.|私たちは駅の近くの小さなアパートに住んでいます。|住まい|日本語の「マンション」も英語では apartment。mansion は「大邸宅」です。
+apple|n|/ˈæpl/|りんご|I eat an apple every morning before I go to work.|私は毎朝、仕事に行く前にりんごを1個食べます。|食べ物|
+arm|n|/ɑːrm/|腕|The little girl is carrying a puppy in her arms.|その小さな女の子は子犬を腕に抱えています。|身体|
+around|prep|/əˈraʊnd/|〜の周りに、〜の辺りに|There are a lot of good restaurants around here.|この辺りにはおいしいレストランがたくさんあります。|場所|
+arrive|v|/əˈraɪv/|到着する|Our train arrived at the station ten minutes late.|私たちの電車は10分遅れで駅に着きました。|旅行|駅や店など狭い場所には arrive at、国や都市には arrive in を使います。
+art|n|/ɑːrt/|芸術、美術|I like art, so I often go to museums.|私は美術が好きなので、よく美術館に行きます。|文化|
+ask|v|/æsk/|たずねる、頼む|Can I ask you a question about the homework?|宿題について質問してもいいですか。|会話|ask to 人 ではなく、ask 人 と直接続けます。
+aunt|n|/ænt/|おば|My aunt lives in Canada, and I visit her every summer.|おばはカナダに住んでいて、私は毎年夏に会いに行きます。|家族|
+away|adv|/əˈweɪ/|離れて、遠くへ|The beach is only five minutes away from our hotel.|ビーチは私たちのホテルからたった5分のところです。|場所|
+baby|n|/ˈbeɪbi/|赤ちゃん|The baby is sleeping, so please be quiet.|赤ちゃんが寝ているので、静かにしてください。|家族|
+back|adv|/bæk/|戻って、後ろへ|What time did you get back home last night?|昨夜は何時に家に戻りましたか。|日常|come back / go back / get back など、動詞と組んで「戻る」を表します。
+bad|adj|/bæd/|悪い|The weather was bad, so we stayed home all day.|天気が悪かったので、私たちは一日中家にいました。|日常|
+bag|n|/bæɡ/|かばん、袋|I can't find my phone. Is it in your bag?|携帯が見つからないの。あなたのかばんに入ってない?|日常|
+ball|n|/bɔːl/|ボール|The kids are playing with a ball in the yard.|子どもたちが庭でボール遊びをしています。|スポーツ|
+banana|n|/bəˈnænə/|バナナ|I had a banana and some yogurt for breakfast.|朝食にバナナとヨーグルトを食べました。|食べ物|
+bank|n|/bæŋk/|銀行|I need to go to the bank before it closes.|銀行が閉まる前に行かなければなりません。|場所|
+bath|n|/bæθ/|入浴、風呂|I like to take a long bath after work.|仕事のあと、ゆっくりお風呂に入るのが好きです。|日常|「お風呂に入る」は take a bath。浴槽そのものは bathtub と言います。
+bathroom|n|/ˈbæθruːm/|トイレ、浴室|Can I use your bathroom before we leave?|出かける前にトイレを借りてもいい?|住まい|アメリカでは家のトイレを bathroom と呼ぶのがふつうです。
+beach|n|/biːtʃ/|浜辺、ビーチ|We went to the beach and swam all afternoon.|私たちはビーチに行って、午後ずっと泳ぎました。|自然|
+beautiful|adj|/ˈbjuːtɪfl/|美しい、きれいな|It's a beautiful day. Let's eat lunch outside.|いい天気だね。外でお昼を食べようよ。|感情|
+because|conj|/bɪˈkɔːz/|〜なので、なぜなら|I went to bed early because I was very tired.|とても疲れていたので、早く寝ました。|会話|Why? への返事以外では、Because 〜. だけで文を終えず、結果を表す文とつなげます。
+become|v|/bɪˈkʌm/|〜になる|She studied hard for many years and became a doctor.|彼女は何年も一生懸命勉強して医者になりました。|仕事|
+bed|n|/bed/|ベッド|I usually go to bed at eleven on weekdays.|平日はたいてい11時に寝ます。|日常|go to bed は「寝る (床につく)」の決まった形で、the を付けません。
+bedroom|n|/ˈbedruːm/|寝室|Our house has three bedrooms and a small yard.|わが家には寝室が3つと小さな庭があります。|住まい|
+before|prep|/bɪˈfɔːr/|〜の前に|I always wash my hands before dinner.|私はいつも夕食の前に手を洗います。|時間|

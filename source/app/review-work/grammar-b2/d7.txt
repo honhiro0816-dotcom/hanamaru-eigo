@@ -1,0 +1,52 @@
+
+##### [7] b2-emphasis | 強調構文 (It is ... that / What ... is) と do による強調
+GOAL 文の中で一番伝えたい部分に焦点を当て、訂正・対比・反論を自然に表現できるようになる
+INTRO 日本語では「〜こそ」「〜のは…だ」のように助詞や語順で強調しますが、英語にも文の形を変えて焦点を作る方法があります。話し言葉では声の強さで強調できますが、書き言葉ではそれができないので、こうした構文がとくに役立ちます。相手の誤解を正したり、自分の主張をはっきりさせたりする場面で使えるようになりましょう。
+P0 It is ... that ...: 「〜なのは…だ」
+強調したい部分を It is / was と that の間に置きます。主語・目的語・時・場所・理由など、動詞以外のさまざまな要素を強調できます。「ほかでもない〜だ」という対比や訂正の気持ちがこもります。
+強調するのが人なら that の代わりに who も使えます。場所や時を強調するときも where / when ではなく that を使うのが基本です。
+It wasn't until ... that ... (〜になって初めて…した) は決まった形としてよく使われます。
+  - It was Sarah who came up with the idea, not me. / そのアイデアを思いついたのはサラで、私ではありません。
+  - It's the price that worries me, not the quality. / 私が心配しているのは値段であって、品質ではありません。
+  - It was in college that I first became interested in politics. / 私が初めて政治に興味を持ったのは大学時代でした。
+  - It wasn't until I had kids that I understood my parents. / 子どもを持って初めて、両親の気持ちが分かりました。
+P1 What ... is ...: 「私が〜なのは…だ」
+What で始まる節を主語にして、いちばん言いたいことを文末に置きます。聞き手に「何だろう」と思わせてから答えを出す形で、会話で非常によく使われます。
+What I need is + 名詞
+What I did was + 原形 (to は付けないのが普通)
+What bothers me is that + 文
+似た形に All I want is ... (私が欲しいのは〜だけだ) や The thing is, ... (実は、問題は) があります。
+  - What I need right now is a good night's sleep. / 今の私に必要なのは、ぐっすり眠ることです。
+  - What she did was call the manager directly. / 彼女がしたのは、責任者に直接電話することでした。
+  - What surprised me was how calm everyone was. / 私が驚いたのは、みんながとても落ち着いていたことです。
+  - All I'm asking for is a little patience. / 私がお願いしているのは、少しの辛抱だけです。
+P2 do / does / did + 原形: 「本当に〜する」
+肯定文の一般動詞の前に do / does / did を置くと、「本当に」「確かに」という強調になります。後ろの動詞は必ず原形です。話すときは do を強く読みます。
+よく使う場面:
+相手の否定や疑いに反論する: I did lock the door.
+認めたうえで but を続ける: I do like him, but ...
+気持ちを込める: I do hope you feel better soon.
+be 動詞や助動詞のある文には使えません (その場合は be 動詞や助動詞自体を強く読みます)。
+  - I did send you the email. Check your spam folder. / メールは本当に送りましたよ。迷惑メールフォルダを確認してください。
+  - She does look a lot like her mother. / 彼女は本当にお母さんによく似ていますね。
+  - I do understand your concern, but we have no other choice. / ご心配はよく分かりますが、ほかに方法がないのです。
+P3 会話と書き言葉での使い分け
+会話では、強調したい語を強く長く発音するだけで済むことも多いです (I didn't say THAT.)。そのうえで What ... is ... や do の強調は会話でも頻繁に使われます。
+書き言葉では声が使えないため、It is ... that ... で焦点をはっきり示すことが多くなります。論文やスピーチで「重要なのは〜だ」と述べるときの定番です。
+使いすぎるとくどくなるので、本当に対比や訂正をしたい箇所だけに使いましょう。
+  - It is this lack of trust that has damaged the relationship. / 関係を損なってきたのは、まさにこの信頼の欠如です。
+  - What matters most is how you treat other people. / いちばん大切なのは、ほかの人にどう接するかです。
+  - The thing is, I've already made other plans. / 実は、もうほかの予定を入れてしまったんです。
+M0 NG I did went to the bank this morning. | OK I did go to the bank this morning. | 強調の do / does / did の後ろは必ず動詞の原形にします。
+M1 NG It was in Paris where we first met. | OK It was in Paris that we first met. | 強調構文では、場所を強調するときも where ではなく that を使います。
+M2 NG I do am sorry about the delay. | OK I really am sorry about the delay. | do による強調は一般動詞だけです。be 動詞の文では be 動詞を強く読むか、really などの副詞を使います。
+D0 mc It was my sister ___ told me the news. ["which","who","what","whom"] a=1 | 強調構文で人を強調するときは that か who を使います。ここでは told の主語なので who です。
+D1 mc I ___ lock the door. I remember turning the key. ["did","do","was","had"] a=0 | 過去の行為を「確かにした」と強調するので did + 原形です。
+D2 fill She ___ (do) look tired today. Is she OK? => ["does"] | 主語が三人称単数で現在のことなので does + 原形 look で強調します。
+D3 mc ___ I need right now is a cup of strong coffee. ["That","Which","What","It"] a=2 | What I need で「私に必要なもの」という主語になります。What ... is ... の強調の形です。
+D4 order 私が欲しいのは、勉強できる静かな場所です。 => What I want is a quiet place to study. | What I want を主語にして、言いたいことを is の後ろに置く形です。
+D5 fill It wasn't until I got home ___ I realized my wallet was missing. => ["that"] | It wasn't until ... that ... で「〜して初めて…した」という強調構文になります。
+D6 mc It was ___ that we first met, not in Tokyo. ["Osaka","Osaka where","where Osaka","in Osaka"] a=3 | 元の文は We first met in Osaka. なので、前置詞も含めた in Osaka を強調の位置に置きます。
+D7 order そのアイデアを思いついたのはエマです。 => It was Emma who came up with the idea. | It was + 強調したい人 + who + 残りの文、という強調構文です。
+D8 tr 私は本当に彼に電話しましたよ。(did を使って強調) => ["I did call him.","I did phone him.","I did give him a call.","I really did call him.","I did call him, really."] | 「確かにした」と強調するときは did + 原形を使います。called にしないよう注意しましょう。
+D9 tr 窓を割ったのはケンです。 => ["It was Ken who broke the window.","It was Ken that broke the window.","Ken was the one who broke the window.","The one who broke the window was Ken.","It's Ken who broke the window.","Ken is the one who broke the window."] | It was ... who / that ... の強調構文で「ほかの誰でもなくケンだ」と示します。the one who を使う言い方もあります。

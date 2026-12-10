@@ -1,0 +1,99 @@
+[
+{"id":"l-c1-lecture-memory","lv":"C1","title":"心理学の講義:記憶は「録画」ではない","titleEn":"Psychology Lecture: Memory Is Not a Recording","scene":"大学の認知心理学の講義の一部。教授が、記憶は思い出すたびに作り直されるものだという考え方を、実験例を挙げて説明しています。",
+"lines":[
+{"sp":"A","role":"Professor","en":"All right, let's pick up where we left off on Tuesday. I want to spend today dismantling an idea most of you probably walked in with.","ja":"では、火曜日の続きから始めましょう。今日は、皆さんの大半がおそらくこの教室に持ち込んできた、ある考えを解体することに時間を使いたいと思います。"},
+{"sp":"A","role":"Professor","en":"The idea is that memory works like a video camera. Something happens, your brain records it, and later you simply press play.","ja":"それは、記憶はビデオカメラのように働くという考えです。何かが起こり、脳がそれを記録し、あとは再生ボタンを押すだけ、というものですね。"},
+{"sp":"A","role":"Professor","en":"It's an appealing picture, and it's almost entirely wrong.","ja":"魅力的なイメージですが、ほぼ完全に間違っています。"},
+{"sp":"A","role":"Professor","en":"What decades of research suggest instead is that remembering is an act of reconstruction. Each time you recall an event, you rebuild it from fragments, and you fill the gaps with whatever seems plausible.","ja":"数十年にわたる研究が示しているのは、むしろ、思い出すことは再構成という行為だということです。出来事を思い出すたびに、私たちは断片からそれを組み立て直し、隙間をもっともらしく思えるもので埋めています。"},
+{"sp":"A","role":"Professor","en":"Now, here's where it gets unsettling. The rebuilding process is influenced by everything you've learned since the event took place.","ja":"さて、ここからが少し落ち着かない話です。この組み立て直しの過程は、出来事が起きたあとに知ったあらゆることの影響を受けます。"},
+{"sp":"A","role":"Professor","en":"In a typical experiment, participants watch a short film of a car accident. Afterward, some are asked how fast the cars were going when they hit each other, and others when they smashed into each other.","ja":"典型的な実験では、参加者が自動車事故の短い映像を見ます。そのあと、一部の人は車が「ぶつかった」ときの速度を尋ねられ、別の人は「激突した」ときの速度を尋ねられます。"},
+{"sp":"A","role":"Professor","en":"That one verb makes a measurable difference. The smashed group reports higher speeds, and a week later they're more likely to remember broken glass that was never in the film.","ja":"このたった一つの動詞が、測定できるほどの差を生みます。「激突した」と聞かれたグループはより高い速度を答え、1 週間後には、映像にはなかった割れたガラスを覚えていると答える割合も高くなるのです。"},
+{"sp":"A","role":"Professor","en":"Notice what happened there. Nobody lied, and nobody was careless. A single word, slipped in after the fact, became part of what they sincerely believed they saw.","ja":"ここで何が起きたかに注目してください。誰も嘘をついていませんし、誰も不注意だったわけではありません。あとからそっと差し込まれた一語が、本人が見たと心から信じている内容の一部になったのです。"},
+{"sp":"A","role":"Professor","en":"And confidence, I'm sorry to say, tells us very little. People can be vivid, detailed, and utterly certain about things that didn't happen.","ja":"そして残念ながら、確信の強さはほとんど当てになりません。人は、起きなかったことについても、鮮明に、詳細に、そして完全な確信をもって語ることがあります。"},
+{"sp":"A","role":"Professor","en":"You can see why this matters well beyond the lab. Courts have long treated a confident eyewitness as close to the gold standard of evidence.","ja":"これが実験室の外でもなぜ重要か、お分かりでしょう。法廷は長いあいだ、自信に満ちた目撃者を、ほとんど最高水準の証拠として扱ってきました。"},
+{"sp":"A","role":"Professor","en":"I'm not suggesting witnesses are useless, far from it. The point is that how a witness is questioned can shape the testimony as much as what they saw.","ja":"目撃者が役に立たないと言っているのではありません。とんでもない。要点は、目撃者がどう質問されるかが、実際に何を見たかと同じくらい証言を形づくりうる、ということです。"},
+{"sp":"A","role":"Professor","en":"Before you get too gloomy, consider why memory might be built this way. A system that flexibly recombines past experience is exactly what you'd want for imagining the future.","ja":"あまり暗い気持ちになる前に、記憶がなぜこのように作られているのかを考えてみてください。過去の経験を柔軟に組み替える仕組みは、未来を想像するのにまさにうってつけなのです。"},
+{"sp":"A","role":"Professor","en":"In other words, the same machinery that lets you misremember last summer lets you plan next summer. The flaw and the feature come as a package.","ja":"言い換えれば、去年の夏を間違って覚えさせるのと同じ仕組みが、来年の夏の計画を立てさせてくれるわけです。欠点と長所はセットになっています。"},
+{"sp":"A","role":"Professor","en":"For Thursday, read chapter six, and as you do, ask yourself a slightly uncomfortable question.","ja":"木曜日までに第 6 章を読んできてください。そして読みながら、少し居心地の悪い問いを自分に投げかけてみてください。"},
+{"sp":"A","role":"Professor","en":"Which of your own cherished memories would you be willing to bet money on?","ja":"自分の大切な思い出のうち、お金を賭けてもいいと思えるものはどれでしょうか。"}
+],
+"phrases":[
+{"en":"pick up where we left off","ja":"前回の続きから始める","nt":"講義や会議の再開時の定番。leave off は「中断する」という意味です。"},
+{"en":"Here's where it gets unsettling.","ja":"ここからが落ち着かない話です。","nt":"Here's where it gets + 形容詞 は、話の山場や意外な展開を予告する談話表現です。interesting や tricky もよく入ります。"},
+{"en":"after the fact","ja":"事後に、あとになってから","nt":"出来事が済んだあとで、という意味の定型句。法律や報道でもよく使われます。"},
+{"en":"far from it","ja":"とんでもない、まったく逆です","nt":"直前に否定した内容を、さらに強く打ち消すときに添えます。"},
+{"en":"the gold standard","ja":"最高水準、最も信頼できる基準","nt":"かつての金本位制から来た比喩で、その分野で最良とされるものを指します。"},
+{"en":"come as a package","ja":"セットになっている、切り離せない","nt":"良い面と悪い面を別々には選べない、と言うときの口語的な言い方です。"}
+],
+"qs":[
+{"q":"What is the main point the professor wants students to take away?","c":["Remembering rebuilds events each time and can be altered by later information","Memory records events accurately but fades with time","People with poor memories tend to lie more often","Video cameras are more reliable than human witnesses"],"a":0,"why":"教授はビデオカメラのたとえを「ほぼ完全に間違い」と退け、思い出すことは再構成であり、出来事のあとに得た情報の影響を受けると説明しています。これが講義全体の中心的な主張です。"},
+{"q":"Why does the professor stress that \"nobody lied, and nobody was careless\"?","c":["To criticize the design of the experiment","To suggest the participants should have paid more attention","To show that memory distortion happens to honest, attentive people","To argue that the participants were paid to give certain answers"],"a":2,"why":"記憶の変化が嘘や不注意のせいではないと強調することで、これは誰にでも起こる記憶の仕組みそのものの性質だと伝えています。だからこそ本人も心から信じてしまうのです。"},
+{"q":"What does the professor imply about confident eyewitnesses in court?","c":["Their testimony should never be allowed","They are usually paid by one side","Their confidence proves that their memory is accurate","Their certainty is not a reliable sign that the memory is correct"],"a":3,"why":"「確信の強さはほとんど当てにならない」と述べたうえで法廷の話に移っています。ただし far from it と、目撃者が無用だとは言っておらず、確信と正確さは別物だという含みです。"},
+{"q":"What is the purpose of the remark that \"the flaw and the feature come as a package\"?","c":["To admit that the research has serious weaknesses","To reframe unreliable memory as the cost of a useful ability to imagine the future","To advise students to stop planning ahead","To claim that memory will soon be fixed by technology"],"a":1,"why":"記憶を誤らせる柔軟な組み替えの仕組みが、未来を想像し計画する力も支えていると説明しています。欠点に見えるものは有用な能力の裏面だ、と見方を変えさせる発言です。"}
+]},
+{"id":"l-c1-news-rent-cap","lv":"C1","title":"ニュース解説:家賃上限条例は何を変えるのか","titleEn":"News Analysis: What Will the Rent Cap Really Change?","scene":"夜のニュース番組の解説コーナー。ある市の議会が可決した家賃の値上げ上限条例について、解説者が効果と副作用の両面を分析します。",
+"lines":[
+{"sp":"A","role":"News Analyst","en":"Good evening. Tonight we take a closer look at a vote that has landlords fuming and tenants cautiously celebrating.","ja":"こんばんは。今夜は、家主を憤慨させ、借り手を控えめに喜ばせている、ある採決を詳しく見ていきます。"},
+{"sp":"A","role":"News Analyst","en":"Late last night, the city council narrowly approved a measure capping annual rent increases at three percent for most apartment buildings.","ja":"昨夜遅く、市議会は、大半の集合住宅について年間の家賃値上げを 3% までに制限する条例案を、僅差で可決しました。"},
+{"sp":"A","role":"News Analyst","en":"Supporters are calling it a lifeline. Over the past five years, rents here have climbed almost twice as fast as wages, and eviction filings have followed.","ja":"支持者たちはこれを命綱と呼んでいます。この 5 年間、当市の家賃は賃金のほぼ 2 倍の速さで上昇し、それに伴って立ち退きの申し立ても増えてきました。"},
+{"sp":"A","role":"News Analyst","en":"So on the face of it, the case for stepping in looks straightforward. But as is so often the case with housing, the picture is messier than either side lets on.","ja":"ですから一見すると、介入すべきだという主張は単純明快に見えます。しかし住宅問題ではよくあることですが、実態はどちらの陣営が口にするよりも込み入っています。"},
+{"sp":"A","role":"News Analyst","en":"Let's start with what the cap will almost certainly do. For people who are already renting, it offers predictability. A family can plan a year ahead without bracing for a sudden jump.","ja":"まず、この上限がほぼ確実にもたらすものから始めましょう。すでに借りている人にとっては、見通しが立つようになります。家族は急な値上げに身構えることなく、1 年先の計画を立てられます。"},
+{"sp":"A","role":"News Analyst","en":"That's no small thing. Stability keeps children in the same schools and workers near their jobs.","ja":"これは決して小さなことではありません。住まいが安定すれば、子どもは同じ学校に通い続けられ、働く人は職場の近くに住み続けられます。"},
+{"sp":"A","role":"News Analyst","en":"The harder question is what happens to the people who aren't in an apartment yet. Many economists, across the political spectrum, warn that caps tend to shrink the supply of rentals over time.","ja":"より難しいのは、まだ部屋を借りていない人たちがどうなるかという問題です。政治的立場を問わず多くの経済学者が、上限規制は時間とともに賃貸物件の供給を減らしがちだと警告しています。"},
+{"sp":"A","role":"News Analyst","en":"The reasoning goes like this. If owners can't raise rents, some will convert their buildings to condos, and some developers will simply build elsewhere.","ja":"理屈はこうです。家賃を上げられないなら、建物を分譲マンションに転換する所有者も出てきますし、単によその土地で建てる開発業者も出てきます。"},
+{"sp":"A","role":"News Analyst","en":"The council seems to have anticipated that objection. Buildings less than fifteen years old are exempt, which is meant to keep new construction flowing.","ja":"議会はこの反論を見越していたようです。築 15 年未満の建物は対象外とされており、これは新規の建設が途切れないようにするための措置です。"},
+{"sp":"A","role":"News Analyst","en":"Whether that's enough is anyone's guess. Critics point out that an exemption can be removed by a future council, and investors have long memories.","ja":"それで十分かどうかは誰にも分かりません。批判的な人々は、適用除外は将来の議会が撤廃しうると指摘しています。そして投資家というのは、過去のことをよく覚えているものです。"},
+{"sp":"A","role":"News Analyst","en":"There's also a detail that's gotten surprisingly little attention. The cap resets when a tenant moves out, which, perversely, gives a landlord a reason to want long-term tenants gone.","ja":"もう一つ、意外なほど注目されていない細かな点があります。借り手が退去すると上限がリセットされるのです。これは皮肉なことに、長く住んでいる借り手に出ていってほしいと家主が思う理由になってしまいます。"},
+{"sp":"A","role":"News Analyst","en":"Tenant groups say the law's anti-harassment provisions will handle that. We'll see. Enforcement has never been this city's strong suit.","ja":"借り手の団体は、条例の嫌がらせ防止規定で対処できると言っています。どうでしょうか。取り締まりは、昔からこの市の得意分野ではありません。"},
+{"sp":"A","role":"News Analyst","en":"So where does that leave us? With a policy that treats the symptom quickly, and leaves the underlying shortage largely untouched.","ja":"では、結局どういうことになるのでしょう。症状にはすばやく対処するものの、根本にある住宅不足にはほとんど手を付けない政策だ、ということです。"},
+{"sp":"A","role":"News Analyst","en":"The mayor has promised a zoning overhaul to address that, but so did the last two mayors.","ja":"市長はその解決のために用途地域制度の抜本的な見直しを約束しています。もっとも、前任の 2 人の市長も同じ約束をしていましたが。"},
+{"sp":"A","role":"News Analyst","en":"For now, the cap buys time. What the city does with that time will determine whether last night's vote is remembered as a turning point or a postponement.","ja":"当面、この上限は時間稼ぎにはなります。その時間を市がどう使うかによって、昨夜の採決が転換点として記憶されるのか、単なる先送りとして記憶されるのかが決まるでしょう。"}
+],
+"phrases":[
+{"en":"on the face of it","ja":"一見したところ、表面上は","nt":"あとに「しかし実際は」と続く展開を予告することが多い表現です。"},
+{"en":"than either side lets on","ja":"どちらの側が口にするよりも","nt":"let on は「(知っていることを) 明かす、認める」。両陣営とも都合の悪い面は語っていない、という含みがあります。"},
+{"en":"anyone's guess","ja":"誰にも分からない","nt":"誰が推測しても同じくらい不確か、ということ。報道の解説で予測を避けるときの定番です。"},
+{"en":"not someone's strong suit","ja":"〜の得意分野ではない","nt":"トランプの強い手札が由来。不得意なことを遠回しに、少し皮肉をこめて言います。"},
+{"en":"Where does that leave us?","ja":"では結局どういうことになるのか?","nt":"ここまでの議論をまとめて結論に移るときの問いかけです。"},
+{"en":"buy time","ja":"時間を稼ぐ","nt":"根本的な解決ではなく、猶予を得るだけだという含みがあります。"}
+],
+"qs":[
+{"q":"What is the analyst's overall assessment of the rent cap?","c":["It is a complete solution to the city's housing problem","It will immediately cause rents to rise even faster","It helps current tenants in the short term but does not fix the underlying shortage","It mainly benefits landlords and developers"],"a":2,"why":"解説者は、今の借り手に見通しを与える効果は認めつつ、「症状にはすばやく対処するが、根本の不足にはほとんど手を付けない」とまとめています。短期の効果と長期の課題を両方見た評価です。"},
+{"q":"What does the analyst imply by saying \"investors have long memories\"?","c":["Developers may hold back because they fear the exemption could later be withdrawn","Investors are grateful to the council for the exemption","Investors are too old to adapt to new rules","Developers have already forgotten earlier rent laws"],"a":0,"why":"直前で「適用除外は将来の議会が撤廃しうる」と述べています。過去に規則が変えられた経験を投資家は忘れないので、除外があっても建設をためらうかもしれない、という含みです。"},
+{"q":"What attitude does \"We'll see. Enforcement has never been this city's strong suit.\" convey?","c":["Confidence that the provisions will work well","Indifference to what happens to tenants","Anger at tenant groups for supporting the law","Skepticism that the anti-harassment rules will actually be enforced"],"a":3,"why":"We'll see. は「どうだか」という懐疑を表し、続けて取り締まりはこの市の得意分野ではないと述べています。借り手団体の楽観的な見方を、控えめな皮肉で疑っています。"},
+{"q":"Why does the analyst add \"but so did the last two mayors\"?","c":["To praise the city's long tradition of reform","To suggest that the promised zoning overhaul may never happen","To explain that the current mayor copied the plan","To show that zoning rules were changed twice already"],"a":1,"why":"前任の 2 人も同じ約束をしたと付け加えることで、約束が実行されてこなかったことをほのめかしています。直接「実現しないだろう」とは言わず、事実を並べて聞き手に推論させる言い方です。"}
+]},
+{"id":"l-c1-talk-boredom","lv":"C1","title":"スピーチ:退屈のすすめ","titleEn":"A Talk: In Praise of Being Bored","scene":"一般向けの講演イベントで、注意力を研究している講演者が、退屈な時間をあえて残すことの大切さについて語ります。",
+"lines":[
+{"sp":"A","role":"Speaker","en":"I'd like to start with a confession. Last month, I stood in an elevator for eleven seconds with nothing to look at, and I nearly panicked.","ja":"まず、告白から始めたいと思います。先月、私は何も見るもののないエレベーターに 11 秒間立っていて、危うくパニックになりかけました。"},
+{"sp":"A","role":"Speaker","en":"My phone was in my bag. And in those eleven seconds, I caught my hand reaching for it three separate times.","ja":"スマートフォンはかばんの中でした。そしてその 11 秒のあいだに、手がそれを取ろうと伸びていることに、3 回も気づいたのです。"},
+{"sp":"A","role":"Speaker","en":"Now, I study attention for a living, so this was, let's say, professionally embarrassing.","ja":"さて、私は注意力の研究で生計を立てていますから、これは、何と言いますか、職業上かなり恥ずかしいことでした。"},
+{"sp":"A","role":"Speaker","en":"But it got me wondering. When was the last time any of us was properly, thoroughly bored?","ja":"でも、それで考えさせられたのです。私たちが最後に、きちんと、とことん退屈したのはいつでしょうか。"},
+{"sp":"A","role":"Speaker","en":"I don't mean stuck in a dull meeting. I mean the kind of boredom we had as kids, on a long car ride, staring out the window with absolutely nothing to do.","ja":"つまらない会議から抜け出せない、という話ではありません。子どものころ、長いドライブの途中で、本当に何もすることがなく窓の外を眺めていた、あの種の退屈のことです。"},
+{"sp":"A","role":"Speaker","en":"We've come to treat that feeling as a problem to be solved. And to be fair, we've solved it brilliantly. There is now no gap in the day too small to fill.","ja":"私たちはあの感覚を、解決すべき問題として扱うようになりました。そして公平に言えば、見事に解決しました。今や、埋められないほど小さな隙間は、一日の中に一つもありません。"},
+{"sp":"A","role":"Speaker","en":"Here's what I'd like to suggest tonight. We've engineered away something we actually need.","ja":"今夜、私が提案したいのはこういうことです。私たちは、実は必要なものを、技術の力で取り除いてしまったのです。"},
+{"sp":"A","role":"Speaker","en":"When your mind has nothing to latch onto, it doesn't switch off. It wanders. It replays conversations, pokes at unsolved problems, and stitches together ideas that had no business meeting.","ja":"心は、つかまるものが何もないとき、電源が切れるわけではありません。さまようのです。会話を再生し、解決していない問題をつつき、本来出会うはずのなかった考え同士を縫い合わせます。"},
+{"sp":"A","role":"Speaker","en":"In one study I keep coming back to, people who were first given a mind-numbing task, like copying numbers out of a phone book, went on to come up with more original ideas than those who went straight in.","ja":"私が何度も立ち返る研究があります。そこでは、電話帳から番号を書き写すといった、頭がしびれるほど退屈な作業を先に与えられた人たちのほうが、いきなり課題に取り組んだ人たちよりも独創的なアイデアを出しました。"},
+{"sp":"A","role":"Speaker","en":"Boredom, it turns out, is not the absence of thought. It's the waiting room for it.","ja":"退屈は、実のところ、思考がない状態ではありません。思考のための待合室なのです。"},
+{"sp":"A","role":"Speaker","en":"So why do we run from it? Partly, I think, because an unoccupied mind doesn't only hand you bright ideas. It also hands you the things you've been avoiding.","ja":"では、なぜ私たちはそこから逃げるのでしょう。一つには、手持ちぶさたの心が差し出すのは、すばらしいアイデアだけではないからだと思います。避けてきたことも一緒に差し出してくるのです。"},
+{"sp":"A","role":"Speaker","en":"The awkward thing you said in March. The decision you keep putting off. No wonder the phone looks so appealing.","ja":"3 月に言ってしまった気まずい一言。先延ばしにし続けている決断。スマートフォンがあれほど魅力的に見えるのも無理はありません。"},
+{"sp":"A","role":"Speaker","en":"But I'd argue that's precisely the point. The discomfort is the mind doing its housekeeping.","ja":"しかし、まさにそこが肝心なのだと私は言いたいのです。その居心地の悪さは、心が片づけをしているということなのです。"},
+{"sp":"A","role":"Speaker","en":"I'm not going to tell you to throw your phone in a lake. I like mine far too much, and frankly, you wouldn't listen.","ja":"スマートフォンを湖に投げ捨てなさい、と言うつもりはありません。私自身、自分のものが気に入りすぎていますし、正直なところ、皆さんも聞き入れないでしょうから。"},
+{"sp":"A","role":"Speaker","en":"What I'm asking for is smaller. Once a day, pick one gap, the elevator, the checkout line, the kettle boiling, and leave it empty.","ja":"私がお願いしたいのは、もっと小さなことです。一日に一度、隙間を一つ選んでください。エレベーター、レジの列、お湯が沸くのを待つ時間。そして、そこを空っぽのままにしておくのです。"},
+{"sp":"A","role":"Speaker","en":"It will feel itchy at first. Stay with it. You might be surprised by who shows up when you finally stop interrupting yourself.","ja":"最初はむずむずするでしょう。そのまま続けてください。自分で自分の邪魔をするのをようやくやめたとき、そこに現れる人物に驚くかもしれません。"}
+],
+"phrases":[
+{"en":"It got me wondering.","ja":"それで考えさせられました。","nt":"get + 人 + 動詞の ing 形 で「人に〜させ始める」。体験談から本題へ移るときの自然なつなぎです。"},
+{"en":"to be fair","ja":"公平に言えば","nt":"これから批判する相手や物事の良い面を、先にきちんと認めるときに使います。"},
+{"en":"latch onto ...","ja":"〜に飛びつく、しがみつく","nt":"latch は「掛け金」。注意や関心が何かにぴたりと引っかかるイメージの句動詞です。"},
+{"en":"have no business doing","ja":"〜するはずがない、〜する筋合いがない","nt":"本来は「〜する権利がない」という非難の表現ですが、ここでは「本来なら結びつかないはずの」というしゃれた使い方です。"},
+{"en":"it turns out","ja":"実は、結局のところ","nt":"予想と違う事実が分かった、というときに文中に挟む談話表現です。"},
+{"en":"Stay with it.","ja":"そのまま続けてください。","nt":"不快でも投げ出さずに向き合い続ける、という意味。瞑想や練習の指導でもよく使います。"}
+],
+"qs":[
+{"q":"Why does the speaker open with the elevator story?","c":["To boast about how busy an attention researcher is","To complain about slow elevators in modern buildings","To show that even an expert can't easily tolerate a few empty seconds","To prove that phones should be banned in elevators"],"a":2,"why":"注意力の専門家でさえ 11 秒の空白に耐えられず手がスマートフォンに伸びた、という自虐的な告白です。聞き手を責めずに「これは皆の問題だ」と共感を引き出すための導入になっています。"},
+{"q":"What does the speaker mean by calling boredom \"the waiting room\" for thought?","c":["Boredom is a state in which new thinking gets ready to emerge","Boredom is a waste of time, like sitting in a waiting room","Bored people should go and see a doctor","Thinking is impossible while a person is bored"],"a":0,"why":"直前で「退屈は思考がない状態ではない」と否定し、心はさまよいながら考え同士を結びつけると説明しています。待合室は、これから思考が現れてくる準備の場所というたとえです。"},
+{"q":"According to the speaker, what is one reason people avoid boredom?","c":["Boredom makes people physically ill","An idle mind brings up uncomfortable things they have been avoiding","Employers punish workers who look bored","Bored people lose the ability to concentrate permanently"],"a":1,"why":"手持ちぶさたの心は良いアイデアだけでなく「避けてきたこと」も差し出すと述べ、気まずい発言や先延ばしの決断を例に挙げています。その不快さから逃げるためにスマートフォンに手が伸びる、という分析です。"},
+{"q":"What can be inferred from \"who shows up when you finally stop interrupting yourself\"?","c":["A stranger will come and talk to you in the checkout line","Your friends will visit more often if you put your phone away","You will be interrupted by other people more often","You may rediscover your own thoughts and self, which constant distraction drowns out"],"a":3,"why":"interrupting yourself は、スマートフォンなどで自分の思考を自分で遮っていることを指します。それをやめたときに現れる who とは他人ではなく、普段はかき消されている自分自身の考えや内面だと読み取れます。"}
+]}
+]

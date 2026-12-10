@@ -1,0 +1,52 @@
+funny|adj|/ˈfʌni/|おもしろい、おかしい|He told a funny story, and everyone laughed.|彼がおもしろい話をして、みんなが笑いました。|感情|
+future|n|/ˈfjuːtʃər/|未来、将来|What do you want to do in the future?|将来は何をしたいですか。|時間|
+game|n|/ɡeɪm/|ゲーム、試合|Do you want to watch the baseball game tonight?|今夜、野球の試合を見ない?|趣味|
+garden|n|/ˈɡɑːrdn/|庭、菜園|My grandmother grows tomatoes and flowers in her garden.|祖母は庭でトマトや花を育てています。|自然|
+get|v|/ɡet/|手に入れる、もらう|I got a new phone for my birthday.|誕生日に新しい携帯電話をもらいました。|日常|「もらう、買う、着く、〜になる」など意味がとても広い動詞です。過去形は got。
+gift|n|/ɡɪft/|贈り物、プレゼント|I'm looking for a gift for my mother.|母への贈り物を探しています。|買い物|
+girl|n|/ɡɜːrl/|女の子|The girl with the long hair is my cousin.|髪の長いあの女の子は私のいとこです。|人物|
+give|v|/ɡɪv/|与える、あげる|My parents gave me a watch for my birthday.|両親が誕生日に腕時計をくれました。|日常|give 人 物、または give 物 to 人 の形で使います。
+glad|adj|/ɡlæd/|うれしい|I'm so glad you came to my party tonight.|今夜パーティーに来てくれて本当にうれしいです。|感情|
+glass|n|/ɡlæs/|コップ、ガラス|Can I have a glass of water, please?|お水を1杯いただけますか。|食べ物|冷たい飲み物は a glass of、温かい飲み物は a cup of で数えるのがふつうです。
+go|v|/ɡoʊ/|行く|I go to the gym three times a week.|私は週に3回ジムに行きます。|日常|go home / go there / go shopping には to を付けません。
+good|adj|/ɡʊd/|よい、上手な|This soup is really good. Did you make it?|このスープ、本当においしいね。あなたが作ったの?|日常|
+goodbye|int|/ˌɡʊdˈbaɪ/|さようなら|I said goodbye to my friends and went home.|友達にさよならを言って家に帰りました。|会話|ややあらたまった響きで、ふだんの会話では Bye. や See you. のほうがよく使われます。
+grandfather|n|/ˈɡrænfɑːðər/|祖父|My grandfather is eighty, but he still plays tennis.|祖父は80歳ですが、今もテニスをしています。|家族|
+grandmother|n|/ˈɡrænmʌðər/|祖母|My grandmother makes the best apple pie in the world.|祖母の作るアップルパイは世界一です。|家族|
+gray|adj|/ɡreɪ/|灰色の|My dad has gray hair, but he looks young.|父は白髪ですが、若く見えます。|色|「白髪」は gray hair と言います。イギリス英語では grey とつづります。
+great|adj|/ɡreɪt/|すばらしい、とてもよい|We had a great time at your party. Thank you!|パーティーはとても楽しかったです。ありがとう!|感情|
+green|adj|/ɡriːn/|緑の|Wait here. We can cross when the light is green.|ここで待って。信号が青になったら渡れるよ。|色|日本語の「青信号」は英語では green light と言います。
+group|n|/ɡruːp/|グループ、集団|A group of students is waiting outside the museum.|学生のグループが美術館の外で待っています。|社会|
+grow|v|/ɡroʊ/|育つ、育てる|Kids grow so fast. My son is taller than me now.|子どもは本当に成長が早いです。息子はもう私より背が高いんです。|自然|grow up で「(人が) 大人になる、育つ」という意味になります。
+guitar|n|/ɡɪˈtɑːr/|ギター|My brother plays the guitar in a rock band.|兄はロックバンドでギターを弾いています。|音楽|後ろの tar を強く読みます。
+hair|n|/her/|髪|I want to cut my hair short this summer.|この夏は髪を短く切りたいです。|身体|髪全体を言うときは数えられない名詞で、hairs とはしません。
+half|n|/hæf/|半分|I ate half of the pizza, and my brother ate the other half.|私がピザの半分を食べ、弟が残りの半分を食べました。|数字|l は発音しません。
+hand|n|/hænd/|手|Go wash your hands. Dinner is ready in five minutes.|手を洗ってきて。あと5分で夕食だよ。|身体|
+happy|adj|/ˈhæpi/|うれしい、幸せな|She looked so happy when she opened the present.|プレゼントを開けたとき、彼女はとてもうれしそうでした。|感情|
+hard|adj|/hɑːrd/|難しい、かたい|English is hard, but I like studying it.|英語は難しいですが、勉強するのは好きです。|学校|副詞で「一生懸命に」の意味もあります (work hard)。hardly は「ほとんど〜ない」という別の語です。
+hat|n|/hæt/|帽子|It's very sunny today, so don't forget your hat.|今日は日差しが強いから、帽子を忘れないでね。|服装|
+have|v|/hæv/|持っている、食べる|I have two cats and a dog at home.|家で猫を2匹と犬を1匹飼っています。|日常|ペットを「飼っている」、兄弟が「いる」も have で表します。
+head|n|/hed/|頭|My head hurts. I think I need some sleep.|頭が痛い。少し寝たほうがよさそうです。|身体|
+health|n|/helθ/|健康|Walking every day is good for your health.|毎日歩くことは健康にいいです。|健康|
+hear|v|/hɪr/|聞こえる、耳にする|Can you hear me? The music is really loud here.|私の声、聞こえる?ここは音楽がすごくうるさいね。|会話|自然に「聞こえる」のが hear、意識して「聞く」のが listen to です。
+heavy|adj|/ˈhevi/|重い|This box is really heavy. Can you help me?|この箱は本当に重いんです。手伝ってもらえますか。|日常|
+hello|int|/həˈloʊ/|こんにちは、もしもし|Hello, my name is Ken. Nice to meet you.|こんにちは、ケンといいます。はじめまして。|会話|一日中いつでも使え、電話の「もしもし」にもなります。
+help|v|/help/|手伝う、助ける|Can you help me with my homework after dinner?|夕食のあと、宿題を手伝ってくれる?|日常|help 人 with 物 の形で使います。help my homework とは言いません。
+here|adv|/hɪr/|ここに、ここで|I come here for lunch almost every day.|私はほとんど毎日ここに昼食を食べに来ます。|場所|come here のように、前に to を付けません。
+high|adj|/haɪ/|高い|The mountains around this town are very high.|この町の周りの山はとても高いです。|自然|山や値段などに使います。人や木の高さにはふつう tall を使います。
+history|n|/ˈhɪstri/|歴史|History was my favorite subject when I was in high school.|高校のころ、歴史がいちばん好きな科目でした。|学校|
+hobby|n|/ˈhɑːbi/|趣味|My hobbies are playing the guitar and taking pictures.|私の趣味はギターを弾くことと写真を撮ることです。|趣味|
+holiday|n|/ˈhɑːlədeɪ/|祝日、休日|Monday is a holiday, so the banks are closed.|月曜日は祝日なので、銀行は閉まっています。|時間|アメリカ英語ではおもに祝日のこと。個人でとる長い休みは vacation と言います。
+home|n|/hoʊm/|家、家庭|I stayed at home and watched movies all weekend.|週末はずっと家にいて映画を見ていました。|住まい|「家に帰る」は go home で、to を付けません。
+homework|n|/ˈhoʊmwɜːrk/|宿題|I have a lot of homework to do tonight.|今夜はやらなければならない宿題がたくさんあります。|学校|数えられない名詞なので homeworks とはしません。「宿題をする」は do my homework です。
+hope|v|/hoʊp/|望む、〜だといいと思う|I hope you have a great time in Hawaii.|ハワイで楽しい時間を過ごせるといいですね。|感情|
+horse|n|/hɔːrs/|馬|She learned to ride a horse when she was ten.|彼女は10歳のときに馬の乗り方を覚えました。|動物|
+hospital|n|/ˈhɑːspɪtl/|病院|My sister works as a nurse at a big hospital.|姉は大きな病院で看護師として働いています。|健康|入院や手術をする大きな病院のこと。風邪などで診てもらうときは go to the doctor と言います。
+hot|adj|/hɑːt/|暑い、熱い|It's really hot today. Let's go get some ice cream.|今日は本当に暑いね。アイスクリームを食べに行こうよ。|天気|
+hotel|n|/hoʊˈtel/|ホテル|We stayed at a nice hotel near the beach.|私たちはビーチの近くのすてきなホテルに泊まりました。|旅行|後ろの tel を強く読みます。
+hour|n|/ˈaʊər/|1時間、時間|It takes about an hour to get to the airport.|空港までは1時間くらいかかります。|時間|h は発音しないので、a hour ではなく an hour になります。
+house|n|/haʊs/|家|They bought a new house with a big yard.|彼らは広い庭のある新しい家を買いました。|住まい|
+how|adv|/haʊ/|どのように、どのくらい|How do you get to work every day?|毎日どうやって通勤していますか。|会話|
+hundred|num|/ˈhʌndrəd/|100|About two hundred people came to the concert.|約200人がそのコンサートに来ました。|数字|two hundred のように、前に数字が付いても s を付けません。
+hungry|adj|/ˈhʌŋɡri/|おなかがすいた|I'm so hungry. What's for dinner tonight?|おなかがぺこぺこ。今夜の夕食は何?|食べ物|
+husband|n|/ˈhʌzbənd/|夫|My husband and I met at college twenty years ago.|夫と私は20年前に大学で出会いました。|家族|

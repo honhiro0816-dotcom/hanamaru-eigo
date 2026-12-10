@@ -1,0 +1,107 @@
+[
+{"id":"l-c2-sarcastic-coworker","lv":"C2","title":"皮肉屋の同僚とオープンオフィス","titleEn":"The Sarcastic Coworker and the Open-Plan Office","scene":"会社がオープンプランの座席とフリーアドレスを導入すると発表した朝。前向きな同僚と、何でも皮肉で返すベテラン社員グレンが話しています。",
+"lines":[
+{"sp":"A","role":"Colleague","en":"Morning, Glenn. Did you see the email? They're rolling out the new open-plan seating next week.","ja":"おはよう、グレン。メール見た? 来週から新しいオープンプランの座席を導入するって。"},
+{"sp":"B","role":"Sarcastic Coworker","en":"I did. I was especially moved by the phrase 'spontaneous collaboration.' I've always felt what my spreadsheets were missing was an audience.","ja":"見たよ。「自然発生的なコラボレーション」という言葉にはとりわけ感動したね。私の表計算に足りないのは観客だと、前々から思っていたんだ。"},
+{"sp":"A","role":"Colleague","en":"Oh, come on, it might not be that bad. Marketing switched last year and they seem to like it.","ja":"もう、そんなに悪くないかもしれないじゃない。マーケティング部は去年切り替えたけど、気に入ってるみたいよ。"},
+{"sp":"B","role":"Sarcastic Coworker","en":"Marketing also likes brainstorming on beanbags. I wouldn't hold them up as a control group.","ja":"マーケティング部はビーズクッションに座ってブレストするのも好きだからね。あの人たちを対照群として持ち出すのはどうかと思うよ。"},
+{"sp":"A","role":"Colleague","en":"Fair. But you have to admit the current setup isn't exactly buzzing. I go whole days without talking to anyone on your side of the floor.","ja":"それはそうね。でも、今の配置が活気にあふれてるとは言えないのは認めるでしょ。私、あなたたち側の人と一日中しゃべらない日だってあるもの。"},
+{"sp":"B","role":"Sarcastic Coworker","en":"And yet somehow the work gets done. Funny how that happens when people are left alone to do it.","ja":"それでもなぜか仕事は片づいている。放っておいてもらえると仕事が進むなんて、不思議なこともあるものだね。"},
+{"sp":"A","role":"Colleague","en":"So you're going to boycott? Chain yourself to your cubicle?","ja":"じゃあボイコットするの? 自分の席に鎖で体を縛りつけるとか?"},
+{"sp":"B","role":"Sarcastic Coworker","en":"Heavens, no, I'll be a model citizen. I've already ordered noise-canceling headphones the size of dinner plates. That's my contribution to the collaborative spirit.","ja":"まさか、とんでもない。模範的な市民になるとも。ディナー皿ほどもあるノイズキャンセリングのヘッドホンをもう注文したよ。それが協働の精神への私なりの貢献だ。"},
+{"sp":"A","role":"Colleague","en":"You know they're also doing away with assigned desks, right? It's first come, first served.","ja":"固定席もなくなるって知ってるわよね? 早い者勝ちになるの。"},
+{"sp":"B","role":"Sarcastic Coworker","en":"Wonderful. Nothing says 'we value you' quite like making a twenty-year veteran race the interns for a chair.","ja":"すばらしい。勤続 20 年のベテランにインターンと椅子取り競争をさせることほど、「あなたを大切にしています」という気持ちが伝わるものはないね。"},
+{"sp":"A","role":"Colleague","en":"Okay, that part I'm not thrilled about either. I like my plant where it is.","ja":"うん、そこは私もあまりうれしくないかな。観葉植物は今の場所に置いておきたいし。"},
+{"sp":"B","role":"Sarcastic Coworker","en":"Ah, so the revolution loses its charm once it comes for your fern. Welcome to the resistance.","ja":"ほう、つまり革命も、自分のシダに手が及んだとたん魅力を失うわけだ。抵抗運動へようこそ。"},
+{"sp":"A","role":"Colleague","en":"I'm not joining any resistance. I'm just saying they could've asked us first.","ja":"抵抗運動になんて入らないわよ。先に私たちの意見を聞いてくれてもよかったのに、って言ってるだけ。"},
+{"sp":"B","role":"Sarcastic Coworker","en":"They did ask. There was a survey. I believe my comments were described as 'robust.'","ja":"聞かれたとも。アンケートがあっただろう。私のコメントは確か「力強い」と評されたはずだ。"},
+{"sp":"A","role":"Colleague","en":"That was you? Dana said somebody wrote four paragraphs about the acoustics of the stairwell.","ja":"あれ、あなただったの? 誰かが階段の吹き抜けの音響について 4 段落も書いたって、デイナが言ってたけど。"},
+{"sp":"B","role":"Sarcastic Coworker","en":"Five. And I stand by every word. Somebody has to speak for the stairwell.","ja":"5 段落だ。そして一語たりとも撤回しない。誰かが階段の代弁をしなければならないからね。"},
+{"sp":"A","role":"Colleague","en":"You realize that if this actually works, you're going to have to eat your words.","ja":"これが本当にうまくいったら、前言を撤回しなきゃいけなくなるって分かってる?"},
+{"sp":"B","role":"Sarcastic Coworker","en":"If this works, I will personally bring in donuts and deliver a short speech on the joys of being wrong. Don't start clearing space on your calendar.","ja":"うまくいったら、私が自らドーナツを持参して、間違うことの喜びについて短いスピーチをしよう。ただ、予定表を空けておくのはまだ早いよ。"}
+],
+"phrases":[
+{"en":"Nothing says X quite like Y.","ja":"Y ほど X を表すものはない","nt":"本来は褒め言葉の型ですが、X と Y が食い違う内容を入れると、ここでのように痛烈な皮肉になります。"},
+{"en":"isn't exactly ...","ja":"〜とはとても言えない","nt":"not exactly は控えめな言い方で強く否定する、英語らしい遠回しの表現です。"},
+{"en":"Funny how that happens.","ja":"不思議なこともあるものだね。","nt":"本当は少しも不思議だと思っておらず、「当然の結果だ」と言いたいときの皮肉です。"},
+{"en":"Heavens, no.","ja":"まさか、とんでもない。","nt":"やや古風で芝居がかった否定。わざと大げさに言うことでユーモアが生まれます。"},
+{"en":"do away with ...","ja":"〜を廃止する","nt":"abolish のくだけた言い方で、制度や慣習をなくすときに使う句動詞です。"},
+{"en":"eat your words","ja":"前言を撤回する、言ったことが間違いだったと認める","nt":"自分の言葉を食べさせられる、という恥ずかしさを伴うイメージのイディオムです。"}
+],
+"qs":[
+{"q":"What does Glenn actually mean by \"what my spreadsheets were missing was an audience\"?","c":["He would like colleagues to review his work more often","He thinks an open office is pointless for work that needs quiet concentration","He wants to present his spreadsheets at a company meeting","He believes his work has been ignored by management"],"a":1,"why":"表計算に観客が必要なはずはないので、文字どおりの意味ではありません。感動した (moved) という大げさな言葉と合わせて、一人で集中する仕事にコラボレーション用の空間は不要だ、と皮肉っています。"},
+{"q":"Why does Glenn call the headphones his \"contribution to the collaborative spirit\"?","c":["He is being ironic: the headphones are a way to shut his coworkers out","He plans to share the headphones with his team","He believes music will help everyone collaborate","He was asked by management to test the equipment"],"a":0,"why":"ノイズキャンセリングのヘッドホンは周囲の音を遮断するためのものです。協働とは正反対の道具を「協働への貢献」と呼ぶことで、表向きは従いつつ実質的には参加しない、という態度を示しています。"},
+{"q":"What is Glenn pointing out with \"the revolution loses its charm once it comes for your fern\"?","c":["His colleague's plant is taking up too much room","Plants will be banned under the new seating policy","He wants his colleague to lead a protest","His colleague supported the change only until it affected her personally"],"a":3,"why":"同僚はそれまで新制度を擁護していたのに、自分の植物の置き場所に話が及ぶと不満を口にしました。グレンは大げさな「革命」のたとえで、その身勝手さをからかっています。"},
+{"q":"What does \"Don't start clearing space on your calendar\" imply?","c":["Glenn is too busy to give a speech","The colleague should cancel her upcoming meetings","Glenn is confident the plan will fail, so the speech will never be needed","The donuts will be delivered on an unannounced date"],"a":2,"why":"うまくいけばドーナツとスピーチで間違いを認める、と約束したうえで「予定を空けるのは早い」と付け加えています。つまり、そんな日は来ないと確信している、という含みです。"}
+]},
+{"id":"l-c2-panel-expertise","lv":"C2","title":"パネルディスカッション:専門家はもう信用されないのか","titleEn":"Panel Discussion: Is Expertise Dead?","scene":"公開シンポジウムの壇上。司会者が、科学史を専門とするパネリストに「専門家への信頼は失われたのか」と問いかけます。乾いたユーモアと自嘲まじりのやりとりです。",
+"lines":[
+{"sp":"A","role":"Moderator","en":"Let me put the provocative version to you first. We're told nobody trusts experts anymore. Is expertise dead, or merely resting?","ja":"まず、挑発的な形で伺います。もう誰も専門家を信用していないと言われています。専門知は死んだのでしょうか、それとも休んでいるだけなのでしょうか。"},
+{"sp":"B","role":"Panelist","en":"Well, reports of its death are, as they say, greatly exaggerated. People who claim to have had enough of experts still want a trained pilot when the plane hits turbulence.","ja":"そうですね、その死亡説は、よく言うように、かなり誇張されています。専門家にはうんざりだと言う人でも、飛行機が乱気流に入れば、訓練を受けたパイロットにいてほしいと思うものです。"},
+{"sp":"A","role":"Moderator","en":"So the distrust is selective.","ja":"つまり、不信感は選択的だと。"},
+{"sp":"B","role":"Panelist","en":"Exquisitely so. We're skeptical of expertise right up until the moment we need a root canal.","ja":"実に見事なほどに。私たちは専門知に懐疑的です。歯の根の治療が必要になる、まさにその瞬間までは。"},
+{"sp":"A","role":"Moderator","en":"But surely something has shifted. A generation ago, a professor's opinion carried weight more or less automatically.","ja":"しかし、何かが変わったのは確かでしょう。一世代前なら、教授の意見はほぼ自動的に重みを持っていました。"},
+{"sp":"B","role":"Panelist","en":"It did, and I'd gently suggest that wasn't always to our credit. A fair amount of confident nonsense sailed through on the strength of a title and a tweed jacket.","ja":"そうでした。ただ、それは必ずしも私たちの誇れることではなかった、と控えめに申し上げたいですね。肩書きとツイードの上着の力だけで、自信満々のたわごとがかなりまかり通っていましたから。"},
+{"sp":"A","role":"Moderator","en":"You sound almost pleased that deference has eroded.","ja":"権威への敬意が薄れたことを、喜んでいらっしゃるようにも聞こえますが。"},
+{"sp":"B","role":"Panelist","en":"Pleased is putting it strongly. Let's say I can't bring myself to mourn the deference. What I do mourn is the patience.","ja":"喜んでいる、というのは言いすぎです。敬意が失われたことを嘆く気にはなれない、と言っておきましょう。私が嘆いているのは、忍耐のほうです。"},
+{"sp":"A","role":"Moderator","en":"Unpack that for us.","ja":"そこを詳しく説明していただけますか。"},
+{"sp":"B","role":"Panelist","en":"Deference means you believe me because of who I am. Patience means you're willing to sit through the forty minutes it takes me to explain why it's complicated. The first was never owed, but the second, I think, we can't do without.","ja":"敬意とは、私が何者であるかを理由に私を信じることです。忍耐とは、なぜ話が複雑なのかを私が説明する 40 分間を、最後まで聞いてくれることです。前者は、もともと受けて当然のものではありませんでした。後者は、なくてはやっていけないものだと思います。"},
+{"sp":"A","role":"Moderator","en":"And you feel the forty minutes are no longer on offer.","ja":"そしてその 40 分は、もう与えてもらえないと感じておられる。"},
+{"sp":"B","role":"Panelist","en":"I'm reliably informed I have about eight seconds. After that, someone with a ring light and a great deal of certainty takes over.","ja":"確かな筋によれば、私の持ち時間は 8 秒ほどだそうです。そのあとは、リングライトとたっぷりの確信を持った誰かが引き継ぎます。"},
+{"sp":"A","role":"Moderator","en":"Some would say that's sour grapes. Perhaps the experts just need to get better at communicating.","ja":"それは負け惜しみだと言う人もいるでしょう。専門家の側が、もっと伝え方を磨けばいいだけかもしれません。"},
+{"sp":"B","role":"Panelist","en":"Oh, there's truth in that, and I'll take my share of the blame. We've spent decades writing for each other in prose that could sedate a horse.","ja":"ええ、それには一理ありますし、私も責任の一端は引き受けます。私たちは何十年も、馬でも眠らせられそうな文章を、仲間内に向けて書いてきましたから。"},
+{"sp":"A","role":"Moderator","en":"That's quite an admission from someone with nine books.","ja":"9 冊も本を出された方にしては、ずいぶん思い切った告白ですね。"},
+{"sp":"B","role":"Panelist","en":"Eleven, but who's counting. My point is that 'explain it better' can't be the whole answer. Some things don't fit on a bumper sticker, and pretending otherwise is how you end up with bumper-sticker policy.","ja":"11 冊ですが、まあ数えているわけではありません。私が言いたいのは、「もっとうまく説明しろ」だけでは答えにならないということです。バンパーステッカーに収まらない物事もあります。収まるふりをしていると、バンパーステッカー並みの政策ができあがるのです。"},
+{"sp":"A","role":"Moderator","en":"So what would you have us do? In, I'm afraid, rather less than forty minutes.","ja":"では、私たちはどうすればいいとお考えですか。恐縮ですが、40 分よりはだいぶ短めでお願いします。"},
+{"sp":"B","role":"Panelist","en":"Touché. I'd settle for one modest habit. When someone tells you a hard problem is simple, hold on to your wallet.","ja":"一本取られました。ささやかな習慣を一つ身につけていただければ、それで十分です。難しい問題を簡単だと言う人がいたら、財布をしっかり握っておくことです。"}
+],
+"phrases":[
+{"en":"Reports of its death are greatly exaggerated.","ja":"その死亡説はかなり誇張されている","nt":"自分の死亡記事が出た作家の言葉として英語圏で広く知られる言い回しのもじりで、「終わったと言われるが実は健在だ」というときの決まり文句です。"},
+{"en":"sail through","ja":"(審査などを) すんなり通る","nt":"船が滑るように進むイメージ。ここでは、吟味されずにまかり通ったという批判的な意味です。"},
+{"en":"That's putting it strongly.","ja":"それは言いすぎです。","nt":"相手の言葉選びが強すぎると穏やかに訂正する表現。逆は That's putting it mildly. (控えめに言えばね) です。"},
+{"en":"Unpack that for us.","ja":"そこを詳しく説明してください。","nt":"詰め込まれた発言を「荷ほどき」してもらう、という司会者や聞き手の定番表現です。"},
+{"en":"sour grapes","ja":"負け惜しみ","nt":"手の届かないぶどうを「どうせ酸っぱい」と言うきつねの寓話から。手に入らないものをけなす態度を指します。"},
+{"en":"Touché.","ja":"一本取られました。","nt":"フェンシングの「突きあり」が由来。相手のうまい切り返しを潔く認めるときに使います。"}
+],
+"qs":[
+{"q":"What point is the panelist making with the pilot and the root canal?","c":["Pilots and dentists are more trustworthy than professors","People fear flying and dental work more than anything else","Experts in technical fields should be paid more","People's distrust of experts vanishes when they personally need one"],"a":3,"why":"専門家にうんざりだと言う人も、乱気流のときや歯の治療のときには専門家を頼ります。司会者が selective (選択的) とまとめたとおり、不信は都合のいいときだけのものだという指摘です。"},
+{"q":"What distinction does the panelist draw between deference and patience?","c":["Deference is good for society, while patience is harmful","Automatic respect for titles deserved to fade, but willingness to hear out complexity is essential","Both were lost for the same reason and should both be restored","Deference is owed to scientists but not to politicians"],"a":1,"why":"敬意は「誰であるか」で信じることで、もともと受けて当然のものではなかった (never owed) と述べています。一方、複雑な説明を最後まで聞く忍耐は欠かせないと言っており、失って惜しいのは後者だけだという立場です。"},
+{"q":"What does \"someone with a ring light and a great deal of certainty\" refer to?","c":["Online personalities who offer confident, simple answers","Television lighting technicians at the event","Fellow academics who write better than the panelist","Government officials who fund research"],"a":0,"why":"リングライトは動画配信者がよく使う照明です。8 秒しか聞いてもらえない自分に代わって、自信たっぷりに単純な答えを語るネット上の発信者が注目を集める、という皮肉です。"},
+{"q":"Why does the panelist say \"Touché\" near the end?","c":["The moderator has insulted the panelist's books","The panelist does not understand the question","The moderator has wittily turned the panelist's own forty-minute complaint back on them","The panelist wants to end the discussion immediately"],"a":2,"why":"パネリストは「40 分聞いてもらえない」と嘆いていましたが、司会者は「40 分より短めで」と、その言葉を逆手に取って時間制限を伝えました。Touché はその切り返しのうまさを認める一言です。"}
+]},
+{"id":"l-c2-friends-banter","lv":"C2","title":"友人同士の軽口:マラソンを始めた男","titleEn":"Friendly Banter: The Friend Who Started Running","scene":"恒例のゲームナイトに久しぶりに顔を出したサムを、友人のルーがからかいます。冗談の応酬の裏に、お互いへの気づかいがのぞく会話です。",
+"lines":[
+{"sp":"A","role":"Lou","en":"Well, well. Look who's decided to grace us with his presence. I'd assumed you'd been absorbed into the running club permanently.","ja":"おやおや。どなたかと思えば、わざわざお出ましくださったわけだ。てっきりランニングクラブに永久に吸収されたものと思ってたよ。"},
+{"sp":"B","role":"Sam","en":"Don't start. I've missed, what, two game nights?","ja":"やめてくれよ。休んだのって、えっと、ゲームナイト 2 回くらいだろ?"},
+{"sp":"A","role":"Lou","en":"Four. Not that anyone's keeping a spreadsheet. Okay, Rachel is keeping a spreadsheet.","ja":"4 回。別に誰かが表につけてるわけじゃないけど。いや、レイチェルは表につけてる。"},
+{"sp":"B","role":"Sam","en":"Of course she is. Look, the long runs are on Saturday mornings. I can't exactly show up after three hours of sleep and a bucket of nachos.","ja":"だろうね。あのさ、長距離走は土曜の朝なんだ。3 時間睡眠でバケツ一杯のナチョスを食べたあとに行くわけにはいかないだろ。"},
+{"sp":"A","role":"Lou","en":"Listen to yourself. A year ago your idea of cardio was walking briskly to the fridge.","ja":"自分で何言ってるか聞いてみなよ。1 年前のあんたにとっての有酸素運動って、冷蔵庫まで早足で歩くことだったじゃない。"},
+{"sp":"B","role":"Sam","en":"And a fine tradition it was. People change, Lou.","ja":"あれはあれで立派な伝統だった。人は変わるんだよ、ルー。"},
+{"sp":"A","role":"Lou","en":"Apparently. Next you'll be telling me you've got opinions about socks.","ja":"そうみたいね。そのうち、靴下にこだわりがあるとか言い出すんでしょ。"},
+{"sp":"B","role":"Sam","en":"They're moisture-wicking, they've changed my life, and I refuse to be shamed for it.","ja":"吸湿速乾なんだ。あれで人生が変わった。それを恥じるつもりはないからな。"},
+{"sp":"A","role":"Lou","en":"Oh, he's too far gone. Somebody call his mother.","ja":"ああ、もう手遅れだ。誰かお母さんに連絡してあげて。"},
+{"sp":"B","role":"Sam","en":"Laugh all you want. I ran eighteen miles on Saturday and didn't die. That's roughly eighteen more than I thought I had in me.","ja":"好きなだけ笑えよ。土曜に 18 マイル走って、死ななかったんだ。自分にできると思ってた距離より、ざっと 18 マイル多い。"},
+{"sp":"A","role":"Lou","en":"No, seriously, that's, I mean, that's actually kind of nuts. In a good way. When's the race?","ja":"いや、まじめな話、それって、その、本当にとんでもないよ。いい意味で。レースはいつ?"},
+{"sp":"B","role":"Sam","en":"Three weeks. And before you ask, no, I'm not going to win. The goal is to finish before they take down the balloons.","ja":"3 週間後。聞かれる前に言っとくけど、優勝はしないよ。目標は、風船が片づけられる前にゴールすること。"},
+{"sp":"A","role":"Lou","en":"A man of vision. So this whole thing started right around when Jen moved out, huh. Total coincidence, I'm sure.","ja":"志の高いこと。で、これ全部、ジェンが出ていったちょうどその頃に始まったんだよね。まったくの偶然なんだろうけど。"},
+{"sp":"B","role":"Sam","en":"Wow, subtle. Yeah, okay, maybe it was run or sit on the couch feeling sorry for myself. Running had better scenery.","ja":"うわ。さりげないねえ。ああ、分かったよ、走るか、ソファで自分を哀れんでるか、どっちかだったのかもな。走るほうが景色がよかったんだ。"},
+{"sp":"A","role":"Lou","en":"For what it's worth, it suits you. You seem lighter. And I don't just mean the nachos.","ja":"一応言っとくと、似合ってるよ。なんか軽くなったみたい。ナチョスの分だけって意味じゃなくてね。"},
+{"sp":"B","role":"Sam","en":"Careful, that was almost a compliment. You feeling all right?","ja":"気をつけろよ、今のはほとんど褒め言葉だったぞ。具合でも悪いのか?"},
+{"sp":"A","role":"Lou","en":"Don't get used to it. Anyway, hypothetically, if someone wanted to come cheer and hold a mildly insulting sign, where would they stand?","ja":"慣れないでよね。それはそうと、仮の話だけど、誰かが応援に行って、ちょっと失礼なプラカードを掲げたいとしたら、どこに立てばいいの?"},
+{"sp":"B","role":"Sam","en":"Mile twenty, that's where I'll need it most. Make the sign big. I'll be crying.","ja":"20 マイル地点。そこが一番きついから。プラカードは大きくしてくれ。泣いてて見えないだろうから。"}
+],
+"phrases":[
+{"en":"Look who's decided to grace us with his presence.","ja":"わざわざお出ましくださったのは誰かと思えば","nt":"grace someone with one's presence は本来とても丁寧な表現ですが、友人同士では「久しぶりじゃないか」という愛情のこもった皮肉になります。"},
+{"en":"Not that anyone's keeping a spreadsheet.","ja":"別に誰かが記録をつけてるわけじゃないけど","nt":"Not that ... は直前の発言に「〜というわけではないが」と付け足す形。実際には気にしていることをにおわせるユーモアによく使います。"},
+{"en":"your idea of ...","ja":"あなたにとっての〜 (といえば)","nt":"相手の基準が普通とずれていることをからかう言い方です。"},
+{"en":"too far gone","ja":"もう手遅れ、すっかりはまり込んでいる","nt":"病気や酔いが進みすぎた状態を言う表現を、趣味にのめり込んだ人に冗談で使っています。"},
+{"en":"Total coincidence, I'm sure.","ja":"まったくの偶然なんでしょうね。","nt":"I'm sure を添えて正反対のことを言う典型的な皮肉。「偶然のわけがない」という意味です。"},
+{"en":"Don't get used to it.","ja":"慣れないでよね、これっきりだから。","nt":"珍しく優しいことを言ったあとの照れ隠しの決まり文句です。"}
+],
+"qs":[
+{"q":"What is Lou really communicating with the opening line and the remark about the spreadsheet?","c":["The friends have missed Sam and noticed his absence","Sam is no longer welcome at game night","Rachel is angry and wants Sam to apologize","Lou thinks running clubs are dangerous"],"a":0,"why":"大げさに丁寧な歓迎の言葉も、欠席が 4 回だと正確に数えていることも、からかいの形を取った「いなくて寂しかった」というメッセージです。親しい間柄では、皮肉が愛情表現として使われます。"},
+{"q":"Why does Lou say \"Total coincidence, I'm sure\"?","c":["Lou believes the timing really was accidental","Lou is accusing Sam of lying about the race","Lou is hinting that Sam took up running to cope with the breakup","Lou has forgotten when Jen moved out"],"a":2,"why":"I'm sure を付けた皮肉で、実際には「偶然のはずがない」と言っています。ジェンが出ていった時期と重なることを指摘し、ランニングは別れのつらさへの対処ではないかと、遠回しに踏み込んでいます。"},
+{"q":"What does Lou mean by \"You seem lighter. And I don't just mean the nachos\"?","c":["Sam has lost too much weight and looks unwell","Sam should start eating nachos again","Lou is jealous of Sam's new diet","Sam appears emotionally better off, not merely slimmer"],"a":3,"why":"lighter には「体重が軽い」と「気持ちが軽い」の両方の意味があります。ナチョスの話だけではないと断ることで、体型ではなく心の状態が良くなったように見える、という本心からの褒め言葉になっています。"},
+{"q":"What can be inferred from Lou's \"hypothetical\" question about the sign?","c":["Lou wants Sam to drop out of the race","Lou plans to come and support Sam but disguises the kindness as a joke","Lou is organizing a protest against the marathon","Lou doubts that anyone will come to watch"],"a":1,"why":"hypothetically (仮の話) や someone と他人事のように言っていますが、応援に行く場所を尋ねているのはルー本人です。照れくささから、失礼なプラカードという冗談に包んで応援の意思を伝えています。"}
+]}
+]

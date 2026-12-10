@@ -1,0 +1,51 @@
+
+##### [4] b2-causative-perception | 使役と知覚 (make / let / have / get、see / hear)
+GOAL 「〜させる」「〜してもらう」「〜するのを見る・聞く」を、強制・許可・依頼のニュアンスに合わせて言い分けられるようになる
+INTRO 日本語の「〜させる」は一語ですが、英語では無理にさせるのか、許すのか、頼んでやってもらうのかで動詞を使い分けます。後ろに来る動詞の形 (原形・to 不定詞・過去分詞・-ing) も動詞ごとに決まっています。美容院で髪を切る、車を修理に出すなど、日常の場面で欠かせない表現です。
+P0 make と let: 強制と許可
+make + 人 + 原形: 相手の意志に関係なく「〜させる」。物事が主語になると「(自然に) 〜させる」の意味で、感情によく使います。
+let + 人 + 原形: 相手が望むことを「させてあげる、許す」。
+どちらも to は付けません。ただし make を受け身にすると to が戻ります (I was made to wait.)。let は受け身にしにくいので be allowed to を使います。
+  - My coach made us run five miles in the rain. / コーチは私たちに雨の中を5マイル走らせました。
+  - That song always makes me think of summer. / あの曲を聞くといつも夏を思い出します。
+  - My parents let me stay up late on weekends. / 両親は週末は夜更かしさせてくれます。
+  - Let me know if you need anything. / 何か必要なら知らせてください。
+P1 have と get: 頼んでやってもらう
+have + 人 + 原形: 立場や仕事上、相手がするのが当然なことを「してもらう、させる」。客が店員に、上司が部下に、というイメージです。
+get + 人 + to 不定詞: 説得したり頼み込んだりして「(なんとか) 〜してもらう」。努力のニュアンスがあり、会話的です。
+get だけ to が必要な点に注意しましょう。
+  - I'll have my assistant send you the file. / アシスタントにファイルを送らせます。
+  - The teacher had us write a short essay. / 先生は私たちに短いエッセーを書かせました。
+  - I finally got my dad to see a doctor. / やっと父を医者に行かせることができました。
+  - How did you get her to change her mind? / どうやって彼女の考えを変えさせたのですか。
+P2 have / get + 物 + 過去分詞: 「〜してもらう」「〜される」
+自分でするのではなく、誰かにやってもらうことを表します。物は「される」側なので過去分詞です。get のほうがくだけた言い方です。
+I cut my hair. は自分で切ったという意味になるので、美容院で切ったなら I got my hair cut. と言います。
+同じ形で、望まない被害「〜される」も表せます (この意味では普通 have を使います)。get + 物 + 過去分詞には「(自分で) 〜を済ませる」という意味もあります (I need to get this done.)。
+  - I got my hair cut yesterday. / 昨日、髪を切ってもらいました。
+  - We're having the kitchen remodeled next month. / 来月、キッチンをリフォームしてもらう予定です。
+  - She had her bag stolen on the subway. / 彼女は地下鉄でかばんを盗まれました。
+  - I need to get this report done by noon. / この報告書を正午までに仕上げなければなりません。
+P3 知覚動詞: see / hear / feel / watch / notice
+知覚動詞 + 目的語 + 原形: 動作の始めから終わりまで全部を見た・聞いた。
+知覚動詞 + 目的語 + -ing: 動作の途中の一場面を見た・聞いた。
+知覚動詞 + 目的語 + 過去分詞: 目的語が「される」のを見た・聞いた。
+実際の会話では原形と -ing の差は小さいことも多いですが、長く続く動作や繰り返しには -ing が自然です。受け身では原形が to 不定詞になります (He was seen to leave.)。
+  - I saw him get into a taxi. / 彼がタクシーに乗り込むのを見ました。
+  - I could hear someone singing in the next room. / 隣の部屋で誰かが歌っているのが聞こえました。
+  - Did you feel the building shake? / 建物が揺れたのを感じましたか。
+  - I heard my name called from across the lobby. / ロビーの向こうから自分の名前が呼ばれるのが聞こえました。
+M0 NG My mother made me to clean my room. | OK My mother made me clean my room. | make + 人の後ろは to のない原形です。to が付くのは受け身 (I was made to clean ...) のときだけです。
+M1 NG I got my brother fix my computer. | OK I got my brother to fix my computer. | get + 人の後ろは to 不定詞です。原形をとる have と混同しないようにしましょう。
+M2 NG I was stolen my wallet on the train. | OK I had my wallet stolen on the train. | 盗まれたのは財布なので、人を主語にするなら have + 物 + 過去分詞にします。My wallet was stolen. も正しい文です。
+M3 NG I cut my hair at a salon last week. | OK I got my hair cut at a salon last week. | I cut my hair は自分で切ったという意味です。人に切ってもらうときは get / have + 物 + 過去分詞を使います。
+D0 mc My parents never let me ___ out late when I was a kid. ["to stay","stay","staying","stayed"] a=1 | let + 人の後ろは to のない原形です。
+D1 mc The sad ending made everyone ___. ["to cry","crying","cry","cried"] a=2 | make + 人 + 原形で「(自然に) 〜させる」という意味になります。
+D2 fill I finally got my roommate ___ (clean) the bathroom. => ["to clean"] | get + 人は to 不定詞をとります。説得してやってもらったというニュアンスです。
+D3 mc I need to get my passport ___ before the trip. ["renew","renewing","to renew","renewed"] a=3 | パスポートは「更新される」側なので、get + 物 + 過去分詞にします。
+D4 fill I'm going to have my eyes ___ (check) next week. => ["checked"] | 目は「検査される」側なので、have + 物 + 過去分詞を使います。
+D5 order 先週、自転車を盗まれました。 => I had my bike stolen last week. | 被害を表す have + 物 + 過去分詞です。I was stolen ... とは言えません。
+D6 mc When I walked past the office, I heard them ___ about the budget. ["arguing","to argue","argued","be argued"] a=0 | 通りかかったときに進行中だった動作の一場面を聞いたので、hear + 目的語 + -ing が合います。
+D7 order できるだけ早く知らせていただけますか。 => Could you let me know as soon as possible? | let me know は「私に知らせる」という定番の形で、let + 人 + 原形です。
+D8 tr 上司は私にその報告書を書き直させました。 => ["My boss made me rewrite the report.","My boss made me redo the report.","My boss had me rewrite the report.","My boss made me write the report again.","My manager made me rewrite the report.","My boss had me redo the report."] | 意志に関係なくさせるなら make + 人 + 原形です。業務上の指示というだけなら have も使えます。
+D9 tr 私は彼がその建物に入るのを見ました。 => ["I saw him enter the building.","I saw him entering the building.","I saw him go into the building.","I saw him going into the building.","I saw him walk into the building.","I saw him walking into the building."] | see + 目的語 + 原形で動作の一部始終を、-ing で途中の場面を見たことを表します。to は付けません。

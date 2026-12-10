@@ -1,0 +1,13 @@
+const fs=require("fs");const p=process.argv[2];
+const r=JSON.parse(fs.readFileSync(p,"utf8"));const n=r.length;
+const by=w=>r.find(x=>x.w===w);
+const rep=(w,k,a,b)=>{const x=by(w);if(!x[k].includes(a))throw new Error(w+" "+k);x[k]=x[k].replace(a,b);};
+rep("secular","exja","宗教から独立した世俗国家を定めている","その国が世俗国家であると定めている");
+by("secular").exja=by("secular").exja.replace("その国の憲法は、その国が","その国の憲法は、同国が");
+rep("peril","nt","at one's peril (危険を承知のうえで)","at one's peril (自分の身を危険にさらして)");
+rep("mediation","ja","調停、仲裁","調停、仲介");
+rep("rudimentary","exja","初歩的な設備","ごく基本的な設備");
+rep("solely","exja","候補者の資質だけ","候補者の資格や能力だけ");
+fs.writeFileSync(p,'[\n'+r.map(x=>JSON.stringify(x)).join(',\n')+'\n]\n');
+const c=JSON.parse(fs.readFileSync(p,"utf8"));
+console.log(c.length,n,new Set(c.map(x=>x.w)).size);

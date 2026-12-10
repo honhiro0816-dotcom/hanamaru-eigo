@@ -1,0 +1,144 @@
+[
+{
+ "id": "b1-uk-us-words",
+ "lv": "B1",
+ "title": "イギリス英語とアメリカ英語 (1): 単語の違い",
+ "goal": "flat、lift、queue などイギリス英語の単語に出会っても、アメリカ英語のどの語に当たるかが分かり、誤解しやすい語に気づけるようになる",
+ "intro": "このアプリはアメリカ英語を基準にしていますが、映画やニュース、旅行先ではイギリス英語にもよく出会います。文法はほとんど同じで、いちばん戸惑いやすいのは身の回りの物の呼び名です。自分で使うのはアメリカ英語のままでかまいません。ここでは「聞いて・読んで分かる」ことを目標に、よく出る組み合わせと、同じ語なのに意味が変わる要注意の語を整理します。",
+ "points": [
+  {
+   "h": "住まいと建物: apartment / flat、elevator / lift、階の数え方",
+   "body": "左がアメリカ、右がイギリスでよく使う語です。\napartment / flat (アパート、マンションの一室)\nelevator / lift (エレベーター)\nrestroom, bathroom / toilet, loo (トイレ。loo はくだけた語)\nfaucet / tap (蛇口)\ntrash, garbage / rubbish (ごみ)\n階の数え方は特に注意が必要です。アメリカでは日本と同じで、地上の階が the first floor です。イギリスでは地上の階を the ground floor と呼び、その一つ上が the first floor になります。つまりイギリスの first floor は日本の 2 階です。",
+   "ex": [
+    {"en": "We just moved into a two-bedroom apartment. (US)", "ja": "私たちは寝室が 2 つあるアパートに引っ越したばかりです。"},
+    {"en": "The lift is out of order, so we'll have to take the stairs. (UK)", "ja": "エレベーターが故障しているので、階段を使うしかありません。"},
+    {"en": "The café is on the ground floor, and our office is on the first floor. (UK)", "ja": "カフェは 1 階にあり、私たちのオフィスは 2 階にあります。"},
+    {"en": "Excuse me, where's the restroom? (US)", "ja": "すみません、お手洗いはどこですか。"}
+   ]
+  },
+  {
+   "h": "食べ物: fries / chips、chips / crisps、cookie / biscuit",
+   "body": "食べ物は、同じ語が別の物を指すので混乱しやすい分野です。\nfries / chips (フライドポテト)\nchips / crisps (ポテトチップス)\ncookie / biscuit (クッキー、ビスケット)\ncandy / sweets (あめ、甘いお菓子)\neggplant / aubergine (なす)\nzucchini / courgette (ズッキーニ)\ntakeout / takeaway (持ち帰りの料理)\ncheck / bill (レストランのお勘定)\nイギリスの chips は太めのフライドポテトで、fish and chips の chips がこれです。アメリカで chips と言うと、普通は袋入りのポテトチップスのことです。また、アメリカの biscuit はクッキーではなく、食事と一緒に食べるやわらかい小さなパンを指します。",
+   "ex": [
+    {"en": "Can I get a cheeseburger and fries, please? (US)", "ja": "チーズバーガーとフライドポテトをお願いします。"},
+    {"en": "I had fish and chips for lunch. (UK)", "ja": "昼食にフィッシュ・アンド・チップスを食べました。"},
+    {"en": "Do you want a packet of crisps? (UK)", "ja": "ポテトチップスを一袋いりますか。"},
+    {"en": "Would you like a biscuit with your tea? (UK)", "ja": "紅茶と一緒にビスケットはいかがですか。"}
+   ]
+  },
+  {
+   "h": "服と持ち物: pants / trousers、sweater / jumper、sneakers / trainers",
+   "body": "pants / trousers (ズボン)\nsweater / jumper (セーター)\nsneakers / trainers (スニーカー、運動靴)\ncell phone / mobile (携帯電話)\nflashlight / torch (懐中電灯)\neraser / rubber (消しゴム)\ndiaper / nappy (おむつ)\nいちばん有名な落とし穴は pants です。イギリスで pants と言うと、普通は下着のパンツを指します。ズボンは trousers です (jeans はどちらでも jeans です)。逆に、イギリスの学校で普通に使う rubber (消しゴム) は、アメリカでは避妊具を指す俗語になるので、アメリカでは eraser と言います。",
+   "ex": [
+    {"en": "I need a new pair of pants for work. (US)", "ja": "仕事用の新しいズボンが必要です。"},
+    {"en": "He was wearing a grey jumper and black trousers. (UK)", "ja": "彼はグレーのセーターと黒いズボンを身につけていました。"},
+    {"en": "Don't forget your trainers. We have PE today. (UK)", "ja": "運動靴を忘れないでね。今日は体育がありますよ。"}
+   ]
+  },
+  {
+   "h": "乗り物と街: truck / lorry、line / queue、vacation / holiday",
+   "body": "truck / lorry (トラック)\ngas / petrol (ガソリン)\nsubway / underground (地下鉄。ロンドンの地下鉄は the Tube とも呼びます)\nparking lot / car park (駐車場)\nsidewalk / pavement (歩道)\nhighway, freeway / motorway (高速道路)\ntrunk / boot (車のトランク)\nround-trip ticket / return ticket (往復切符)\none-way ticket / single ticket (片道切符)\nline / queue (順番を待つ列)\nvacation / holiday (休暇)\nmail / post (郵便)\nsoccer / football (サッカー)\nqueue は /kjuː/ と発音し、動詞としても使います (queue up = 列に並ぶ)。アメリカでは wait in line、stand in line と言います。休暇で出かけているとき、アメリカでは on vacation、イギリスでは on holiday と言います。",
+   "ex": [
+    {"en": "We waited in line for almost an hour. (US)", "ja": "私たちは 1 時間近く列に並んで待ちました。"},
+    {"en": "There was a long queue outside the shop. (UK)", "ja": "店の外に長い列ができていました。"},
+    {"en": "A lorry had broken down on the motorway. (UK)", "ja": "高速道路でトラックが 1 台故障していました。"},
+    {"en": "She's on holiday in Spain until Friday. (UK)", "ja": "彼女は金曜日まで休暇でスペインにいます。"}
+   ]
+  },
+  {
+   "h": "同じ語なのに意味が変わる要注意の語",
+   "body": "単語そのものは両方の国にあるのに、指す物が違う場合がいちばん誤解を生みます。\nfirst floor: アメリカでは 1 階、イギリスでは日本の 2 階\nchips: アメリカではポテトチップス、イギリスではフライドポテト\npants: アメリカではズボン、イギリスでは下着\nfootball: アメリカではアメリカンフットボール、イギリスではサッカー\nsubway: アメリカでは地下鉄、イギリスでは道路の下を通る歩行者用の地下道\nholiday: アメリカでは主に祝日、イギリスでは休暇や旅行のことも指す\npublic school: アメリカでは公立学校、イングランドでは伝統ある私立学校\n相手の出身と場面から、どちらの意味かを考える習慣をつけましょう。分からなければ、What do you mean by ...? と聞けば大丈夫です。",
+   "ex": [
+    {"en": "Do you want to watch the football this afternoon? (UK)", "ja": "今日の午後、サッカーの試合を見ませんか。"},
+    {"en": "Use the subway to cross the road. It's much safer. (UK)", "ja": "道路を渡るには地下道を使ってください。そのほうがずっと安全です。"},
+    {"en": "Thanksgiving is my favorite holiday. (US)", "ja": "感謝祭は私のいちばん好きな祝日です。"}
+   ]
+  }
+ ],
+ "mistakes": [
+  {
+   "ng": "(イギリスで) I really like your pants. Where did you get them?",
+   "ok": "I really like your trousers. Where did you get them?",
+   "why": "イギリスでは pants は普通、下着を指します。ズボンをほめるつもりなら trousers と言います。"
+  },
+  {
+   "ng": "(アメリカでフライドポテトがほしいとき) Can I get a burger and chips?",
+   "ok": "Can I get a burger and fries?",
+   "why": "アメリカで chips と言うと、ポテトチップスが出てきます。フライドポテトは fries (French fries) です。"
+  },
+  {
+   "ng": "(イギリスで、地上の階にある部屋を指して) My room is on the first floor.",
+   "ok": "My room is on the ground floor.",
+   "why": "イギリスでは地上の階は the ground floor です。the first floor と言うと、一つ上の階 (日本の 2 階) だと受け取られます。"
+  }
+ ],
+ "drills": [
+  {
+   "t": "mc",
+   "q": "イギリス人の友人が I'll take the lift. と言いました。lift はアメリカ英語のどの語に当たりますか。",
+   "c": ["elevator", "escalator", "stairs", "taxi"],
+   "a": 0,
+   "why": "イギリス英語の lift は、アメリカ英語の elevator (エレベーター) です。"
+  },
+  {
+   "t": "mc",
+   "q": "イギリス人が I love salt and vinegar crisps. と言いました。crisps とは何ですか。",
+   "c": ["フライドポテト", "クッキー", "ポテトチップス", "あめ"],
+   "a": 2,
+   "why": "イギリスの crisps はポテトチップスです。アメリカではこれを chips と呼びます。"
+  },
+  {
+   "t": "mc",
+   "q": "アメリカ英語の fries (フライドポテト) を、イギリス英語では普通何と呼びますか。",
+   "c": ["crisps", "chips", "biscuits", "sweets"],
+   "a": 1,
+   "why": "イギリスではフライドポテトを chips と呼びます。fish and chips の chips です。"
+  },
+  {
+   "t": "mc",
+   "q": "There was a long queue at the post office. の queue に当たるアメリカ英語はどれですか。",
+   "c": ["crowd", "delay", "fee", "line"],
+   "a": 3,
+   "why": "queue は順番を待つ列のことで、アメリカでは line と言います。"
+  },
+  {
+   "t": "fill",
+   "q": "(UK) We're going on holiday in August. = (US) We're going on ___ in August.",
+   "a": ["vacation"],
+   "why": "休暇で出かけることを、イギリスでは go on holiday、アメリカでは go on vacation と言います。"
+  },
+  {
+   "t": "fill",
+   "q": "(UK) A lorry was parked outside the shop. = (US) A ___ was parked outside the store.",
+   "a": ["truck"],
+   "why": "イギリスの lorry は、アメリカの truck (トラック) です。"
+  },
+  {
+   "t": "mc",
+   "q": "ロンドンのホテルで Your room is on the first floor. と言われました。部屋は日本の数え方で何階ですか。",
+   "c": ["地下 1 階", "1 階", "2 階", "3 階"],
+   "a": 2,
+   "why": "イギリスでは地上の階が the ground floor で、その一つ上が the first floor です。日本やアメリカの数え方では 2 階に当たります。"
+  },
+  {
+   "t": "mc",
+   "q": "イギリスで初対面の人に Nice pants! と言ったら、相手が驚いた顔をしました。いちばん考えられる理由はどれですか。",
+   "c": ["pants はイギリスでは普通、下着を指すから", "pants はイギリスでは靴を指すから", "nice はイギリスでは失礼な語だから", "pants という語はイギリスには存在しないから"],
+   "a": 0,
+   "why": "イギリスでは pants は下着のことです。ズボンは trousers と言います。"
+  },
+  {
+   "t": "tr",
+   "ja": "私はアパートに住んでいます。(アメリカ英語で)",
+   "a": ["I live in an apartment.", "I'm living in an apartment.", "I am living in an apartment.", "I live in an apartment building."],
+   "why": "アメリカ英語では apartment を使います。イギリス英語なら I live in a flat. です。"
+  },
+  {
+   "t": "tr",
+   "ja": "私たちは 30 分列に並んで待ちました。(アメリカ英語で)",
+   "a": ["We waited in line for 30 minutes.", "We waited in line for thirty minutes.", "We waited in line for half an hour.", "We stood in line for 30 minutes.", "We stood in line for thirty minutes.", "We stood in line for half an hour."],
+   "why": "アメリカでは wait in line / stand in line と言います。イギリスなら We queued for 30 minutes. のように queue を使います。"
+  }
+ ]
+}
+]

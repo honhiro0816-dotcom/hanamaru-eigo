@@ -1,0 +1,50 @@
+low|adj|/loʊ/|低い|The prices at this store are really low.|このお店の値段は本当に安いです。|買い物|値段が「安い」は The price is low. と言い、The price is cheap. とは普通言いません。
+luck|n|/lʌk/|運、幸運|Good luck on your test tomorrow! I know you'll do well.|明日のテスト、がんばってね。きっとうまくいくよ。|感情|Good luck! は「がんばって」という励ましによく使います。
+lucky|adj|/ˈlʌki/|運がいい|You're lucky to have such a nice boss.|そんなにいい上司がいて、あなたは運がいいですね。|感情
+luggage|n|/ˈlʌɡɪdʒ/|旅行の荷物|How much luggage can I take on the plane?|飛行機には荷物をどのくらい持ち込めますか。|旅行|数えられない名詞です。数えるときは a piece of luggage と言います。
+mad|adj|/mæd/|怒っている|My mom was mad at me because I came home late.|帰りが遅かったので、母は私に怒っていました。|感情|アメリカ英語では angry のくだけた言い方としてよく使います。
+magazine|n|/ˈmæɡəziːn/|雑誌|I read a magazine while I waited for the doctor.|お医者さんを待っている間、雑誌を読みました。|趣味
+mail|n|/meɪl/|郵便、郵便物|Did we get any mail today? I'm waiting for a letter.|今日、何か郵便は届きましたか。手紙を待っているんです。|日常|mail は紙の郵便のことです。電子メールは email と言います。
+main|adj|/meɪn/|主な、中心の|The main problem is that we don't have enough time.|一番の問題は、時間が足りないことです。|思考
+manager|n|/ˈmænɪdʒər/|店長、部長、責任者|I'd like to speak to the manager, please.|店長さんとお話ししたいのですが。|仕事|アクセントは最初の ma に置きます。
+mall|n|/mɔːl/|ショッピングモール|We spent the whole afternoon at the mall.|私たちは午後ずっとショッピングモールで過ごしました。|買い物
+market|n|/ˈmɑːrkɪt/|市場、マーケット|I buy fresh vegetables at the market every Saturday.|毎週土曜日に市場で新鮮な野菜を買います。|買い物
+married|adj|/ˈmærid/|結婚している|My sister got married last year and moved to Chicago.|姉は去年結婚して、シカゴに引っ越しました。|人間関係|「〜と結婚している」は be married to 〜 で、with は使いません。
+match|n|/mætʃ/|試合|We watched a tennis match on TV last night.|昨夜、私たちはテレビでテニスの試合を見ました。|趣味
+meal|n|/miːl/|食事|Breakfast is the most important meal of the day.|朝食は一日で一番大切な食事です。|食べ物
+medicine|n|/ˈmedɪsn/|薬|Take this medicine twice a day after meals.|この薬を1日2回、食後に飲んでください。|健康|「薬を飲む」は drink ではなく take medicine と言います。
+meeting|n|/ˈmiːtɪŋ/|会議、打ち合わせ|I have a meeting with my boss at ten.|10時に上司との打ち合わせがあります。|仕事
+member|n|/ˈmembər/|メンバー、会員|Are you a member of this gym?|あなたはこのジムの会員ですか。|趣味
+memory|n|/ˈmeməri/|記憶、思い出|I have happy memories of my time in Canada.|カナダで過ごした日々には楽しい思い出があります。|思考
+menu|n|/ˈmenjuː/|メニュー|Could we see the dessert menu, please? We'd like something sweet.|デザートのメニューを見せていただけますか。何か甘いものが食べたいので。|食べ物|menu は料理の一覧表のことです。一つひとつの料理は dish と言います。
+message|n|/ˈmesɪdʒ/|メッセージ、伝言|She's not here now. Can I take a message?|彼女は今おりません。伝言を承りましょうか。|会話
+midnight|n|/ˈmɪdnaɪt/|夜の12時、真夜中|I worked late and didn't get home until midnight.|遅くまで働いて、夜の12時まで家に帰れませんでした。|時間|時刻として言うときは at midnight です。
+mirror|n|/ˈmɪrər/|鏡|He looked at himself in the mirror before he left.|彼は出かける前に鏡で自分の姿を見ました。|家
+miss|v|/mɪs/|乗り遅れる、〜がいなくてさびしい|Hurry up, or we'll miss the train.|急いで。そうしないと電車に乗り遅れるよ。|旅行|I miss you. は「あなたに会えなくてさびしい」という意味です。
+mistake|n|/mɪˈsteɪk/|間違い、ミス|I made a few mistakes on the math test.|数学のテストでいくつか間違えました。|学校|「ミスをする」は do ではなく make a mistake と言います。
+mix|v|/mɪks/|混ぜる|Mix the eggs and sugar in a large bowl.|大きなボウルで卵と砂糖を混ぜてください。|食べ物
+modern|adj|/ˈmɑːdərn/|現代の、近代的な|They live in a modern apartment near the station.|彼らは駅の近くの近代的なマンションに住んでいます。|社会
+moment|n|/ˈmoʊmənt/|瞬間、ちょっとの間|Could you wait a moment? I'll be right back.|少々お待ちいただけますか。すぐに戻ります。|時間
+museum|n|/mjuˈziːəm/|博物館、美術館|The museum is closed on Mondays, so let's go on Tuesday.|その博物館は月曜日が休みなので、火曜日に行きましょう。|旅行|アクセントは真ん中の ze に置きます。
+musician|n|/mjuˈzɪʃn/|音楽家、ミュージシャン|Her father is a musician and plays in a band.|彼女のお父さんは音楽家で、バンドで演奏しています。|仕事
+narrow|adj|/ˈnæroʊ/|幅がせまい|The street is too narrow for a big truck.|その通りは大きなトラックにはせますぎます。|場所|narrow は幅がせまいことです。部屋が「せまい」は small と言います。
+nature|n|/ˈneɪtʃər/|自然|I like to spend my weekends in nature.|週末は自然の中で過ごすのが好きです。|自然|「自然の中で」は in nature で、the は付けません。
+nearly|adv|/ˈnɪrli/|ほとんど、もう少しで|It's nearly ten o'clock. We should go home.|もうすぐ10時です。そろそろ帰ったほうがいいですね。|時間
+necessary|adj|/ˈnesəseri/|必要な|Is it necessary to bring my passport?|パスポートを持っていく必要はありますか。|思考
+neck|n|/nek/|首|My neck hurts because I slept in a bad position.|変な姿勢で寝たので、首が痛いです。|健康
+neighbor|n|/ˈneɪbər/|隣人、近所の人|Our new neighbors are very friendly and always say hello.|新しいお隣さんはとても感じがよく、いつもあいさつしてくれます。|人間関係
+nervous|adj|/ˈnɜːrvəs/|緊張している、不安な|I always get nervous before a big test.|大事なテストの前はいつも緊張します。|感情|「緊張する」は get nervous と言います。
+newspaper|n|/ˈnuːzpeɪpər/|新聞|My grandfather reads the newspaper every morning.|祖父は毎朝新聞を読みます。|日常
+noise|n|/nɔɪz/|物音、騒音|What was that noise? Did you hear it?|今の音は何? 聞こえた?|日常|noise は主に不快な音や雑音を指します。音一般は sound です。
+noisy|adj|/ˈnɔɪzi/|うるさい、騒がしい|This restaurant is too noisy. Let's go somewhere else.|このレストランはうるさすぎます。別のところに行きましょう。|場所
+normal|adj|/ˈnɔːrml/|普通の、いつもどおりの|It's normal to feel tired after a long flight.|長いフライトの後に疲れを感じるのは普通のことです。|日常
+north|n|/nɔːrθ/|北|They live in a small town in the north of the country.|彼らは国の北部にある小さな町に住んでいます。|場所
+note|n|/noʊt/|メモ、短い手紙|I left a note for you on the kitchen table.|台所のテーブルにあなたあてのメモを置いておきました。|日常|授業などで「メモを取る」は take notes と言います。
+notice|v|/ˈnoʊtɪs/|気づく|Did you notice that she cut her hair?|彼女が髪を切ったのに気づきましたか。|思考
+nurse|n|/nɜːrs/|看護師|The nurse checked my temperature and asked some questions.|看護師さんが私の体温を測って、いくつか質問をしました。|健康
+ocean|n|/ˈoʊʃn/|海、大洋|Our hotel room had a beautiful view of the ocean.|私たちのホテルの部屋からは海がきれいに見えました。|自然
+offer|v|/ˈɔːfər/|申し出る、提供する|He offered to carry my bags to the car.|彼は私のかばんを車まで運ぼうと言ってくれました。|人間関係
+online|adv|/ˌɑːnˈlaɪn/|インターネットで、オンラインで|I usually buy my clothes online because it's cheaper.|安いので、私は服をたいていネットで買います。|買い物
+opinion|n|/əˈpɪnjən/|意見|In my opinion, this is the best pizza in town.|私の意見では、ここがこの町で一番おいしいピザです。|思考|「私の意見では」は in my opinion で、前置詞は in です。
+machine|n|/məˈʃiːn/|機械|The coffee machine in our office is broken again.|うちのオフィスのコーヒーマシンがまた壊れています。|仕事|洗濯機は washing machine、自動販売機は vending machine と言います。
+motorcycle|n|/ˈmoʊtərsaɪkl/|オートバイ、バイク|He rides his motorcycle to work when it's sunny.|彼は晴れた日にはバイクで通勤します。|旅行|英語の bike は普通「自転車」を指すので注意しましょう。
